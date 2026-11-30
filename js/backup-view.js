@@ -1,7 +1,7 @@
 import {el,button} from './dom.js';
 import {exportBackup,restoreBackup} from './backup.js';
 
-export function backupPanel(root,{store,loadMap,onRestore,approve=message=>confirm(message)}){
+export function backupPanel(root,{store,loadMap,onRestore,onBusy=()=>{},approve=message=>confirm(message)}){
  root.append(el('p','Download a JSON backup containing your active campaign, campaign history and AI speed preference. Keep it outside this browser.'));
  const status=el('p','', 'muted');
  button(root,'Download backup',()=>{
@@ -16,12 +16,12 @@ export function backupPanel(root,{store,loadMap,onRestore,approve=message=>confi
  root.append(input);
  const restore=button(root,'Restore backup',async()=>{
   const file=input.files?.[0];if(!file)return;
-  restore.disabled=true;input.disabled=true;
+  restore.disabled=true;input.disabled=true;onBusy(true);
   try{
    const result=await restoreBackup(store,await file.text(),loadMap,s=>approve('Restore '+s.added+' additional history records? '+(s.replaceActive?'This replaces your active campaign. ':s.hasActive?'This restores an active campaign. ':'Your active campaign will be kept. ')+'Export your current backup first if needed.'));
    if(result){onRestore();status.textContent='Restored '+result.added+' history records.';}else status.textContent='Restore cancelled. No data changed.';
   }catch(e){status.textContent='Restore failed: '+e.message;}
-  finally{input.disabled=false;restore.disabled=!input.files?.length;}
+  finally{onBusy(false);input.disabled=false;restore.disabled=!input.files?.length;}
  },{disabled:true});
  input.onchange=()=>{restore.disabled=!input.files?.length;status.textContent='';};
  root.append(status);

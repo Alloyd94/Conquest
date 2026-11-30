@@ -14,9 +14,9 @@ The game is built around three core pillars:
 
 ## Current Development
 
-**Current Version:** v0.0.8-alpha.7 — Foundation Pass
+**Current Version:** v0.0.8-alpha.17 — Foundation Hardening
 
-**Status:** Playable browser game; local saves and spectator campaigns work. Installable, network-independent play remains a release requirement. See [project guardrails](docs/guardrails.md).
+**Status:** Installable offline-first browser game with IndexedDB saves, backups, spectator campaigns and verified offline launch/save/resume on iPhone. See [project guardrails](docs/guardrails.md).
 
 ## Core Gameplay
 
@@ -119,7 +119,7 @@ The underlying architecture will avoid unnecessary hardcoded faction limits.
 - Persistent match history and playtest reports.
 - Responsive desktop and mobile interfaces.
 - GitHub Pages hosting.
-- Eventual offline Progressive Web App support.
+- Installable offline Progressive Web App support.
 
 ## Development Roadmap
 
@@ -158,7 +158,7 @@ The underlying architecture will avoid unnecessary hardcoded faction limits.
 - [ ] Expand the battlefield library
 - [ ] Add a world map
 - [ ] Add a United States map
-- [ ] Implement installable offline play
+- [x] Implement installable offline play
 - [ ] Establish foundations for custom map creation
 
 ### v0.2.0 — Strategic Intelligence

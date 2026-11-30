@@ -1,3 +1,4 @@
+import {validateLoadedState} from './save-validation.js';
 import {personalityLabel} from './personalities.js';
 import {campaignHonors} from './honors.js';
 import {validateState} from './engine.js';
@@ -19,12 +20,13 @@ export function validateSession(map,session){
  validateState(map,session.state);return session;
 }
 export function loadSession(store,map){
- const session=read(store,'active',null);return session===null?null:validateSession(map,session);
+ const session=read(store,'active',null);return session===null?null:validateRestorableSession(map,session);
 }
 export function peekSession(store){const s=read(store,'active',null);return s?{id:s.id,mapId:s.state.mapId,savedAt:s.savedAt,version:s.version}:null;}
 export function clearSession(store){store.removeItem(PREFIX+'active');}
 export function exportSession(session){return JSON.stringify(session,null,2);}
-export function importSession(map,text){return validateSession(map,JSON.parse(text));}
+export function validateRestorableSession(map,session){validateSession(map,session);validateLoadedState(map,session.state);return session;}
+export function importSession(map,text){return validateRestorableSession(map,JSON.parse(text));}
 export function matchReport(map,session){
  validateSession(map,session);
  const s=session.state;
