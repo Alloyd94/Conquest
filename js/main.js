@@ -1,6 +1,7 @@
-import {el,svg} from './dom.js';
+import {el} from './dom.js';
+import {renderBattlefield} from './board-view.js';
 import {renderChronicles,downloadReport as download} from './report-view.js';
-import {DESCRIPTIONS,personalityLabel,factionLabel} from './personalities.js';
+import {DESCRIPTIONS,factionLabel} from './personalities.js';
 import {makeFactions} from './setup.js';
 import {loadMap,BATTLEFIELDS,battlefield} from './maps.js';
 import {createCamera} from './camera.js';
@@ -56,23 +57,12 @@ function renderSlots(){
 function fillCounts(){const n=Number($('count').value),old=Number($('humans').value||1);$('humans').replaceChildren();for(let i=0;i<=n;i++)$('humans').append(new Option(i===0?'0 · Spectator':String(i),String(i)));$('humans').value=String(Math.min(old,n));renderSlots();}
 $('humans').onchange=renderSlots;
 for(let i=2;i<=12;i++)$('count').append(new Option(String(i),String(i)));$('count').value='5';fillCounts();$('count').onchange=fillCounts;
-$('map').onchange=()=>{$('count').value=$('map').value==='six-realms'?'3':'5';$('troops').value=$('map').value==='six-realms'?'30':'36';fillCounts();};
+$('map').onchange=()=>{const selected=battlefield($('map').value);$('count').value=String(selected.defaultFactions);$('troops').value=String(selected.defaultTroops);fillCounts();};
 function menu(){show('menu');clearError();try{$('resume').disabled=!peekSession(localStorage);$('history').disabled=!listHistory(localStorage).length;}catch(e){error(e);}}
 async function enter(s,m){controlKey=null;map=m;session=s;camera.reset();selectReset();lastBattle=[...S().events].reverse().find(e=>e.type==='battle')??null;paused=false;clearError();if(S().phase==='reinforce'&&!S().turnStarted)startTurn(map,S());show('game');persist();if(S().phase==='finished')finish();else{render();schedule();}}
 $('new').onclick=async()=>{try{clearError();if(peekSession(localStorage)&&!confirm('Replace the current saved campaign?'))return;const m=await loadMap($('map').value),n=Number($('count').value),h=Number($('humans').value),startingTroops=Number($('troops').value);if(!Number.isInteger(startingTroops)||startingTroops>200)throw Error('Choose a valid starting army (1–200).');const factions=makeFactions(slots.map((slot,i)=>({...slot,type:i<h?'human':'ai'})));await enter(createSession(createGame(m,{factions,startingTroops,first:Math.floor(Math.random()*n),cards:$('cards').checked})),m);}catch(e){error(e);}};
 $('resume').onclick=async()=>{try{const info=peekSession(localStorage);if(!info)throw Error('No saved campaign');const m=await loadMap(info.mapId);await enter(loadSession(localStorage,m),m);}catch(e){error(e);}};
-function position(t){return battlefield(map.id)?.orientation==='quarter-turn'?{x:t.y,y:6-t.x}:{x:t.x,y:t.y};}
-function renderBoard(){const s=S(),b=$('board');b.replaceChildren();const coords=Object.fromEntries(map.territories.map(t=>[t.id,position(t)]));camera.setBounds(map.id,Object.values(coords));b.setAttribute('preserveAspectRatio','xMidYMid meet');const crossing=map.seaCrossings??[];
- for(const [a,c] of crossing){const p=coords[a],q=coords[c];svg('line',{x1:p.x,y1:p.y,x2:q.x,y2:q.y,stroke:'#b8ad8d','stroke-width':.035,'stroke-dasharray':'.09 .08'},b);}
- const human=s.players[s.turn].type==='human'&&!paused;
- for(const t of map.territories){const a=s.territories[t.id],p=coords[t.id],selected=t.id===source||t.id===target||s.pendingAdvance?.from===t.id||s.pendingAdvance?.to===t.id;const legal=human&&canSelect(t.id);const g=svg('g',{class:'tile',...(legal?{tabindex:'0'}:{}),role:'button','aria-label':t.name+', '+(a.owner===null?'unclaimed':s.players[a.owner].name)+', '+a.troops+' troops','aria-disabled':!legal},b);
- const region=map.regions.find(r=>r.id===t.region);const fill=showRegions?['#536b80','#7d6557','#5a7969','#79637d','#8a794f','#4e7582','#6a798e','#8c675e','#526d54','#786b95','#8d805b','#437e78','#8b7142'][t.region.charCodeAt(0)-65]??'#586b77':a.owner===null?'#52616a':s.players[a.owner].color;
- svg('rect',{x:p.x-.47,y:p.y-.47,width:.94,height:.94,rx:t.continent===2?.19:.07,fill,stroke:selected?'#fff0a8':regionColor(t.region),'stroke-width':selected?.085:.035,opacity:human&&!legal&&!selected?.72:1},g);
- const name=svg('text',{x:p.x,y:p.y-.15,'font-size':.15,'text-anchor':'middle'},g);name.textContent=t.name;
- const count=svg('text',{x:p.x,y:p.y+.18,'font-size':.32,'font-weight':700,'text-anchor':'middle'},g);count.textContent=a.owner===null?'·':a.troops;
- const badge=svg('text',{x:p.x,y:p.y+.37,'font-size':.125,'text-anchor':'middle'},g);badge.textContent=showRegions?(a.owner===null?'—':s.players[a.owner].name.slice(0,3))+' '+t.region+' +'+region.bonus:t.region+' +'+region.bonus;badge.style.fill=regionColor(t.region);
- if(legal){g.onclick=()=>choose(t.id);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(t.id);}};}
- }}
+function renderBoard(){renderBattlefield({board:$('board'),map,state:S(),camera,source,target,paused,showRegions,canSelect,choose});}
 function canSelect(id){const s=S(),t=s.territories[id];if(s.pendingAdvance)return false;if(s.phase==='draft')return t.owner===null;if(s.phase==='deployment'||s.phase==='reinforce')return t.owner===s.turn;if(s.phase==='attack')return (t.owner===s.turn&&t.troops>1)||(source&&t.owner!==s.turn&&adjacency(map)[source].includes(id));if(s.phase==='fortify')return t.owner===s.turn&&(t.troops>1||id===source||id===target||(source&&connected(map,s,source,id)));return false;}
 function choose(id){const s=S();if(paused||s.players[s.turn].type!=='human'||!canSelect(id))return;if(['draft','deployment','reinforce'].includes(s.phase)){source=source===id?null:id;target=null;}else if(s.phase==='attack'){if(s.territories[id].owner===s.turn){source=source===id?null:id;target=null;}else target=target===id?null:id;}else if(s.phase==='fortify'){({source,target}=fortifySelection(source,target,id,i=>s.territories[i].troops>1,(a,b)=>connected(map,s,a,b)));}amount=null;render();}
 function name(id){return map.territories.find(t=>t.id===id)?.name??'Select territory';}

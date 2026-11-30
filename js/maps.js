@@ -1,6 +1,6 @@
 export const BATTLEFIELDS=Object.freeze([
- Object.freeze({id:'six-realms',name:'The Six Realms',territories:30,defaultTroops:30,orientation:'native'}),
- Object.freeze({id:'crown-isles',name:'The Crown Isles',territories:63,defaultTroops:36,orientation:'quarter-turn'})
+ Object.freeze({id:'six-realms',name:'The Six Realms',territories:30,defaultTroops:30,defaultFactions:3,orientation:'native'}),
+ Object.freeze({id:'crown-isles',name:'The Crown Isles',territories:63,defaultTroops:36,defaultFactions:5,orientation:'quarter-turn'})
 ]);
 export function battlefield(id){return BATTLEFIELDS.find(m=>m.id===id);}
 export function validateMap(map) {
