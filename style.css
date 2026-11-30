@@ -9,3 +9,5 @@
 #faction-setup{display:grid;gap:5px}.setup-row{display:grid;grid-template-columns:14px minmax(0,1fr) minmax(0,1fr);gap:8px;align-items:center}.setup-swatch{width:14px;height:24px;border-radius:4px}.setup-row select{width:100%;min-width:0;padding:.4rem}.setup-row select:disabled{opacity:.7}
 
 .personality-entry{border-top:1px solid #465866;padding-top:8px}.personality-entry p{margin:4px 0;font-size:14px;line-height:1.4}.faction-personality{font-size:11px;line-height:1.2;margin-top:3px}.report td:first-child{min-width:85px}.report td:first-child strong{display:block}
+
+.honor-faction{border-top:1px solid #465866;padding:10px 0}.honor-item{padding:6px 0 4px 12px;border-left:2px solid #8b7954;margin:6px 0}.honor-item .muted{font-size:13px;line-height:1.4}
