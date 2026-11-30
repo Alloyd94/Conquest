@@ -27,7 +27,7 @@ export function importSession(map,text){return validateSession(map,JSON.parse(te
 export function matchReport(map,session){
  validateSession(map,session);
  const s=session.state;
- const factions=s.players.map(p=>({id:p.id,name:p.name,type:p.type,personality:p.personality,territories:0,troops:0,conquests:0,lost:0,casualties:0,battleRolls:0,regularIncome:0,cardIncome:0,exchanges:0,cardsEarned:0,cardsInherited:0,advanced:0,bonusesBroken:0,hand:p.hand.length}));
+ const factions=s.players.map(p=>({id:p.id,name:p.name,color:p.color,type:p.type,personality:p.personality,territories:0,troops:0,conquests:0,lost:0,casualties:0,battleRolls:0,regularIncome:0,cardIncome:0,exchanges:0,cardsEarned:0,cardsInherited:0,advanced:0,bonusesBroken:0,hand:p.hand.length}));
  for(const t of Object.values(s.territories))if(t.owner!==null){factions[t.owner].territories++;factions[t.owner].troops+=t.troops;}
  for(const e of s.events){const p=factions[e.player];if(!p)continue;
  switch(e.type){
