@@ -1,3 +1,4 @@
+import {acquireCampaignLock} from './campaign-lock.js';
 import {initializeOffline} from './offline.js';
 import {openCampaignStore} from './campaign-store.js';
 import {backupPanel} from './backup-view.js';
@@ -18,11 +19,11 @@ import {aiStep} from './ai.js';
 import {cardValue,exchange,bestSet} from './cards.js';
 import {createSession,saveSession,loadSession,peekSession,archiveMatch,listHistory,matchReport} from './storage.js';
 const $=id=>document.getElementById(id);
-let store;
+let store,storageFailed=false,restoring=false;
 let map,session,source=null,target=null,amount=null,dice=3,speed=2,paused=false,timer=null,screen='menu',lastBattle=null,showRegions=false,report=null,lastClock=performance.now(),clockActive=false,busy=false;
 const S=()=>session.state;
 const camera=createCamera($('board'));
-function changeSpeed(value){if(!store)return;speed=writeSpeed(store,value);store.flush().catch(error);$('ai-speed').value=String(speed);liveSpeed.value=String(speed);schedule();}
+function changeSpeed(value){if(!store||storageFailed||restoring)return;speed=writeSpeed(store,value);store.flush().catch(saveFailure);$('ai-speed').value=String(speed);liveSpeed.value=String(speed);schedule();}
 function speedSelect(){const input=el('select');input.setAttribute('aria-label','AI speed');SPEEDS.forEach((s,i)=>input.append(new Option(s.label,String(i))));input.value=String(speed);input.onchange=()=>changeSpeed(input.value);return input;}
 SPEEDS.forEach((s,i)=>$('ai-speed').append(new Option(s.label,String(i))));
 $('ai-speed').value=String(speed);
@@ -35,29 +36,31 @@ function show(next){clearTimeout(timer);timer=null;screen=next;for(const id of [
 function error(e){const box=screen==='game'?$('error'):$('menu-error');box.hidden=false;box.textContent=e.message??String(e);if(screen==='game'){paused=true;clearTimeout(timer);timer=null;render();}}
 function clearError(){$('error').hidden=true;$('menu-error').textContent='';}
 function tick(){const now=performance.now();if(clockActive&&session){S().activeMs=(S().activeMs??0)+Math.max(0,now-lastClock);}lastClock=now;clockActive=screen==='game'&&!document.hidden&&!paused&&S().phase!=='finished';}
-async function persist(){session=saveSession(store,map,session);await store.flush();}
+async function persist(){session=saveSession(store,map,session);try{await store.flush();}catch(e){saveFailure(e);throw e;}}
+function saveFailure(e){storageFailed=true;paused=true;clearTimeout(timer);timer=null;$('storage-recovery').hidden=false;$('storage-message').textContent='Save not confirmed. Gameplay is locked until retry succeeds. '+e.message;for(const id of ['new','resume','history','backup'])$(id).disabled=true;if(screen==='game')render();}
+$('retry-save').onclick=async()=>{if(busy||restoring||!store)return;busy=true;try{await store.flush();storageFailed=false;$('storage-recovery').hidden=true;clearError();if(screen==='game'){if(S().phase==='finished')await finish();else render();}else{$('new').disabled=false;$('backup').disabled=false;menu();}}catch(e){saveFailure(e);}finally{busy=false;schedule();}};
 function selectReset(){source=null;target=null;amount=null;}
-async function action(fn,{reset=false}={}){if(busy||screen!=='game')return;busy=true;try{tick();const s=S(),old=s.turn,phase=s.phase,priorPending=s.pendingAdvance,priorReinforcements=s.reinforcements,was=s.events.length;fn();if(s.phase==='reinforce'&&!s.turnStarted)startTurn(map,s);for(const e of s.events.slice(was))if(e.type==='battle')lastBattle=e;if(reset||old!==s.turn||phase!==s.phase)selectReset();if((!priorPending&&s.pendingAdvance)||priorReinforcements!==s.reinforcements)amount=null;await persist();if(s.phase==='finished'){await finish();return;}render();}catch(e){error(e);}finally{busy=false;schedule();}}
-function schedule(){clearTimeout(timer);timer=null;if(busy||screen!=='game'||paused||document.hidden||S().phase==='finished'||S().players[S().turn].type!=='ai'||$('overlay').open)return;timer=setTimeout(()=>{timer=null;if(screen==='game'&&!paused&&!document.hidden&&!$('overlay').open&&S().players[S().turn].type==='ai')action(()=>aiStep(map,S()));},Math.max(16,SPEEDS[speed].delay));}
-function setPause(value){clearTimeout(timer);timer=null;tick();paused=value;clockActive=screen==='game'&&!paused&&!document.hidden&&S().phase!=='finished';render();schedule();}
+async function action(fn,{reset=false}={}){if(storageFailed||restoring||busy||screen!=='game')return;busy=true;try{tick();const s=S(),old=s.turn,phase=s.phase,priorPending=s.pendingAdvance,priorReinforcements=s.reinforcements,was=s.events.length;fn();if(s.phase==='reinforce'&&!s.turnStarted)startTurn(map,s);for(const e of s.events.slice(was))if(e.type==='battle')lastBattle=e;if(reset||old!==s.turn||phase!==s.phase)selectReset();if((!priorPending&&s.pendingAdvance)||priorReinforcements!==s.reinforcements)amount=null;await persist();if(s.phase==='finished'){await finish();return;}render();}catch(e){error(e);}finally{busy=false;schedule();}}
+function schedule(){clearTimeout(timer);timer=null;if(storageFailed||restoring||busy||screen!=='game'||paused||document.hidden||S().phase==='finished'||S().players[S().turn].type!=='ai'||$('overlay').open)return;timer=setTimeout(()=>{timer=null;if(screen==='game'&&!paused&&!document.hidden&&!$('overlay').open&&S().players[S().turn].type==='ai')action(()=>aiStep(map,S()));},Math.max(16,SPEEDS[speed].delay));}
+function setPause(value){if(storageFailed)return;clearTimeout(timer);timer=null;tick();paused=value;clockActive=screen==='game'&&!paused&&!document.hidden&&S().phase!=='finished';render();schedule();}
 const setupView=createSetupView($);
 function menu(){show('menu');clearError();try{$('resume').disabled=!peekSession(store);$('history').disabled=!listHistory(store).length;}catch(e){error(e);}}
 async function enter(s,m){controlKey=null;map=m;session=s;camera.reset();selectReset();lastBattle=[...S().events].reverse().find(e=>e.type==='battle')??null;paused=false;clearError();if(S().phase==='reinforce'&&!S().turnStarted)startTurn(map,S());await persist();show('game');if(S().phase==='finished')await finish();else{render();schedule();}}
-$('new').onclick=async()=>{if(!store||busy)return;busy=true;try{clearError();if(peekSession(store)&&!confirm('Replace the current saved campaign?'))return;const m=await loadMap($('map').value),{n,startingTroops,factions,cards}=setupView.read();await enter(createSession(createGame(m,{factions,startingTroops,first:Math.floor(Math.random()*n),cards})),m);}catch(e){error(e);}finally{busy=false;schedule();}};
-$('resume').onclick=async()=>{if(!store||busy)return;busy=true;try{const info=peekSession(store);if(!info)throw Error('No saved campaign');const m=await loadMap(info.mapId);await enter(loadSession(store,m),m);}catch(e){error(e);}finally{busy=false;schedule();}};
+$('new').onclick=async()=>{if(!store||busy||restoring||storageFailed)return;busy=true;try{clearError();if(peekSession(store)&&!confirm('Replace the current saved campaign?'))return;const m=await loadMap($('map').value),{n,startingTroops,factions,cards}=setupView.read();await enter(createSession(createGame(m,{factions,startingTroops,first:Math.floor(Math.random()*n),cards})),m);}catch(e){error(e);}finally{busy=false;schedule();}};
+$('resume').onclick=async()=>{if(!store||busy||restoring||storageFailed)return;busy=true;try{const info=peekSession(store);if(!info)throw Error('No saved campaign');const m=await loadMap(info.mapId);await enter(loadSession(store,m),m);}catch(e){error(e);}finally{busy=false;schedule();}};
 function renderBoard(){renderBattlefield({board:$('board'),map,state:S(),camera,source,target,paused,showRegions,canSelect,choose});}
 function canSelect(id){return canSelectTerritory(map,S(),source,target,id);}
-function choose(id){if(busy)return;const next=chooseTerritory(map,S(),source,target,id,paused);if(!next)return;({source,target}=next);amount=null;render();}
+function choose(id){if(busy||storageFailed)return;const next=chooseTerritory(map,S(),source,target,id,paused);if(!next)return;({source,target}=next);amount=null;render();}
 function name(id){return map.territories.find(t=>t.id===id)?.name??'Select territory';}
 function slider(parent,max,min=1){max=Math.max(min,max);amount=troopAmount(amount,max,min);const label=el('label');label.append(el('span','Troops: '+amount));const input=el('input');input.type='range';input.min=min;input.max=max;input.value=amount;input.setAttribute('aria-label','Troop quantity');input.oninput=()=>{amount=Number(input.value);label.firstChild.textContent='Troops: '+amount;};label.append(input);parent.append(label);button(parent,'−',()=>{amount=Math.max(min,amount-1);render();});button(parent,'+',()=>{amount=Math.min(max,amount+1);render();});button(parent,'All',()=>{amount=max;render();});}
 function overlay(title,build){clearTimeout(timer);timer=null;$('overlay-title').textContent=title;$('overlay-content').replaceChildren();build($('overlay-content'));if(!$('overlay').open)$('overlay').showModal();}
-$('close-overlay').onclick=()=>$('overlay').close();$('overlay').onclose=()=>schedule();
+$('close-overlay').onclick=()=>$('overlay').close();$('overlay').onclose=()=>schedule();$('overlay').oncancel=e=>{if(restoring)e.preventDefault();};
 function regions(){overlay('Regional bonuses',p=>{for(const r of map.regions){const ids=map.territories.filter(t=>t.region===r.id),owner=S().territories[ids[0].id].owner;const held=owner!==null&&ids.every(t=>S().territories[t.id].owner===owner);const line=el('div',r.id+' · '+r.name+' +'+r.bonus+' · '+(held?S().players[owner].name:'Contested'));line.style.borderLeft='4px solid '+regionColor(r.id);line.style.paddingLeft='8px';p.append(line);}button(p,showRegions?'Show faction colors':'Show region colors',()=>{showRegions=!showRegions;render();$('overlay').close();});});}
 function cardPanel(){const s=S(),p=s.players[s.turn];overlay(p.name+' · Cards',root=>{const chosen=new Set(),row=el('div',undefined,'card-row'),status=el('p'),allowed=s.cards&&s.phase==='reinforce'&&p.type==='human'&&!s.exchanged&&!paused;root.append(row,status);const trade=button(root,'Exchange',()=>{const ids=[...chosen];$('overlay').close();action(()=>exchange(s,ids));},{disabled:true,primary:true});const update=()=>{const value=cardValue(p.hand,[...chosen]);status.textContent=p.hand.length+'/5 cards · '+(value?'+'+value+' troops':'Select a matching pair, trio or three different cards');trade.disabled=!allowed||!value;};p.hand.forEach((c,i)=>{const b=button(row,{circle:'●',triangle:'▲',square:'■'}[c],()=>{if(chosen.has(i))chosen.delete(i);else chosen.add(i);b.classList.toggle('selected',chosen.has(i));update();});});update();});}
 function personalityGuide(){overlay('AI personalities',root=>{root.append(el('p','Each AI follows a different strategy under the same game rules. Personalities are not difficulty settings.'));for(const p of PERSONALITIES){const item=el('div',undefined,'personality-entry');item.append(el('strong',p),el('p',DESCRIPTIONS[p]??'Distinct strategic priorities.'));root.append(item);}root.append(el('p','Random assigns an AI personality when the campaign begins.','muted'));});}
 $('personality-guide').onclick=personalityGuide;
-$('backup').onclick=()=>overlay('Backup & recovery',root=>backupPanel(root,{store:store,loadMap,onRestore:()=>{speed=readSpeed(store);$('ai-speed').value=String(speed);liveSpeed.value=String(speed);menu();}}));
-function menuPanel(){overlay('Campaign menu',p=>{const label=el('label','AI speed');label.append(speedSelect());p.append(label);button(p,'Save & return to menu',async()=>{if(busy)return;busy=true;try{tick();await persist();$('overlay').close();menu();}catch(e){error(e);}finally{busy=false;schedule();}});button(p,'AI personalities',personalityGuide);button(p,'Export current report',()=>download(matchReport(map,session)));button(p,'Toggle map region colors',()=>{showRegions=!showRegions;render();$('overlay').close();});});}
+$('backup').onclick=()=>overlay('Backup & recovery',root=>backupPanel(root,{store:store,loadMap,onBusy:value=>{restoring=value;$('close-overlay').disabled=value;},onRestore:()=>{speed=readSpeed(store);$('ai-speed').value=String(speed);liveSpeed.value=String(speed);menu();}}));
+function menuPanel(){overlay('Campaign menu',p=>{const label=el('label','AI speed');label.append(speedSelect());p.append(label);button(p,'Save & return to menu',async()=>{if(busy||storageFailed)return;busy=true;try{tick();await persist();$('overlay').close();menu();}catch(e){error(e);}finally{busy=false;schedule();}});button(p,'AI personalities',personalityGuide);button(p,'Export current report',()=>download(matchReport(map,session)));button(p,'Toggle map region colors',()=>{showRegions=!showRegions;render();$('overlay').close();});});}
 // Keep the same interactive DOM nodes throughout consecutive AI actions.
 const aiSpeedLabel=el('label','AI speed'), liveSpeed=speedSelect(), pauseButton=el('button','Pause','primary');
 aiSpeedLabel.append(liveSpeed);pauseButton.onclick=()=>setPause(!paused);
@@ -83,13 +86,13 @@ function render(){if(screen!=='game')return;const s=S(),p=s.players[s.turn],huma
  }});
 }
 function showDice(f){renderDice(f,lastBattle,S().players);}
-async function finish(){tick();try{await persist();report=archiveMatch(store,map,session);await store.flush();}catch(e){report=matchReport(map,session);alert('Match history could not be saved: '+e.message);}renderReport(report);}
+async function finish(){tick();try{await persist();report=archiveMatch(store,map,session);await store.flush();}catch(e){saveFailure(e);return;}renderReport(report);}
 function renderReport(rep){report=rep;show('report');renderChronicles($('report-content'),rep);}
 $('export-report').onclick=()=>download(report);$('report-back').onclick=menu;
 $('history').onclick=()=>overlay('Campaign history',root=>{for(const rep of listHistory(store))button(root,rep.mapName+' · '+factionLabel(rep.factions[rep.winner])+' · R'+rep.round,()=>{$('overlay').close();renderReport(rep);});});
-document.addEventListener('visibilitychange',()=>{if(screen!=='game')return;tick();if(document.hidden){clearTimeout(timer);timer=null;if(!busy)persist().catch(error);}else schedule();});
-window.addEventListener('pagehide',()=>{if(screen==='game'&&session){if(!busy){tick();persist().catch(()=>{});}}});async function initialize(){
- try{store=await openCampaignStore(localStorage);speed=readSpeed(store);$('ai-speed').value=String(speed);liveSpeed.value=String(speed);$('new').disabled=false;$('backup').disabled=false;menu();}
+document.addEventListener('visibilitychange',()=>{if(screen!=='game')return;tick();if(document.hidden){clearTimeout(timer);timer=null;if(!busy&&!storageFailed)persist().catch(error);}else schedule();});
+window.addEventListener('pagehide',()=>{if(screen==='game'&&session){if(!busy&&!storageFailed){tick();persist().catch(()=>{});}}});async function initialize(){
+ try{await acquireCampaignLock();store=await openCampaignStore(localStorage);speed=readSpeed(store);$('ai-speed').value=String(speed);liveSpeed.value=String(speed);$('new').disabled=false;$('backup').disabled=false;menu();}
  catch(e){error(Error('Campaign storage could not open. Existing data was not deleted. '+e.message));}
 }
 initialize();

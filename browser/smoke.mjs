@@ -185,6 +185,14 @@ try{
   await page.locator('#zoom-fit').tap();
   assert.equal(await page.locator('#board .tile').count(),63);
  });
+ await run('concurrent-tabs',{viewport:{width:1280,height:800}},async page=>{
+  await page.waitForFunction(()=>!document.getElementById('new').disabled);
+  const other=await page.context().newPage();
+  await other.goto(url);
+  await other.getByText(/Conquest is open in another tab or window/).waitFor();
+  assert.equal(await other.locator('#new').isDisabled(),true);
+  await other.close();
+ });
  await run('offline-campaign',{serviceWorkers:'allow',viewport:{width:1280,height:800}},async page=>{
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await page.getByText('Offline ready · You can play without a connection.',{exact:true}).waitFor();

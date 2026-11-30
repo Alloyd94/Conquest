@@ -1,4 +1,4 @@
-import {validateSession} from './storage.js';
+import {validateRestorableSession} from './storage.js';
 import {battlefield} from './maps.js';
 import {PERSONALITIES} from './personalities.js';
 
@@ -21,7 +21,7 @@ export async function inspectBackup(text,loadMap){
   const st=active.state;
   requireValid(Array.isArray(st.players)&&st.players.length>=2&&st.players.length<=12&&Array.isArray(st.events)&&['draft','deployment','reinforce','attack','fortify','finished'].includes(st.phase),'Invalid campaign state');
   requireValid(st.players.every(p=>object(p)&&typeof p.name==='string'&&typeof p.color==='string'&&Array.isArray(p.hand)&&['human','ai'].includes(p.type)&&(p.type==='human'||PERSONALITIES.includes(p.personality))),'Invalid campaign factions');
-  validateSession(await loadMap(st.mapId),active);
+  validateRestorableSession(await loadMap(st.mapId),active);
  }
  requireValid(Array.isArray(history),'Invalid campaign history');
  const ids=new Set();
