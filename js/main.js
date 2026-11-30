@@ -1,14 +1,15 @@
+import {canSelectTerritory,chooseTerritory} from './selection.js';
 import {el} from './dom.js';
 import {renderBattlefield} from './board-view.js';
 import {renderChronicles,downloadReport as download} from './report-view.js';
 import {DESCRIPTIONS,factionLabel} from './personalities.js';
-import {makeFactions} from './setup.js';
-import {loadMap,BATTLEFIELDS,battlefield} from './maps.js';
+import {createSetupView} from './setup-view.js';
+import {loadMap} from './maps.js';
 import {createCamera} from './camera.js';
 import {SPEEDS,readSpeed,writeSpeed} from './settings.js?v=007a4';
-import {troopAmount,fortifySelection,regionColor} from './qol.js';
-import {createGame,claim,deployInitial,startTurn,deploy,beginAttack,beginFortify,returnToAttack,endTurn,income,owned,PERSONALITIES,PALETTE} from './engine.js';
-import {adjacency,attack,advanceTroops,fortify,connected} from './combat.js';
+import {troopAmount,regionColor} from './qol.js';
+import {createGame,claim,deployInitial,startTurn,deploy,beginAttack,beginFortify,returnToAttack,endTurn,income,owned,PERSONALITIES} from './engine.js';
+import {attack,advanceTroops,fortify} from './combat.js';
 import {aiStep} from './ai.js';
 import {cardValue,exchange,bestSet} from './cards.js';
 import {createSession,saveSession,loadSession,peekSession,archiveMatch,listHistory,matchReport} from './storage.js';
@@ -35,36 +36,14 @@ function selectReset(){source=null;target=null;amount=null;}
 function action(fn,{reset=false}={}){if(busy||screen!=='game')return;busy=true;try{tick();const s=S(),old=s.turn,phase=s.phase,priorPending=s.pendingAdvance,priorReinforcements=s.reinforcements,was=s.events.length;fn();if(s.phase==='reinforce'&&!s.turnStarted)startTurn(map,s);for(const e of s.events.slice(was))if(e.type==='battle')lastBattle=e;if(reset||old!==s.turn||phase!==s.phase)selectReset();if((!priorPending&&s.pendingAdvance)||priorReinforcements!==s.reinforcements)amount=null;persist();if(s.phase==='finished'){finish();return;}render();schedule();}catch(e){error(e);}finally{busy=false;}}
 function schedule(){clearTimeout(timer);timer=null;if(screen!=='game'||paused||document.hidden||S().phase==='finished'||S().players[S().turn].type!=='ai'||$('overlay').open)return;timer=setTimeout(()=>{timer=null;if(screen==='game'&&!paused&&!document.hidden&&!$('overlay').open&&S().players[S().turn].type==='ai')action(()=>aiStep(map,S()));},Math.max(16,SPEEDS[speed].delay));}
 function setPause(value){clearTimeout(timer);timer=null;tick();paused=value;clockActive=screen==='game'&&!paused&&!document.hidden&&S().phase!=='finished';render();schedule();}
-for(const b of BATTLEFIELDS)$('map').append(new Option(b.name+' · '+b.territories,b.id));
-$('map').value='crown-isles';
-let slots=[];
-function renderSlots(){
- const n=Number($('count').value),h=Number($('humans').value),root=$('faction-setup');
- slots=slots.slice(0,n);
- while(slots.length<n){const color=PALETTE.findIndex((_,i)=>!slots.some(s=>s.color===i));slots.push({color,personality:'Random'});}
- root.replaceChildren();
- slots.forEach((slot,i)=>{
- const row=el('div',undefined,'setup-row'),color=el('select'),role=el('select');
- color.setAttribute('aria-label','Faction '+(i+1)+' color');
- PALETTE.forEach(([name],j)=>color.append(new Option(name,String(j))));
- color.value=String(slot.color);color.onchange=()=>{const next=Number(color.value),other=slots.findIndex(s=>s.color===next);if(other>=0)slots[other].color=slot.color;slot.color=next;renderSlots();};
- role.setAttribute('aria-label','Faction '+(i+1)+' personality');
- if(i<h){role.append(new Option('Player','Human'));role.disabled=true;}else{['Random',...PERSONALITIES].forEach(p=>role.append(new Option(p,p)));role.value=slot.personality;role.onchange=()=>slot.personality=role.value;}
- const swatch=el('span',undefined,'setup-swatch');swatch.style.background=PALETTE[slot.color][1];
- row.append(swatch,color,role);root.append(row);
- });$('new').textContent=h===0?'Watch campaign':'New campaign';
-}
-function fillCounts(){const n=Number($('count').value),old=Number($('humans').value||1);$('humans').replaceChildren();for(let i=0;i<=n;i++)$('humans').append(new Option(i===0?'0 · Spectator':String(i),String(i)));$('humans').value=String(Math.min(old,n));renderSlots();}
-$('humans').onchange=renderSlots;
-for(let i=2;i<=12;i++)$('count').append(new Option(String(i),String(i)));$('count').value='5';fillCounts();$('count').onchange=fillCounts;
-$('map').onchange=()=>{const selected=battlefield($('map').value);$('count').value=String(selected.defaultFactions);$('troops').value=String(selected.defaultTroops);fillCounts();};
+const setupView=createSetupView($);
 function menu(){show('menu');clearError();try{$('resume').disabled=!peekSession(localStorage);$('history').disabled=!listHistory(localStorage).length;}catch(e){error(e);}}
 async function enter(s,m){controlKey=null;map=m;session=s;camera.reset();selectReset();lastBattle=[...S().events].reverse().find(e=>e.type==='battle')??null;paused=false;clearError();if(S().phase==='reinforce'&&!S().turnStarted)startTurn(map,S());show('game');persist();if(S().phase==='finished')finish();else{render();schedule();}}
-$('new').onclick=async()=>{try{clearError();if(peekSession(localStorage)&&!confirm('Replace the current saved campaign?'))return;const m=await loadMap($('map').value),n=Number($('count').value),h=Number($('humans').value),startingTroops=Number($('troops').value);if(!Number.isInteger(startingTroops)||startingTroops>200)throw Error('Choose a valid starting army (1–200).');const factions=makeFactions(slots.map((slot,i)=>({...slot,type:i<h?'human':'ai'})));await enter(createSession(createGame(m,{factions,startingTroops,first:Math.floor(Math.random()*n),cards:$('cards').checked})),m);}catch(e){error(e);}};
+$('new').onclick=async()=>{try{clearError();if(peekSession(localStorage)&&!confirm('Replace the current saved campaign?'))return;const m=await loadMap($('map').value),{n,startingTroops,factions,cards}=setupView.read();await enter(createSession(createGame(m,{factions,startingTroops,first:Math.floor(Math.random()*n),cards})),m);}catch(e){error(e);}};
 $('resume').onclick=async()=>{try{const info=peekSession(localStorage);if(!info)throw Error('No saved campaign');const m=await loadMap(info.mapId);await enter(loadSession(localStorage,m),m);}catch(e){error(e);}};
 function renderBoard(){renderBattlefield({board:$('board'),map,state:S(),camera,source,target,paused,showRegions,canSelect,choose});}
-function canSelect(id){const s=S(),t=s.territories[id];if(s.pendingAdvance)return false;if(s.phase==='draft')return t.owner===null;if(s.phase==='deployment'||s.phase==='reinforce')return t.owner===s.turn;if(s.phase==='attack')return (t.owner===s.turn&&t.troops>1)||(source&&t.owner!==s.turn&&adjacency(map)[source].includes(id));if(s.phase==='fortify')return t.owner===s.turn&&(t.troops>1||id===source||id===target||(source&&connected(map,s,source,id)));return false;}
-function choose(id){const s=S();if(paused||s.players[s.turn].type!=='human'||!canSelect(id))return;if(['draft','deployment','reinforce'].includes(s.phase)){source=source===id?null:id;target=null;}else if(s.phase==='attack'){if(s.territories[id].owner===s.turn){source=source===id?null:id;target=null;}else target=target===id?null:id;}else if(s.phase==='fortify'){({source,target}=fortifySelection(source,target,id,i=>s.territories[i].troops>1,(a,b)=>connected(map,s,a,b)));}amount=null;render();}
+function canSelect(id){return canSelectTerritory(map,S(),source,target,id);}
+function choose(id){const next=chooseTerritory(map,S(),source,target,id,paused);if(!next)return;({source,target}=next);amount=null;render();}
 function name(id){return map.territories.find(t=>t.id===id)?.name??'Select territory';}
 function slider(parent,max,min=1){max=Math.max(min,max);amount=troopAmount(amount,max,min);const label=el('label');label.append(el('span','Troops: '+amount));const input=el('input');input.type='range';input.min=min;input.max=max;input.value=amount;input.setAttribute('aria-label','Troop quantity');input.oninput=()=>{amount=Number(input.value);label.firstChild.textContent='Troops: '+amount;};label.append(input);parent.append(label);button(parent,'−',()=>{amount=Math.max(min,amount-1);render();});button(parent,'+',()=>{amount=Math.min(max,amount+1);render();});button(parent,'All',()=>{amount=max;render();});}
 function overlay(title,build){clearTimeout(timer);timer=null;$('overlay-title').textContent=title;$('overlay-content').replaceChildren();build($('overlay-content'));if(!$('overlay').open)$('overlay').showModal();}
