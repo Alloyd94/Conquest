@@ -11,3 +11,6 @@
 .personality-entry{border-top:1px solid #465866;padding-top:8px}.personality-entry p{margin:4px 0;font-size:14px;line-height:1.4}.faction-personality{font-size:11px;line-height:1.2;margin-top:3px}.report td:first-child{min-width:85px}.report td:first-child strong{display:block}
 
 .honor-faction{border-top:1px solid #465866;border-left:4px solid var(--honor-color,#8b7954);padding:10px 12px;margin:8px 0}.honor-heading{display:flex;align-items:center;gap:8px}.honor-heading::before{content:'';width:11px;height:11px;border-radius:50%;background:var(--honor-color,#8b7954);flex:none}.honor-item{padding:6px 0 4px 0;margin:6px 0}.reed-honor{border-left:4px solid var(--honor-color,#8b7954);padding-left:12px}.honor-item .muted{font-size:13px;line-height:1.4}
+
+/* Board focus feedback: pointer clicks should not draw a native SVG focus outline. */
+#board{-webkit-tap-highlight-color:transparent}#board .tile{cursor:default;outline:none}#board .tile[aria-disabled="false"]{cursor:pointer}#board .tile:focus-visible>rect{stroke:#fff;stroke-width:.085}#board .tile[aria-disabled="true"]{pointer-events:none}
