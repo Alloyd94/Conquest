@@ -1,3 +1,4 @@
+import {campaignHonors} from './honors.js';
 import {validateState} from './engine.js';
 import {chronicles} from './chronicles.js';
 const PREFIX='conquest.v1.';
@@ -37,7 +38,8 @@ export function matchReport(map,session){
  case 'elimination':p.cardsInherited+=e.inherited;break;
  case 'advance':p.advanced+=e.value;break;
  }}
- return {version:VERSION,id:session.id,mapId:map.id,mapName:map.name,createdAt:session.createdAt,savedAt:session.savedAt,round:s.round,phase:s.phase,winner:s.winner,first:s.first,cards:s.cards,factions,events:s.events,chronicles:chronicles(map,s),elapsedMs:Number.isFinite(s.activeMs)?s.activeMs:null};
+ const report={version:VERSION,id:session.id,mapId:map.id,mapName:map.name,createdAt:session.createdAt,savedAt:session.savedAt,round:s.round,phase:s.phase,winner:s.winner,first:s.first,cards:s.cards,factions,events:s.events,chronicles:chronicles(map,s),elapsedMs:Number.isFinite(s.activeMs)?s.activeMs:null};
+ report.honors=campaignHonors(report);return report;
 }
 export function listHistory(store){const history=read(store,'history',[]);if(!Array.isArray(history))throw Error('Invalid history');return history;}
 export function archiveMatch(store,map,session){
@@ -54,5 +56,6 @@ export function reportText(report){
  '  Regular reinforcements: '+p.regularIncome+' | Card reinforcements: '+p.cardIncome+' | Sets exchanged: '+p.exchanges,
  '  Cards earned: '+p.cardsEarned+' | Cards inherited: '+p.cardsInherited+' | Cards remaining: '+p.hand,
  '  Additional troops advanced: '+p.advanced+' | Enemy bonuses broken: '+p.bonusesBroken,'']),
+ 'CAMPAIGN HONORS:',...(report.honors??campaignHonors(report)).display.flatMap(f=>f.awards.map(a=>report.factions[f.faction].name+' — '+a.title+': '+a.detail)), 'ALL QUALIFYING HONORS (JSON):',JSON.stringify((report.honors??campaignHonors(report)).earned),'',
  'Event log (JSON):',...report.events.map(e=>JSON.stringify(e))].join('\n');
 }
