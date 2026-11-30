@@ -1,0 +1,3 @@
+# Campaign Chronicles
+
+Initial, completed-round and final snapshots store ownership, armies and potential regular income. The report aggregates actual base and regional income, individual dice faces, casualties by combat role, expected kills, territory capture counts, longest consecutive casualty-free defensive rolls, elimination order and recovery between checkpoints. The interface must record activeMs excluding inactive time; duration is null until then. Graphs and awards are not rendered yet. Snapshots are compact but long histories may exceed localStorage capacity; future storage migration and explicit quota handling are needed. Existing saves without checkpoints have partial telemetry.

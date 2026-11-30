@@ -16,7 +16,7 @@ export function exchange(state,indices){
   const p=state.players[state.turn],value=cardValue(p.hand,indices);
   if(!value)throw Error('Invalid card set');
   p.hand=p.hand.filter((_,i)=>!indices.includes(i));state.exchanged=true;state.reinforcements+=value;
-  state.events.push({type:'exchange',player:p.id,value});return value;
+  state.events.push({type:'exchange',player:p.id,value,round:state.round});return value;
 }
 export function earnCard(state,rng=Math.random){
   const p=state.players[state.turn];if(!state.cards||!state.captured)return null;

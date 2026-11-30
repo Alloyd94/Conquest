@@ -1,4 +1,5 @@
 import {validateState} from './engine.js';
+import {chronicles} from './chronicles.js';
 const PREFIX='conquest.v1.';
 const VERSION=1;
 function read(store,key,fallback){const raw=store.getItem(PREFIX+key);return raw===null?fallback:JSON.parse(raw);}
@@ -36,7 +37,7 @@ export function matchReport(map,session){
  case 'elimination':p.cardsInherited+=e.inherited;break;
  case 'advance':p.advanced+=e.value;break;
  }}
- return {version:VERSION,id:session.id,mapId:map.id,mapName:map.name,createdAt:session.createdAt,savedAt:session.savedAt,round:s.round,phase:s.phase,winner:s.winner,first:s.first,cards:s.cards,factions,events:s.events};
+ return {version:VERSION,id:session.id,mapId:map.id,mapName:map.name,createdAt:session.createdAt,savedAt:session.savedAt,round:s.round,phase:s.phase,winner:s.winner,first:s.first,cards:s.cards,factions,events:s.events,chronicles:chronicles(map,s),elapsedMs:Number.isFinite(s.activeMs)?s.activeMs:null};
 }
 export function listHistory(store){const history=read(store,'history',[]);if(!Array.isArray(history))throw Error('Invalid history');return history;}
 export function archiveMatch(store,map,session){

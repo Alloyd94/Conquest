@@ -1,6 +1,7 @@
 import {validateMap} from './maps.js';
 import {owned,endTurn} from './engine.js';
 import {inheritCards} from './cards.js';
+import {checkpoint} from './chronicles.js';
 const cache=new WeakMap();
 export function adjacency(map){if(!cache.has(map))cache.set(map,validateMap(map));return cache.get(map);}
 export function rollDice(n,rng=Math.random){
@@ -13,25 +14,28 @@ export function attack(map,state,from,to,{dice=3,blitz=false,rng=Math.random}={}
  const defender=b.owner,attacker=a.owner,region=map.territories.find(t=>t.id===to).region;
  const brokeBonus=map.territories.filter(t=>t.region===region).every(t=>state.territories[t.id].owner===defender);
  let attackerLoss=0,defenderLoss=0,rolls=0,lastAttack,lastDefense,captured=false;
+ const diceRolls=[];
  // Every roll removes at least one troop, so the loop has a finite upper bound.
  const limit=a.troops+b.troops;
  do{
   if(rolls>=limit)throw Error('Combat iteration limit');
   lastAttack=rollDice(Math.min(dice,a.troops-1),rng);lastDefense=rollDice(Math.min(2,b.troops),rng);rolls++;
+  const priorA=attackerLoss,priorD=defenderLoss;
   for(let i=0;i<Math.min(lastAttack.length,lastDefense.length);i++){
    if(lastAttack[i]>lastDefense[i]){b.troops--;defenderLoss++;}else{a.troops--;attackerLoss++;}
   }
+  diceRolls.push({attack:lastAttack,defense:lastDefense,attackerLoss:attackerLoss-priorA,defenderLoss:defenderLoss-priorD});
   if(b.troops===0){
    const minimum=Math.min(lastAttack.length,a.troops-1);
    a.troops-=minimum;b.troops=minimum;b.owner=attacker;captured=true;state.captured=true;
-   if(!owned(state,defender).length){const inherited=inheritCards(state,attacker,defender);state.events.push({type:'elimination',player:attacker,defender,inherited});}
+   if(!owned(state,defender).length){const inherited=inheritCards(state,attacker,defender);state.events.push({type:'elimination',player:attacker,defender,inherited,round:state.round});}
    if(owned(state,attacker).length===map.territories.length){state.winner=attacker;state.phase='finished';state.pendingAdvance=null;}
    else if(a.troops>1)state.pendingAdvance={from,to};
    break;
   }
  }while(blitz&&a.troops>1);
- const result={type:'battle',player:attacker,defender,from,to,rolls,attackerLoss,defenderLoss,lastAttack,lastDefense,captured,bonusBroken:captured&&brokeBonus};
- state.events.push(result);if(state.winner!==null)state.events.push({type:'victory',player:state.winner,round:state.round});return result;
+ const result={type:'battle',player:attacker,defender,from,to,round:state.round,region,rolls,diceRolls,attackerLoss,defenderLoss,lastAttack,lastDefense,captured,bonusBroken:captured&&brokeBonus};
+ state.events.push(result);if(state.winner!==null){checkpoint(map,state,'final');state.events.push({type:'victory',player:state.winner,round:state.round});}return result;
 }
 export function advanceTroops(state,n){
  const pending=state.pendingAdvance;
