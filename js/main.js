@@ -1,4 +1,5 @@
 import {loadMap} from './maps.js';
+import {createCamera} from './camera.js';
 import {createGame,claim,deployInitial,startTurn,deploy,beginAttack,beginFortify,endTurn,income,owned,PERSONALITIES,PALETTE} from './engine.js';
 import {adjacency,attack,advanceTroops,fortify,connected} from './combat.js';
 import {aiStep} from './ai.js';
@@ -7,6 +8,10 @@ import {createSession,saveSession,loadSession,peekSession,archiveMatch,listHisto
 const $=id=>document.getElementById(id), NS='http://www.w3.org/2000/svg';
 let map,session,source=null,target=null,amount=1,dice=3,speed=2,paused=false,timer=null,screen='menu',lastBattle=null,showRegions=false,report=null,lastClock=performance.now(),clockActive=false,busy=false;
 const S=()=>session.state;
+const camera=createCamera($('board'));
+$('zoom-in').onclick=()=>camera.zoomBy(1.35);
+$('zoom-out').onclick=()=>camera.zoomBy(1/1.35);
+$('zoom-fit').onclick=()=>camera.reset();
 function el(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;}
 function svg(tag,attrs,parent){const e=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));if(parent)parent.append(e);return e;}
 function button(parent,text,fn,{disabled=false,primary=false}={}){const b=el('button',text,primary?'primary':'');b.disabled=disabled;b.onclick=fn;parent.append(b);return b;}
@@ -23,11 +28,11 @@ function fillCounts(){const n=Number($('count').value),old=Number($('humans').va
 for(let i=2;i<=12;i++)$('count').append(new Option(String(i),String(i)));$('count').value='5';fillCounts();$('count').onchange=fillCounts;
 $('map').onchange=()=>{$('count').value=$('map').value==='six-realms'?'3':'5';$('troops').value=$('map').value==='six-realms'?'30':'36';fillCounts();};
 function menu(){show('menu');clearError();try{$('resume').disabled=!peekSession(localStorage);$('history').disabled=!listHistory(localStorage).length;}catch(e){error(e);}}
-async function enter(s,m){map=m;session=s;selectReset();lastBattle=[...S().events].reverse().find(e=>e.type==='battle')??null;paused=false;clearError();if(S().phase==='reinforce'&&!S().turnStarted)startTurn(map,S());show('game');persist();if(S().phase==='finished')finish();else{render();schedule();}}
+async function enter(s,m){map=m;session=s;camera.reset();selectReset();lastBattle=[...S().events].reverse().find(e=>e.type==='battle')??null;paused=false;clearError();if(S().phase==='reinforce'&&!S().turnStarted)startTurn(map,S());show('game');persist();if(S().phase==='finished')finish();else{render();schedule();}}
 $('new').onclick=async()=>{try{clearError();if(peekSession(localStorage)&&!confirm('Replace the current saved campaign?'))return;const m=await loadMap($('map').value),n=Number($('count').value),h=Number($('humans').value),startingTroops=Number($('troops').value);if(!Number.isInteger(startingTroops)||startingTroops>200)throw Error('Choose a valid starting army (1–200).');const types=[...PERSONALITIES];for(let i=types.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[types[i],types[j]]=[types[j],types[i]];}const factions=Array.from({length:n},(_,i)=>({type:i<h?'human':'ai',personality:types[(i-h+types.length)%types.length]}));await enter(createSession(createGame(m,{factions,startingTroops,first:Math.floor(Math.random()*n),cards:$('cards').checked})),m);}catch(e){error(e);}};
 $('resume').onclick=async()=>{try{const info=peekSession(localStorage);if(!info)throw Error('No saved campaign');const m=await loadMap(info.mapId);await enter(loadSession(localStorage,m),m);}catch(e){error(e);}};
 function position(t){return map.id==='crown-isles'?{x:t.y,y:6-t.x}:{x:t.x,y:t.y};}
-function renderBoard(){const s=S(),b=$('board');b.replaceChildren();const coords=Object.fromEntries(map.territories.map(t=>[t.id,position(t)]));const maxX=Math.max(...Object.values(coords).map(p=>p.x)),maxY=Math.max(...Object.values(coords).map(p=>p.y));b.setAttribute('viewBox',[-.65,-.65,maxX+1.3,maxY+1.3].join(' '));b.setAttribute('preserveAspectRatio','xMidYMid meet');const crossing=map.seaCrossings??[];
+function renderBoard(){const s=S(),b=$('board');b.replaceChildren();const coords=Object.fromEntries(map.territories.map(t=>[t.id,position(t)]));camera.setBounds(map.id,Object.values(coords));b.setAttribute('preserveAspectRatio','xMidYMid meet');const crossing=map.seaCrossings??[];
  for(const [a,c] of crossing){const p=coords[a],q=coords[c];svg('line',{x1:p.x,y1:p.y,x2:q.x,y2:q.y,stroke:'#b8ad8d','stroke-width':.035,'stroke-dasharray':'.09 .08'},b);}
  const human=s.players[s.turn].type==='human'&&!paused;
  for(const t of map.territories){const a=s.territories[t.id],p=coords[t.id],selected=t.id===source||t.id===target||s.pendingAdvance?.from===t.id||s.pendingAdvance?.to===t.id;const legal=human&&canSelect(t.id);const g=svg('g',{class:'tile',tabindex:legal?'0':'-1',role:'button','aria-label':t.name+', '+(a.owner===null?'unclaimed':s.players[a.owner].name)+', '+a.troops+' troops','aria-disabled':!legal},b);
