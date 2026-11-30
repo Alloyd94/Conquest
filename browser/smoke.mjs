@@ -1,0 +1,132 @@
+import assert from 'node:assert/strict';
+import {chromium} from 'playwright';
+import {createServer} from 'node:http';
+import {readFile,mkdir} from 'node:fs/promises';
+import {resolve,extname,sep} from 'node:path';
+import {fileURLToPath} from 'node:url';
+
+const root=fileURLToPath(new URL('../',import.meta.url));
+const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json'};
+const server=createServer(async(req,res)=>{
+ try{
+  const url=new URL(req.url,'http://localhost');
+  const path=resolve(root,'.'+(url.pathname==='/'?'/index.html':url.pathname));
+  if(!path.startsWith(root.endsWith(sep)?root:root+sep))throw Error('Invalid path');
+  const body=await readFile(path);
+  res.writeHead(200,{'Content-Type':mime[extname(path)]??'application/octet-stream','Cache-Control':'no-store'});res.end(body);
+ }catch{res.writeHead(404);res.end();}
+});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));
+const url='http://127.0.0.1:'+server.address().port+'/';
+let browser;
+const save=page=>page.evaluate(()=>JSON.parse(localStorage.getItem('conquest.v1.active')));
+const button=(page,name)=>page.getByRole('button',{name,exact:true});
+const tile=page=>page.locator('#board .tile[aria-disabled="false"]').first();
+const visible=locator=>locator.waitFor({state:'visible'});
+async function run(name,options,fn){
+ const context=await browser.newContext(options);
+ const page=await context.newPage();
+ page.setDefaultTimeout(10000);
+ const errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ page.on('response',r=>{if(r.status()>=400&&/\.(js|json|css)(\?|$)/.test(r.url()))errors.push(r.status()+' '+r.url());});
+ try{
+  await page.goto(url);
+  await fn(page);
+  assert.deepEqual(errors,[]);
+  assert.equal(await page.locator('#error').isVisible(),false);
+  assert.equal(await page.locator('#menu-error').textContent(),'');
+  console.log('PASS '+name);
+ }catch(e){
+  await mkdir('browser-artifacts',{recursive:true});
+  await page.screenshot({path:'browser-artifacts/'+name+'.png'}).catch(()=>{});
+  console.error(name,errors);throw e;
+ }finally{await context.close();}
+}
+try{
+ browser=await chromium.launch({headless:true});
+ await run('desktop-pass-and-play',{viewport:{width:1280,height:800}},async page=>{
+  assert.equal(await page.locator('#map').inputValue(),'crown-isles');
+  await page.locator('#map').selectOption('six-realms');
+  assert.equal(await page.locator('#count').inputValue(),'3');
+  assert.equal(await page.locator('#troops').inputValue(),'30');
+  await page.locator('#count').selectOption('2');
+  await page.locator('#humans').selectOption('2');
+  await page.locator('#troops').fill('15');
+  await page.locator('#cards').uncheck();
+  await page.getByLabel('Faction 1 color').selectOption('1');
+  assert.equal(await page.getByLabel('Faction 2 color').inputValue(),'0');
+  assert.equal(await page.getByLabel('Faction 1 personality').locator('option:checked').textContent(),'Player');
+  await button(page,'New campaign').click();
+  await visible(page.locator('#game'));
+  assert.equal(await page.locator('#board .tile').count(),30);
+  const initial=await save(page);
+  assert.equal(initial.state.cards,false);
+  await tile(page).focus();
+  await page.keyboard.press('Enter');
+  assert.equal(await button(page,'Claim territory').isEnabled(),true);
+  await button(page,'Claim territory').click();
+  assert.equal((await save(page)).state.events.length,1);
+  for(let i=1;i<30;i++){
+   await tile(page).click();
+   await button(page,'Claim territory').click();
+  }
+  assert.equal((await save(page)).state.phase,'reinforce');
+  await tile(page).click();
+  await button(page,'All').click();
+  await button(page,'Deploy').click();
+  assert.equal((await save(page)).state.reinforcements,0);
+  await button(page,'Attack →').click();
+  await button(page,'2 dice').click();
+  await visible(button(page,'2 dice ✓'));
+  await button(page,'Fortify →').click();
+  await button(page,'← Attack').click();
+  assert.equal((await save(page)).state.phase,'attack');
+  const original=await page.locator('#board').getAttribute('viewBox');
+  await page.locator('#zoom-in').click();
+  assert.notEqual(await page.locator('#board').getAttribute('viewBox'),original);
+  await page.locator('#zoom-fit').click();
+  await button(page,'Menu').click();
+  await button(page,'Save & return to menu').click();
+  await visible(page.locator('#menu'));
+  const before=await save(page);
+  await page.reload();
+  await button(page,'Resume campaign').click();
+  await visible(page.locator('#game'));
+  const after=await save(page);
+  assert.equal(after.id,before.id);
+  assert.deepEqual(after.state.territories,before.state.territories);
+  assert.equal(after.state.phase,'attack');
+  await button(page,'Fortify →').click();
+  await button(page,'End turn').click();
+  assert.notEqual((await save(page)).state.turn,before.state.turn);
+ });
+ await run('mobile-spectator',{viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:2},async page=>{
+  await page.locator('#count').selectOption('6');
+  await page.locator('#humans').selectOption('0');
+  await page.getByLabel('Faction 1 personality').selectOption('Disruptor');
+  await page.getByLabel('Faction 2 personality').selectOption('Strategist');
+  await page.locator('#ai-speed').selectOption('0');
+  await button(page,'Watch campaign').tap();
+  await visible(page.locator('#game'));
+  await button(page,'Pause').tap();
+  await visible(button(page,'Resume'));
+  const before=await save(page);
+  assert.equal(before.state.players[0].personality,'Disruptor');
+  assert.equal(before.state.players[1].personality,'Strategist');
+  assert.equal(await page.locator('#board .tile').count(),63);
+  assert.equal(await page.locator('#board .tile[tabindex]').count(),0);
+  await page.waitForTimeout(750);
+  assert.equal((await save(page)).state.events.length,before.state.events.length);
+  await button(page,'Regions').tap();
+  await button(page,'Show region colors').tap();
+  await page.locator('#left select[aria-label="AI speed"]').selectOption('4');
+  await button(page,'Resume').tap();
+  await page.waitForFunction(n=>JSON.parse(localStorage.getItem('conquest.v1.active')).state.events.length>n,before.state.events.length);
+  await button(page,'Pause').tap();
+  await visible(button(page,'Resume'));
+  await page.setViewportSize({width:844,height:390});
+  await page.locator('#zoom-fit').tap();
+  assert.equal(await page.locator('#board .tile').count(),63);
+ });
+}finally{await browser?.close();await new Promise(r=>server.close(r));}
