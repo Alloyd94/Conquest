@@ -49,7 +49,7 @@ const hashes={
   "icons/conquest-192.png": "c88a10411c7bd48317cbe0c7d98d2f755628e517",
   "icons/conquest-512.png": "23c47765ec46ee78cc11be89068c6e00e014d642",
   "js/ai.js": "0b236a5305a73fcf45c84e910532de2357922cc7",
-  "js/backup-view.js": "1cf61e9bc52d4a4098d3a7a2f7edc151ab6ea7ea",
+  "js/backup-view.js": "e31840be7a90619135056c34060781b03dc3d7d5",
   "js/backup.js": "901a07fe780fdf568ee85322f27952db612812d3",
   "js/board-view.js": "40e77b025228e1de850d49a57ff75529c97aa8bc",
   "js/camera.js": "7ebb7112004229d08803ec2234f2a4cc20d152b3",

@@ -21,7 +21,7 @@ export function backupPanel(root,{store,loadMap,onRestore,onBusy=()=>{},approve=
    const result=await restoreBackup(store,await file.text(),loadMap,s=>approve('Restore '+s.added+' additional history records? '+(s.replaceActive?'This replaces your active campaign. ':s.hasActive?'This restores an active campaign. ':'Your active campaign will be kept. ')+'Export your current backup first if needed.'));
    if(result){onRestore();status.textContent='Restored '+result.added+' history records.';}else status.textContent='Restore cancelled. No data changed.';
   }catch(e){status.textContent='Restore failed: '+e.message;}
-  finally{onBusy(false);input.disabled=false;}restore.disabled=!input.files?.length;}
+  finally{onBusy(false);input.disabled=false;restore.disabled=!input.files?.length;}
  },{disabled:true});
  input.onchange=()=>{restore.disabled=!input.files?.length;status.textContent='';};
  root.append(status);
