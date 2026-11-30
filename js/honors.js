@@ -28,12 +28,12 @@ export function campaignHonors(report){
  const f=c.factions?.find(x=>x.id===a.id),snaps=(c.snapshots??[]).map(s=>({round:s.round,...s.factions.find(x=>x.id===a.id)}));
  a.kills=a.attackKills+a.defenseKills;a.expected=(f?.expectedAttackKills??0)+(f?.expectedDefenseKills??0);a.actual=a.kills;
  a.peakArmy=Math.max(0,...snaps.map(s=>s.troops??0));a.peakLand=Math.max(0,...snaps.map(s=>s.territories??0),...history[a.id]);
- let peak=0,trough=null;
+ let peak=0,trough=null,recoveryPeak=0;
  for(const n of hasInitial?history[a.id]:snaps.map(s=>s.territories??0)){
  if(n===0)continue;
- if(trough!==null){if(n<trough)trough=n;const gain=n-trough;if(gain>a.recovery&&gain>=3){a.recovery=gain;a.recoveryFrom=trough;a.recoveryTo=n;}if(n>=peak)trough=null;}
+ if(trough!==null){if(n<trough)trough=n;const gain=n-trough;if(gain>a.recovery&&gain>=3){a.recovery=gain;a.recoveryFrom=trough;a.recoveryTo=n;}recoveryPeak=Math.max(recoveryPeak,n);}
  if(n>peak)peak=n;
- if(peak-n>=Math.max(3,Math.ceil(peak*.3)))trough=trough===null?n:Math.min(trough,n);
+ if(peak-n>=Math.max(3,Math.ceil(peak*.3))){if(trough===null||recoveryPeak>=peak){trough=n;recoveryPeak=n;}else trough=Math.min(trough,n);}
  }
  let run=0,last=null;
  for(const s of snaps.filter(x=>x.round>0)){if(s.round===last)continue;run=s.territories>0&&s.territories<=3?(last===s.round-1?run+1:1):0;a.bastion=Math.max(a.bastion,run);last=s.round;}
