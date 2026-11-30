@@ -1,5 +1,6 @@
+import {renderPlayerControls,renderDice} from './player-controls.js';
 import {canSelectTerritory,chooseTerritory} from './selection.js';
-import {el} from './dom.js';
+import {el,button} from './dom.js';
 import {renderBattlefield} from './board-view.js';
 import {renderChronicles,downloadReport as download} from './report-view.js';
 import {DESCRIPTIONS,factionLabel} from './personalities.js';
@@ -26,7 +27,6 @@ $('zoom-in').onclick=()=>camera.zoomBy(1.35);
 $('zoom-out').onclick=()=>camera.zoomBy(1/1.35);
 $('zoom-fit').onclick=()=>camera.reset();
 
-function button(parent,text,fn,{disabled=false,primary=false}={}){const b=el('button',text,primary?'primary':'');b.disabled=disabled;b.onclick=fn;parent.append(b);return b;}
 function show(next){clearTimeout(timer);timer=null;screen=next;for(const id of ['menu','game','report'])$(id).hidden=id!==next;lastClock=performance.now();clockActive=next==='game'&&!document.hidden&&!paused&&session?.state.phase!=='finished';}
 function error(e){const box=screen==='game'?$('error'):$('menu-error');box.hidden=false;box.textContent=e.message??String(e);if(screen==='game'){paused=true;clearTimeout(timer);timer=null;render();}}
 function clearError(){$('error').hidden=true;$('menu-error').textContent='';}
@@ -63,14 +63,21 @@ function render(){if(screen!=='game')return;const s=S(),p=s.players[s.turn],huma
  $('turn').textContent=(s.round?'Round '+s.round:'Setup')+' · '+p.name+' · '+(s.pendingAdvance?'advance':s.phase);
  renderBoard();if(rebuild){button(l,'Menu',menuPanel);button(l,'Regions',regions);if(s.cards){const available=human&&!paused&&s.phase==='reinforce'&&!s.exchanged?bestSet(p.hand).value:0;const b=button(l,'Cards '+p.hand.length+'/5'+(available?' · +'+available:''),cardPanel);b.dataset.cards='true';if(available)b.classList.add('trade-ready');}if(human&&!paused&&!s.pendingAdvance&&(source||target))button(l,'Clear selection',()=>{selectReset();render();});
  }if(aiControls){const cardsButton=l.querySelector('[data-cards]');if(cardsButton)cardsButton.textContent='Cards '+p.hand.length+'/5';if(rebuild){l.append(aiSpeedLabel);r.append(pauseButton);}liveSpeed.value=String(speed);pauseButton.textContent=paused?'Resume':'Pause';f.append(el('strong',paused?'Paused':p.name+' · '+p.personality),el('div',s.phase,'muted'));showDice(f);return;}
- if(s.pendingAdvance){const a=s.pendingAdvance;slider(l,s.territories[a.from].troops-1,0);f.append(el('strong',name(a.from)+' → '+name(a.to)),el('div','Advance additional troops','muted'));button(r,'Advance',()=>action(()=>advanceTroops(s,amount),{reset:true}),{primary:true});showDice(f);return;}
- if(s.phase==='draft'){f.append(el('strong',source?name(source):'Select unclaimed territory'),el('div','Claim one territory','muted'));button(r,'Claim territory',()=>action(()=>claim(s,source),{reset:true}),{disabled:!source,primary:true});}
- if(s.phase==='deployment'){f.append(el('strong',source?name(source):'Select your territory'),el('div',p.pool+' troops left · one per turn','muted'));button(r,'Deploy 1',()=>action(()=>deployInitial(s,source),{reset:true}),{disabled:!source,primary:true});}
- if(s.phase==='reinforce'){if(s.reinforcements)slider(l,s.reinforcements);f.append(el('strong',source?name(source):'Select your territory'),el('div',s.reinforcements+' reinforcements left','muted'));button(r,'Deploy',()=>action(()=>deploy(s,source,Math.min(amount,s.reinforcements))),{disabled:!source||!s.reinforcements,primary:true});button(r,'Attack →',()=>action(()=>beginAttack(s),{reset:true}),{disabled:s.reinforcements!==0});}
- if(s.phase==='attack'){for(let n=1;n<=3;n++)button(l,n+' dice'+(dice===n?' ✓':''),()=>{dice=n;render();});f.append(el('strong',source?name(source)+(target?' → '+name(target):' → ?'):'Select attacking territory'),el('div',source&&target?s.territories[source].troops+' vs '+s.territories[target].troops:'Select adjacent enemy','muted'));const valid=!!(source&&target&&s.territories[source].troops>1&&s.territories[target].owner!==s.turn);button(r,'Roll attack',()=>action(()=>attack(map,s,source,target,{dice})),{disabled:!valid,primary:true});button(r,'Blitz',()=>action(()=>attack(map,s,source,target,{dice,blitz:true})),{disabled:!valid});button(r,'Fortify →',()=>action(()=>beginFortify(s),{reset:true}));showDice(f);}
- if(s.phase==='fortify'){if(source)slider(l,s.territories[source].troops-1);f.append(el('strong',source?name(source)+(target?' → '+name(target):' → ?'):'Select troop source'),el('div','Connected friendly territory','muted'));button(r,'Move troops',()=>action(()=>fortify(map,s,source,target,amount),{reset:true}),{disabled:!source||!target||s.territories[source].troops<=1,primary:true});button(r,'← Attack',()=>action(()=>returnToAttack(s),{reset:true}));button(r,'End turn',()=>action(()=>endTurn(map,s),{reset:true}));}
+ renderPlayerControls({state:s,left:l,right:r,feedback:f,source,target,dice,name,slider,showDice,commands:{
+ advance:()=>action(()=>advanceTroops(s,amount),{reset:true}),
+ claim:()=>action(()=>claim(s,source),{reset:true}),
+ deployInitial:()=>action(()=>deployInitial(s,source),{reset:true}),
+ deploy:()=>action(()=>deploy(s,source,Math.min(amount,s.reinforcements))),
+ beginAttack:()=>action(()=>beginAttack(s),{reset:true}),
+ setDice:n=>{dice=n;render();},
+ attack:blitz=>action(()=>attack(map,s,source,target,blitz?{dice,blitz:true}:{dice})),
+ beginFortify:()=>action(()=>beginFortify(s),{reset:true}),
+ fortify:()=>action(()=>fortify(map,s,source,target,amount),{reset:true}),
+ returnToAttack:()=>action(()=>returnToAttack(s),{reset:true}),
+ endTurn:()=>action(()=>endTurn(map,s),{reset:true})
+ }});
 }
-function showDice(f){if(!lastBattle)return;const row=el('div');for(const [arr,id] of [[lastBattle.lastAttack,lastBattle.player],[lastBattle.lastDefense,lastBattle.defender]]){for(const n of arr){const d=el('span',['','⚀','⚁','⚂','⚃','⚄','⚅'][n],'dice');d.style.background=S().players[id].color;row.append(d);}row.append(document.createTextNode(' '));}f.append(row,el('div','Losses '+lastBattle.attackerLoss+' / '+lastBattle.defenderLoss,'muted'));}
+function showDice(f){renderDice(f,lastBattle,S().players);}
 function finish(){tick();try{persist();report=archiveMatch(localStorage,map,session);}catch(e){report=matchReport(map,session);alert('Match history could not be saved: '+e.message);}renderReport(report);}
 function renderReport(rep){report=rep;show('report');renderChronicles($('report-content'),rep);}
 $('export-report').onclick=()=>download(report);$('report-back').onclick=menu;
