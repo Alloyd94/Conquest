@@ -1,9 +1,10 @@
 {
   "name": "conquest",
-  "version": "0.0.7-alpha.4",
+  "version": "0.0.8-alpha.1",
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "sim": "node tools/sim.mjs"
   }
 }
