@@ -1,3 +1,4 @@
+import {execFileSync} from 'node:child_process';
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {createServer} from 'node:http';
@@ -7,12 +8,15 @@ import {fileURLToPath} from 'node:url';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
 const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json'};
+let servedRelease=null,breakAsset=false;
+const prior='2429e7931a67449c1981fab6987e74dd948635e5';
 const server=createServer(async(req,res)=>{
  try{
   const url=new URL(req.url,'http://localhost');
   const path=resolve(root,'.'+(url.pathname==='/'?'/index.html':url.pathname));
   if(!path.startsWith(root.endsWith(sep)?root:root+sep))throw Error('Invalid path');
-  const body=await readFile(path);
+  if(breakAsset&&url.pathname==='/maps/six-realms.json'){res.writeHead(503);res.end();return;}
+  const body=servedRelease?execFileSync('git',['show',servedRelease+':'+path.slice(root.length)],{cwd:root,maxBuffer:4*1024*1024}):await readFile(path);
   res.writeHead(200,{'Content-Type':mime[extname(path)]??'application/octet-stream','Cache-Control':'no-store'});res.end(body);
  }catch{res.writeHead(404);res.end();}
 });
@@ -196,6 +200,7 @@ try{
  await run('offline-campaign',{serviceWorkers:'allow',viewport:{width:1280,height:800}},async page=>{
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await page.getByText('Offline ready · You can play without a connection.',{exact:true}).waitFor();
+  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-008a17');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
   await page.context().setOffline(true);
   try{
    await page.goto(url+'index.html?v=offline-test');
@@ -230,5 +235,29 @@ try{
    await button(page,'Return to menu').click();await page.reload();await button(page,'Campaign history').click();
    await page.getByRole('button',{name:/The Six Realms.*R\d+/}).click();await visible(page.locator('#report'));
   }finally{await page.context().setOffline(false);}
+ });
+ // Exercise actual previous release on the same origin, then a failed and successful update.
+ servedRelease=prior;
+ await run('offline-upgrade',{serviceWorkers:'allow',viewport:{width:1280,height:800}},async page=>{
+  await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
+  await page.getByText('Offline ready · You can play without a connection.',{exact:true}).waitFor();
+  await page.locator('#map').selectOption('six-realms');await page.locator('#count').selectOption('2');await page.locator('#humans').selectOption('2');await page.locator('#troops').fill('15');
+  await button(page,'New campaign').click();await visible(page.locator('#game'));await tile(page).click();await button(page,'Claim territory').click();
+  const saved=await waitSave(page,s=>s.state.events.length===1);
+  await button(page,'Menu').click();await button(page,'Save & return to menu').click();await visible(page.locator('#menu'));
+  servedRelease=null;breakAsset=true;
+  await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();await reg.update();});
+  await page.waitForFunction(async()=>{const r=await navigator.serviceWorker.getRegistration();return !r.installing&&!r.waiting;});
+  assert.equal(await page.evaluate(async()=> (await caches.keys()).includes('conquest-shell-008a16')),true);
+  await page.reload();await page.getByText(/v0.0.8-alpha.16/).waitFor();
+  breakAsset=false;
+  await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();await reg.update();});
+  await page.waitForFunction(async()=>!!(await navigator.serviceWorker.getRegistration()).waiting,{},{timeout:30000});
+  const context=page.context();await page.goto('about:blank');
+  await page.waitForTimeout(1000);
+  await page.goto(url);await page.getByText(/v0.0.8-alpha.17/).waitFor({timeout:30000});
+  await context.setOffline(true);
+  try{await button(page,'Resume campaign').click();await visible(page.locator('#game'));assert.equal((await save(page)).id,saved.id);assert.deepEqual((await save(page)).state.territories,saved.state.territories);}
+  finally{await context.setOffline(false);}
  });
 }finally{await browser?.close();await new Promise(r=>server.close(r));}

@@ -41,10 +41,64 @@ const assets=[
 ];
 const url=p=>new URL(p,base).href;
 const known=new Set(assets.map(url));
+const hashes={
+  "index.html": "0915c40174e2d78fdd72f7eccf537f9475a18be4",
+  "style.css?v=008a17": "91e4457d215afe08c2b70d74ff74247720cef649",
+  "manifest.webmanifest": "e9106c00b691b61a19648a17f7d845fbfb158d39",
+  "icons/conquest.svg": "07ff042078d4e05d5e1e61e2fdc00256aa71990a",
+  "icons/conquest-192.png": "c88a10411c7bd48317cbe0c7d98d2f755628e517",
+  "icons/conquest-512.png": "23c47765ec46ee78cc11be89068c6e00e014d642",
+  "js/ai.js": "0b236a5305a73fcf45c84e910532de2357922cc7",
+  "js/backup-view.js": "1cf61e9bc52d4a4098d3a7a2f7edc151ab6ea7ea",
+  "js/backup.js": "901a07fe780fdf568ee85322f27952db612812d3",
+  "js/board-view.js": "40e77b025228e1de850d49a57ff75529c97aa8bc",
+  "js/camera.js": "7ebb7112004229d08803ec2234f2a4cc20d152b3",
+  "js/campaign-store.js": "f89317a3c2f7dda32beba1acff0b6cbdf188eab7",
+  "js/cards.js": "28cd12a445e27b511949da7b52b28f3874ae1372",
+  "js/chronicles.js": "c70b6e30987156207fbf2e530e7c400b048c01b7",
+  "js/combat.js": "3f0b23d4aef2e488ccb4e90082f26a39639de802",
+  "js/dom.js": "4c00f2eda9694e0ec645c16e0c78ea07bcf78875",
+  "js/engine.js": "c9c557815881d7894062ebe7fd0cd09a18d6de58",
+  "js/honors.js": "fad633636deaff15ee35b6d09f98d8bbbcef5662",
+  "js/main.js?v=008a17": "1bb1e9d2c4530809b3edae22fcf656bc6c7c33e5",
+  "js/maps.js": "ac649eaea3c0a3bdc197db6b2f263766241a7063",
+  "js/personalities.js": "4cabffc1bd0c2f6e989c873a64d379ec0c0e7109",
+  "js/player-controls.js": "add318e1f87281454efd047a40fc2d2be918fafd",
+  "js/qol.js": "0cb4d61e9ef77ebee8ef8197a066d5a217ec8717",
+  "js/report-view.js": "cca4c4029cf3d9d4c862b738fe25e016941944db",
+  "js/selection.js": "5f57a09d78da87bf934be735a2f21126eca31f11",
+  "js/settings.js?v=007a4": "01af0d062dd85891ff08ef99badee459a4db5354",
+  "js/setup-view.js": "5e60a6534b119cb4179e2b5ecb241c62b59487c2",
+  "js/setup.js": "7444f22bcffdf67f9d0b9b69494782197a5e9871",
+  "js/storage.js": "8cf757bbf73d381eb1bfc0e69b747167dd5626c6",
+  "maps/crown-isles.json": "7d29d49bb9746119d7e0a7aacb883806ac5de4fb",
+  "maps/six-realms.json": "5b368c803c6cf513d0fbbd691a7a184dd80a1c9e",
+  "js/offline.js": "a1f710b5768e6a0c436a560fad8194b85a3fe924",
+  "js/campaign-lock.js": "0fbef15f5b62d254ad4e06f88e21cd5a635ea3c3",
+  "js/save-validation.js": "9405e70bc728d69eb4faeb4b7ee59f379af14295"
+};
+async function verified(path){
+ const response=await fetch(new Request(url(path),{cache:'reload'}));
+ if(!response.ok)throw Error('Missing release asset '+path);
+ const bytes=new Uint8Array(await response.clone().arrayBuffer()),prefix=new TextEncoder().encode('blob '+bytes.length+'\0');
+ const input=new Uint8Array(prefix.length+bytes.length);input.set(prefix);input.set(bytes,prefix.length);
+ const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-1',input)),v=>v.toString(16).padStart(2,'0')).join('');
+ if(hash!==hashes[path])throw Error('Release asset mismatch '+path);
+ return response;
+}
+async function cached(path){
+ const cache=await caches.open(CACHE),existing=await cache.match(url(path));
+ if(existing)return existing;
+ const response=await verified(path);await cache.put(url(path),response.clone());return response;
+}
+async function navigation(){
+ try{await Promise.all(assets.map(cached));return await cached('index.html');}
+ catch{return new Response('<!doctype html><meta charset=utf-8><title>Conquest recovery</title><h1>Offline files missing</h1><p>Reconnect and reopen Conquest. If an update is available, close all Conquest windows and reopen. Your campaign database has not been deleted.</p><button onclick="location.reload()">Retry</button>',{headers:{'Content-Type':'text/html'}});}
+}
 self.addEventListener('install',event=>{
  event.waitUntil((async()=>{
   const cache=await caches.open(CACHE);
-  try{await cache.addAll(assets.map(p=>new Request(url(p),{cache:'reload'})));}
+  try{const responses=await Promise.all(assets.map(verified));await Promise.all(assets.map((p,i)=>cache.put(url(p),responses[i])));}
   catch(e){await caches.delete(CACHE);throw e;}
   // Do not skipWaiting: existing tabs retain their original release until closed.
  })());
@@ -59,9 +113,9 @@ self.addEventListener('fetch',event=>{
  const req=event.request,u=new URL(req.url);
  if(req.method!=='GET'||u.origin!==base.origin||!u.pathname.startsWith(base.pathname))return;
  if(req.mode==='navigate'&&(u.pathname===base.pathname||u.pathname===new URL('index.html',base).pathname)){
-  event.respondWith(caches.open(CACHE).then(c=>c.match(url('index.html'))).then(r=>r??new Response('<!doctype html><meta charset=utf-8><title>Conquest recovery</title><h1>Offline files missing</h1><p>Reconnect to the internet and reopen Conquest. Your campaign database has not been deleted.</p>',{headers:{'Content-Type':'text/html'}})));return;
+  event.respondWith(navigation());return;
  }
  if(known.has(u.href)){
-  event.respondWith(caches.open(CACHE).then(c=>c.match(req)).then(r=>r??Response.error()));
+  event.respondWith(cached(assets.find(p=>url(p)===u.href)).catch(()=>Response.error()));
  }
 });
