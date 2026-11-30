@@ -1,0 +1,121 @@
+import {owned,income,claim,deployInitial,startTurn,deploy,beginAttack,beginFortify,endTurn,validateState} from './engine.js';
+import {adjacency,attack,advanceTroops,fortify,connected} from './combat.js';
+import {bestSet,exchange} from './cards.js';
+
+export const PROFILES=Object.freeze({
+ Consolidator:{region:2.1,link:2.2,deny:.8,geo:.7,econ:1.1,noise:1.8,attack:1.42,guard:.64,goal:1.2,break:1},
+ Disruptor:{region:1.1,link:1.2,deny:2.9,geo:1.2,econ:1,noise:2,attack:1.25,guard:.48,goal:.85,break:2},
+ Geographer:{region:1.4,link:1.5,deny:1.5,geo:3.1,econ:.8,noise:1.8,attack:1.36,guard:.58,goal:1,break:1.3},
+ Economist:{region:2.4,link:1,deny:1.7,geo:.8,econ:2.2,noise:1.6,attack:1.45,guard:.58,goal:1.35,break:1.5}
+});
+const maps=new WeakMap();
+function geometry(map){
+ if(!maps.has(map)){
+ const adj=adjacency(map), byId=Object.fromEntries(map.territories.map(t=>[t.id,t])), regions=map.regions.map(r=>({...r,ids:map.territories.filter(t=>t.region===r.id).map(t=>t.id)}));
+ const byRegion=Object.fromEntries(regions.map(r=>[r.id,r]));
+ const choke=Object.fromEntries(map.territories.map(t=>[t.id,adj[t.id].filter(j=>byId[j].region!==t.region).length*.9+(map.seaCrossings??[]).filter(e=>e.includes(t.id)).length*1.5+adj[t.id].length*.3]));
+ maps.set(map,{adj,byId,regions,byRegion,choke});
+ }return maps.get(map);
+}
+const sum=a=>a.reduce((x,y)=>x+y,0);
+function context(map,state){
+ const g=geometry(map),p=state.turn,w=PROFILES[state.players[p].personality],t=state.territories,land=owned(state,p);
+ if(!w)throw Error('Unknown AI personality');
+ const held=Object.fromEntries(g.regions.map(r=>[r.id,r.ids.every(i=>t[i].owner===t[r.ids[0]].owner)?t[r.ids[0]].owner:null]));
+ const powers=state.players.map(q=>sum(owned(state,q.id).map(i=>t[i].troops))+income(map,state,q.id)*2.5+owned(state,q.id).length*.6);
+ const enemies=i=>g.adj[i].filter(j=>t[j].owner!==null&&t[j].owner!==p);
+ const reserve=i=>{const e=enemies(i);return e.length?Math.max(1,Math.ceil((Math.max(...e.map(j=>t[j].troops))+Math.max(0,e.length-1)*1.1)*(w.guard+(held[g.byId[i].region]===p?.13:0)))):1;};
+ return {...g,p,w,t,land,held,powers,enemies,reserve,state};
+}
+function chooseGoal(c){
+ let best=null,score=-Infinity;
+ for(const r of c.regions){
+ const missing=r.ids.filter(i=>c.t[i].owner!==c.p),access=missing.filter(i=>c.adj[i].some(j=>c.t[j].owner===c.p)).length;
+ if(!missing.length||!access)continue;
+ const v=(r.ids.length-missing.length)*1.7+r.bonus*1.5*c.w.econ+access*.45-sum(missing.map(i=>c.t[i].troops))*.23-r.ids.filter(i=>c.adj[i].some(j=>c.byId[j].region!==r.id)).length*.24+(c.state.players[c.p].goal===r.id?2:0);
+ if(v>score){score=v;best=r.id;}
+ }c.state.players[c.p].goal=best;return best;
+}
+function targetValue(c,j){
+ const q=c.t[j].owner,r=c.byRegion[c.byId[j].region],own=r.ids.filter(i=>c.t[i].owner===c.p).length;
+ const disrupt=c.held[r.id]===q?r.bonus*(1.4+Math.max(0,c.powers[q]/Math.max(1,c.powers[c.p])-1)*.5):0;
+ return (r.id===c.state.players[c.p].goal?5*c.w.goal:0)+own*.7+(r.ids.length-own===1?r.bonus*2.6:0)+disrupt*c.w.break+c.choke[j]*c.w.geo*.3+(c.powers[q]>=Math.max(...c.powers)?1:0)-c.enemies(j).length*.2;
+}
+function candidates(c,ready){
+ const result=[];
+ for(const i of c.land)for(const j of c.enemies(i)){
+ const a=c.t[i].troops-1,d=c.t[j].troops,r=c.reserve(i);
+ if(ready&&(a<Math.max(3,Math.ceil(d*c.w.attack)+1)||a-Math.max(1,d*.8)<Math.min(2,r-1)))continue;
+ result.push({i,j,v:targetValue(c,j)+Math.min(4,a/d)*1.6-d*.2-Math.max(0,r-1)*.35});
+ }return result.sort((a,b)=>b.v-a.v);
+}
+function draftChoice(c,rng){
+ let best=null,value=-Infinity;
+ for(const i of Object.keys(c.t).filter(i=>c.t[i].owner===null)){
+ const r=c.byRegion[c.byId[i].region],my=r.ids.filter(j=>c.t[j].owner===c.p).length,free=r.ids.filter(j=>c.t[j].owner===null).length;
+ const viable=r.ids.every(j=>c.t[j].owner===null||c.t[j].owner===c.p);let denial=0;
+ for(const q of c.state.players)if(q.id!==c.p){const theirs=r.ids.filter(j=>c.t[j].owner===q.id).length;if(theirs&&r.ids.every(j=>c.t[j].owner===null||c.t[j].owner===q.id))denial=Math.max(denial,theirs/r.ids.length*3+(free===1?3:free===2?1:0));}
+ const v=c.w.region*(viable?my*1.3+r.bonus/r.ids.length*2+(free===1?4:0):my*.27)+c.w.link*c.adj[i].filter(j=>c.t[j].owner===c.p).length+c.w.deny*denial+c.w.geo*c.choke[i]+c.w.econ*(viable?r.bonus/free:0)+rng()*c.w.noise;
+ if(v>value){value=v;best=i;}
+ }return best;
+}
+function placement(c,rng,plan){
+ const vulnerable=c.land.filter(i=>c.enemies(i).length&&c.held[c.byId[i].region]===c.p&&c.t[i].troops<c.reserve(i)).sort((a,b)=>(c.reserve(b)-c.t[b].troops)-(c.reserve(a)-c.t[a].troops));
+ if(vulnerable.length)return vulnerable[0];
+ let best=c.land[0],value=-Infinity;
+ for(const i of c.land){const e=c.enemies(i);const v=e.length?Math.max(0,c.reserve(i)-c.t[i].troops)*1.2+(c.held[c.byId[i].region]===c.p?1.5:0)+c.choke[i]*c.w.geo*.25+Math.max(0,...e.map(j=>targetValue(c,j)))*.28+(plan?.i===i?2.5:0)-c.t[i].troops*.35+rng()*.6:-10;if(v>value){value=v;best=i;}}
+ return best;
+}
+function maybeExchange(c){
+ const s=c.state,h=s.players[c.p].hand,b=bestSet(h);
+ if(!s.cards||s.exchanged||!b.value)return false;
+ const pressured=sum(c.land.map(i=>c.t[i].troops))<Math.max(15,c.land.length*2.3)||c.land.length<8;
+ const name=s.players[c.p].personality,plan=candidates(c,false)[0];
+ const opportunity=plan&&c.t[plan.i].troops+s.reinforcements+b.value>=Math.ceil(c.t[plan.j].troops*c.w.attack)+2;
+ if(h.length>=5||b.value===12||pressured||name==='Disruptor'||(b.value>=8&&(name!=='Economist'||h.length>=4))||(name==='Geographer'&&opportunity&&h.length>=4)){exchange(s,b.indices);return true;}
+ return false;
+}
+function fortifyChoice(map,c){
+ let best=null,value=1;
+ for(const a of c.land){const spare=c.t[a].troops-c.reserve(a);if(spare<1)continue;
+ for(const b of c.land){if(a===b||!c.enemies(b).length||!connected(map,c.state,a,b))continue;
+ const need=Math.max(0,c.reserve(b)-c.t[b].troops),goal=Math.max(0,...c.enemies(b).map(j=>targetValue(c,j))),v=Math.min(spare,need)*3+goal*.65+Math.min(spare,8)*.4-(c.enemies(a).length?2:0);
+ if(v>=value){value=v;best={a,b,n:need>0?Math.min(spare,Math.max(need,Math.ceil(spare*.65))):spare};}
+ }}return best;
+}
+// One bounded, synchronous action; the interface controls pacing between actions.
+export function aiStep(map,s,rng=Math.random){
+ if(s.phase==='finished'||s.players[s.turn].type!=='ai')return false;
+ const c=context(map,s),player=s.players[s.turn];
+ if(s.phase==='draft'){claim(s,draftChoice(c,rng));return true;}
+ if(s.phase==='deployment'){chooseGoal(c);deployInitial(s,placement(c,rng,candidates(c,false)[0]));return true;}
+ if(s.phase==='reinforce'){
+ if(!s.turnStarted){startTurn(map,s);return true;}
+ chooseGoal(c);
+ if(!s.aiTurn||s.aiTurn.player!==s.turn||s.aiTurn.round!==s.round){s.aiTurn={player:s.turn,round:s.round,rolls:0,cardChecked:false};}
+ if(!s.aiTurn.cardChecked){s.aiTurn.cardChecked=true;if(maybeExchange(c))return true;}
+ if(s.reinforcements>0){
+ const plan=candidates(c,false)[0],v=c.land.filter(i=>c.enemies(i).length&&c.held[c.byId[i].region]===c.p&&c.t[i].troops<c.reserve(i)).sort((a,b)=>(c.reserve(b)-c.t[b].troops)-(c.reserve(a)-c.t[a].troops));
+ const i=v[0]??plan?.i??c.land[0],n=v.length?Math.min(s.reinforcements,Math.max(1,c.reserve(i)-c.t[i].troops)):s.reinforcements;
+ deploy(s,i,n);return true;
+ }beginAttack(s);return true;
+ }
+ if(s.phase==='attack'){
+ if(s.pendingAdvance){const a=s.pendingAdvance.from;advanceTroops(s,Math.max(0,c.t[a].troops-c.reserve(a)));return true;}
+ if(!s.aiTurn||s.aiTurn.player!==s.turn||s.aiTurn.round!==s.round)s.aiTurn={player:s.turn,round:s.round,rolls:0,cardChecked:true};
+ if(player.goal===null||player.goal===undefined||c.held[player.goal]===c.p)chooseGoal(c);
+ const plan=candidates(c,true)[0];
+ // Re-evaluate after each roll; conservative cap prevents runaway turns.
+ if(!plan||plan.v<0||s.aiTurn.rolls>=map.territories.length*12){beginFortify(s);return true;}
+ s.aiTurn.rolls++;attack(map,s,plan.i,plan.j,{rng});return true;
+ }
+ if(s.phase==='fortify'){const m=fortifyChoice(map,c);if(m)fortify(map,s,m.a,m.b,m.n,rng);else endTurn(map,s,rng);return true;}
+ throw Error('Unknown AI phase: '+s.phase);
+}
+export function simulate(map,state,{maxRounds=150,maxActions=100000,rng=Math.random}={}){
+ let actions=0;
+ while(state.phase!=='finished'&&state.round<=maxRounds&&actions<maxActions){
+ if(!aiStep(map,state,rng))break;actions++;validateState(map,state);
+ }
+ return {winner:state.winner,round:state.round,actions,finished:state.phase==='finished',stop:state.phase==='finished'?'victory':actions>=maxActions?'action-limit':state.round>maxRounds?'round-limit':'human-turn'};
+}

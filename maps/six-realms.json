@@ -1,0 +1,455 @@
+{
+  "schemaVersion": 1,
+  "id": "six-realms",
+  "name": "The Six Realms",
+  "regions": [
+    {
+      "id": "A",
+      "name": "Northreach",
+      "bonus": 2
+    },
+    {
+      "id": "B",
+      "name": "Highlands",
+      "bonus": 3
+    },
+    {
+      "id": "C",
+      "name": "Eastmarch",
+      "bonus": 2
+    },
+    {
+      "id": "D",
+      "name": "Westfold",
+      "bonus": 3
+    },
+    {
+      "id": "E",
+      "name": "Lowlands",
+      "bonus": 2
+    },
+    {
+      "id": "F",
+      "name": "Salt Coast",
+      "bonus": 2
+    }
+  ],
+  "territories": [
+    {
+      "id": "frost",
+      "name": "Frost",
+      "region": "A",
+      "x": 0,
+      "y": 0,
+      "continent": 0
+    },
+    {
+      "id": "pine",
+      "name": "Pine",
+      "region": "A",
+      "x": 1,
+      "y": 0,
+      "continent": 0
+    },
+    {
+      "id": "crag",
+      "name": "Crag",
+      "region": "B",
+      "x": 3,
+      "y": 0,
+      "continent": 0
+    },
+    {
+      "id": "haven",
+      "name": "Haven",
+      "region": "B",
+      "x": 4,
+      "y": 0,
+      "continent": 0
+    },
+    {
+      "id": "dawn",
+      "name": "Dawn",
+      "region": "C",
+      "x": 5,
+      "y": 0,
+      "continent": 0
+    },
+    {
+      "id": "vale",
+      "name": "Vale",
+      "region": "C",
+      "x": 6,
+      "y": 0,
+      "continent": 0
+    },
+    {
+      "id": "wolf",
+      "name": "Wolf",
+      "region": "A",
+      "x": 0,
+      "y": 1,
+      "continent": 0
+    },
+    {
+      "id": "ash",
+      "name": "Ash",
+      "region": "A",
+      "x": 1,
+      "y": 1,
+      "continent": 0
+    },
+    {
+      "id": "oak",
+      "name": "Oak",
+      "region": "A",
+      "x": 2,
+      "y": 1,
+      "continent": 0
+    },
+    {
+      "id": "peak",
+      "name": "Peak",
+      "region": "B",
+      "x": 3,
+      "y": 1,
+      "continent": 0
+    },
+    {
+      "id": "iron",
+      "name": "Iron",
+      "region": "B",
+      "x": 4,
+      "y": 1,
+      "continent": 0
+    },
+    {
+      "id": "gate",
+      "name": "Gate",
+      "region": "C",
+      "x": 5,
+      "y": 1,
+      "continent": 0
+    },
+    {
+      "id": "watch",
+      "name": "Watch",
+      "region": "C",
+      "x": 6,
+      "y": 1,
+      "continent": 0
+    },
+    {
+      "id": "moor",
+      "name": "Moor",
+      "region": "D",
+      "x": 0,
+      "y": 2,
+      "continent": 0
+    },
+    {
+      "id": "hill",
+      "name": "Hill",
+      "region": "D",
+      "x": 1,
+      "y": 2,
+      "continent": 0
+    },
+    {
+      "id": "pass",
+      "name": "Pass",
+      "region": "B",
+      "x": 3,
+      "y": 2,
+      "continent": 0
+    },
+    {
+      "id": "keep",
+      "name": "Keep",
+      "region": "C",
+      "x": 5,
+      "y": 2,
+      "continent": 0
+    },
+    {
+      "id": "ford",
+      "name": "Ford",
+      "region": "D",
+      "x": 0,
+      "y": 3,
+      "continent": 0
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "region": "D",
+      "x": 1,
+      "y": 3,
+      "continent": 0
+    },
+    {
+      "id": "briar",
+      "name": "Briar",
+      "region": "E",
+      "x": 2,
+      "y": 3,
+      "continent": 0
+    },
+    {
+      "id": "field",
+      "name": "Field",
+      "region": "E",
+      "x": 3,
+      "y": 3,
+      "continent": 0
+    },
+    {
+      "id": "reed",
+      "name": "Reed",
+      "region": "F",
+      "x": 4,
+      "y": 3,
+      "continent": 0
+    },
+    {
+      "id": "cliff",
+      "name": "Cliff",
+      "region": "F",
+      "x": 5,
+      "y": 3,
+      "continent": 0
+    },
+    {
+      "id": "bay",
+      "name": "Bay",
+      "region": "D",
+      "x": 0,
+      "y": 4,
+      "continent": 0
+    },
+    {
+      "id": "stone",
+      "name": "Stone",
+      "region": "D",
+      "x": 1,
+      "y": 4,
+      "continent": 0
+    },
+    {
+      "id": "wood",
+      "name": "Wood",
+      "region": "E",
+      "x": 2,
+      "y": 4,
+      "continent": 0
+    },
+    {
+      "id": "fen",
+      "name": "Fen",
+      "region": "E",
+      "x": 3,
+      "y": 4,
+      "continent": 0
+    },
+    {
+      "id": "marsh",
+      "name": "Marsh",
+      "region": "F",
+      "x": 4,
+      "y": 4,
+      "continent": 0
+    },
+    {
+      "id": "port",
+      "name": "Port",
+      "region": "F",
+      "x": 5,
+      "y": 4,
+      "continent": 0
+    },
+    {
+      "id": "isle",
+      "name": "Isle",
+      "region": "F",
+      "x": 7,
+      "y": 4,
+      "continent": 0
+    }
+  ],
+  "edges": [
+    [
+      "frost",
+      "pine"
+    ],
+    [
+      "frost",
+      "wolf"
+    ],
+    [
+      "crag",
+      "haven"
+    ],
+    [
+      "crag",
+      "peak"
+    ],
+    [
+      "haven",
+      "iron"
+    ],
+    [
+      "dawn",
+      "haven"
+    ],
+    [
+      "dawn",
+      "vale"
+    ],
+    [
+      "dawn",
+      "gate"
+    ],
+    [
+      "vale",
+      "watch"
+    ],
+    [
+      "ash",
+      "pine"
+    ],
+    [
+      "ash",
+      "wolf"
+    ],
+    [
+      "ash",
+      "oak"
+    ],
+    [
+      "ash",
+      "hill"
+    ],
+    [
+      "oak",
+      "peak"
+    ],
+    [
+      "iron",
+      "peak"
+    ],
+    [
+      "gate",
+      "iron"
+    ],
+    [
+      "gate",
+      "watch"
+    ],
+    [
+      "gate",
+      "keep"
+    ],
+    [
+      "moor",
+      "wolf"
+    ],
+    [
+      "hill",
+      "moor"
+    ],
+    [
+      "hill",
+      "west"
+    ],
+    [
+      "pass",
+      "peak"
+    ],
+    [
+      "ford",
+      "moor"
+    ],
+    [
+      "ford",
+      "west"
+    ],
+    [
+      "briar",
+      "west"
+    ],
+    [
+      "briar",
+      "field"
+    ],
+    [
+      "briar",
+      "wood"
+    ],
+    [
+      "field",
+      "pass"
+    ],
+    [
+      "field",
+      "reed"
+    ],
+    [
+      "cliff",
+      "keep"
+    ],
+    [
+      "cliff",
+      "reed"
+    ],
+    [
+      "cliff",
+      "port"
+    ],
+    [
+      "bay",
+      "ford"
+    ],
+    [
+      "bay",
+      "stone"
+    ],
+    [
+      "stone",
+      "west"
+    ],
+    [
+      "stone",
+      "wood"
+    ],
+    [
+      "fen",
+      "field"
+    ],
+    [
+      "fen",
+      "wood"
+    ],
+    [
+      "fen",
+      "marsh"
+    ],
+    [
+      "marsh",
+      "reed"
+    ],
+    [
+      "marsh",
+      "port"
+    ],
+    [
+      "port",
+      "isle"
+    ]
+  ],
+  "seaCrossings": [
+    [
+      "port",
+      "isle"
+    ]
+  ]
+}

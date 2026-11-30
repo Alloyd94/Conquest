@@ -1,0 +1,1022 @@
+{
+  "schemaVersion": 1,
+  "id": "crown-isles",
+  "name": "The Crown Isles",
+  "regions": [
+    {
+      "id": "A",
+      "name": "Northreach",
+      "bonus": 2
+    },
+    {
+      "id": "B",
+      "name": "Highlands",
+      "bonus": 3
+    },
+    {
+      "id": "C",
+      "name": "Eastmarch",
+      "bonus": 2
+    },
+    {
+      "id": "D",
+      "name": "Westfold",
+      "bonus": 3
+    },
+    {
+      "id": "E",
+      "name": "Lowlands",
+      "bonus": 2
+    },
+    {
+      "id": "F",
+      "name": "Salt Coast",
+      "bonus": 2
+    },
+    {
+      "id": "G",
+      "name": "Wintermark",
+      "bonus": 2
+    },
+    {
+      "id": "H",
+      "name": "Crownlands",
+      "bonus": 3
+    },
+    {
+      "id": "I",
+      "name": "Dusk Reach",
+      "bonus": 2
+    },
+    {
+      "id": "J",
+      "name": "The March",
+      "bonus": 3
+    },
+    {
+      "id": "K",
+      "name": "Thornfields",
+      "bonus": 2
+    },
+    {
+      "id": "L",
+      "name": "Jade Coast",
+      "bonus": 2
+    },
+    {
+      "id": "M",
+      "name": "Crown Isles",
+      "bonus": 4
+    }
+  ],
+  "territories": [
+    {
+      "id": "frost",
+      "name": "Frost",
+      "region": "A",
+      "x": 0,
+      "y": 0,
+      "continent": 0
+    },
+    {
+      "id": "pine",
+      "name": "Pine",
+      "region": "A",
+      "x": 1,
+      "y": 0,
+      "continent": 0
+    },
+    {
+      "id": "crag",
+      "name": "Crag",
+      "region": "B",
+      "x": 3,
+      "y": 0,
+      "continent": 0
+    },
+    {
+      "id": "haven",
+      "name": "Haven",
+      "region": "B",
+      "x": 4,
+      "y": 0,
+      "continent": 0
+    },
+    {
+      "id": "dawn",
+      "name": "Dawn",
+      "region": "C",
+      "x": 5,
+      "y": 0,
+      "continent": 0
+    },
+    {
+      "id": "vale",
+      "name": "Vale",
+      "region": "C",
+      "x": 6,
+      "y": 0,
+      "continent": 0
+    },
+    {
+      "id": "wolf",
+      "name": "Wolf",
+      "region": "A",
+      "x": 0,
+      "y": 1,
+      "continent": 0
+    },
+    {
+      "id": "ash",
+      "name": "Ash",
+      "region": "A",
+      "x": 1,
+      "y": 1,
+      "continent": 0
+    },
+    {
+      "id": "oak",
+      "name": "Oak",
+      "region": "A",
+      "x": 2,
+      "y": 1,
+      "continent": 0
+    },
+    {
+      "id": "peak",
+      "name": "Peak",
+      "region": "B",
+      "x": 3,
+      "y": 1,
+      "continent": 0
+    },
+    {
+      "id": "iron",
+      "name": "Iron",
+      "region": "B",
+      "x": 4,
+      "y": 1,
+      "continent": 0
+    },
+    {
+      "id": "gate",
+      "name": "Gate",
+      "region": "C",
+      "x": 5,
+      "y": 1,
+      "continent": 0
+    },
+    {
+      "id": "watch",
+      "name": "Watch",
+      "region": "C",
+      "x": 6,
+      "y": 1,
+      "continent": 0
+    },
+    {
+      "id": "moor",
+      "name": "Moor",
+      "region": "D",
+      "x": 0,
+      "y": 2,
+      "continent": 0
+    },
+    {
+      "id": "hill",
+      "name": "Hill",
+      "region": "D",
+      "x": 1,
+      "y": 2,
+      "continent": 0
+    },
+    {
+      "id": "pass",
+      "name": "Pass",
+      "region": "B",
+      "x": 3,
+      "y": 2,
+      "continent": 0
+    },
+    {
+      "id": "keep",
+      "name": "Keep",
+      "region": "C",
+      "x": 5,
+      "y": 2,
+      "continent": 0
+    },
+    {
+      "id": "ford",
+      "name": "Ford",
+      "region": "D",
+      "x": 0,
+      "y": 3,
+      "continent": 0
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "region": "D",
+      "x": 1,
+      "y": 3,
+      "continent": 0
+    },
+    {
+      "id": "briar",
+      "name": "Briar",
+      "region": "E",
+      "x": 2,
+      "y": 3,
+      "continent": 0
+    },
+    {
+      "id": "field",
+      "name": "Field",
+      "region": "E",
+      "x": 3,
+      "y": 3,
+      "continent": 0
+    },
+    {
+      "id": "reed",
+      "name": "Reed",
+      "region": "F",
+      "x": 4,
+      "y": 3,
+      "continent": 0
+    },
+    {
+      "id": "cliff",
+      "name": "Cliff",
+      "region": "F",
+      "x": 5,
+      "y": 3,
+      "continent": 0
+    },
+    {
+      "id": "bay",
+      "name": "Bay",
+      "region": "D",
+      "x": 0,
+      "y": 4,
+      "continent": 0
+    },
+    {
+      "id": "stone",
+      "name": "Stone",
+      "region": "D",
+      "x": 1,
+      "y": 4,
+      "continent": 0
+    },
+    {
+      "id": "wood",
+      "name": "Wood",
+      "region": "E",
+      "x": 2,
+      "y": 4,
+      "continent": 0
+    },
+    {
+      "id": "fen",
+      "name": "Fen",
+      "region": "E",
+      "x": 3,
+      "y": 4,
+      "continent": 0
+    },
+    {
+      "id": "marsh",
+      "name": "Marsh",
+      "region": "F",
+      "x": 4,
+      "y": 4,
+      "continent": 0
+    },
+    {
+      "id": "port",
+      "name": "Port",
+      "region": "F",
+      "x": 5,
+      "y": 4,
+      "continent": 0
+    },
+    {
+      "id": "isle",
+      "name": "Isle",
+      "region": "F",
+      "x": 7,
+      "y": 4,
+      "continent": 0
+    },
+    {
+      "id": "snow",
+      "name": "Snow",
+      "region": "G",
+      "x": 0,
+      "y": 8,
+      "continent": 1
+    },
+    {
+      "id": "elm",
+      "name": "Elm",
+      "region": "G",
+      "x": 1,
+      "y": 8,
+      "continent": 1
+    },
+    {
+      "id": "spire",
+      "name": "Spire",
+      "region": "H",
+      "x": 3,
+      "y": 8,
+      "continent": 1
+    },
+    {
+      "id": "crown",
+      "name": "Crown",
+      "region": "H",
+      "x": 4,
+      "y": 8,
+      "continent": 1
+    },
+    {
+      "id": "dusk",
+      "name": "Dusk",
+      "region": "I",
+      "x": 5,
+      "y": 8,
+      "continent": 1
+    },
+    {
+      "id": "glen",
+      "name": "Glen",
+      "region": "I",
+      "x": 6,
+      "y": 8,
+      "continent": 1
+    },
+    {
+      "id": "hart",
+      "name": "Hart",
+      "region": "G",
+      "x": 0,
+      "y": 9,
+      "continent": 1
+    },
+    {
+      "id": "flint",
+      "name": "Flint",
+      "region": "G",
+      "x": 1,
+      "y": 9,
+      "continent": 1
+    },
+    {
+      "id": "yew",
+      "name": "Yew",
+      "region": "G",
+      "x": 2,
+      "y": 9,
+      "continent": 1
+    },
+    {
+      "id": "tor",
+      "name": "Tor",
+      "region": "H",
+      "x": 3,
+      "y": 9,
+      "continent": 1
+    },
+    {
+      "id": "steel",
+      "name": "Steel",
+      "region": "H",
+      "x": 4,
+      "y": 9,
+      "continent": 1
+    },
+    {
+      "id": "arch",
+      "name": "Arch",
+      "region": "I",
+      "x": 5,
+      "y": 9,
+      "continent": 1
+    },
+    {
+      "id": "guard",
+      "name": "Guard",
+      "region": "I",
+      "x": 6,
+      "y": 9,
+      "continent": 1
+    },
+    {
+      "id": "heath",
+      "name": "Heath",
+      "region": "J",
+      "x": 0,
+      "y": 10,
+      "continent": 1
+    },
+    {
+      "id": "ridge",
+      "name": "Ridge",
+      "region": "J",
+      "x": 1,
+      "y": 10,
+      "continent": 1
+    },
+    {
+      "id": "gap",
+      "name": "Gap",
+      "region": "H",
+      "x": 3,
+      "y": 10,
+      "continent": 1
+    },
+    {
+      "id": "hold",
+      "name": "Hold",
+      "region": "I",
+      "x": 5,
+      "y": 10,
+      "continent": 1
+    },
+    {
+      "id": "brook",
+      "name": "Brook",
+      "region": "J",
+      "x": 0,
+      "y": 11,
+      "continent": 1
+    },
+    {
+      "id": "march",
+      "name": "March",
+      "region": "J",
+      "x": 1,
+      "y": 11,
+      "continent": 1
+    },
+    {
+      "id": "thorn",
+      "name": "Thorn",
+      "region": "K",
+      "x": 2,
+      "y": 11,
+      "continent": 1
+    },
+    {
+      "id": "plain",
+      "name": "Plain",
+      "region": "K",
+      "x": 3,
+      "y": 11,
+      "continent": 1
+    },
+    {
+      "id": "rush",
+      "name": "Rush",
+      "region": "L",
+      "x": 4,
+      "y": 11,
+      "continent": 1
+    },
+    {
+      "id": "bluff",
+      "name": "Bluff",
+      "region": "L",
+      "x": 5,
+      "y": 11,
+      "continent": 1
+    },
+    {
+      "id": "cove",
+      "name": "Cove",
+      "region": "J",
+      "x": 0,
+      "y": 12,
+      "continent": 1
+    },
+    {
+      "id": "slate",
+      "name": "Slate",
+      "region": "J",
+      "x": 1,
+      "y": 12,
+      "continent": 1
+    },
+    {
+      "id": "grove",
+      "name": "Grove",
+      "region": "K",
+      "x": 2,
+      "y": 12,
+      "continent": 1
+    },
+    {
+      "id": "bog",
+      "name": "Bog",
+      "region": "K",
+      "x": 3,
+      "y": 12,
+      "continent": 1
+    },
+    {
+      "id": "delta",
+      "name": "Delta",
+      "region": "L",
+      "x": 4,
+      "y": 12,
+      "continent": 1
+    },
+    {
+      "id": "quay",
+      "name": "Quay",
+      "region": "L",
+      "x": 5,
+      "y": 12,
+      "continent": 1
+    },
+    {
+      "id": "atoll",
+      "name": "Atoll",
+      "region": "L",
+      "x": 7,
+      "y": 12,
+      "continent": 1
+    },
+    {
+      "id": "west-key",
+      "name": "West Key",
+      "region": "M",
+      "x": 1.5,
+      "y": 5.8,
+      "continent": 2
+    },
+    {
+      "id": "crown-isle",
+      "name": "Crown Isle",
+      "region": "M",
+      "x": 3.5,
+      "y": 6.7,
+      "continent": 2
+    },
+    {
+      "id": "east-key",
+      "name": "East Key",
+      "region": "M",
+      "x": 5.5,
+      "y": 5.8,
+      "continent": 2
+    }
+  ],
+  "edges": [
+    [
+      "frost",
+      "pine"
+    ],
+    [
+      "frost",
+      "wolf"
+    ],
+    [
+      "crag",
+      "haven"
+    ],
+    [
+      "crag",
+      "peak"
+    ],
+    [
+      "haven",
+      "iron"
+    ],
+    [
+      "dawn",
+      "haven"
+    ],
+    [
+      "dawn",
+      "vale"
+    ],
+    [
+      "dawn",
+      "gate"
+    ],
+    [
+      "vale",
+      "watch"
+    ],
+    [
+      "ash",
+      "pine"
+    ],
+    [
+      "ash",
+      "wolf"
+    ],
+    [
+      "ash",
+      "oak"
+    ],
+    [
+      "ash",
+      "hill"
+    ],
+    [
+      "oak",
+      "peak"
+    ],
+    [
+      "iron",
+      "peak"
+    ],
+    [
+      "gate",
+      "iron"
+    ],
+    [
+      "gate",
+      "watch"
+    ],
+    [
+      "gate",
+      "keep"
+    ],
+    [
+      "moor",
+      "wolf"
+    ],
+    [
+      "hill",
+      "moor"
+    ],
+    [
+      "hill",
+      "west"
+    ],
+    [
+      "pass",
+      "peak"
+    ],
+    [
+      "ford",
+      "moor"
+    ],
+    [
+      "ford",
+      "west"
+    ],
+    [
+      "briar",
+      "west"
+    ],
+    [
+      "briar",
+      "field"
+    ],
+    [
+      "briar",
+      "wood"
+    ],
+    [
+      "field",
+      "pass"
+    ],
+    [
+      "field",
+      "reed"
+    ],
+    [
+      "cliff",
+      "keep"
+    ],
+    [
+      "cliff",
+      "reed"
+    ],
+    [
+      "cliff",
+      "port"
+    ],
+    [
+      "bay",
+      "ford"
+    ],
+    [
+      "bay",
+      "stone"
+    ],
+    [
+      "stone",
+      "west"
+    ],
+    [
+      "stone",
+      "wood"
+    ],
+    [
+      "fen",
+      "field"
+    ],
+    [
+      "fen",
+      "wood"
+    ],
+    [
+      "fen",
+      "marsh"
+    ],
+    [
+      "marsh",
+      "reed"
+    ],
+    [
+      "marsh",
+      "port"
+    ],
+    [
+      "elm",
+      "snow"
+    ],
+    [
+      "elm",
+      "flint"
+    ],
+    [
+      "spire",
+      "tor"
+    ],
+    [
+      "crown",
+      "spire"
+    ],
+    [
+      "crown",
+      "dusk"
+    ],
+    [
+      "crown",
+      "steel"
+    ],
+    [
+      "dusk",
+      "glen"
+    ],
+    [
+      "glen",
+      "guard"
+    ],
+    [
+      "hart",
+      "snow"
+    ],
+    [
+      "hart",
+      "heath"
+    ],
+    [
+      "flint",
+      "hart"
+    ],
+    [
+      "flint",
+      "yew"
+    ],
+    [
+      "flint",
+      "ridge"
+    ],
+    [
+      "tor",
+      "yew"
+    ],
+    [
+      "steel",
+      "tor"
+    ],
+    [
+      "arch",
+      "dusk"
+    ],
+    [
+      "arch",
+      "steel"
+    ],
+    [
+      "arch",
+      "guard"
+    ],
+    [
+      "arch",
+      "hold"
+    ],
+    [
+      "heath",
+      "ridge"
+    ],
+    [
+      "gap",
+      "tor"
+    ],
+    [
+      "gap",
+      "plain"
+    ],
+    [
+      "brook",
+      "heath"
+    ],
+    [
+      "brook",
+      "march"
+    ],
+    [
+      "brook",
+      "cove"
+    ],
+    [
+      "march",
+      "ridge"
+    ],
+    [
+      "march",
+      "thorn"
+    ],
+    [
+      "march",
+      "slate"
+    ],
+    [
+      "plain",
+      "thorn"
+    ],
+    [
+      "plain",
+      "rush"
+    ],
+    [
+      "bluff",
+      "hold"
+    ],
+    [
+      "bluff",
+      "rush"
+    ],
+    [
+      "bluff",
+      "quay"
+    ],
+    [
+      "cove",
+      "slate"
+    ],
+    [
+      "grove",
+      "thorn"
+    ],
+    [
+      "grove",
+      "slate"
+    ],
+    [
+      "bog",
+      "plain"
+    ],
+    [
+      "bog",
+      "grove"
+    ],
+    [
+      "bog",
+      "delta"
+    ],
+    [
+      "delta",
+      "rush"
+    ],
+    [
+      "delta",
+      "quay"
+    ],
+    [
+      "port",
+      "isle"
+    ],
+    [
+      "quay",
+      "atoll"
+    ],
+    [
+      "bay",
+      "snow"
+    ],
+    [
+      "fen",
+      "spire"
+    ],
+    [
+      "isle",
+      "glen"
+    ],
+    [
+      "west-key",
+      "bay"
+    ],
+    [
+      "west-key",
+      "snow"
+    ],
+    [
+      "crown-isle",
+      "fen"
+    ],
+    [
+      "crown-isle",
+      "spire"
+    ],
+    [
+      "east-key",
+      "isle"
+    ],
+    [
+      "east-key",
+      "glen"
+    ],
+    [
+      "west-key",
+      "crown-isle"
+    ],
+    [
+      "crown-isle",
+      "east-key"
+    ],
+    [
+      "east-key",
+      "west-key"
+    ]
+  ],
+  "seaCrossings": [
+    [
+      "port",
+      "isle"
+    ],
+    [
+      "quay",
+      "atoll"
+    ],
+    [
+      "bay",
+      "snow"
+    ],
+    [
+      "fen",
+      "spire"
+    ],
+    [
+      "isle",
+      "glen"
+    ],
+    [
+      "west-key",
+      "bay"
+    ],
+    [
+      "west-key",
+      "snow"
+    ],
+    [
+      "crown-isle",
+      "fen"
+    ],
+    [
+      "crown-isle",
+      "spire"
+    ],
+    [
+      "east-key",
+      "isle"
+    ],
+    [
+      "east-key",
+      "glen"
+    ],
+    [
+      "west-key",
+      "crown-isle"
+    ],
+    [
+      "crown-isle",
+      "east-key"
+    ],
+    [
+      "east-key",
+      "west-key"
+    ]
+  ]
+}

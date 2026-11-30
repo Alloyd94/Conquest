@@ -1,0 +1,3 @@
+# Persistence
+
+Use browser localStorage via the injected storage interface. Save after each completed engine action, including AI actions, once the UI is wired. Save records include the entire serializable state and schema version. History archives are idempotent by match ID. Storage errors must be surfaced by the UI; never silently erase a corrupt save. Saves are local to the browser and origin, not synced between devices. JSON export/import permits backup and migration. Reports summarize recorded engine events; initial positions and round snapshots are not yet separately captured. Browser integration is pending.

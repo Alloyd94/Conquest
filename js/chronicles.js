@@ -1,0 +1,44 @@
+// Compact chronological checkpoints and deterministic post-game summaries.
+export function checkpoint(map,state,kind,round=state.round){
+ const factions=state.players.map(p=>({id:p.id,territories:0,troops:0,baseIncome:0,regionalIncome:0,regions:[]}));
+ const board=map.territories.map(t=>{const a=state.territories[t.id];if(a.owner!==null){factions[a.owner].territories++;factions[a.owner].troops+=a.troops;}return [a.owner,a.troops];});
+ for(const f of factions)if(f.territories)f.baseIncome=Math.max(3,Math.floor(f.territories/3));
+ for(const r of map.regions){const ids=map.territories.filter(t=>t.region===r.id);const owner=state.territories[ids[0].id].owner;if(owner!==null&&ids.every(t=>state.territories[t.id].owner===owner)){factions[owner].regions.push(r.id);factions[owner].regionalIncome+=r.bonus;}}
+ const history=state.checkpoints??(state.checkpoints=[]);
+ if(history.some(x=>x.kind===kind&&x.round===round))return;
+ history.push({kind,round,board,factions});
+}
+export function chronicles(map,state){
+ const snapshots=state.checkpoints??[];
+ const factions=state.players.map(p=>({id:p.id,color:p.color,baseIncome:0,regionalIncome:0,attackCasualties:0,defenseCasualties:0,attackKills:0,defenseKills:0,dice:[0,0,0,0,0,0],eliminatedRound:null,eliminationOrder:null,peakTerritories:0,largestRecovery:0,territoriesLostTo:0,expectedAttackKills:0,expectedDefenseKills:0}));
+ const territory=Object.fromEntries(map.territories.map(t=>[t.id,{id:t.id,name:t.name??t.id,captures:0,defensiveStreak:0,longestDefense:0,longestDefenseOwner:null,longestDefenseRound:null}]));
+ let eliminationOrder=0;
+ const lows=factions.map(()=>Infinity);
+ for(const snap of snapshots)for(const f of snap.factions){const a=factions[f.id];a.peakTerritories=Math.max(a.peakTerritories,f.territories);if(f.territories>0){lows[f.id]=Math.min(lows[f.id],f.territories);a.largestRecovery=Math.max(a.largestRecovery,f.territories-lows[f.id]);}}
+ for(const e of state.events){
+ const a=factions[e.player];if(!a)continue;
+ if(e.type==='income'){a.baseIncome+=e.base??0;a.regionalIncome+=e.regional??0;}
+ if(e.type==='elimination'){const d=factions[e.defender];d.eliminatedRound=e.round??null;d.eliminationOrder=++eliminationOrder;}
+ if(e.type!=='battle')continue;
+ const d=factions[e.defender],t=territory[e.to];
+ a.attackCasualties+=e.attackerLoss;d.defenseCasualties+=e.defenderLoss;a.attackKills+=e.defenderLoss;d.defenseKills+=e.attackerLoss;
+ for(const roll of e.diceRolls??[]){
+ for(const v of roll.attack)a.dice[v-1]++;
+ for(const v of roll.defense)d.dice[v-1]++;
+ const comparisons=Math.min(roll.attack.length,roll.defense.length);
+ const expected=expectedKills(roll.attack.length,roll.defense.length);
+ a.expectedAttackKills+=expected;d.expectedDefenseKills+=comparisons-expected;
+ if(t){if(roll.defenderLoss===0&&roll.attackerLoss>0){t.defensiveStreak++;if(t.defensiveStreak>t.longestDefense){t.longestDefense=t.defensiveStreak;t.longestDefenseOwner=e.defender;t.longestDefenseRound=e.round??null;}}else t.defensiveStreak=0;}
+ }
+ if(t&&e.captured){t.captures++;t.defensiveStreak=0;}
+ }
+ return {version:1,territoryIds:map.territories.map(t=>t.id),snapshots,factions,territories:Object.values(territory),finishOrder:state.winner===null?null:[state.winner,...factions.filter(f=>f.eliminationOrder!==null).sort((a,b)=>b.eliminationOrder-a.eliminationOrder).map(f=>f.id)]};
+}
+// Exact expected defender casualties per roll, enumerating the small dice outcome space once.
+const expectedCache=new Map();
+export function expectedKills(a,d){
+ const key=a+':'+d;if(expectedCache.has(key))return expectedCache.get(key);
+ let total=0,count=0;
+ function visit(values){if(values.length===a+d){const x=values.slice(0,a).sort((a,b)=>b-a),y=values.slice(a).sort((a,b)=>b-a);for(let i=0;i<Math.min(a,d);i++)if(x[i]>y[i])total++;count++;return;}for(let n=1;n<=6;n++)visit([...values,n]);}
+ visit([]);const result=total/count;expectedCache.set(key,result);return result;
+}
