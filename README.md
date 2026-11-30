@@ -14,7 +14,7 @@ The game is built around three core pillars:
 
 ## Current Development
 
-**Current Version:** v0.0.8-alpha.17 — Foundation Hardening
+**Current Version:** v0.0.8-alpha.18 — Balanced
 
 **Status:** Installable offline-first browser game with IndexedDB saves, backups, spectator campaigns and verified offline launch/save/resume on iPhone. See [project guardrails](docs/guardrails.md).
 
@@ -61,12 +61,12 @@ AI personalities represent different strategic approaches rather than difficulty
 | Geographer | Chokepoints and geographic advantages |
 | Disruptor | Economic sabotage and territorial disruption |
 | Strategist | Adaptive battlefield priorities |
+| Balanced | Neutral strategic weights (explicit selection during playtesting) |
 
 ### Planned Personalities
 
 | Personality | Strategic Focus |
 |---|---|
-| Balanced | Neutral strategic priorities |
 | Expansionist | Rapid territorial expansion |
 | Opportunist | Exploiting weakened opponents |
 | Isolationist | Defensive consolidation and calculated offensives |
