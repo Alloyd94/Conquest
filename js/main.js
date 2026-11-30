@@ -1,3 +1,4 @@
+import {backupPanel} from './backup-view.js';
 import {renderPlayerControls,renderDice} from './player-controls.js';
 import {canSelectTerritory,chooseTerritory} from './selection.js';
 import {el,button} from './dom.js';
@@ -52,6 +53,7 @@ function regions(){overlay('Regional bonuses',p=>{for(const r of map.regions){co
 function cardPanel(){const s=S(),p=s.players[s.turn];overlay(p.name+' · Cards',root=>{const chosen=new Set(),row=el('div',undefined,'card-row'),status=el('p'),allowed=s.cards&&s.phase==='reinforce'&&p.type==='human'&&!s.exchanged&&!paused;root.append(row,status);const trade=button(root,'Exchange',()=>{const ids=[...chosen];$('overlay').close();action(()=>exchange(s,ids));},{disabled:true,primary:true});const update=()=>{const value=cardValue(p.hand,[...chosen]);status.textContent=p.hand.length+'/5 cards · '+(value?'+'+value+' troops':'Select a matching pair, trio or three different cards');trade.disabled=!allowed||!value;};p.hand.forEach((c,i)=>{const b=button(row,{circle:'●',triangle:'▲',square:'■'}[c],()=>{if(chosen.has(i))chosen.delete(i);else chosen.add(i);b.classList.toggle('selected',chosen.has(i));update();});});update();});}
 function personalityGuide(){overlay('AI personalities',root=>{root.append(el('p','Each AI follows a different strategy under the same game rules. Personalities are not difficulty settings.'));for(const p of PERSONALITIES){const item=el('div',undefined,'personality-entry');item.append(el('strong',p),el('p',DESCRIPTIONS[p]??'Distinct strategic priorities.'));root.append(item);}root.append(el('p','Random assigns an AI personality when the campaign begins.','muted'));});}
 $('personality-guide').onclick=personalityGuide;
+$('backup').onclick=()=>overlay('Backup & recovery',root=>backupPanel(root,{store:localStorage,loadMap,onRestore:()=>{speed=readSpeed(localStorage);$('ai-speed').value=String(speed);liveSpeed.value=String(speed);menu();}}));
 function menuPanel(){overlay('Campaign menu',p=>{const label=el('label','AI speed');label.append(speedSelect());p.append(label);button(p,'Save & return to menu',()=>{try{tick();persist();$('overlay').close();menu();}catch(e){error(e);}});button(p,'AI personalities',personalityGuide);button(p,'Export current report',()=>download(matchReport(map,session)));button(p,'Toggle map region colors',()=>{showRegions=!showRegions;render();$('overlay').close();});});}
 // Keep the same interactive DOM nodes throughout consecutive AI actions.
 const aiSpeedLabel=el('label','AI speed'), liveSpeed=speedSelect(), pauseButton=el('button','Pause','primary');
