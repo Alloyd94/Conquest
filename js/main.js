@@ -1,3 +1,4 @@
+import {initializeOffline} from './offline.js';
 import {openCampaignStore} from './campaign-store.js';
 import {backupPanel} from './backup-view.js';
 import {renderPlayerControls,renderDice} from './player-controls.js';
@@ -92,3 +93,5 @@ window.addEventListener('pagehide',()=>{if(screen==='game'&&session){if(!busy){t
  catch(e){error(Error('Campaign storage could not open. Existing data was not deleted. '+e.message));}
 }
 initialize();
+
+initializeOffline($('offline-status'),$('install-app'));
