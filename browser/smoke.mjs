@@ -90,6 +90,22 @@ try{
   await button(page,'Save & return to menu').click();
   await visible(page.locator('#menu'));
   const before=await save(page);
+  await button(page,'Backup & recovery').click();
+  const downloadPromise=page.waitForEvent('download');
+  await button(page,'Download backup').click();
+  const downloaded=await downloadPromise;
+  const backupBytes=await readFile(await downloaded.path());
+  assert.equal(JSON.parse(backupBytes.toString()).format,'conquest-backup');
+  await page.locator('#close-overlay').click();
+  // Simulate a new browser with no current save, then restore the downloaded file.
+  await page.evaluate(()=>localStorage.removeItem('conquest.v1.active'));
+  await page.reload();
+  await button(page,'Backup & recovery').click();
+  await page.getByLabel('Choose backup file').setInputFiles({name:'backup.json',mimeType:'application/json',buffer:backupBytes});
+  page.once('dialog',d=>d.accept());
+  await button(page,'Restore backup').click();
+  await page.getByText('Restored 0 history records.',{exact:true}).waitFor();
+  await page.locator('#close-overlay').click();
   await page.reload();
   await button(page,'Resume campaign').click();
   await visible(page.locator('#game'));
