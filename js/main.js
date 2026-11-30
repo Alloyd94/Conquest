@@ -1,16 +1,17 @@
-import {campaignHonors} from './honors.js';
+import {el,svg} from './dom.js';
+import {renderChronicles,downloadReport as download} from './report-view.js';
 import {DESCRIPTIONS,personalityLabel,factionLabel} from './personalities.js';
 import {makeFactions} from './setup.js';
-import {loadMap} from './maps.js';
+import {loadMap,BATTLEFIELDS,battlefield} from './maps.js';
 import {createCamera} from './camera.js';
 import {SPEEDS,readSpeed,writeSpeed} from './settings.js?v=007a4';
-import {troopAmount,fortifySelection,reedWinners,roundTicks,regionColor} from './qol.js';
+import {troopAmount,fortifySelection,regionColor} from './qol.js';
 import {createGame,claim,deployInitial,startTurn,deploy,beginAttack,beginFortify,returnToAttack,endTurn,income,owned,PERSONALITIES,PALETTE} from './engine.js';
 import {adjacency,attack,advanceTroops,fortify,connected} from './combat.js';
 import {aiStep} from './ai.js';
 import {cardValue,exchange,bestSet} from './cards.js';
-import {createSession,saveSession,loadSession,peekSession,archiveMatch,listHistory,matchReport,reportText} from './storage.js';
-const $=id=>document.getElementById(id), NS='http://www.w3.org/2000/svg';
+import {createSession,saveSession,loadSession,peekSession,archiveMatch,listHistory,matchReport} from './storage.js';
+const $=id=>document.getElementById(id);
 let map,session,source=null,target=null,amount=null,dice=3,speed=readSpeed(localStorage),paused=false,timer=null,screen='menu',lastBattle=null,showRegions=false,report=null,lastClock=performance.now(),clockActive=false,busy=false;
 const S=()=>session.state;
 const camera=createCamera($('board'));
@@ -22,8 +23,7 @@ $('ai-speed').onchange=()=>changeSpeed($('ai-speed').value);
 $('zoom-in').onclick=()=>camera.zoomBy(1.35);
 $('zoom-out').onclick=()=>camera.zoomBy(1/1.35);
 $('zoom-fit').onclick=()=>camera.reset();
-function el(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;}
-function svg(tag,attrs,parent){const e=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));if(parent)parent.append(e);return e;}
+
 function button(parent,text,fn,{disabled=false,primary=false}={}){const b=el('button',text,primary?'primary':'');b.disabled=disabled;b.onclick=fn;parent.append(b);return b;}
 function show(next){clearTimeout(timer);timer=null;screen=next;for(const id of ['menu','game','report'])$(id).hidden=id!==next;lastClock=performance.now();clockActive=next==='game'&&!document.hidden&&!paused&&session?.state.phase!=='finished';}
 function error(e){const box=screen==='game'?$('error'):$('menu-error');box.hidden=false;box.textContent=e.message??String(e);if(screen==='game'){paused=true;clearTimeout(timer);timer=null;render();}}
@@ -34,6 +34,8 @@ function selectReset(){source=null;target=null;amount=null;}
 function action(fn,{reset=false}={}){if(busy||screen!=='game')return;busy=true;try{tick();const s=S(),old=s.turn,phase=s.phase,priorPending=s.pendingAdvance,priorReinforcements=s.reinforcements,was=s.events.length;fn();if(s.phase==='reinforce'&&!s.turnStarted)startTurn(map,s);for(const e of s.events.slice(was))if(e.type==='battle')lastBattle=e;if(reset||old!==s.turn||phase!==s.phase)selectReset();if((!priorPending&&s.pendingAdvance)||priorReinforcements!==s.reinforcements)amount=null;persist();if(s.phase==='finished'){finish();return;}render();schedule();}catch(e){error(e);}finally{busy=false;}}
 function schedule(){clearTimeout(timer);timer=null;if(screen!=='game'||paused||document.hidden||S().phase==='finished'||S().players[S().turn].type!=='ai'||$('overlay').open)return;timer=setTimeout(()=>{timer=null;if(screen==='game'&&!paused&&!document.hidden&&!$('overlay').open&&S().players[S().turn].type==='ai')action(()=>aiStep(map,S()));},Math.max(16,SPEEDS[speed].delay));}
 function setPause(value){clearTimeout(timer);timer=null;tick();paused=value;clockActive=screen==='game'&&!paused&&!document.hidden&&S().phase!=='finished';render();schedule();}
+for(const b of BATTLEFIELDS)$('map').append(new Option(b.name+' · '+b.territories,b.id));
+$('map').value='crown-isles';
 let slots=[];
 function renderSlots(){
  const n=Number($('count').value),h=Number($('humans').value),root=$('faction-setup');
@@ -59,7 +61,7 @@ function menu(){show('menu');clearError();try{$('resume').disabled=!peekSession(
 async function enter(s,m){controlKey=null;map=m;session=s;camera.reset();selectReset();lastBattle=[...S().events].reverse().find(e=>e.type==='battle')??null;paused=false;clearError();if(S().phase==='reinforce'&&!S().turnStarted)startTurn(map,S());show('game');persist();if(S().phase==='finished')finish();else{render();schedule();}}
 $('new').onclick=async()=>{try{clearError();if(peekSession(localStorage)&&!confirm('Replace the current saved campaign?'))return;const m=await loadMap($('map').value),n=Number($('count').value),h=Number($('humans').value),startingTroops=Number($('troops').value);if(!Number.isInteger(startingTroops)||startingTroops>200)throw Error('Choose a valid starting army (1–200).');const factions=makeFactions(slots.map((slot,i)=>({...slot,type:i<h?'human':'ai'})));await enter(createSession(createGame(m,{factions,startingTroops,first:Math.floor(Math.random()*n),cards:$('cards').checked})),m);}catch(e){error(e);}};
 $('resume').onclick=async()=>{try{const info=peekSession(localStorage);if(!info)throw Error('No saved campaign');const m=await loadMap(info.mapId);await enter(loadSession(localStorage,m),m);}catch(e){error(e);}};
-function position(t){return map.id==='crown-isles'?{x:t.y,y:6-t.x}:{x:t.x,y:t.y};}
+function position(t){return battlefield(map.id)?.orientation==='quarter-turn'?{x:t.y,y:6-t.x}:{x:t.x,y:t.y};}
 function renderBoard(){const s=S(),b=$('board');b.replaceChildren();const coords=Object.fromEntries(map.territories.map(t=>[t.id,position(t)]));camera.setBounds(map.id,Object.values(coords));b.setAttribute('preserveAspectRatio','xMidYMid meet');const crossing=map.seaCrossings??[];
  for(const [a,c] of crossing){const p=coords[a],q=coords[c];svg('line',{x1:p.x,y1:p.y,x2:q.x,y2:q.y,stroke:'#b8ad8d','stroke-width':.035,'stroke-dasharray':'.09 .08'},b);}
  const human=s.players[s.turn].type==='human'&&!paused;
@@ -101,10 +103,7 @@ function render(){if(screen!=='game')return;const s=S(),p=s.players[s.turn],huma
 }
 function showDice(f){if(!lastBattle)return;const row=el('div');for(const [arr,id] of [[lastBattle.lastAttack,lastBattle.player],[lastBattle.lastDefense,lastBattle.defender]]){for(const n of arr){const d=el('span',['','⚀','⚁','⚂','⚃','⚄','⚅'][n],'dice');d.style.background=S().players[id].color;row.append(d);}row.append(document.createTextNode(' '));}f.append(row,el('div','Losses '+lastBattle.attackerLoss+' / '+lastBattle.defenderLoss,'muted'));}
 function finish(){tick();try{persist();report=archiveMatch(localStorage,map,session);}catch(e){report=matchReport(map,session);alert('Match history could not be saved: '+e.message);}renderReport(report);}
-function reportFactionColor(rep,id){return rep.factions.find(f=>f.id===id)?.color??rep.chronicles?.factions?.find(f=>f.id===id)?.color??PALETTE.find(([name])=>name===rep.factions.find(f=>f.id===id)?.name)?.[1]??'#8b7954';}
-function renderHonors(root,rep){const honors=rep.honors??campaignHonors(rep);if(!honors.display.length)return;root.append(el('h2','Campaign Honors'));for(const group of honors.display){const f=rep.factions[group.faction],block=el('div',undefined,'honor-faction');block.style.setProperty('--honor-color',reportFactionColor(rep,group.faction));block.append(el('strong',factionLabel(f),'honor-heading'));for(const a of group.awards){const item=el('div',undefined,'honor-item');item.append(el('strong',a.title),el('div',a.detail,'muted'));block.append(item);}root.append(block);}}
-function renderReport(rep){report=rep;show('report');const root=$('report-content');root.replaceChildren();root.append(el('h2',(rep.factions[rep.winner]?.name??'Unknown faction')+' Victory — '+personalityLabel(rep.factions[rep.winner])),el('p',rep.mapName+' · Round '+rep.round+(rep.elapsedMs!==null?' · '+Math.floor(rep.elapsedMs/60000)+'m '+Math.floor(rep.elapsedMs/1000)%60+'s':'')));const wrap=el('div');wrap.style.overflowX='auto';const table=el('table'),tr=el('tr');for(const h of ['Faction','Land','Troops','Captures','Losses','Income'])tr.append(el('th',h));table.append(tr);for(const p of rep.factions){const r=el('tr'),cell=el('td');cell.append(el('strong',p.name),el('div',personalityLabel(p),'muted faction-personality'));r.append(cell);for(const v of [p.territories,p.troops,p.conquests,p.casualties,p.regularIncome+p.cardIncome])r.append(el('td',String(v)));table.append(r);}wrap.append(table);root.append(wrap);const c=rep.chronicles;if(c?.snapshots?.length){for(const [metric,title] of [['territories','Territorial control'],['troops','Military strength'],['income','Potential regular income']]){root.append(el('h2',title));const chart=svg('svg',{viewBox:'0 0 320 145',role:'img','aria-label':title},root),snaps=c.snapshots,values=f=>metric==='income'?f.baseIncome+f.regionalIncome:f[metric],max=Math.max(1,...snaps.flatMap(s=>s.factions.map(values))),maxRound=Math.max(1,...snaps.map(s=>s.round));for(let i=0;i<5;i++){const y=12+i*28;svg('line',{x1:30,y1:y,x2:310,y2:y,stroke:'#52616a','stroke-width':.5},chart);svg('text',{x:25,y:y+3,'font-size':8,fill:'#c9d1d8','text-anchor':'end'},chart).textContent=Math.round(max*(4-i)/4);}for(const f of c.factions)svg('polyline',{points:snaps.map(s=>(30+280*s.round/maxRound)+','+(124-112*values(s.factions[f.id])/max)).join(' '),fill:'none',stroke:f.color,'stroke-width':2},chart);for(const round of roundTicks(maxRound)){const x=30+280*round/maxRound;svg('line',{x1:x,y1:124,x2:x,y2:128,stroke:'#c9d1d8'},chart);svg('text',{x,y:137,fill:'#c9d1d8','font-size':8,'text-anchor':'middle'},chart).textContent=round;}chart.setAttribute('aria-label',title+' by round');}const legend=el('p');for(const f of c.factions){const span=el('span','● '+factionLabel(rep.factions[f.id])+'  ');span.style.color=f.color;legend.append(span);}root.append(legend);renderHonors(root,rep);const winners=reedWinners(c.territories);if(winners.length){root.append(el('h2','The Reed Award'),el('p','Longest defensive winning streak: no defending troops lost.'));for(const reed of winners){const owner=factionLabel(rep.factions[reed.longestDefenseOwner]);const item=el('div',reed.name+' ('+owner+') — won '+reed.longestDefense+' defensive rolls in a row without losing a troop'+(reed.longestDefenseRound!=null?' · Round '+reed.longestDefenseRound:'')+'.','stat reed-honor');item.style.setProperty('--honor-color',reportFactionColor(rep,reed.longestDefenseOwner));root.append(item);}}}}
-function download(rep){const blob=new Blob([reportText(rep)+'\n\nCHRONICLES JSON\n'+JSON.stringify({...rep.chronicles,honors:rep.honors??campaignHonors(rep)})],{type:'text/plain'}),url=URL.createObjectURL(blob),a=el('a');a.href=url;a.download='conquest-'+rep.id+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+function renderReport(rep){report=rep;show('report');renderChronicles($('report-content'),rep);}
 $('export-report').onclick=()=>download(report);$('report-back').onclick=menu;
 $('history').onclick=()=>overlay('Campaign history',root=>{for(const rep of listHistory(localStorage))button(root,rep.mapName+' · '+factionLabel(rep.factions[rep.winner])+' · R'+rep.round,()=>{$('overlay').close();renderReport(rep);});});
 document.addEventListener('visibilitychange',()=>{if(screen!=='game')return;tick();if(document.hidden){clearTimeout(timer);timer=null;try{persist();}catch(e){error(e);}}else schedule();});

@@ -1,3 +1,8 @@
+export const BATTLEFIELDS=Object.freeze([
+ Object.freeze({id:'six-realms',name:'The Six Realms',territories:30,defaultTroops:30,orientation:'native'}),
+ Object.freeze({id:'crown-isles',name:'The Crown Isles',territories:63,defaultTroops:36,orientation:'quarter-turn'})
+]);
+export function battlefield(id){return BATTLEFIELDS.find(m=>m.id===id);}
 export function validateMap(map) {
   if (map.schemaVersion !== 1) throw Error('Unsupported map schema');
   const ids = new Set(map.territories.map(t => t.id));
@@ -16,7 +21,7 @@ export function validateMap(map) {
   return adjacency;
 }
 export async function loadMap(id) {
-  if (!['six-realms','crown-isles'].includes(id)) throw Error('Unknown map');
+  if (!battlefield(id)) throw Error('Unknown map');
   const response = await fetch(new URL('../maps/'+id+'.json', import.meta.url));
   if (!response.ok) throw Error('Map loading failed');
   const map = await response.json(); validateMap(map); return map;

@@ -14,13 +14,13 @@ The game is built around three core pillars:
 
 ## Current Development
 
-**Target Version:** v0.0.7 — Foundation
+**Current Version:** v0.0.8-alpha.7 — Foundation Pass
 
-**Status:** Migrating from playable prototypes to a standalone browser-based game.
+**Status:** Playable browser game; local saves and spectator campaigns work. Installable, network-independent play remains a release requirement. See [project guardrails](docs/guardrails.md).
 
 ## Core Gameplay
 
-- Manual or randomized territory drafting.
+- Manual territory drafting; randomized opening planned.
 - Initial troop deployment.
 - Dice-based combat with manual rolls and optional blitz attacks.
 - Regional reinforcement bonuses.
@@ -60,12 +60,13 @@ AI personalities represent different strategic approaches rather than difficulty
 | Economist | Regional income and economic growth |
 | Geographer | Chokepoints and geographic advantages |
 | Disruptor | Economic sabotage and territorial disruption |
+| Strategist | Adaptive battlefield priorities |
 
 ### Planned Personalities
 
 | Personality | Strategic Focus |
 |---|---|
-| Strategist | Force concentration, defensible homelands, and balance of power |
+| Balanced | Neutral strategic priorities |
 | Expansionist | Rapid territorial expansion |
 | Opportunist | Exploiting weakened opponents |
 | Isolationist | Defensive consolidation and calculated offensives |

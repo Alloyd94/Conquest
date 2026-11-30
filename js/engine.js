@@ -1,7 +1,8 @@
 import {validateMap} from './maps.js';
 import {earnCard} from './cards.js';
 import {checkpoint} from './chronicles.js';
-export const PERSONALITIES = ['Consolidator','Disruptor','Geographer','Economist','Strategist'];
+import {PERSONALITIES} from './personalities.js';
+export {PERSONALITIES} from './personalities.js';
 export const PALETTE = [['Amber','#ae8036'],['Azure','#457ca7'],['Jade','#448368'],['Crimson','#b64f55'],['Violet','#8b69b5'],['Ivory','#ddd4bf'],['Onyx','#444750'],['Coral','#eb8569'],['Teal','#2aa6a6'],['Rose','#cc76a0'],['Indigo','#5256a8'],['Olive','#899744']];
 export function createGame(map, {factions, startingTroops, first=0, cards=true}={}) {
   validateMap(map);

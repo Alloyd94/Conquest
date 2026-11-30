@@ -1,3 +1,11 @@
+export const PROFILES=Object.freeze({
+ Consolidator:{region:2.1,link:2.2,deny:.8,geo:.7,econ:1.1,noise:1.8,attack:1.42,guard:.64,goal:1.2,break:1},
+ Disruptor:{region:1.1,link:1.2,deny:2.9,geo:1.2,econ:1,noise:2,attack:1.25,guard:.48,goal:.85,break:2},
+ Geographer:{region:1.4,link:1.5,deny:1.5,geo:3.1,econ:.8,noise:1.8,attack:1.36,guard:.58,goal:1,break:1.3},
+ Economist:{region:2.4,link:1,deny:1.7,geo:.8,econ:2.2,noise:1.6,attack:1.45,guard:.58,goal:1.35,break:1.5},
+ Strategist:{region:1.9,link:2,deny:1.5,geo:1.2,econ:1.4,noise:1.5,attack:1.45,guard:.65,goal:1.15,break:1.2}
+});
+export const PERSONALITIES=Object.freeze(Object.keys(PROFILES));
 export const DESCRIPTIONS=Object.freeze({
  Consolidator:'Builds connected territory, reinforces vulnerable borders and protects established regional bonuses.',
  Disruptor:'Targets rival regional bonuses, challenges enemy expansion and favors aggressive disruption.',
