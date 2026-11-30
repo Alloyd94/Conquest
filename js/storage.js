@@ -1,3 +1,4 @@
+import {personalityLabel} from './personalities.js';
 import {campaignHonors} from './honors.js';
 import {validateState} from './engine.js';
 import {chronicles} from './chronicles.js';
@@ -51,7 +52,7 @@ export function archiveMatch(store,map,session){
 }
 export function reportText(report){
  return ['CONQUEST — '+report.mapName,'Round: '+report.round,'Result: '+(report.winner===null?'In progress':report.factions[report.winner].name+' wins'),'First player: '+report.factions[report.first].name,'Cards: '+(report.cards?'Enabled':'Disabled'),'',
- ...report.factions.flatMap(p=>[p.name+' ('+(p.personality??p.type)+'): '+p.territories+' territories, '+p.troops+' troops',
+ ...report.factions.flatMap(p=>[p.name+' ('+personalityLabel(p)+'): '+p.territories+' territories, '+p.troops+' troops',
  '  Conquests: '+p.conquests+' | Territories lost: '+p.lost+' | Casualties: '+p.casualties+' | Battle rolls: '+p.battleRolls,
  '  Regular reinforcements: '+p.regularIncome+' | Card reinforcements: '+p.cardIncome+' | Sets exchanged: '+p.exchanges,
  '  Cards earned: '+p.cardsEarned+' | Cards inherited: '+p.cardsInherited+' | Cards remaining: '+p.hand,

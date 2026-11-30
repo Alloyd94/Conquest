@@ -13,5 +13,5 @@ export const DESCRIPTIONS=Object.freeze({
  Economist:'Seeks valuable regional bonuses and favors efficient growth and reinforcement income.',
  Strategist:'Adapts its priorities as the war develops: build, contain a strong rival, recover under pressure or press an advantage.'
 });
-export function personalityLabel(f){return f?.type==='human'?'Human':f?.personality??(f?.type==='ai'?'AI':'Unknown');}
+export function personalityLabel(f){return f?.type==='human'?'Player':f?.personality??(f?.type==='ai'?'AI':'Unknown');}
 export function factionLabel(f){return f?f.name+' ('+personalityLabel(f)+')':'Unknown faction';}

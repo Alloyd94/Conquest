@@ -48,7 +48,7 @@ function renderSlots(){
  PALETTE.forEach(([name],j)=>color.append(new Option(name,String(j))));
  color.value=String(slot.color);color.onchange=()=>{const next=Number(color.value),other=slots.findIndex(s=>s.color===next);if(other>=0)slots[other].color=slot.color;slot.color=next;renderSlots();};
  role.setAttribute('aria-label','Faction '+(i+1)+' personality');
- if(i<h){role.append(new Option('Human','Human'));role.disabled=true;}else{['Random',...PERSONALITIES].forEach(p=>role.append(new Option(p,p)));role.value=slot.personality;role.onchange=()=>slot.personality=role.value;}
+ if(i<h){role.append(new Option('Player','Human'));role.disabled=true;}else{['Random',...PERSONALITIES].forEach(p=>role.append(new Option(p,p)));role.value=slot.personality;role.onchange=()=>slot.personality=role.value;}
  const swatch=el('span',undefined,'setup-swatch');swatch.style.background=PALETTE[slot.color][1];
  row.append(swatch,color,role);root.append(row);
  });$('new').textContent=h===0?'Watch campaign':'New campaign';
