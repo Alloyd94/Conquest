@@ -1,6 +1,6 @@
 import {readFileSync,mkdirSync,writeFileSync} from 'node:fs';
 import {runBatch} from './simulation.mjs';
-import {PERSONALITIES} from '../js/engine.js';
+const PERSONALITIES=['Consolidator','Disruptor','Geographer','Economist'];
 const configs=[['six-realms',4,1001],['crown-isles',4,2001],['crown-isles',8,3001],['crown-isles',12,4001]];
 mkdirSync('baseline-results',{recursive:true});
 for(const [id,n,seed] of configs){
