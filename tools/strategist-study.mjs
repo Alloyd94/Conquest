@@ -1,6 +1,6 @@
 import {readFileSync,mkdirSync,writeFileSync} from 'node:fs';
 import {runBatch} from './simulation.mjs';
-import {PERSONALITIES} from '../js/engine.js';
+const PERSONALITIES=['Consolidator','Disruptor','Geographer','Economist','Strategist'];
 mkdirSync('strategist-results',{recursive:true});
 for(const [id,n,seed] of [['six-realms',5,5001],['crown-isles',5,6001],['crown-isles',10,7001]]){
  const map=JSON.parse(readFileSync(new URL('../maps/'+id+'.json',import.meta.url),'utf8'));
