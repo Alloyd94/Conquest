@@ -1,0 +1,3 @@
+# Foundation alpha.1
+
+This is a non-playable engine foundation. Maps contain explicit undirected edges, regions and layout coordinates. Game state is JSON-serializable; the map is stored separately. Faction count is dynamic and AI personalities may repeat. Initial troop totals are configurable. The caller must initialize regular reinforcement income when entering the reinforcement phase; combat and turn orchestration are not implemented yet. Card inheritance currently preserves the first cards in the defeated hand up to capacity (no selection UI yet). Run `npm test` with Node.js to check the maps, drafting, deployment and card rules. No runtime dependencies.
