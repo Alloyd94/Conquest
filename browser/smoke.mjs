@@ -30,7 +30,7 @@ const button=(page,name)=>page.getByRole('button',{name,exact:true});
 const tile=page=>page.locator('#board .tile[aria-disabled="false"]').first();
 const visible=locator=>locator.waitFor({state:'visible'});
 async function run(name,options,fn){
- const context=await browser.newContext(options);
+ const context=await browser.newContext({serviceWorkers:'block',...options});
  const page=await context.newPage();
  page.setDefaultTimeout(10000);
  const errors=[];
@@ -184,5 +184,43 @@ try{
   await page.setViewportSize({width:844,height:390});
   await page.locator('#zoom-fit').tap();
   assert.equal(await page.locator('#board .tile').count(),63);
+ });
+ await run('offline-campaign',{serviceWorkers:'allow',viewport:{width:1280,height:800}},async page=>{
+  await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
+  await page.getByText('Offline ready · You can play without a connection.',{exact:true}).waitFor();
+  await page.context().setOffline(true);
+  try{
+   await page.goto(url+'index.html?v=offline-test');
+   await page.getByText('Offline ready · You can play without a connection.',{exact:true}).waitFor();
+   await page.locator('#map').selectOption('crown-isles');
+   await page.locator('#count').selectOption('2');
+   await page.locator('#humans').selectOption('2');
+   await page.locator('#troops').fill('32');
+   await button(page,'New campaign').click();
+   await visible(page.locator('#game'));
+   assert.equal(await page.locator('#board .tile').count(),63);
+   await tile(page).click();await button(page,'Claim territory').click();
+   const original=await waitSave(page,s=>s.state.events.length===1);
+   await page.reload();await button(page,'Resume campaign').click();await visible(page.locator('#game'));
+   assert.equal((await save(page)).id,original.id);
+   assert.deepEqual((await save(page)).state.territories,original.state.territories);
+   await button(page,'Menu').click();await button(page,'Save & return to menu').click();await visible(page.locator('#menu'));
+   await page.locator('#map').selectOption('six-realms');
+   await page.locator('#count').selectOption('2');
+   await page.locator('#humans').selectOption('0');
+   await page.locator('#troops').fill('30');
+   await page.getByLabel('Faction 1 personality').selectOption('Consolidator');
+   await page.getByLabel('Faction 2 personality').selectOption('Strategist');
+   await page.locator('#ai-speed').selectOption('4');
+   page.once('dialog',d=>d.accept());
+   await button(page,'Watch campaign').click();
+   await page.locator('#report').waitFor({state:'visible',timeout:180000});
+   const finished=await save(page);assert.equal(finished.state.phase,'finished');
+   const history=JSON.parse(await readRecord(page,'conquest.v1.history'));assert.ok(history.some(r=>r.id===finished.id));
+   const downloadPromise=page.waitForEvent('download');await button(page,'Export report').click();
+   const downloaded=await downloadPromise;assert.ok((await readFile(await downloaded.path(),'utf8')).includes('CHRONICLES JSON'));
+   await button(page,'Return to menu').click();await page.reload();await button(page,'Campaign history').click();
+   await page.getByRole('button',{name:/The Six Realms.*R\d+/}).click();await visible(page.locator('#report'));
+  }finally{await page.context().setOffline(false);}
  });
 }finally{await browser?.close();await new Promise(r=>server.close(r));}
