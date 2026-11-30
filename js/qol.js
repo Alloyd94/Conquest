@@ -1,5 +1,5 @@
 export function troopAmount(amount,max,min=1){
- return Math.max(min,Math.min(max,amount===null?max:amount));
+ return Math.max(min,Math.min(max,amount===null?min:amount));
 }
 export function fortifySelection(source,target,id,canSource,isConnected){
  if(id===source)return {source:null,target:null};
