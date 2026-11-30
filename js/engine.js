@@ -59,6 +59,11 @@ export function beginFortify(state){
   if(state.phase!=='attack'||state.pendingAdvance)throw Error('Finish attack first');
   state.phase='fortify';
 }
+// A successful fortification ends the turn atomically; only an uncommitted fortify phase can be reversed.
+export function returnToAttack(state){
+  if(state.phase!=='fortify'||!state.turnStarted||state.pendingAdvance||state.winner!==null||state.reinforcements!==0)throw Error('Cannot return to attack');
+  state.phase='attack';
+}
 export function endTurn(map,state,rng=Math.random){
   if(state.phase!=='fortify'||state.pendingAdvance||state.winner!==null)throw Error('Cannot end turn');
   const card=earnCard(state,rng);if(card)state.events.push({type:'card-earned',player:state.turn,card});
