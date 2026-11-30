@@ -6,8 +6,22 @@ export const PROFILES=Object.freeze({
  Consolidator:{region:2.1,link:2.2,deny:.8,geo:.7,econ:1.1,noise:1.8,attack:1.42,guard:.64,goal:1.2,break:1},
  Disruptor:{region:1.1,link:1.2,deny:2.9,geo:1.2,econ:1,noise:2,attack:1.25,guard:.48,goal:.85,break:2},
  Geographer:{region:1.4,link:1.5,deny:1.5,geo:3.1,econ:.8,noise:1.8,attack:1.36,guard:.58,goal:1,break:1.3},
- Economist:{region:2.4,link:1,deny:1.7,geo:.8,econ:2.2,noise:1.6,attack:1.45,guard:.58,goal:1.35,break:1.5}
+ Economist:{region:2.4,link:1,deny:1.7,geo:.8,econ:2.2,noise:1.6,attack:1.45,guard:.58,goal:1.35,break:1.5},
+ Strategist:{region:1.9,link:2,deny:1.5,geo:1.2,econ:1.4,noise:1.5,attack:1.45,guard:.65,goal:1.15,break:1.2}
 });
+// A Strategist changes posture as the balance of power changes.
+export function strategicPosture({ownPower,rivalPower,frontPressure,land,total,alive}){
+ if(land<=Math.max(2,total*.09)||frontPressure>1.25)return 'recover';
+ if(alive>2&&rivalPower>ownPower*1.45)return 'contain';
+ if(land>=total*.42&&ownPower>rivalPower*1.25)return 'press';
+ return 'build';
+}
+const postures={
+ recover:{attack:1.65,guard:.83,goal:.8,break:1.1},
+ contain:{attack:1.38,guard:.65,goal:.85,break:2.1},
+ press:{attack:1.30,guard:.48,goal:1.3,break:1.0},
+ build:{attack:1.45,guard:.65,goal:1.25,break:1.2}
+};
 const maps=new WeakMap();
 function geometry(map){
  if(!maps.has(map)){
@@ -19,13 +33,22 @@ function geometry(map){
 }
 const sum=a=>a.reduce((x,y)=>x+y,0);
 function context(map,state){
- const g=geometry(map),p=state.turn,w=PROFILES[state.players[p].personality],t=state.territories,land=owned(state,p);
+ const g=geometry(map),p=state.turn;let w=PROFILES[state.players[p].personality],t=state.territories,land=owned(state,p);
  if(!w)throw Error('Unknown AI personality');
  const held=Object.fromEntries(g.regions.map(r=>[r.id,r.ids.every(i=>t[i].owner===t[r.ids[0]].owner)?t[r.ids[0]].owner:null]));
  const powers=state.players.map(q=>sum(owned(state,q.id).map(i=>t[i].troops))+income(map,state,q.id)*2.5+owned(state,q.id).length*.6);
  const enemies=i=>g.adj[i].filter(j=>t[j].owner!==null&&t[j].owner!==p);
+ let posture=null,leader=null;
+ if(state.players[p].personality==='Strategist'&&!['draft','deployment'].includes(state.phase)){
+ const rivals=state.players.filter(q=>q.id!==p&&powers[q.id]>0).sort((a,b)=>powers[b.id]-powers[a.id]);
+ leader=rivals[0]?.id??null;
+ const fronts=land.filter(i=>enemies(i).length);
+ const pressure=fronts.length?sum(fronts.map(i=>Math.max(...enemies(i).map(j=>t[j].troops))))/Math.max(1,sum(fronts.map(i=>t[i].troops))):0;
+ posture=strategicPosture({ownPower:powers[p],rivalPower:leader===null?0:powers[leader],frontPressure:pressure,land:land.length,total:map.territories.length,alive:rivals.length+1});
+ w={...w,...postures[posture]};
+ }
  const reserve=i=>{const e=enemies(i);return e.length?Math.max(1,Math.ceil((Math.max(...e.map(j=>t[j].troops))+Math.max(0,e.length-1)*1.1)*(w.guard+(held[g.byId[i].region]===p?.13:0)))):1;};
- return {...g,p,w,t,land,held,powers,enemies,reserve,state};
+ return {...g,p,w,t,land,held,powers,enemies,reserve,state,posture,leader};
 }
 function chooseGoal(c){
  let best=null,score=-Infinity;
@@ -39,12 +62,14 @@ function chooseGoal(c){
 function targetValue(c,j){
  const q=c.t[j].owner,r=c.byRegion[c.byId[j].region],own=r.ids.filter(i=>c.t[i].owner===c.p).length;
  const disrupt=c.held[r.id]===q?r.bonus*(1.4+Math.max(0,c.powers[q]/Math.max(1,c.powers[c.p])-1)*.5):0;
- return (r.id===c.state.players[c.p].goal?5*c.w.goal:0)+own*.7+(r.ids.length-own===1?r.bonus*2.6:0)+disrupt*c.w.break+c.choke[j]*c.w.geo*.3+(c.powers[q]>=Math.max(...c.powers)?1:0)-c.enemies(j).length*.2;
+ const strategic=c.posture==='contain'?(q===c.leader?2.5+(c.held[r.id]===q?r.bonus:0):-1.5):c.posture==='recover'?(own>0?1: -1):0;
+ return strategic+(r.id===c.state.players[c.p].goal?5*c.w.goal:0)+own*.7+(r.ids.length-own===1?r.bonus*2.6:0)+disrupt*c.w.break+c.choke[j]*c.w.geo*.3+(c.powers[q]>=Math.max(...c.powers)?1:0)-c.enemies(j).length*.2;
 }
 function candidates(c,ready){
  const result=[];
  for(const i of c.land)for(const j of c.enemies(i)){
  const a=c.t[i].troops-1,d=c.t[j].troops,r=c.reserve(i);
+ if(ready&&c.posture==='recover'&&c.held[c.byId[i].region]===c.p&&a-Math.ceil(d*.9)<r&&c.held[c.byId[j].region]!==c.leader)continue;
  if(ready&&(a<Math.max(3,Math.ceil(d*c.w.attack)+1)||a-Math.max(1,d*.8)<Math.min(2,r-1)))continue;
  result.push({i,j,v:targetValue(c,j)+Math.min(4,a/d)*1.6-d*.2-Math.max(0,r-1)*.35});
  }return result.sort((a,b)=>b.v-a.v);
@@ -72,7 +97,7 @@ function maybeExchange(c){
  const pressured=sum(c.land.map(i=>c.t[i].troops))<Math.max(15,c.land.length*2.3)||c.land.length<8;
  const name=s.players[c.p].personality,plan=candidates(c,false)[0];
  const opportunity=plan&&c.t[plan.i].troops+s.reinforcements+b.value>=Math.ceil(c.t[plan.j].troops*c.w.attack)+2;
- if(h.length>=5||b.value===12||pressured||name==='Disruptor'||(b.value>=8&&(name!=='Economist'||h.length>=4))||(name==='Geographer'&&opportunity&&h.length>=4)){exchange(s,b.indices);return true;}
+ if(h.length>=5||b.value===12||pressured||(name==='Strategist'&&(c.posture==='recover'||(c.posture==='contain'&&opportunity&&b.value>=8)))||name==='Disruptor'||(b.value>=8&&(name!=='Economist'||h.length>=4))||(name==='Geographer'&&opportunity&&h.length>=4)){exchange(s,b.indices);return true;}
  return false;
 }
 function fortifyChoice(map,c){

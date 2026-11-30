@@ -1,0 +1,2 @@
+# Strategist (experimental)
+Adaptive build, contain, recover and press postures. Uses visible board strength and frontier pressure; no extra resources, foresight or dice advantages. Existing four profiles unchanged. Balanced remains a future fixed-weight reference personality. Comparative study: 250 games each on Six Realms (5), Crown Isles (5), Crown Isles (10). These are new matchups, not controlled one-for-one comparisons to the original four-faction study.
