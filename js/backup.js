@@ -51,8 +51,9 @@ export async function restoreBackup(store,text,loadMap,approve){
  const changed=[];
  try{
   for(const k of BACKUP_KEYS){if(next[k]===previous[k])continue;store.setItem(k,next[k]);changed.push(k);}
+  if(store.flush)await store.flush();
  }catch(e){
-  try{for(const k of changed.reverse()){if(previous[k]===null)store.removeItem(k);else store.setItem(k,previous[k]);}}
+  try{for(const k of changed.reverse()){if(previous[k]===null)store.removeItem(k);else store.setItem(k,previous[k]);}if(store.flush)await store.flush();}
   catch{throw Error('Restore failed and rollback could not finish. Keep your external backup and do not start another campaign.');}
   throw Error('Restore failed; previous data retained. '+e.message);
  }

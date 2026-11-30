@@ -19,7 +19,13 @@ const server=createServer(async(req,res)=>{
 await new Promise(r=>server.listen(0,'127.0.0.1',r));
 const url='http://127.0.0.1:'+server.address().port+'/';
 let browser;
-const save=page=>page.evaluate(()=>JSON.parse(localStorage.getItem('conquest.v1.active')));
+const readRecord=(page,key)=>page.evaluate(key=>new Promise((resolve,reject)=>{
+ const req=indexedDB.open('conquest-campaigns',1);
+ req.onerror=()=>reject(req.error);
+ req.onsuccess=()=>{const db=req.result,tx=db.transaction('records'),r=tx.objectStore('records').get(key);r.onsuccess=()=>resolve(r.result??null);r.onerror=()=>reject(r.error);tx.oncomplete=()=>db.close();};
+}),key);
+const save=async page=>JSON.parse(await readRecord(page,'conquest.v1.active'));
+const waitSave=async(page,predicate)=>{for(let i=0;i<100;i++){const s=await save(page);if(s&&predicate(s))return s;await page.waitForTimeout(50);}throw Error('Durable save did not reach expected state');};
 const button=(page,name)=>page.getByRole('button',{name,exact:true});
 const tile=page=>page.locator('#board .tile[aria-disabled="false"]').first();
 const visible=locator=>locator.waitFor({state:'visible'});
@@ -66,22 +72,23 @@ try{
   await page.keyboard.press('Enter');
   assert.equal(await button(page,'Claim territory').isEnabled(),true);
   await button(page,'Claim territory').click();
-  assert.equal((await save(page)).state.events.length,1);
+  await waitSave(page,s=>s.state.events.length===1);
   for(let i=1;i<30;i++){
    await tile(page).click();
    await button(page,'Claim territory').click();
+   await waitSave(page,s=>s.state.events.filter(e=>e.type==='claim').length===i+1);
   }
   assert.equal((await save(page)).state.phase,'reinforce');
   await tile(page).click();
   await button(page,'All').click();
   await button(page,'Deploy').click();
-  assert.equal((await save(page)).state.reinforcements,0);
+  await waitSave(page,s=>s.state.reinforcements===0);
   await button(page,'Attack →').click();
   await button(page,'2 dice').click();
   await visible(button(page,'2 dice ✓'));
   await button(page,'Fortify →').click();
   await button(page,'← Attack').click();
-  assert.equal((await save(page)).state.phase,'attack');
+  await waitSave(page,s=>s.state.phase==='attack');
   const original=await page.locator('#board').getAttribute('viewBox');
   await page.locator('#zoom-in').click();
   assert.notEqual(await page.locator('#board').getAttribute('viewBox'),original);
@@ -98,7 +105,7 @@ try{
   assert.equal(JSON.parse(backupBytes.toString()).format,'conquest-backup');
   await page.locator('#close-overlay').click();
   // Simulate a new browser with no current save, then restore the downloaded file.
-  await page.evaluate(()=>localStorage.removeItem('conquest.v1.active'));
+  await page.evaluate(()=>new Promise((resolve,reject)=>{const req=indexedDB.open('conquest-campaigns',1);req.onsuccess=()=>{const db=req.result,tx=db.transaction('records','readwrite');tx.objectStore('records').delete('conquest.v1.active');tx.oncomplete=()=>{db.close();resolve();};tx.onerror=()=>reject(tx.error);};req.onerror=()=>reject(req.error);}));
   await page.reload();
   await button(page,'Backup & recovery').click();
   await page.getByLabel('Choose backup file').setInputFiles({name:'backup.json',mimeType:'application/json',buffer:backupBytes});
@@ -115,7 +122,40 @@ try{
   assert.equal(after.state.phase,'attack');
   await button(page,'Fortify →').click();
   await button(page,'End turn').click();
-  assert.notEqual((await save(page)).state.turn,before.state.turn);
+  await waitSave(page,s=>s.state.turn!==before.state.turn);
+ });
+ await run('legacy-migration',{viewport:{width:1280,height:800}},async page=>{
+  await page.waitForFunction(()=>!document.getElementById('new').disabled);
+  const legacy=await page.evaluate(async()=>{
+   const {createGame}=await import('/js/engine.js');
+   const {loadMap}=await import('/js/maps.js');
+   const {createSession,matchReport}=await import('/js/storage.js');
+   const map=await loadMap('six-realms');
+   const state=createGame(map,{factions:[{type:'human'},{type:'human'}],startingTroops:15});
+   const active=createSession(state,'legacy-active');
+   const finished=createSession(structuredClone(state),'legacy-history');
+   for(const t of Object.values(finished.state.territories)){t.owner=0;t.troops=1;}
+   finished.state.phase='finished';finished.state.winner=0;
+   const records={'conquest.v1.active':JSON.stringify(active),'conquest.v1.history':JSON.stringify([matchReport(map,finished)]),'conquest.preference.aiSpeed':'3'};
+   for(const [k,v] of Object.entries(records))localStorage.setItem(k,v);
+   return records;
+  });
+  await page.goto(url+'maps/six-realms.json');
+  await page.evaluate(()=>new Promise((resolve,reject)=>{const req=indexedDB.deleteDatabase('conquest-campaigns');req.onsuccess=resolve;req.onerror=()=>reject(req.error);req.onblocked=()=>reject(Error('Migration fixture database blocked'));}));
+  await page.goto(url);
+  await page.waitForFunction(()=>!document.getElementById('new').disabled);
+  for(const [k,v] of Object.entries(legacy)){assert.equal(await readRecord(page,k),v);assert.equal(await page.evaluate(k=>localStorage.getItem(k),k),v);}
+  await button(page,'Resume campaign').click();
+  await visible(page.locator('#game'));
+  await tile(page).click();await button(page,'Claim territory').click();
+  await waitSave(page,s=>s.state.events.length===1);
+  await page.reload();
+  await page.waitForFunction(()=>!document.getElementById('new').disabled);
+  assert.equal((await save(page)).state.events.length,1);
+  assert.equal(await page.evaluate(()=>localStorage.getItem('conquest.v1.active')),legacy['conquest.v1.active']);
+  await button(page,'Campaign history').click();
+  await page.getByRole('button',{name:/The Six Realms.*Amber.*R0/}).click();
+  await visible(page.locator('#report'));
  });
  await run('mobile-spectator',{viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:2},async page=>{
   await page.locator('#count').selectOption('6');
@@ -138,7 +178,7 @@ try{
   await button(page,'Show region colors').tap();
   await page.locator('#left select[aria-label="AI speed"]').selectOption('4');
   await button(page,'Resume').tap();
-  await page.waitForFunction(n=>JSON.parse(localStorage.getItem('conquest.v1.active')).state.events.length>n,before.state.events.length);
+  await waitSave(page,s=>s.state.events.length>before.state.events.length);
   await button(page,'Pause').tap();
   await visible(button(page,'Resume'));
   await page.setViewportSize({width:844,height:390});
