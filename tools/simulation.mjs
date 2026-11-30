@@ -1,3 +1,4 @@
+import {chronicles} from '../js/chronicles.js';
 import {createGame,PERSONALITIES,owned} from '../js/engine.js';
 import {simulate} from '../js/ai.js';
 export function seeded(seed){let a=seed>>>0;return ()=>{a=(a+0x6D2B79F5)>>>0;let t=a;t=Math.imul(t^(t>>>15),t|1);t^=t+Math.imul(t^(t>>>7),t|61);return ((t^(t>>>14))>>>0)/4294967296;};}
@@ -14,7 +15,9 @@ export function runBatch(map,{games=100,seed=1,personalities=PERSONALITIES,start
  const result=simulate(map,state,{rng,maxRounds,maxActions});
  const winner=result.finished?order[result.winner]:null;
  if(winner){totals[winner].wins++;if(result.winner===first)totals[winner].firstWins++;}
- matches.push({seed:gameSeed,order,first,...result,winnerPersonality:winner,land:state.players.map(p=>owned(state,p.id).length)});
+ const c=chronicles(map,state);
+ const stats=c.factions.map(f=>({personality:order[f.id],place:c.finishOrder?c.finishOrder.indexOf(f.id)+1:null,regionalIncome:f.regionalIncome,attackKills:f.attackKills,attackCasualties:f.attackCasualties,defenseCasualties:f.defenseCasualties,conquests:state.events.filter(e=>e.type==='battle'&&e.player===f.id&&e.captured).length}));
+ matches.push({stats,seed:gameSeed,order,first,...result,winnerPersonality:winner,land:state.players.map(p=>owned(state,p.id).length)});
  }
  return {map:map.id,games,seed,startingTroops,cards,maxRounds,maxActions,personalities,completed:matches.filter(m=>m.finished).length,meanRounds:matches.reduce((n,m)=>n+m.round,0)/games,totals,matches};
 }
