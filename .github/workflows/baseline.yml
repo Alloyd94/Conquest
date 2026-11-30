@@ -1,0 +1,23 @@
+name: Founding Four baseline
+on:
+  push:
+    branches: [dev]
+    paths: ['tools/baseline.mjs']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node tools/baseline.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: founding-four-baseline
+          path: baseline-results/
+          retention-days: 90
