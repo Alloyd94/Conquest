@@ -10,4 +10,4 @@
 
 .personality-entry{border-top:1px solid #465866;padding-top:8px}.personality-entry p{margin:4px 0;font-size:14px;line-height:1.4}.faction-personality{font-size:11px;line-height:1.2;margin-top:3px}.report td:first-child{min-width:85px}.report td:first-child strong{display:block}
 
-.honor-faction{border-top:1px solid #465866;padding:10px 0}.honor-item{padding:6px 0 4px 12px;border-left:2px solid #8b7954;margin:6px 0}.honor-item .muted{font-size:13px;line-height:1.4}
+.honor-faction{border-top:1px solid #465866;border-left:4px solid var(--honor-color,#8b7954);padding:10px 12px;margin:8px 0}.honor-heading{display:flex;align-items:center;gap:8px}.honor-heading::before{content:'';width:11px;height:11px;border-radius:50%;background:var(--honor-color,#8b7954);flex:none}.honor-item{padding:6px 0 4px 0;margin:6px 0}.reed-honor{border-left:4px solid var(--honor-color,#8b7954);padding-left:12px}.honor-item .muted{font-size:13px;line-height:1.4}
