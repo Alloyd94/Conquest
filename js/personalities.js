@@ -11,13 +11,13 @@ export const PERSONALITIES=Object.freeze(Object.keys(PROFILES));
 // Experimental personalities are opt-in until playtesting confirms readiness.
 export const RANDOM_PERSONALITIES=Object.freeze(PERSONALITIES.filter(p=>p!=='Disruptor'));
 export const DESCRIPTIONS=Object.freeze({
- Consolidator:'Builds connected territory, reinforces vulnerable borders and protects established regional bonuses.',
- Disruptor:'Exploits profitable openings, breaks rival income and pursues feasible eliminations for inherited cards. Experimental revision: select explicitly.',
- Geographer:'Prioritizes strategic terrain, chokepoints and access between regions.',
- Economist:'Seeks valuable regional bonuses and favors efficient growth and reinforcement income.',
- Strategist:'Adapts its priorities as the war develops: build, contain a strong rival, recover under pressure or press an advantage.',
- Balanced:'Uses neutral strategic weights with no specialized preference or adaptive posture. Available in Random.',
- Architect:'Seeks defensible regional economies, evaluates new border exposure and preserves armies needed to hold territory. Available in Random.'
+  "Consolidator": "Builds connected holdings and reinforces vulnerable borders.",
+  "Disruptor": "Breaks rival bonuses and exploits openings to eliminate weakened factions.",
+  "Geographer": "Prioritizes chokepoints, strategic terrain and access between regions.",
+  "Economist": "Seeks valuable regional bonuses and efficient reinforcement income.",
+  "Strategist": "Adapts between expansion, containment, recovery and pressing an advantage.",
+  "Balanced": "Balances expansion, defense and opportunities without specializing.",
+  "Architect": "Builds defensible regional economies and limits exposure to new threats."
 });
 export function personalityLabel(f){return f?.type==='human'?'Player':f?.personality??(f?.type==='ai'?'AI':'Unknown');}
 export function factionLabel(f){return f?f.name+' ('+personalityLabel(f)+')':'Unknown faction';}
