@@ -1,3 +1,4 @@
+import {awarenessValue} from './awareness.js';
 // Bounded single-army elimination planning. Uses only public board state and hand counts.
 export function eliminationRoutes(c,budget=0){
  const result=new Map(),ownHand=c.state.players[c.p].hand.length;
@@ -44,7 +45,7 @@ export function disruptorValue(c,i,j,budget=0,route=null){
  const returnValue=(breaks?r.bonus*1.6:0)+(completes?r.bonus*2.5:0)+
   Math.min(6,Math.log2(1+a/Math.max(1,d))*2.5)+(c.state.cards&&!c.state.captured&&c.state.players[c.p].hand.length<5?1.5:0);
  const cost=5*d/Math.max(1,a+d)+Math.min(10,exposure);
- return returnValue-cost+(route?.score??0);
+ return returnValue-cost+(route?.score??0)+awarenessValue(c,i,j,budget);
 }
 export function disruptorPlan(c,budget=0,ready=false){
  const routes=eliminationRoutes(c,budget);

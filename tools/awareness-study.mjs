@@ -3,6 +3,7 @@ import {createGame,PERSONALITIES,validateState,income} from '../js/engine.js';
 import {aiStep} from '../js/ai.js';
 import {seeded} from './simulation.mjs';
 import {chronicles} from '../js/chronicles.js';
+// Global Awareness I comparison: same diagnostics and seeds as baseline.
 const cohort=process.argv[2],mirror=['Architect','Balanced','Disruptor','Strategist'];
 if(!mirror.includes(cohort)&&cohort!=='Mixed')throw Error('Unknown cohort');
 const roster=cohort==='Mixed'?PERSONALITIES:Array(5).fill(cohort),games=cohort==='Mixed'?250:100,seed=cohort==='Mixed'?27000:31000;
