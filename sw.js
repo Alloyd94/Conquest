@@ -1,11 +1,11 @@
 // Bump this release and all entry URLs together for every deployed patch.
-const RELEASE='009a4';
+const RELEASE='009a5';
 const PREFIX='conquest-shell-';
 const CACHE=PREFIX+RELEASE;
 const base=new URL('./',self.location.href);
 const assets=[
   "index.html",
-  "style.css?v=009a4",
+  "style.css?v=009a5",
   "manifest.webmanifest",
   "icons/conquest.svg",
   "icons/conquest-192.png",
@@ -24,7 +24,7 @@ const assets=[
   "js/dom.js",
   "js/engine.js",
   "js/honors.js",
-  "js/main.js?v=009a4",
+  "js/main.js?v=009a5",
   "js/maps.js",
   "js/personalities.js",
   "js/player-controls.js",
@@ -44,8 +44,8 @@ const assets=[
 const url=p=>new URL(p,base).href;
 const known=new Set(assets.map(url));
 const hashes={
-  "index.html": "f577c2c1abb22d5ae213a09f5a6a3d7024d907c3",
-  "style.css?v=009a4": "c52eaf1a27490047cc3fbee84250a72e92f21bc4",
+  "index.html": "c02cf0d3b640a6c1c2dfc5604431ec530ac04615",
+  "style.css?v=009a5": "e86c3818b6ac3a27d5f557d1151210c939bca631",
   "manifest.webmanifest": "e9106c00b691b61a19648a17f7d845fbfb158d39",
   "icons/conquest.svg": "07ff042078d4e05d5e1e61e2fdc00256aa71990a",
   "icons/conquest-192.png": "c88a10411c7bd48317cbe0c7d98d2f755628e517",
@@ -64,12 +64,12 @@ const hashes={
   "js/dom.js": "4c00f2eda9694e0ec645c16e0c78ea07bcf78875",
   "js/engine.js": "c9c557815881d7894062ebe7fd0cd09a18d6de58",
   "js/honors.js": "b734f56ef6aef3ebd73b64038373589d7ea9120d",
-  "js/main.js?v=009a4": "c1e4f6f1d13eb6a68bc3267a47ec4f597cfe10ba",
+  "js/main.js?v=009a5": "c1e4f6f1d13eb6a68bc3267a47ec4f597cfe10ba",
   "js/maps.js": "ac649eaea3c0a3bdc197db6b2f263766241a7063",
   "js/personalities.js": "16756d9435e64cf704cb120161cf6ad8e0132f67",
   "js/player-controls.js": "add318e1f87281454efd047a40fc2d2be918fafd",
   "js/qol.js": "e029b2f3cf0bbfe5598bd6ab81444c0b62c6b1da",
-  "js/report-view.js": "21e5976aff91cf0031b043e68768a4e34213ff24",
+  "js/report-view.js": "0d709bec68a834586589c42a4d4ae48bd516bf44",
   "js/selection.js": "5f57a09d78da87bf934be735a2f21126eca31f11",
   "js/settings.js?v=007a4": "01af0d062dd85891ff08ef99badee459a4db5354",
   "js/setup-view.js": "5e60a6534b119cb4179e2b5ecb241c62b59487c2",

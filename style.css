@@ -25,3 +25,19 @@
 #board .tile:focus-visible>.cart-tile{stroke:#fff;stroke-width:4.5}
 
 .rules-guide{max-width:54ch;line-height:1.55}.rules-guide h3{font-size:1rem;color:#e8c37b;margin:1.1rem 0 .3rem}.rules-guide h3:first-child{margin-top:0}.rules-guide p{margin:0 0 .75rem;font-size:.92rem;color:#e0e7ec}
+
+/* Campaign conclusion: local serif display typography, no network fonts. */
+.campaign-result{position:relative;isolation:isolate;overflow:hidden;text-align:center;padding:clamp(22px,5vw,42px) 14px 16px;margin:4px 0 22px;border:1px solid #57616b;border-top:4px solid var(--result-faction);border-radius:12px;background:radial-gradient(ellipse at 50% 0%,#3b4146 0%,#23313c 45%,#17232e 100%);box-shadow:0 6px 20px #0003}
+.campaign-result.victory{border-color:#b99456;background:radial-gradient(ellipse at 50% 0%,#514331 0%,#29343d 48%,#17232e 100%)}
+.campaign-result.defeat{background:radial-gradient(ellipse at 50% 0%,#44323a 0%,#29303a 45%,#17232e 100%)}
+.result-kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;margin:0;color:#c8d1d8}
+.result-emblem{font-family:Georgia,serif;font-size:35px;line-height:1.2;margin:8px 0 2px;color:#d6b36f}
+.report .result-title{font-family:Georgia,'Times New Roman',serif;font-weight:900;font-size:clamp(2.2rem,9vw,4.3rem);letter-spacing:.035em;line-height:1.02;margin:0;color:#f1d398;text-shadow:0 2px 0 #171f28,0 4px 16px #0005;overflow-wrap:normal}
+.report .campaign-result.complete .result-title{font-size:clamp(1.8rem,6.5vw,3.1rem)}
+.campaign-result.defeat .result-title,.campaign-result.defeat .result-emblem{color:#dba1a5}
+.result-subtitle{font-size:clamp(.9rem,2.7vw,1.1rem);line-height:1.45;margin:12px 0 20px;color:#e2e7eb}
+.result-stats{display:flex;justify-content:center;flex-wrap:wrap;gap:14px 24px;padding:15px 0;border-top:1px solid #ffffff25;border-bottom:1px solid #ffffff25}
+.result-stats>div{min-width:75px;flex:1 1 75px;max-width:150px;display:grid;gap:3px}
+.result-stats strong{font-size:1.25rem;font-variant-numeric:tabular-nums}
+.result-stats span{font-size:11px;color:#b7c4cd}
+.result-scroll{font-size:11px;letter-spacing:.06em;color:#aabac6;margin:14px 0 0}
