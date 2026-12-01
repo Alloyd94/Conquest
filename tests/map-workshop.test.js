@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import {inspectMap,previewMap} from '../tools/map-workshop.mjs';
+const map=JSON.parse(readFileSync(new URL('../maps/crown-isles.json',import.meta.url),'utf8'));
+test('workshop reads current cartography and produces local preview',()=>{const r=inspectMap(map);assert.equal(r.territories,63);assert.equal(r.edges,96);assert.equal(r.seaCrossings,14);assert.equal(r.regions.length,13);assert.match(previewMap(map),/Sample ownership/);assert.match(previewMap(map),/Crown Isles/);});
+test('rejects missing art and unregistered maritime edges',()=>{const a=structuredClone(map);delete a.territories[0].art;assert.throws(()=>inspectMap(a),/Invalid territory/);const b=structuredClone(map);b.seaCrossings.push(['frost','atoll']);assert.throws(()=>inspectMap(b),/Invalid sea crossing/);});
