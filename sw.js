@@ -1,11 +1,11 @@
 // Bump this release and all entry URLs together for every deployed patch.
-const RELEASE='009a2';
+const RELEASE='009a3';
 const PREFIX='conquest-shell-';
 const CACHE=PREFIX+RELEASE;
 const base=new URL('./',self.location.href);
 const assets=[
   "index.html",
-  "style.css?v=009a2",
+  "style.css?v=009a3",
   "manifest.webmanifest",
   "icons/conquest.svg",
   "icons/conquest-192.png",
@@ -24,7 +24,7 @@ const assets=[
   "js/dom.js",
   "js/engine.js",
   "js/honors.js",
-  "js/main.js?v=009a2",
+  "js/main.js?v=009a3",
   "js/maps.js",
   "js/personalities.js",
   "js/player-controls.js",
@@ -44,8 +44,8 @@ const assets=[
 const url=p=>new URL(p,base).href;
 const known=new Set(assets.map(url));
 const hashes={
-  "index.html": "21d52c90f87441c37194197c7073ea1a1f7f6380",
-  "style.css?v=009a2": "c52eaf1a27490047cc3fbee84250a72e92f21bc4",
+  "index.html": "0dacff87cab23475ece37a607c51202ac128a4bb",
+  "style.css?v=009a3": "c52eaf1a27490047cc3fbee84250a72e92f21bc4",
   "manifest.webmanifest": "e9106c00b691b61a19648a17f7d845fbfb158d39",
   "icons/conquest.svg": "07ff042078d4e05d5e1e61e2fdc00256aa71990a",
   "icons/conquest-192.png": "c88a10411c7bd48317cbe0c7d98d2f755628e517",
@@ -64,7 +64,7 @@ const hashes={
   "js/dom.js": "4c00f2eda9694e0ec645c16e0c78ea07bcf78875",
   "js/engine.js": "c9c557815881d7894062ebe7fd0cd09a18d6de58",
   "js/honors.js": "fad633636deaff15ee35b6d09f98d8bbbcef5662",
-  "js/main.js?v=009a2": "c1e4f6f1d13eb6a68bc3267a47ec4f597cfe10ba",
+  "js/main.js?v=009a3": "c1e4f6f1d13eb6a68bc3267a47ec4f597cfe10ba",
   "js/maps.js": "ac649eaea3c0a3bdc197db6b2f263766241a7063",
   "js/personalities.js": "16756d9435e64cf704cb120161cf6ad8e0132f67",
   "js/player-controls.js": "add318e1f87281454efd047a40fc2d2be918fafd",
@@ -75,7 +75,7 @@ const hashes={
   "js/setup-view.js": "5e60a6534b119cb4179e2b5ecb241c62b59487c2",
   "js/setup.js": "5a1b5eadbb4dadb86ded7a76f0727edaf09dfc6c",
   "js/storage.js": "8cf757bbf73d381eb1bfc0e69b747167dd5626c6",
-  "maps/crown-isles.json": "3a5f96d7e9f13b870442d85fe1c55c13a270fd29",
+  "maps/crown-isles.json": "411fd9ea9984904f7902b4a0e0bc6a8af21dc485",
   "maps/six-realms.json": "5b368c803c6cf513d0fbbd691a7a184dd80a1c9e",
   "js/offline.js": "a1f710b5768e6a0c436a560fad8194b85a3fe924",
   "js/campaign-lock.js": "0fbef15f5b62d254ad4e06f88e21cd5a635ea3c3",
