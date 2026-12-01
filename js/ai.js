@@ -3,6 +3,7 @@ import {adjacency,attack,advanceTroops,fortify,connected} from './combat.js';
 import {bestSet,exchange} from './cards.js';
 
 import {PROFILES} from './personalities.js';
+import {frontier,architectRegion,architectDraft,architectReserve,architectAttack,architectDefense} from './architect.js';
 export {PROFILES} from './personalities.js';
 // A Strategist changes posture as the balance of power changes.
 export function strategicPosture({ownPower,rivalPower,frontPressure,land,total,alive}){
@@ -42,8 +43,11 @@ function context(map,state){
  posture=strategicPosture({ownPower:powers[p],rivalPower:leader===null?0:powers[leader],frontPressure:pressure,land:land.length,total:map.territories.length,alive:rivals.length+1});
  w={...w,...postures[posture]};
  }
+ const architect=state.players[p].personality==='Architect';
  const reserve=i=>{const e=enemies(i);return e.length?Math.max(1,Math.ceil((Math.max(...e.map(j=>t[j].troops))+Math.max(0,e.length-1)*1.1)*(w.guard+(held[g.byId[i].region]===p?.13:0)))):1;};
- return {...g,p,w,t,land,held,powers,enemies,reserve,state,posture,leader};
+ const c={...g,p,w,t,land,held,powers,enemies,reserve,state,posture,leader,architect};
+ if(architect){c.reserve=i=>architectReserve(c,i,reserve(i));c.frontier=frontier(c,land);}
+ return c;
 }
 function chooseGoal(c){
  let best=null,score=-Infinity;
@@ -51,7 +55,8 @@ function chooseGoal(c){
  const missing=r.ids.filter(i=>c.t[i].owner!==c.p),access=missing.filter(i=>c.adj[i].some(j=>c.t[j].owner===c.p)).length;
  if(!missing.length||!access)continue;
  const v=(r.ids.length-missing.length)*1.7+r.bonus*1.5*c.w.econ+access*.45-sum(missing.map(i=>c.t[i].troops))*.23-r.ids.filter(i=>c.adj[i].some(j=>c.byId[j].region!==r.id)).length*.24+(c.state.players[c.p].goal===r.id?2:0);
- if(v>score){score=v;best=r.id;}
+ const adjusted=v+(c.architect?architectRegion(c,r):0);
+ if(adjusted>score){score=adjusted;best=r.id;}
  }c.state.players[c.p].goal=best;return best;
 }
 function targetValue(c,j){
@@ -66,7 +71,9 @@ function candidates(c,ready){
  const a=c.t[i].troops-1,d=c.t[j].troops,r=c.reserve(i);
  if(ready&&c.posture==='recover'&&c.held[c.byId[i].region]===c.p&&a-Math.ceil(d*.9)<r&&c.held[c.byId[j].region]!==c.leader)continue;
  if(ready&&(a<Math.max(3,Math.ceil(d*c.w.attack)+1)||a-Math.max(1,d*.8)<Math.min(2,r-1)))continue;
- result.push({i,j,v:targetValue(c,j)+Math.min(4,a/d)*1.6-d*.2-Math.max(0,r-1)*.35});
+ const extra=c.architect?architectAttack(c,i,j,ready):0;
+ if(extra===-Infinity)continue;
+ result.push({i,j,v:targetValue(c,j)+Math.min(4,a/d)*1.6-d*.2-Math.max(0,r-1)*.35+extra});
  }return result.sort((a,b)=>b.v-a.v);
 }
 function draftChoice(c,rng){
@@ -76,10 +83,12 @@ function draftChoice(c,rng){
  const viable=r.ids.every(j=>c.t[j].owner===null||c.t[j].owner===c.p);let denial=0;
  for(const q of c.state.players)if(q.id!==c.p){const theirs=r.ids.filter(j=>c.t[j].owner===q.id).length;if(theirs&&r.ids.every(j=>c.t[j].owner===null||c.t[j].owner===q.id))denial=Math.max(denial,theirs/r.ids.length*3+(free===1?3:free===2?1:0));}
  const v=c.w.region*(viable?my*1.3+r.bonus/r.ids.length*2+(free===1?4:0):my*.27)+c.w.link*c.adj[i].filter(j=>c.t[j].owner===c.p).length+c.w.deny*denial+c.w.geo*c.choke[i]+c.w.econ*(viable?r.bonus/free:0)+rng()*c.w.noise;
- if(v>value){value=v;best=i;}
+ const adjusted=v+(c.architect?architectDraft(c,i):0);
+ if(adjusted>value){value=adjusted;best=i;}
  }return best;
 }
 function placement(c,rng,plan){
+ if(c.architect){const defense=architectDefense(c);if(defense&&c.held[c.byId[defense].region]===c.p)return defense;}
  const vulnerable=c.land.filter(i=>c.enemies(i).length&&c.held[c.byId[i].region]===c.p&&c.t[i].troops<c.reserve(i)).sort((a,b)=>(c.reserve(b)-c.t[b].troops)-(c.reserve(a)-c.t[a].troops));
  if(vulnerable.length)return vulnerable[0];
  let best=c.land[0],value=-Infinity;
@@ -116,7 +125,8 @@ export function aiStep(map,s,rng=Math.random){
  if(!s.aiTurn.cardChecked){s.aiTurn.cardChecked=true;if(maybeExchange(c))return true;}
  if(s.reinforcements>0){
  const plan=candidates(c,false)[0],v=c.land.filter(i=>c.enemies(i).length&&c.held[c.byId[i].region]===c.p&&c.t[i].troops<c.reserve(i)).sort((a,b)=>(c.reserve(b)-c.t[b].troops)-(c.reserve(a)-c.t[a].troops));
- const i=v[0]??plan?.i??c.land[0],n=v.length?Math.min(s.reinforcements,Math.max(1,c.reserve(i)-c.t[i].troops)):s.reinforcements;
+ const defense=c.architect?architectDefense(c):undefined;
+ const i=v[0]??defense??plan?.i??c.land[0],n=v.length||defense!==undefined?Math.min(s.reinforcements,Math.max(1,c.reserve(i)-c.t[i].troops)):s.reinforcements;
  deploy(s,i,n);return true;
  }beginAttack(s);return true;
  }
