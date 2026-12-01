@@ -9,7 +9,7 @@ import {fileURLToPath} from 'node:url';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json'};
 let servedRelease=null,breakAsset=false;
-const prior='85fea5bd393e4d082df76a287027a64c4acd8e4c';
+const prior='5f797f0c4f8c57b2d011e113fd3bbb27b814c3c6';
 const server=createServer(async(req,res)=>{
  try{
   const url=new URL(req.url,'http://localhost');
@@ -200,7 +200,7 @@ try{
  await run('offline-campaign',{serviceWorkers:'allow',viewport:{width:1280,height:800}},async page=>{
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await page.getByText('Offline ready · You can play without a connection.',{exact:true}).waitFor();
-  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-008a18');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
+  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-008a19');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
   await page.context().setOffline(true);
   try{
    await page.goto(url+'index.html?v=offline-test');
@@ -223,12 +223,12 @@ try{
    await page.locator('#humans').selectOption('0');
    await page.locator('#troops').fill('30');
    await page.getByLabel('Faction 1 personality').selectOption('Consolidator');
-   await page.getByLabel('Faction 2 personality').selectOption('Balanced');
+   await page.getByLabel('Faction 2 personality').selectOption('Architect');
    await page.locator('#ai-speed').selectOption('4');
    page.once('dialog',d=>d.accept());
    await button(page,'Watch campaign').click();
    await page.locator('#report').waitFor({state:'visible',timeout:180000});
-   const finished=await save(page);assert.equal(finished.state.phase,'finished');assert.equal(finished.state.players[1].personality,'Balanced');
+   const finished=await save(page);assert.equal(finished.state.phase,'finished');assert.equal(finished.state.players[1].personality,'Architect');
    const history=JSON.parse(await readRecord(page,'conquest.v1.history'));assert.ok(history.some(r=>r.id===finished.id));
    const downloadPromise=page.waitForEvent('download');await button(page,'Export report').click();
    const downloaded=await downloadPromise;assert.ok((await readFile(await downloaded.path(),'utf8')).includes('CHRONICLES JSON'));
@@ -248,14 +248,14 @@ try{
   servedRelease=null;breakAsset=true;
   await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();await reg.update();});
   await page.waitForFunction(async()=>{const r=await navigator.serviceWorker.getRegistration();return !r.installing&&!r.waiting;});
-  assert.equal(await page.evaluate(async()=> (await caches.keys()).includes('conquest-shell-008a17')),true);
-  await page.reload();await page.getByText(/v0.0.8-alpha.17/).waitFor();
+  assert.equal(await page.evaluate(async()=> (await caches.keys()).includes('conquest-shell-008a18')),true);
+  await page.reload();await page.getByText(/v0.0.8-alpha.18/).waitFor();
   breakAsset=false;
   await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();await reg.update();});
   await page.waitForFunction(async()=>!!(await navigator.serviceWorker.getRegistration()).waiting,{},{timeout:30000});
   const context=page.context();await page.goto('about:blank');
   await page.waitForTimeout(1000);
-  await page.goto(url);await page.getByText(/v0.0.8-alpha.18/).waitFor({timeout:30000});
+  await page.goto(url);await page.getByText(/v0.0.8-alpha.19/).waitFor({timeout:30000});
   await context.setOffline(true);
   try{await button(page,'Resume campaign').click();await visible(page.locator('#game'));assert.equal((await save(page)).id,saved.id);assert.deepEqual((await save(page)).state.territories,saved.state.territories);}
   finally{await context.setOffline(false);}
