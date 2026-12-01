@@ -3,6 +3,7 @@ import {adjacency,attack,advanceTroops,fortify,connected} from './combat.js';
 import {bestSet,exchange} from './cards.js';
 
 import {PROFILES} from './personalities.js';
+import {disruptorPlan} from './disruptor.js';
 import {frontier,architectRegion,architectDraft,architectReserve,architectAttack,architectDefense,architectOffense} from './architect.js';
 export {PROFILES} from './personalities.js';
 // A Strategist changes posture as the balance of power changes.
@@ -45,7 +46,7 @@ function context(map,state){
  }
  const architect=state.players[p].personality==='Architect';
  const reserve=i=>{const e=enemies(i);return e.length?Math.max(1,Math.ceil((Math.max(...e.map(j=>t[j].troops))+Math.max(0,e.length-1)*1.1)*(w.guard+(held[g.byId[i].region]===p?.13:0)))):1;};
- const c={...g,p,w,t,land,held,powers,enemies,reserve,state,posture,leader,architect};
+ const c={...g,p,w,t,land,held,powers,enemies,reserve,state,posture,leader,architect,disruptor:state.players[p].personality==='Disruptor'};
  if(architect){c.reserve=i=>architectReserve(c,i,reserve(i));c.frontier=frontier(c,land);}
  return c;
 }
@@ -100,13 +101,13 @@ function maybeExchange(c){
  const s=c.state,h=s.players[c.p].hand,b=bestSet(h);
  if(!s.cards||s.exchanged||!b.value)return false;
  const pressured=sum(c.land.map(i=>c.t[i].troops))<Math.max(15,c.land.length*2.3)||c.land.length<8;
- const name=s.players[c.p].personality,plan=candidates(c,false)[0];
+ const name=s.players[c.p].personality,plan=c.disruptor?disruptorPlan(c,s.reinforcements+b.value):candidates(c,false)[0];
  const opportunity=plan&&c.t[plan.i].troops+s.reinforcements+b.value>=Math.ceil(c.t[plan.j].troops*c.w.attack)+2;
- if(h.length>=5||b.value===12||pressured||(name==='Strategist'&&(c.posture==='recover'||(c.posture==='contain'&&opportunity&&b.value>=8)))||name==='Disruptor'||(b.value>=8&&(name!=='Economist'||h.length>=4))||(name==='Geographer'&&opportunity&&h.length>=4)){exchange(s,b.indices);return true;}
+ if(h.length>=5||b.value===12||pressured||(name==='Strategist'&&(c.posture==='recover'||(c.posture==='contain'&&opportunity&&b.value>=8)))||(name==='Disruptor'&&opportunity)||(b.value>=8&&(name!=='Economist'||h.length>=4))||(name==='Geographer'&&opportunity&&h.length>=4)){exchange(s,b.indices);return true;}
  return false;
 }
 function fortifyChoice(map,c){
- const offensive=c.architect?architectOffense(c,0):null;
+ const offensive=c.architect?architectOffense(c,0):c.disruptor?disruptorPlan(c,0):null;
  let best=null,value=1;
  for(const a of c.land){const spare=c.t[a].troops-c.reserve(a);if(spare<1)continue;
  for(const b of c.land){if(a===b||!c.enemies(b).length||!connected(map,c.state,a,b))continue;
@@ -119,13 +120,20 @@ export function aiStep(map,s,rng=Math.random){
  if(s.phase==='finished'||s.players[s.turn].type!=='ai')return false;
  const c=context(map,s),player=s.players[s.turn];
  if(s.phase==='draft'){claim(s,draftChoice(c,rng));return true;}
- if(s.phase==='deployment'){chooseGoal(c);deployInitial(s,placement(c,rng,candidates(c,false)[0]));return true;}
+ if(s.phase==='deployment'){chooseGoal(c);const plan=c.disruptor?disruptorPlan(c,1):null;deployInitial(s,plan?.i??placement(c,rng,candidates(c,false)[0]));return true;}
  if(s.phase==='reinforce'){
  if(!s.turnStarted){startTurn(map,s);return true;}
  chooseGoal(c);
  if(!s.aiTurn||s.aiTurn.player!==s.turn||s.aiTurn.round!==s.round){s.aiTurn={player:s.turn,round:s.round,rolls:0,cardChecked:false};}
  if(!s.aiTurn.cardChecked){s.aiTurn.cardChecked=true;if(maybeExchange(c))return true;}
  if(s.reinforcements>0){
+ if(c.disruptor){
+ const turn=s.aiTurn;turn.defenseBudget??=Math.floor(s.reinforcements*.33);turn.defenseSpent??=0;
+ const vulnerable=c.land.filter(i=>c.enemies(i).length&&c.held[c.byId[i].region]===c.p&&c.t[i].troops<c.reserve(i)).sort((a,b)=>(c.reserve(b)-c.t[b].troops)-(c.reserve(a)-c.t[a].troops));
+ const remaining=turn.defenseBudget-turn.defenseSpent;
+ if(vulnerable.length&&remaining>0){const i=vulnerable[0],n=Math.min(s.reinforcements,remaining,c.reserve(i)-c.t[i].troops);turn.defenseSpent+=n;deploy(s,i,n);return true;}
+ const plan=disruptorPlan(c,s.reinforcements);deploy(s,plan?.i??c.land[0],s.reinforcements);return true;
+ }
  if(c.architect){
  const turn=s.aiTurn;turn.defenseBudget??=Math.floor(s.reinforcements*.5);turn.defenseSpent??=0;
  const defense=architectDefense(c),remaining=turn.defenseBudget-turn.defenseSpent;
@@ -141,7 +149,7 @@ export function aiStep(map,s,rng=Math.random){
  if(s.pendingAdvance){const a=s.pendingAdvance.from;advanceTroops(s,Math.max(0,c.t[a].troops-c.reserve(a)));return true;}
  if(!s.aiTurn||s.aiTurn.player!==s.turn||s.aiTurn.round!==s.round)s.aiTurn={player:s.turn,round:s.round,rolls:0,cardChecked:true};
  if(player.goal===null||player.goal===undefined||c.held[player.goal]===c.p)chooseGoal(c);
- const plan=candidates(c,true)[0];
+ const plan=c.disruptor?disruptorPlan(c,0,true):candidates(c,true)[0];
  // Re-evaluate after each roll; conservative cap prevents runaway turns.
  if(!plan||plan.v<0||s.aiTurn.rolls>=map.territories.length*12){beginFortify(s);return true;}
  s.aiTurn.rolls++;attack(map,s,plan.i,plan.j,{rng});return true;
