@@ -5,6 +5,7 @@ import {bestSet,exchange} from './cards.js';
 import {PROFILES} from './personalities.js';
 import {assessWorld,awarenessValue,preparation} from './awareness.js';
 import {strategicObjective,objectiveValue,strategicPreparation} from './strategy.js';
+import {commitment,committedDeployment,committedFortification} from './commitment.js';
 import {disruptorPlan} from './disruptor.js';
 import {frontier,architectRegion,architectDraft,architectReserve,architectAttack,architectDefense,architectOffense} from './architect.js';
 export {PROFILES} from './personalities.js';
@@ -112,6 +113,7 @@ function maybeExchange(c){
  return false;
 }
 function fortifyChoice(map,c){
+ const committed=committedFortification(c);if(committed)return committed;
  const offensive=c.architect?architectOffense(c,0):c.disruptor?disruptorPlan(c,0):null;
  let best=null,value=1;
  for(const a of c.land){const spare=c.t[a].troops-c.reserve(a);if(spare<1)continue;
@@ -136,10 +138,13 @@ export function aiStep(map,s,rng=Math.random){
  }
  if(c.objective)player.goal=c.objective.id;
  else if(!player.goal||c.held[player.goal]===c.p)chooseGoal(c);
+ if(!s.aiTurn.commitmentChecked){s.aiTurn.commitmentChecked=true;const p=commitment(c);player.commitment=p?{region:p.region,i:p.i,j:p.j}:null;}
  if(!s.aiTurn.cardChecked){s.aiTurn.cardChecked=true;if(maybeExchange(c))return true;}
  if(s.reinforcements>0){
  const interventionPlan=preparation(c,s.reinforcements);
  if(interventionPlan){deploy(s,interventionPlan.i,interventionPlan.need);return true;}
+ const committed=committedDeployment(c,s.reinforcements);
+ if(committed){s.aiTurn.commitmentBudget=committed.cap;s.aiTurn.commitmentSpent=(s.aiTurn.commitmentSpent??0)+committed.n;deploy(s,committed.i,committed.n);return true;}
  const strategicPlan=strategicPreparation(c,s.reinforcements);
  if(strategicPlan){deploy(s,strategicPlan.i,strategicPlan.need);return true;}
  if(c.disruptor){

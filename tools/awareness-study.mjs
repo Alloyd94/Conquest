@@ -82,3 +82,5 @@ mkdirSync('awareness-results',{recursive:true});writeFileSync('awareness-results
 // Awareness II: identical cohort and diagnostic comparison against Awareness I.
 
 // Recheck after discounting completion proximity by acquisition effort and preserving prior goals.
+
+// Awareness III stage 1: persistent local staging and reserve-preserving mobilization.
