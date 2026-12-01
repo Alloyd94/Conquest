@@ -75,7 +75,7 @@ const hashes={
   "js/setup-view.js": "5e60a6534b119cb4179e2b5ecb241c62b59487c2",
   "js/setup.js": "5a1b5eadbb4dadb86ded7a76f0727edaf09dfc6c",
   "js/storage.js": "8cf757bbf73d381eb1bfc0e69b747167dd5626c6",
-  "maps/crown-isles.json": "8ecf81f60eb2ced07ab89b47d47f2a5cf105dd47",
+  "maps/crown-isles.json": "411fd9ea9984904f7902b4a0e0bc6a8af21dc485",
   "maps/six-realms.json": "5b368c803c6cf513d0fbbd691a7a184dd80a1c9e",
   "js/offline.js": "a1f710b5768e6a0c436a560fad8194b85a3fe924",
   "js/campaign-lock.js": "0fbef15f5b62d254ad4e06f88e21cd5a635ea3c3",
