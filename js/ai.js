@@ -5,6 +5,8 @@ import {bestSet,exchange} from './cards.js';
 import {PROFILES} from './personalities.js';
 import {assessWorld,awarenessValue,preparation} from './awareness.js';
 import {strategicObjective,objectiveValue,strategicPreparation} from './strategy.js';
+import {commitment,committedDeployment,committedFortification} from './commitment.js';
+import {urgentAttack} from './urgency.js';
 import {disruptorPlan} from './disruptor.js';
 import {frontier,architectRegion,architectDraft,architectReserve,architectAttack,architectDefense,architectOffense} from './architect.js';
 export {PROFILES} from './personalities.js';
@@ -76,11 +78,12 @@ function candidates(c,ready){
  for(const i of c.land)for(const j of c.enemies(i)){
  const a=c.t[i].troops-1,d=c.t[j].troops,r=c.reserve(i);
  if(ready&&c.posture==='recover'&&c.held[c.byId[i].region]===c.p&&a-Math.ceil(d*.9)<r&&c.held[c.byId[j].region]!==c.leader)continue;
- if(ready&&(a<Math.max(3,Math.ceil(d*c.w.attack)+1)||a-Math.max(1,d*.8)<Math.min(2,r-1)))continue;
+ const normal=Math.max(3,Math.ceil(d*c.w.attack)+1),urgent=ready?urgentAttack(c,i,j,normal):null;
+ if(ready&&((a<normal&&!urgent)||a-Math.max(1,d*.8)<Math.min(2,r-1)))continue;
  const extra=c.architect?architectAttack(c,i,j,ready):0;
  if(extra===-Infinity)continue;
  const cost=c.architect?0:d*.2+Math.max(0,r-1)*.35;
- result.push({i,j,v:targetValue(c,j)+Math.min(4,a/d)*1.6-cost+extra+awarenessValue(c,i,j)+objectiveValue(c,i,j)});
+ result.push({i,j,v:targetValue(c,j)+Math.min(4,a/d)*1.6-cost+extra+awarenessValue(c,i,j)+objectiveValue(c,i,j)+(urgent?.score??0),urgent:!!urgent});
  }return result.sort((a,b)=>b.v-a.v);
 }
 function draftChoice(c,rng){
@@ -112,6 +115,7 @@ function maybeExchange(c){
  return false;
 }
 function fortifyChoice(map,c){
+ const committed=committedFortification(c);if(committed)return committed;
  const offensive=c.architect?architectOffense(c,0):c.disruptor?disruptorPlan(c,0):null;
  let best=null,value=1;
  for(const a of c.land){const spare=c.t[a].troops-c.reserve(a);if(spare<1)continue;
@@ -136,10 +140,13 @@ export function aiStep(map,s,rng=Math.random){
  }
  if(c.objective)player.goal=c.objective.id;
  else if(!player.goal||c.held[player.goal]===c.p)chooseGoal(c);
+ if(!s.aiTurn.commitmentChecked){s.aiTurn.commitmentChecked=true;const p=commitment(c);player.commitment=p?{region:p.region,i:p.i,j:p.j}:null;}
  if(!s.aiTurn.cardChecked){s.aiTurn.cardChecked=true;if(maybeExchange(c))return true;}
  if(s.reinforcements>0){
  const interventionPlan=preparation(c,s.reinforcements);
  if(interventionPlan){deploy(s,interventionPlan.i,interventionPlan.need);return true;}
+ const committed=committedDeployment(c,s.reinforcements);
+ if(committed){s.aiTurn.commitmentBudget=committed.cap;s.aiTurn.commitmentSpent=(s.aiTurn.commitmentSpent??0)+committed.n;deploy(s,committed.i,committed.n);return true;}
  const strategicPlan=strategicPreparation(c,s.reinforcements);
  if(strategicPlan){deploy(s,strategicPlan.i,strategicPlan.need);return true;}
  if(c.disruptor){
@@ -168,7 +175,7 @@ export function aiStep(map,s,rng=Math.random){
  const plan=c.disruptor?disruptorPlan(c,0,true):candidates(c,true)[0];
  // Re-evaluate after each roll; conservative cap prevents runaway turns.
  if(!plan||plan.v<0||s.aiTurn.rolls>=map.territories.length*12){beginFortify(s);return true;}
- s.aiTurn.rolls++;attack(map,s,plan.i,plan.j,{rng});return true;
+ s.aiTurn.rolls++;if(plan.urgent)s.aiTurn.urgentRolls=(s.aiTurn.urgentRolls??0)+1;attack(map,s,plan.i,plan.j,{rng});return true;
  }
  if(s.phase==='fortify'){const m=fortifyChoice(map,c);if(m)fortify(map,s,m.a,m.b,m.n,rng);else endTurn(map,s,rng);return true;}
  throw Error('Unknown AI phase: '+s.phase);
