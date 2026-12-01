@@ -1,11 +1,11 @@
 // Bump this release and all entry URLs together for every deployed patch.
-const RELEASE='010a2';
+const RELEASE='010a3';
 const PREFIX='conquest-shell-';
 const CACHE=PREFIX+RELEASE;
 const base=new URL('./',self.location.href);
 const assets=[
   "index.html",
-  "style.css?v=010a2",
+  "style.css?v=010a3",
   "manifest.webmanifest",
   "icons/conquest.svg",
   "icons/conquest-192.png",
@@ -24,7 +24,7 @@ const assets=[
   "js/dom.js",
   "js/engine.js",
   "js/honors.js",
-  "js/main.js?v=010a2",
+  "js/main.js?v=010a3",
   "js/maps.js",
   "js/personalities.js",
   "js/player-controls.js",
@@ -41,19 +41,20 @@ const assets=[
   "js/campaign-lock.js",
   "js/save-validation.js",
   "maps/world-classic.json",
-  "js/awareness.js"
+  "js/awareness.js",
+  "js/strategy.js"
 ];
 const url=p=>new URL(p,base).href;
 const known=new Set(assets.map(url));
 const hashes={
-  "index.html": "887a9b637250c4e9b967c751cdac3cc33a5fd504",
-  "style.css?v=010a2": "44e89b01217e5b5869b553d94735beb07bd5183d",
+  "index.html": "ce01ce26373c96305c47a7621390ee1de65fbe95",
+  "style.css?v=010a3": "44e89b01217e5b5869b553d94735beb07bd5183d",
   "manifest.webmanifest": "e9106c00b691b61a19648a17f7d845fbfb158d39",
   "icons/conquest.svg": "07ff042078d4e05d5e1e61e2fdc00256aa71990a",
   "icons/conquest-192.png": "c88a10411c7bd48317cbe0c7d98d2f755628e517",
   "icons/conquest-512.png": "23c47765ec46ee78cc11be89068c6e00e014d642",
-  "js/ai.js": "c3ec0621a7c5747b9da7b60b3f74387b73d96f19",
-  "js/architect.js": "935c80aba29b07948b47034573c6ceb17e73eeb0",
+  "js/ai.js": "a81cfd8706e145c756d7080c3051ad62ca4272f6",
+  "js/architect.js": "b7dcb938f2dbeca1819fe15e4eabb2628682a9db",
   "js/backup-view.js": "e31840be7a90619135056c34060781b03dc3d7d5",
   "js/backup.js": "901a07fe780fdf568ee85322f27952db612812d3",
   "js/board-view.js": "c75ef58381c21752addd010214c69e2e38076857",
@@ -62,11 +63,11 @@ const hashes={
   "js/cards.js": "28cd12a445e27b511949da7b52b28f3874ae1372",
   "js/chronicles.js": "c70b6e30987156207fbf2e530e7c400b048c01b7",
   "js/combat.js": "3f0b23d4aef2e488ccb4e90082f26a39639de802",
-  "js/disruptor.js": "aff07e14274f418797dde496b48fa64d5c9cac2f",
+  "js/disruptor.js": "a16c4151d2195956f7a751983660064858d9ea3a",
   "js/dom.js": "4c00f2eda9694e0ec645c16e0c78ea07bcf78875",
   "js/engine.js": "c9c557815881d7894062ebe7fd0cd09a18d6de58",
   "js/honors.js": "b734f56ef6aef3ebd73b64038373589d7ea9120d",
-  "js/main.js?v=010a2": "c1e4f6f1d13eb6a68bc3267a47ec4f597cfe10ba",
+  "js/main.js?v=010a3": "c1e4f6f1d13eb6a68bc3267a47ec4f597cfe10ba",
   "js/maps.js": "34fa4f657892e8325002afdbfa2015b7929615d6",
   "js/personalities.js": "16756d9435e64cf704cb120161cf6ad8e0132f67",
   "js/player-controls.js": "add318e1f87281454efd047a40fc2d2be918fafd",
@@ -83,7 +84,8 @@ const hashes={
   "js/campaign-lock.js": "0fbef15f5b62d254ad4e06f88e21cd5a635ea3c3",
   "js/save-validation.js": "9405e70bc728d69eb4faeb4b7ee59f379af14295",
   "maps/world-classic.json": "03a534b10e04f16e7ac55ea592f593f0f565e1cf",
-  "js/awareness.js": "1e7241e52b5addcb078fa870fa29068eb0c0e02e"
+  "js/awareness.js": "1e7241e52b5addcb078fa870fa29068eb0c0e02e",
+  "js/strategy.js": "4c4b7010904c08853b5512885ba624c155032c33"
 };
 async function verified(path){
  const response=await fetch(new Request(url(path),{cache:'reload'}));

@@ -1,3 +1,4 @@
+import {objectiveValue} from './strategy.js';
 import {awarenessValue} from './awareness.js';
 // Pure geographic evaluation. No map names, coordinates, hidden information or extra actions.
 export function frontier(c,ids){
@@ -57,7 +58,7 @@ export function architectOffense(c,budget){
   const ratio=available/Math.max(1,d);
   const r=c.byRegion[c.byId[j].region],own=r.ids.filter(k=>c.t[k].owner===c.p).length;
   const need=Math.max(0,Math.ceil(d*1.6)+c.reserve(i)+1-c.t[i].troops);
-  const score=architectAttack(c,i,j,false)+Math.min(8,Math.log2(1+ratio)*3)+own*.7+(r.id===c.state.players[c.p].goal?3:0)-Math.min(5,need/Math.max(1,budget))+awarenessValue(c,i,j,budget);
+  const score=architectAttack(c,i,j,false)+Math.min(8,Math.log2(1+ratio)*3)+own*.7+(r.id===c.state.players[c.p].goal?3:0)-Math.min(5,need/Math.max(1,budget))+awarenessValue(c,i,j,budget)+objectiveValue(c,i,j,budget);
   if(!best||score>best.score)best={i,j,score};
  }
  return best;

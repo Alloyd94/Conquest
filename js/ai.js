@@ -4,6 +4,7 @@ import {bestSet,exchange} from './cards.js';
 
 import {PROFILES} from './personalities.js';
 import {assessWorld,awarenessValue,preparation} from './awareness.js';
+import {strategicObjective,objectiveValue,strategicPreparation} from './strategy.js';
 import {disruptorPlan} from './disruptor.js';
 import {frontier,architectRegion,architectDraft,architectReserve,architectAttack,architectDefense,architectOffense} from './architect.js';
 export {PROFILES} from './personalities.js';
@@ -50,6 +51,8 @@ function context(map,state){
  const c={...g,p,w,t,land,held,powers,enemies,reserve,state,posture,leader,architect,disruptor:state.players[p].personality==='Disruptor'};
  if(architect){c.reserve=i=>architectReserve(c,i,reserve(i));c.frontier=frontier(c,land);}
  c.world=assessWorld(c);
+ const turn=state.aiTurn;
+ if(turn?.player===p&&turn.round===state.round&&turn.objectiveRegion){const r=g.byRegion[turn.objectiveRegion];if(r&&held[r.id]!==p)c.objective={id:r.id,score:turn.objectiveScore,effort:turn.objectiveEffort};}
  return c;
 }
 function chooseGoal(c){
@@ -77,7 +80,7 @@ function candidates(c,ready){
  const extra=c.architect?architectAttack(c,i,j,ready):0;
  if(extra===-Infinity)continue;
  const cost=c.architect?0:d*.2+Math.max(0,r-1)*.35;
- result.push({i,j,v:targetValue(c,j)+Math.min(4,a/d)*1.6-cost+extra+awarenessValue(c,i,j)});
+ result.push({i,j,v:targetValue(c,j)+Math.min(4,a/d)*1.6-cost+extra+awarenessValue(c,i,j)+objectiveValue(c,i,j)});
  }return result.sort((a,b)=>b.v-a.v);
 }
 function draftChoice(c,rng){
@@ -113,7 +116,7 @@ function fortifyChoice(map,c){
  let best=null,value=1;
  for(const a of c.land){const spare=c.t[a].troops-c.reserve(a);if(spare<1)continue;
  for(const b of c.land){if(a===b||!c.enemies(b).length||!connected(map,c.state,a,b))continue;
- const need=Math.max(0,c.reserve(b)-c.t[b].troops),goal=Math.max(0,...c.enemies(b).map(j=>targetValue(c,j))),v=Math.min(spare,need)*3+goal*.65+Math.min(spare,8)*.4-(c.enemies(a).length?2:0)+(offensive?.i===b?Math.min(spare,12)*.6:0);
+ const need=Math.max(0,c.reserve(b)-c.t[b].troops),goal=Math.max(0,...c.enemies(b).map(j=>targetValue(c,j))),v=Math.min(spare,need)*3+goal*.65+Math.min(spare,8)*.4-(c.enemies(a).length?2:0)+(offensive?.i===b?Math.min(spare,12)*.6:0)+Math.max(0,...c.enemies(b).map(j=>objectiveValue(c,b,j,spare)))*.65;
  if(v>=value){value=v;best={a,b,n:need>0?Math.min(spare,Math.max(need,Math.ceil(spare*.65))):spare};}
  }}return best;
 }
@@ -127,10 +130,18 @@ export function aiStep(map,s,rng=Math.random){
  if(!s.turnStarted){startTurn(map,s);return true;}
  chooseGoal(c);
  if(!s.aiTurn||s.aiTurn.player!==s.turn||s.aiTurn.round!==s.round){s.aiTurn={player:s.turn,round:s.round,rolls:0,cardChecked:false};}
+ if(!s.aiTurn.objectiveChecked){
+  s.aiTurn.objectiveChecked=true;
+  const objective=strategicObjective(c);
+  if(objective){s.aiTurn.objectiveRegion=objective.id;s.aiTurn.objectiveScore=objective.score;s.aiTurn.objectiveEffort=objective.effort;c.objective=objective;player.goal=objective.id;}
+ }
+ if(c.objective)player.goal=c.objective.id;
  if(!s.aiTurn.cardChecked){s.aiTurn.cardChecked=true;if(maybeExchange(c))return true;}
  if(s.reinforcements>0){
  const interventionPlan=preparation(c,s.reinforcements);
  if(interventionPlan){deploy(s,interventionPlan.i,interventionPlan.need);return true;}
+ const strategicPlan=strategicPreparation(c,s.reinforcements);
+ if(strategicPlan){deploy(s,strategicPlan.i,strategicPlan.need);return true;}
  if(c.disruptor){
  const turn=s.aiTurn;turn.defenseBudget??=Math.floor(s.reinforcements*.33);turn.defenseSpent??=0;
  const vulnerable=c.land.filter(i=>c.enemies(i).length&&c.held[c.byId[i].region]===c.p&&c.t[i].troops<c.reserve(i)).sort((a,b)=>(c.reserve(b)-c.t[b].troops)-(c.reserve(a)-c.t[a].troops));
@@ -152,7 +163,8 @@ export function aiStep(map,s,rng=Math.random){
  if(s.phase==='attack'){
  if(s.pendingAdvance){const a=s.pendingAdvance.from;advanceTroops(s,Math.max(0,c.t[a].troops-c.reserve(a)));return true;}
  if(!s.aiTurn||s.aiTurn.player!==s.turn||s.aiTurn.round!==s.round)s.aiTurn={player:s.turn,round:s.round,rolls:0,cardChecked:true};
- if(player.goal===null||player.goal===undefined||c.held[player.goal]===c.p)chooseGoal(c);
+ if(c.objective)player.goal=c.objective.id;
+ else if(player.goal===null||player.goal===undefined||c.held[player.goal]===c.p)chooseGoal(c);
  const plan=c.disruptor?disruptorPlan(c,0,true):candidates(c,true)[0];
  // Re-evaluate after each roll; conservative cap prevents runaway turns.
  if(!plan||plan.v<0||s.aiTurn.rolls>=map.territories.length*12){beginFortify(s);return true;}
