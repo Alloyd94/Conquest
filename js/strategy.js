@@ -18,7 +18,7 @@ export function regionProspects(c){
   const capacity=Math.max(...sources.map(i=>Math.max(0,c.t[i].troops-c.reserve(i))))+income;
   // A region with fragmented enemy pockets is expensive even if its raw bonus is large.
   const effort=(cost+defense)/Math.max(3,capacity);
-  const score=r.bonus*2.2/(1+effort)+r.bonus/(1+missing.length)*2.5+Math.min(3,capacity/(cost+1))-defense*.18;
+  const score=r.bonus*2.2/(1+effort)+r.bonus/(1+missing.length)*2.5/(1+effort*.5)+Math.min(3,capacity/(cost+1))-defense*.18;
   results.push({id:r.id,missing:missing.length,cost,defense,effort,score,income});
  }
  return results.sort((a,b)=>b.score-a.score);
@@ -30,6 +30,7 @@ export function strategicObjective(c){
  const player=c.state.players[c.p],best=prospects[0],old=prospects.find(r=>r.id===player.goal);
  const weight=preferences[player.personality]??.85;
  // Keep existing objectives unless the alternative is materially more viable.
+ // Completion proximity is discounted by effort, so a costly near-completion is not a sunk-cost trap.
  if(old&&best.id!==old.id&&best.score-old.score<2.5/weight)return old;
  return best;
 }

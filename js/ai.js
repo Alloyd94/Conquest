@@ -128,7 +128,6 @@ export function aiStep(map,s,rng=Math.random){
  if(s.phase==='deployment'){chooseGoal(c);const plan=c.disruptor?disruptorPlan(c,1):null;deployInitial(s,plan?.i??placement(c,rng,candidates(c,false)[0]));return true;}
  if(s.phase==='reinforce'){
  if(!s.turnStarted){startTurn(map,s);return true;}
- chooseGoal(c);
  if(!s.aiTurn||s.aiTurn.player!==s.turn||s.aiTurn.round!==s.round){s.aiTurn={player:s.turn,round:s.round,rolls:0,cardChecked:false};}
  if(!s.aiTurn.objectiveChecked){
   s.aiTurn.objectiveChecked=true;
@@ -136,6 +135,7 @@ export function aiStep(map,s,rng=Math.random){
   if(objective){s.aiTurn.objectiveRegion=objective.id;s.aiTurn.objectiveScore=objective.score;s.aiTurn.objectiveEffort=objective.effort;c.objective=objective;player.goal=objective.id;}
  }
  if(c.objective)player.goal=c.objective.id;
+ else if(!player.goal||c.held[player.goal]===c.p)chooseGoal(c);
  if(!s.aiTurn.cardChecked){s.aiTurn.cardChecked=true;if(maybeExchange(c))return true;}
  if(s.reinforcements>0){
  const interventionPlan=preparation(c,s.reinforcements);

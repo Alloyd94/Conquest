@@ -80,3 +80,5 @@ const summary={cohort,games,seed,completed:matches.filter(m=>m.finished).length,
 mkdirSync('awareness-results',{recursive:true});writeFileSync('awareness-results/'+cohort+'.json',JSON.stringify({summary,matches},null,2));console.log(JSON.stringify(summary));
 
 // Awareness II: identical cohort and diagnostic comparison against Awareness I.
+
+// Recheck after discounting completion proximity by acquisition effort and preserving prior goals.

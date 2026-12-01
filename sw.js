@@ -53,7 +53,7 @@ const hashes={
   "icons/conquest.svg": "07ff042078d4e05d5e1e61e2fdc00256aa71990a",
   "icons/conquest-192.png": "c88a10411c7bd48317cbe0c7d98d2f755628e517",
   "icons/conquest-512.png": "23c47765ec46ee78cc11be89068c6e00e014d642",
-  "js/ai.js": "a81cfd8706e145c756d7080c3051ad62ca4272f6",
+  "js/ai.js": "9694bf48a225c73291eef25d6cbcfb78a283ca46",
   "js/architect.js": "b7dcb938f2dbeca1819fe15e4eabb2628682a9db",
   "js/backup-view.js": "e31840be7a90619135056c34060781b03dc3d7d5",
   "js/backup.js": "901a07fe780fdf568ee85322f27952db612812d3",
@@ -85,7 +85,7 @@ const hashes={
   "js/save-validation.js": "9405e70bc728d69eb4faeb4b7ee59f379af14295",
   "maps/world-classic.json": "03a534b10e04f16e7ac55ea592f593f0f565e1cf",
   "js/awareness.js": "1e7241e52b5addcb078fa870fa29068eb0c0e02e",
-  "js/strategy.js": "4c4b7010904c08853b5512885ba624c155032c33"
+  "js/strategy.js": "aba26a7c6b2f2a096470bd28a3f44e08b8d2b7de"
 };
 async function verified(path){
  const response=await fetch(new Request(url(path),{cache:'reload'}));
