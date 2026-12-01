@@ -29,7 +29,8 @@ function renderCartography({board:b,map,state:s,camera,source,target,paused,show
  svg('rect',{x,y,width:w,height:h,fill:'url(#cart-water)'},decor);
  const byId=Object.fromEntries(map.territories.map(t=>[t.id,t]));
  const regionById=Object.fromEntries(map.regions.map(r=>[r.id,r]));
- for(const [a,c] of map.seaCrossings){const [x1,y1]=byId[a].art.center,[x2,y2]=byId[c].art.center;svg('line',{x1,y1,x2,y2,stroke:'#c7bda0','stroke-width':2.5,'stroke-dasharray':'6 6'},decor);}
+ for(const d of map.art.crossingPaths??[])svg('path',{d,fill:'none',stroke:'#c7bda0','stroke-width':2.5,'stroke-dasharray':'6 6'},decor);
+ for(const [a,c] of map.seaCrossings){if(map.art.wrapEdge?.includes(a)&&map.art.wrapEdge?.includes(c))continue;const [x1,y1]=byId[a].art.center,[x2,y2]=byId[c].art.center;svg('line',{x1,y1,x2,y2,stroke:'#c7bda0','stroke-width':2.5,'stroke-dasharray':'6 6'},decor);}
  const human=s.players[s.turn].type==='human'&&!paused;
  const tiles=svg('g',{},root),outlines=svg('g',{'pointer-events':'none'},root),highlights=svg('g',{'pointer-events':'none'},root),labels=svg('g',{'pointer-events':'none','text-anchor':'middle'},root),callouts=svg('g',{'pointer-events':'none','aria-label':'Region names and bonuses'},root);
  const regionFills=['#536b80','#7d6557','#5a7969','#79637d','#8a794f','#4e7582','#6a798e','#8c675e','#526d54','#786b95','#8d805b','#437e78','#8b7142'];
@@ -41,9 +42,16 @@ function renderCartography({board:b,map,state:s,camera,source,target,paused,show
   svg('path',{class:'cart-tile',d:t.art.d,fill:showRegions?regionFills[t.region.charCodeAt(0)-65]:owner?.color??'#53616a',stroke:'#25323a','stroke-width':1.8,'stroke-linejoin':'round',opacity:human&&!legal&&!selected?.72:1},g);
   svg('title',{},g).textContent=t.name+' · '+r.name+' +'+r.bonus;
   if(selected)svg('path',{d:t.art.d,fill:'none',stroke:'#fff0a8','stroke-width':4.5,'stroke-linejoin':'round'},highlights);
-  const name=svg('text',{x:cx,y:cy-10,class:'cart-name'},labels);name.textContent=t.name;
-  const count=svg('text',{x:cx,y:cy+13,class:'cart-count',fill:showRegions&&owner?owner.color:'#fff'},labels);count.textContent=a.owner===null?'·':a.troops;
-  if(showRegions&&owner)svg('text',{x:cx,y:cy+28,class:'cart-owner',fill:owner.color},labels).textContent=owner.name;
+  const custom=t.art.labels;
+  if(custom){
+   if(custom.leader)svg('polyline',{points:custom.leader,fill:'none',stroke:'#e0e6e8','stroke-width':1.15,'stroke-linecap':'round','stroke-linejoin':'round'},labels);
+   for(const n of custom.name)svg('text',{x:n.x,y:n.y,class:'cart-custom-name',style:'font-size:'+n.size+'px'},labels).textContent=n.text;
+   const n=custom.count;svg('text',{x:n.x,y:n.y,class:'cart-custom-count',style:'font-size:'+n.size+'px',fill:showRegions&&owner?owner.color:'#fff'},labels).textContent=a.owner===null?'·':a.troops;
+  }else{
+   svg('text',{x:cx,y:cy-10,class:'cart-name'},labels).textContent=t.name;
+   svg('text',{x:cx,y:cy+13,class:'cart-count',fill:showRegions&&owner?owner.color:'#fff'},labels).textContent=a.owner===null?'·':a.troops;
+   if(showRegions&&owner)svg('text',{x:cx,y:cy+28,class:'cart-owner',fill:owner.color},labels).textContent=owner.name;
+  }
   if(legal){g.onclick=()=>choose(t.id);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(t.id);}};}
  }
  for(const r of map.regions){

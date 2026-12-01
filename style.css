@@ -41,3 +41,6 @@
 .result-stats strong{font-size:1.25rem;font-variant-numeric:tabular-nums}
 .result-stats span{font-size:11px;color:#b7c4cd}
 .result-scroll{font-size:11px;letter-spacing:.06em;color:#aabac6;margin:14px 0 0}
+
+#board .cart-custom-name{font-family:Arial,sans-serif;font-weight:700;fill:#f4f5ef;stroke-width:1.5px;letter-spacing:0}
+#board .cart-custom-count{font-family:Arial,sans-serif;font-weight:800;stroke-width:2px;font-variant-numeric:tabular-nums}

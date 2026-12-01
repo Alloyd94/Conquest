@@ -4,8 +4,8 @@ import {PERSONALITIES,PALETTE} from './engine.js';
 import {makeFactions} from './setup.js';
 
 export function createSetupView($){
-for(const b of BATTLEFIELDS)$('map').append(new Option(b.name+' · '+b.territories,b.id));
-$('map').value='crown-isles';
+for(const b of BATTLEFIELDS.filter(b=>!b.retired))$('map').append(new Option(b.name+' · '+b.territories,b.id));
+$('map').value='world-classic';
 let slots=[];
 function renderSlots(){
  const n=Number($('count').value),h=Number($('humans').value),root=$('faction-setup');
@@ -25,7 +25,7 @@ function renderSlots(){
 }
 function fillCounts(){const n=Number($('count').value),old=Number($('humans').value||1);$('humans').replaceChildren();for(let i=0;i<=n;i++)$('humans').append(new Option(i===0?'0 · Spectator':String(i),String(i)));$('humans').value=String(Math.min(old,n));renderSlots();}
 $('humans').onchange=renderSlots;
-for(let i=2;i<=PALETTE.length;i++)$('count').append(new Option(String(i),String(i)));$('count').value='5';fillCounts();$('count').onchange=fillCounts;
+for(let i=2;i<=PALETTE.length;i++)$('count').append(new Option(String(i),String(i)));$('count').value=String(battlefield($('map').value).defaultFactions);$('troops').value=String(battlefield($('map').value).defaultTroops);fillCounts();$('count').onchange=fillCounts;
 $('map').onchange=()=>{const selected=battlefield($('map').value);$('count').value=String(selected.defaultFactions);$('troops').value=String(selected.defaultTroops);fillCounts();};
 
  return {read(){const n=Number($('count').value),h=Number($('humans').value),startingTroops=Number($('troops').value);if(!Number.isInteger(startingTroops)||startingTroops>200)throw Error('Choose a valid starting army (1–200).');return {n,startingTroops,factions:makeFactions(slots.map((slot,i)=>({...slot,type:i<h?'human':'ai'}))),cards:$('cards').checked};}};
