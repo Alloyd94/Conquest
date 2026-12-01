@@ -1,11 +1,11 @@
 // Bump this release and all entry URLs together for every deployed patch.
-const RELEASE='008a20';
+const RELEASE='008a21';
 const PREFIX='conquest-shell-';
 const CACHE=PREFIX+RELEASE;
 const base=new URL('./',self.location.href);
 const assets=[
   "index.html",
-  "style.css?v=008a20",
+  "style.css?v=008a21",
   "manifest.webmanifest",
   "icons/conquest.svg",
   "icons/conquest-192.png",
@@ -23,7 +23,7 @@ const assets=[
   "js/dom.js",
   "js/engine.js",
   "js/honors.js",
-  "js/main.js?v=008a20",
+  "js/main.js?v=008a21",
   "js/maps.js",
   "js/personalities.js",
   "js/player-controls.js",
@@ -43,8 +43,8 @@ const assets=[
 const url=p=>new URL(p,base).href;
 const known=new Set(assets.map(url));
 const hashes={
-  "index.html": "ee925259da5118fe0967565788b27b5f3ff9fefb",
-  "style.css?v=008a20": "91e4457d215afe08c2b70d74ff74247720cef649",
+  "index.html": "57b2372a24c4ebf9c94b7160567b4990552cb0d2",
+  "style.css?v=008a21": "91e4457d215afe08c2b70d74ff74247720cef649",
   "manifest.webmanifest": "e9106c00b691b61a19648a17f7d845fbfb158d39",
   "icons/conquest.svg": "07ff042078d4e05d5e1e61e2fdc00256aa71990a",
   "icons/conquest-192.png": "c88a10411c7bd48317cbe0c7d98d2f755628e517",
@@ -62,12 +62,12 @@ const hashes={
   "js/dom.js": "4c00f2eda9694e0ec645c16e0c78ea07bcf78875",
   "js/engine.js": "c9c557815881d7894062ebe7fd0cd09a18d6de58",
   "js/honors.js": "fad633636deaff15ee35b6d09f98d8bbbcef5662",
-  "js/main.js?v=008a20": "1bb1e9d2c4530809b3edae22fcf656bc6c7c33e5",
+  "js/main.js?v=008a21": "1bb1e9d2c4530809b3edae22fcf656bc6c7c33e5",
   "js/maps.js": "ac649eaea3c0a3bdc197db6b2f263766241a7063",
   "js/personalities.js": "e4e561c82c016a062d6e1dd31b7bd09ae428394b",
   "js/player-controls.js": "add318e1f87281454efd047a40fc2d2be918fafd",
   "js/qol.js": "0cb4d61e9ef77ebee8ef8197a066d5a217ec8717",
-  "js/report-view.js": "cca4c4029cf3d9d4c862b738fe25e016941944db",
+  "js/report-view.js": "88c6fa87f5e255a93ffbdbdcc297c5510e2cfbff",
   "js/selection.js": "5f57a09d78da87bf934be735a2f21126eca31f11",
   "js/settings.js?v=007a4": "01af0d062dd85891ff08ef99badee459a4db5354",
   "js/setup-view.js": "5e60a6534b119cb4179e2b5ecb241c62b59487c2",
