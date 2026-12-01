@@ -1,0 +1,3 @@
+# Cartography · 0.0.9-alpha.1
+
+Crown Isles art extracted directly from approved Prototype 06. Original territory order, IDs, x/y, continent, region IDs, edges, sea crossings and bonuses are retained. SVG paths, label anchors and region outlines are presentation data on the existing map JSON. Default mode uses faction fills and region outline colors; explicit region inspection remains available. Six Realms keeps its original renderer. Existing saves need no schema migration; historical reports retain recorded names. All assets stay local and hash-verified. Mobile readability and live play should be checked before further styling.
