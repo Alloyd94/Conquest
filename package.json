@@ -1,6 +1,6 @@
 {
   "name": "conquest",
-  "version": "0.0.8-alpha.22",
+  "version": "0.0.9-alpha.1",
   "private": true,
   "type": "module",
   "scripts": {

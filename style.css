@@ -14,3 +14,12 @@
 
 /* Board focus feedback: pointer clicks should not draw a native SVG focus outline. */
 #board{-webkit-tap-highlight-color:transparent}#board .tile{cursor:default;outline:none}#board .tile[aria-disabled="false"]{cursor:pointer}#board .tile:focus-visible>rect{stroke:#fff;stroke-width:.085}#board .tile[aria-disabled="true"]{pointer-events:none}
+
+/* Crown Isles cartography: art uses 100 SVG units per camera unit. */
+#board .cartography text{pointer-events:none;paint-order:stroke;stroke:#16232c;stroke-width:2.6px;stroke-linejoin:round}
+#board .cart-name{font:600 13px system-ui;fill:#f4f5ef}
+#board .cart-count{font:750 23px system-ui}
+#board .cart-owner{font:650 11px system-ui}
+#board .cart-region-title{font:800 15px system-ui;letter-spacing:.35px;stroke:#101d28;stroke-width:5px}
+#board .cart-region-title tspan{font-weight:850}
+#board .tile:focus-visible>.cart-tile{stroke:#fff;stroke-width:4.5}

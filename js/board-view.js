@@ -3,7 +3,7 @@ import {battlefield} from './maps.js';
 import {regionColor} from './qol.js';
 
 export function territoryPosition(map,t){const orientation=battlefield(map.id)?.orientation;return orientation==='quarter-turn'?{x:t.y,y:6-t.x}:{x:t.x,y:t.y};}
-export function renderBattlefield({board:b,map,state:s,camera,source,target,paused,showRegions,canSelect,choose}){b.replaceChildren();const coords=Object.fromEntries(map.territories.map(t=>[t.id,territoryPosition(map,t)]));camera.setBounds(map.id,Object.values(coords));b.setAttribute('preserveAspectRatio','xMidYMid meet');const crossing=map.seaCrossings??[];
+export function renderBattlefield({board:b,map,state:s,camera,source,target,paused,showRegions,canSelect,choose}){if(map.art)return renderCartography({board:b,map,state:s,camera,source,target,paused,showRegions,canSelect,choose});b.replaceChildren();const coords=Object.fromEntries(map.territories.map(t=>[t.id,territoryPosition(map,t)]));camera.setBounds(map.id,Object.values(coords));b.setAttribute('preserveAspectRatio','xMidYMid meet');const crossing=map.seaCrossings??[];
  for(const [a,c] of crossing){const p=coords[a],q=coords[c];svg('line',{x1:p.x,y1:p.y,x2:q.x,y2:q.y,stroke:'#b8ad8d','stroke-width':.035,'stroke-dasharray':'.09 .08'},b);}
  const human=s.players[s.turn].type==='human'&&!paused;
  for(const t of map.territories){const a=s.territories[t.id],p=coords[t.id],selected=t.id===source||t.id===target||s.pendingAdvance?.from===t.id||s.pendingAdvance?.to===t.id;const legal=human&&canSelect(t.id);const g=svg('g',{class:'tile',...(legal?{tabindex:'0'}:{}),role:'button','aria-label':t.name+', '+(a.owner===null?'unclaimed':s.players[a.owner].name)+', '+a.troops+' troops','aria-disabled':!legal},b);
@@ -14,3 +14,44 @@ export function renderBattlefield({board:b,map,state:s,camera,source,target,paus
  const badge=svg('text',{x:p.x,y:p.y+.37,'font-size':.125,'text-anchor':'middle'},g);badge.textContent=showRegions?(a.owner===null?'—':s.players[a.owner].name.slice(0,3))+' '+t.region+' +'+region.bonus:t.region+' +'+region.bonus;badge.style.fill=regionColor(t.region);
  if(legal){g.onclick=()=>choose(t.id);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(t.id);}};}
  }}
+
+/** Art coordinates are presentation-only; original x/y and edges remain engine data. */
+function renderCartography({board:b,map,state:s,camera,source,target,paused,showRegions,canSelect,choose}){
+ b.replaceChildren();
+ const [x,y,w,h]=map.art.viewBox;
+ camera.setBounds(map.id,[{x:x/100+.65,y:y/100+.65},{x:(x+w)/100-.65,y:(y+h)/100-.65}]);
+ b.setAttribute('preserveAspectRatio','xMidYMid meet');
+ const root=svg('g',{transform:'scale(.01)',class:'cartography'},b);
+ const defs=svg('defs',{},root),pattern=svg('pattern',{id:'cart-water',width:55,height:39,patternUnits:'userSpaceOnUse'},defs);
+ svg('path',{d:'M8 15q8 -3 16 0t16 0',fill:'none',stroke:'#a0b6c1','stroke-opacity':.055},pattern);
+ const decor=svg('g',{'pointer-events':'none'},root);
+ svg('rect',{x,y,width:w,height:h,fill:'#142e40'},decor);
+ svg('rect',{x,y,width:w,height:h,fill:'url(#cart-water)'},decor);
+ const byId=Object.fromEntries(map.territories.map(t=>[t.id,t]));
+ const regionById=Object.fromEntries(map.regions.map(r=>[r.id,r]));
+ for(const [a,c] of map.seaCrossings){const [x1,y1]=byId[a].art.center,[x2,y2]=byId[c].art.center;svg('line',{x1,y1,x2,y2,stroke:'#c7bda0','stroke-width':2.5,'stroke-dasharray':'6 6'},decor);}
+ const human=s.players[s.turn].type==='human'&&!paused;
+ const tiles=svg('g',{},root),outlines=svg('g',{'pointer-events':'none'},root),highlights=svg('g',{'pointer-events':'none'},root),labels=svg('g',{'pointer-events':'none','text-anchor':'middle'},root),callouts=svg('g',{'pointer-events':'none','aria-label':'Region names and bonuses'},root);
+ const regionFills=['#536b80','#7d6557','#5a7969','#79637d','#8a794f','#4e7582','#6a798e','#8c675e','#526d54','#786b95','#8d805b','#437e78','#8b7142'];
+ for(const t of map.territories){
+  const a=s.territories[t.id],r=regionById[t.region],[cx,cy]=t.art.center;
+  const selected=t.id===source||t.id===target||s.pendingAdvance?.from===t.id||s.pendingAdvance?.to===t.id,legal=human&&canSelect(t.id);
+  const owner=a.owner===null?null:s.players[a.owner];
+  const g=svg('g',{class:'tile','data-territory':t.id,...(legal?{tabindex:0}:{}),role:'button','aria-label':t.name+', '+(owner?.name??'unclaimed')+', '+a.troops+' troops','aria-disabled':!legal},tiles);
+  svg('path',{class:'cart-tile',d:t.art.d,fill:showRegions?regionFills[t.region.charCodeAt(0)-65]:owner?.color??'#53616a',stroke:'#25323a','stroke-width':1.8,'stroke-linejoin':'round',opacity:human&&!legal&&!selected?.72:1},g);
+  svg('title',{},g).textContent=t.name+' · '+r.name+' +'+r.bonus;
+  if(selected)svg('path',{d:t.art.d,fill:'none',stroke:'#fff0a8','stroke-width':4.5,'stroke-linejoin':'round'},highlights);
+  const name=svg('text',{x:cx,y:cy-10,class:'cart-name'},labels);name.textContent=t.name;
+  const count=svg('text',{x:cx,y:cy+13,class:'cart-count',fill:showRegions&&owner?owner.color:'#fff'},labels);count.textContent=a.owner===null?'·':a.troops;
+  if(showRegions&&owner)svg('text',{x:cx,y:cy+28,class:'cart-owner',fill:owner.color},labels).textContent=owner.name;
+  if(legal){g.onclick=()=>choose(t.id);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(t.id);}};}
+ }
+ for(const r of map.regions){
+  const clip=svg('clipPath',{id:'cart-clip-'+r.id},defs);svg('path',{d:r.art.d,'fill-rule':'evenodd'},clip);
+  svg('path',{d:r.art.d,fill:'none',stroke:r.color,'stroke-width':7,'clip-path':'url(#cart-clip-'+r.id+')'},outlines);
+  svg('path',{d:r.art.leader,stroke:r.color,'stroke-width':1.5,fill:'none'},callouts);
+  svg('circle',{cx:r.art.anchor[0],cy:r.art.anchor[1],r:2.6,fill:r.color},callouts);
+  const label=svg('text',{class:'cart-region-title',fill:r.color,'text-anchor':'middle',x:r.art.label[0],y:r.art.label[1]},callouts);
+  label.append(document.createTextNode(r.name));svg('tspan',{x:r.art.label[0],dy:17},label).textContent='+'+r.bonus;
+ }
+}
