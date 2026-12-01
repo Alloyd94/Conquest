@@ -1,11 +1,11 @@
 // Bump this release and all entry URLs together for every deployed patch.
-const RELEASE='008a19';
+const RELEASE='008a20';
 const PREFIX='conquest-shell-';
 const CACHE=PREFIX+RELEASE;
 const base=new URL('./',self.location.href);
 const assets=[
   "index.html",
-  "style.css?v=008a19",
+  "style.css?v=008a20",
   "manifest.webmanifest",
   "icons/conquest.svg",
   "icons/conquest-192.png",
@@ -23,7 +23,7 @@ const assets=[
   "js/dom.js",
   "js/engine.js",
   "js/honors.js",
-  "js/main.js?v=008a19",
+  "js/main.js?v=008a20",
   "js/maps.js",
   "js/personalities.js",
   "js/player-controls.js",
@@ -43,14 +43,14 @@ const assets=[
 const url=p=>new URL(p,base).href;
 const known=new Set(assets.map(url));
 const hashes={
-  "index.html": "f6284bdf786d5bbe99deddb1b3a26206a5feac8b",
-  "style.css?v=008a19": "91e4457d215afe08c2b70d74ff74247720cef649",
+  "index.html": "ee925259da5118fe0967565788b27b5f3ff9fefb",
+  "style.css?v=008a20": "91e4457d215afe08c2b70d74ff74247720cef649",
   "manifest.webmanifest": "e9106c00b691b61a19648a17f7d845fbfb158d39",
   "icons/conquest.svg": "07ff042078d4e05d5e1e61e2fdc00256aa71990a",
   "icons/conquest-192.png": "c88a10411c7bd48317cbe0c7d98d2f755628e517",
   "icons/conquest-512.png": "23c47765ec46ee78cc11be89068c6e00e014d642",
-  "js/ai.js": "092e7e9a733371add834e98598b5eee31dbf6cc2",
-  "js/architect.js": "01fbf37250e3d3b789feaab7ea65a73dc2a5919f",
+  "js/ai.js": "23f27893ea5781d773fd8cdbeca4d3ba77f622e1",
+  "js/architect.js": "e932eea8c2d90852e483c8594d307ea686e854ae",
   "js/backup-view.js": "e31840be7a90619135056c34060781b03dc3d7d5",
   "js/backup.js": "901a07fe780fdf568ee85322f27952db612812d3",
   "js/board-view.js": "40e77b025228e1de850d49a57ff75529c97aa8bc",
@@ -62,7 +62,7 @@ const hashes={
   "js/dom.js": "4c00f2eda9694e0ec645c16e0c78ea07bcf78875",
   "js/engine.js": "c9c557815881d7894062ebe7fd0cd09a18d6de58",
   "js/honors.js": "fad633636deaff15ee35b6d09f98d8bbbcef5662",
-  "js/main.js?v=008a19": "1bb1e9d2c4530809b3edae22fcf656bc6c7c33e5",
+  "js/main.js?v=008a20": "1bb1e9d2c4530809b3edae22fcf656bc6c7c33e5",
   "js/maps.js": "ac649eaea3c0a3bdc197db6b2f263766241a7063",
   "js/personalities.js": "e4e561c82c016a062d6e1dd31b7bd09ae428394b",
   "js/player-controls.js": "add318e1f87281454efd047a40fc2d2be918fafd",
