@@ -1,11 +1,11 @@
 // Bump this release and all entry URLs together for every deployed patch.
-const RELEASE='009a5';
+const RELEASE='010a1';
 const PREFIX='conquest-shell-';
 const CACHE=PREFIX+RELEASE;
 const base=new URL('./',self.location.href);
 const assets=[
   "index.html",
-  "style.css?v=009a5",
+  "style.css?v=010a1",
   "manifest.webmanifest",
   "icons/conquest.svg",
   "icons/conquest-192.png",
@@ -24,7 +24,7 @@ const assets=[
   "js/dom.js",
   "js/engine.js",
   "js/honors.js",
-  "js/main.js?v=009a5",
+  "js/main.js?v=010a1",
   "js/maps.js",
   "js/personalities.js",
   "js/player-controls.js",
@@ -39,13 +39,14 @@ const assets=[
   "maps/six-realms.json",
   "js/offline.js",
   "js/campaign-lock.js",
-  "js/save-validation.js"
+  "js/save-validation.js",
+  "maps/world-classic.json"
 ];
 const url=p=>new URL(p,base).href;
 const known=new Set(assets.map(url));
 const hashes={
-  "index.html": "c02cf0d3b640a6c1c2dfc5604431ec530ac04615",
-  "style.css?v=009a5": "e86c3818b6ac3a27d5f557d1151210c939bca631",
+  "index.html": "a5b2fd18a404dcd3e7164066fd2d7fbd245eefe8",
+  "style.css?v=010a1": "44e89b01217e5b5869b553d94735beb07bd5183d",
   "manifest.webmanifest": "e9106c00b691b61a19648a17f7d845fbfb158d39",
   "icons/conquest.svg": "07ff042078d4e05d5e1e61e2fdc00256aa71990a",
   "icons/conquest-192.png": "c88a10411c7bd48317cbe0c7d98d2f755628e517",
@@ -54,7 +55,7 @@ const hashes={
   "js/architect.js": "e932eea8c2d90852e483c8594d307ea686e854ae",
   "js/backup-view.js": "e31840be7a90619135056c34060781b03dc3d7d5",
   "js/backup.js": "901a07fe780fdf568ee85322f27952db612812d3",
-  "js/board-view.js": "283707736c4bc25d1ec5b93845a1b9782b126d64",
+  "js/board-view.js": "c75ef58381c21752addd010214c69e2e38076857",
   "js/camera.js": "7ebb7112004229d08803ec2234f2a4cc20d152b3",
   "js/campaign-store.js": "f89317a3c2f7dda32beba1acff0b6cbdf188eab7",
   "js/cards.js": "28cd12a445e27b511949da7b52b28f3874ae1372",
@@ -64,22 +65,23 @@ const hashes={
   "js/dom.js": "4c00f2eda9694e0ec645c16e0c78ea07bcf78875",
   "js/engine.js": "c9c557815881d7894062ebe7fd0cd09a18d6de58",
   "js/honors.js": "b734f56ef6aef3ebd73b64038373589d7ea9120d",
-  "js/main.js?v=009a5": "c1e4f6f1d13eb6a68bc3267a47ec4f597cfe10ba",
-  "js/maps.js": "ac649eaea3c0a3bdc197db6b2f263766241a7063",
+  "js/main.js?v=010a1": "c1e4f6f1d13eb6a68bc3267a47ec4f597cfe10ba",
+  "js/maps.js": "34fa4f657892e8325002afdbfa2015b7929615d6",
   "js/personalities.js": "16756d9435e64cf704cb120161cf6ad8e0132f67",
   "js/player-controls.js": "add318e1f87281454efd047a40fc2d2be918fafd",
   "js/qol.js": "e029b2f3cf0bbfe5598bd6ab81444c0b62c6b1da",
   "js/report-view.js": "0d709bec68a834586589c42a4d4ae48bd516bf44",
   "js/selection.js": "5f57a09d78da87bf934be735a2f21126eca31f11",
   "js/settings.js?v=007a4": "01af0d062dd85891ff08ef99badee459a4db5354",
-  "js/setup-view.js": "5e60a6534b119cb4179e2b5ecb241c62b59487c2",
+  "js/setup-view.js": "1573663148fc73c1a0191dbfc0ac104d9fe4d38f",
   "js/setup.js": "5a1b5eadbb4dadb86ded7a76f0727edaf09dfc6c",
   "js/storage.js": "b19124d2e245ffe410acc73b06f168dfe218c2b2",
   "maps/crown-isles.json": "411fd9ea9984904f7902b4a0e0bc6a8af21dc485",
   "maps/six-realms.json": "5b368c803c6cf513d0fbbd691a7a184dd80a1c9e",
   "js/offline.js": "a1f710b5768e6a0c436a560fad8194b85a3fe924",
   "js/campaign-lock.js": "0fbef15f5b62d254ad4e06f88e21cd5a635ea3c3",
-  "js/save-validation.js": "9405e70bc728d69eb4faeb4b7ee59f379af14295"
+  "js/save-validation.js": "9405e70bc728d69eb4faeb4b7ee59f379af14295",
+  "maps/world-classic.json": "03a534b10e04f16e7ac55ea592f593f0f565e1cf"
 };
 async function verified(path){
  const response=await fetch(new Request(url(path),{cache:'reload'}));

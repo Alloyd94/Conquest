@@ -1,0 +1,1867 @@
+{
+  "schemaVersion": 1,
+  "id": "world-classic",
+  "name": "The World — Classic",
+  "territories": [
+    {
+      "id": "alaska",
+      "name": "Alaska",
+      "region": "A",
+      "x": 0.83,
+      "y": 1.51,
+      "continent": 0,
+      "art": {
+        "d": "M42 155 L65 120 L106 120 L126 149 L113 181 L80 181 L61 202 L38 195 L55 174 Z",
+        "center": [
+          83,
+          151
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 83,
+              "y": 145,
+              "text": "Alaska"
+            }
+          ],
+          "count": {
+            "size": 21,
+            "x": 83,
+            "y": 164
+          }
+        }
+      }
+    },
+    {
+      "id": "northwest-territory",
+      "name": "Northwest Territory",
+      "region": "A",
+      "x": 2.15,
+      "y": 1.19,
+      "continent": 0,
+      "art": {
+        "d": "M106 120 L150 104 L181 109 L197 79 L237 76 L250 94 L289 82 L320 97 L310 128 L270 137 L250 149 L126 149 Z",
+        "center": [
+          215,
+          119
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 215,
+              "y": 125,
+              "text": "Northwest Territory"
+            }
+          ],
+          "count": {
+            "size": 21,
+            "x": 215,
+            "y": 144
+          }
+        }
+      }
+    },
+    {
+      "id": "alberta",
+      "name": "Alberta",
+      "region": "A",
+      "x": 1.64,
+      "y": 1.84,
+      "continent": 0,
+      "art": {
+        "d": "M126 149 L190 149 L210 185 L191 222 L136 222 L113 181 Z",
+        "center": [
+          164,
+          184
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 164,
+              "y": 178,
+              "text": "Alberta"
+            }
+          ],
+          "count": {
+            "size": 21,
+            "x": 164,
+            "y": 197
+          }
+        }
+      }
+    },
+    {
+      "id": "ontario",
+      "name": "Ontario",
+      "region": "A",
+      "x": 2.37,
+      "y": 1.84,
+      "continent": 0,
+      "art": {
+        "d": "M190 149 L250 149 L270 137 L310 128 L305 140 L277 178 L266 207 L236 222 L191 222 L210 185 Z",
+        "center": [
+          237,
+          184
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 238,
+              "y": 178,
+              "text": "Ontario"
+            }
+          ],
+          "count": {
+            "size": 21,
+            "x": 238,
+            "y": 197
+          }
+        }
+      }
+    },
+    {
+      "id": "quebec",
+      "name": "Quebec",
+      "region": "A",
+      "x": 3.01,
+      "y": 1.72,
+      "continent": 0,
+      "art": {
+        "d": "M310 128 L334 153 L326 183 L309 208 L266 207 L277 178 L305 140 Z",
+        "center": [
+          301,
+          172
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 8,
+              "x": 305,
+              "y": 175.1,
+              "text": "Quebec"
+            }
+          ],
+          "count": {
+            "size": 13,
+            "x": 305,
+            "y": 187.9
+          }
+        }
+      }
+    },
+    {
+      "id": "western-us",
+      "name": "Western US",
+      "region": "A",
+      "x": 1.7,
+      "y": 2.52,
+      "continent": 0,
+      "art": {
+        "d": "M136 222 L191 222 L205 222 L218 253 L198 286 L150 286 L126 258 Z",
+        "center": [
+          170,
+          252
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 171,
+              "y": 259,
+              "text": "Western US"
+            }
+          ],
+          "count": {
+            "size": 21,
+            "x": 171,
+            "y": 278
+          }
+        }
+      }
+    },
+    {
+      "id": "eastern-us",
+      "name": "Eastern US",
+      "region": "A",
+      "x": 2.47,
+      "y": 2.54,
+      "continent": 0,
+      "art": {
+        "d": "M205 222 L236 222 L266 207 L309 208 L287 240 L258 246 L250 280 L224 299 L198 286 L218 253 Z",
+        "center": [
+          247,
+          254
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 10,
+              "x": 238,
+              "y": 234.6,
+              "text": "Eastern"
+            },
+            {
+              "size": 10,
+              "x": 238,
+              "y": 245.6,
+              "text": "US"
+            }
+          ],
+          "count": {
+            "size": 13,
+            "x": 238,
+            "y": 258.4
+          }
+        }
+      }
+    },
+    {
+      "id": "central-america",
+      "name": "Central America",
+      "region": "A",
+      "x": 1.94,
+      "y": 3.1,
+      "continent": 0,
+      "art": {
+        "d": "M150 286 L198 286 L224 299 L218 320 L239 333 L270 333 L289 360 L276 370 L250 352 L220 352 L188 329 L164 322 Z",
+        "center": [
+          194,
+          310
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 8,
+              "x": 187,
+              "y": 299.6,
+              "text": "Central"
+            },
+            {
+              "size": 8,
+              "x": 187,
+              "y": 308.6,
+              "text": "America"
+            }
+          ],
+          "count": {
+            "size": 13,
+            "x": 187,
+            "y": 321.4
+          }
+        }
+      }
+    },
+    {
+      "id": "greenland",
+      "name": "Greenland",
+      "region": "A",
+      "x": 3.95,
+      "y": 1.03,
+      "continent": 0,
+      "art": {
+        "d": "M344 84 L382 62 L421 65 L450 89 L436 115 L414 124 L401 153 L375 155 L366 127 L342 112 Z",
+        "center": [
+          395,
+          103
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 395,
+              "y": 99,
+              "text": "Greenland"
+            }
+          ],
+          "count": {
+            "size": 21,
+            "x": 395,
+            "y": 118
+          }
+        }
+      }
+    },
+    {
+      "id": "venezuela",
+      "name": "Venezuela",
+      "region": "B",
+      "x": 3.15,
+      "y": 3.82,
+      "continent": 1,
+      "art": {
+        "d": "M276 370 L289 360 L328 350 L357 368 L363 396 L337 414 L294 412 L267 397 Z",
+        "center": [
+          315,
+          382
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 316,
+              "y": 383,
+              "text": "Venezuela"
+            }
+          ],
+          "count": {
+            "size": 21,
+            "x": 316,
+            "y": 402
+          }
+        }
+      }
+    },
+    {
+      "id": "peru",
+      "name": "Peru",
+      "region": "B",
+      "x": 3.05,
+      "y": 4.52,
+      "continent": 1,
+      "art": {
+        "d": "M267 397 L294 412 L337 414 L321 448 L346 481 L324 514 L304 493 L288 460 L277 437 Z",
+        "center": [
+          305,
+          452
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 301,
+              "y": 432.3,
+              "text": "Peru"
+            }
+          ],
+          "count": {
+            "size": 15,
+            "x": 301,
+            "y": 446.7
+          }
+        }
+      }
+    },
+    {
+      "id": "brazil",
+      "name": "Brazil",
+      "region": "B",
+      "x": 3.73,
+      "y": 4.35,
+      "continent": 1,
+      "art": {
+        "d": "M357 368 L384 388 L402 388 L425 418 L413 451 L387 474 L371 503 L346 481 L321 448 L337 414 L363 396 Z",
+        "center": [
+          373,
+          435
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 373,
+              "y": 432,
+              "text": "Brazil"
+            }
+          ],
+          "count": {
+            "size": 21,
+            "x": 373,
+            "y": 451
+          }
+        }
+      }
+    },
+    {
+      "id": "argentina",
+      "name": "Argentina",
+      "region": "B",
+      "x": 3.38,
+      "y": 5.45,
+      "continent": 1,
+      "art": {
+        "d": "M324 514 L346 481 L371 503 L359 534 L347 575 L325 603 L312 577 L314 548 L304 529 Z",
+        "center": [
+          338,
+          545
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 8,
+              "x": 333,
+              "y": 535.3,
+              "text": "Argentina"
+            }
+          ],
+          "count": {
+            "size": 15,
+            "x": 333,
+            "y": 549.7
+          }
+        }
+      }
+    },
+    {
+      "id": "iceland",
+      "name": "Iceland",
+      "region": "C",
+      "x": 4.87,
+      "y": 1.42,
+      "continent": 2,
+      "art": {
+        "d": "M468 130 L493 121 L512 136 L504 159 L478 161 L462 147 Z",
+        "center": [
+          487,
+          142
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 11,
+              "x": 453,
+              "y": 111,
+              "text": "Iceland"
+            }
+          ],
+          "count": {
+            "size": 15,
+            "x": 487,
+            "y": 146.5
+          },
+          "leader": "466,115 477,131"
+        }
+      }
+    },
+    {
+      "id": "great-britain",
+      "name": "Great Britain",
+      "region": "C",
+      "x": 5.05,
+      "y": 2.05,
+      "continent": 2,
+      "art": {
+        "d": "M489 180 L510 168 L522 187 L514 204 L528 220 L514 239 L491 230 L483 209 Z",
+        "center": [
+          505,
+          205
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 11,
+              "x": 449,
+              "y": 229,
+              "text": "Great Britain"
+            }
+          ],
+          "count": {
+            "size": 15,
+            "x": 501.9,
+            "y": 200.5
+          },
+          "leader": "473,226 489,219"
+        }
+      }
+    },
+    {
+      "id": "scandinavia",
+      "name": "Scandinavia",
+      "region": "C",
+      "x": 5.84,
+      "y": 1.37,
+      "continent": 2,
+      "art": {
+        "d": "M551 118 L579 91 L608 96 L624 123 L612 161 L581 185 L551 168 L564 145 L542 145 Z",
+        "center": [
+          584,
+          137
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 9,
+              "x": 587,
+              "y": 133.3,
+              "text": "Scandinavia"
+            }
+          ],
+          "count": {
+            "size": 19,
+            "x": 587,
+            "y": 150.7
+          }
+        }
+      }
+    },
+    {
+      "id": "northern-europe",
+      "name": "Northern Europe",
+      "region": "C",
+      "x": 5.83,
+      "y": 2.01,
+      "continent": 2,
+      "art": {
+        "d": "M551 168 L581 185 L612 161 L635 181 L622 216 L574 225 L540 207 Z",
+        "center": [
+          583,
+          201
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 11,
+              "x": 585,
+              "y": 198.3,
+              "text": "N. Europe"
+            }
+          ],
+          "count": {
+            "size": 19,
+            "x": 585,
+            "y": 215.7
+          }
+        }
+      }
+    },
+    {
+      "id": "western-europe",
+      "name": "Western Europe",
+      "region": "C",
+      "x": 5.39,
+      "y": 2.44,
+      "continent": 2,
+      "art": {
+        "d": "M540 207 L574 225 L565 254 L546 273 L513 269 L503 248 L520 236 Z",
+        "center": [
+          539,
+          244
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 9,
+              "x": 540,
+              "y": 239,
+              "text": "W. Europe"
+            }
+          ],
+          "count": {
+            "size": 15,
+            "x": 540,
+            "y": 254
+          }
+        }
+      }
+    },
+    {
+      "id": "southern-europe",
+      "name": "Southern Europe",
+      "region": "C",
+      "x": 6.06,
+      "y": 2.44,
+      "continent": 2,
+      "art": {
+        "d": "M574 225 L622 216 L645 243 L634 265 L609 263 L603 286 L589 271 L565 254 Z",
+        "center": [
+          606,
+          244
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 10,
+              "x": 602,
+              "y": 239.8,
+              "text": "S. Europe"
+            }
+          ],
+          "count": {
+            "size": 19,
+            "x": 602,
+            "y": 257.2
+          }
+        }
+      }
+    },
+    {
+      "id": "ukraine",
+      "name": "Ukraine",
+      "region": "C",
+      "x": 6.65,
+      "y": 1.79,
+      "continent": 2,
+      "art": {
+        "d": "M612 161 L624 123 L658 122 L688 142 L708 171 L694 207 L668 222 L645 243 L622 216 L635 181 Z",
+        "center": [
+          665,
+          179
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 664,
+              "y": 175,
+              "text": "Ukraine"
+            }
+          ],
+          "count": {
+            "size": 21,
+            "x": 664,
+            "y": 194
+          }
+        }
+      }
+    },
+    {
+      "id": "north-africa",
+      "name": "North Africa",
+      "region": "D",
+      "x": 5.53,
+      "y": 3.5,
+      "continent": 3,
+      "art": {
+        "d": "M520 302 L553 287 L578 301 L600 316 L596 348 L622 373 L611 407 L568 411 L551 395 L520 405 L494 374 L498 339 Z",
+        "center": [
+          553,
+          350
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 549,
+              "y": 344,
+              "text": "North Africa"
+            }
+          ],
+          "count": {
+            "size": 21,
+            "x": 549,
+            "y": 363
+          }
+        }
+      }
+    },
+    {
+      "id": "egypt",
+      "name": "Egypt",
+      "region": "D",
+      "x": 6.25,
+      "y": 3.31,
+      "continent": 3,
+      "art": {
+        "d": "M578 301 L612 298 L637 313 L654 340 L642 365 L622 373 L596 348 L600 316 Z",
+        "center": [
+          625,
+          331
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 623,
+              "y": 339.3,
+              "text": "Egypt"
+            }
+          ],
+          "count": {
+            "size": 15,
+            "x": 623,
+            "y": 353.7
+          }
+        }
+      }
+    },
+    {
+      "id": "east-africa",
+      "name": "East Africa",
+      "region": "D",
+      "x": 6.54,
+      "y": 3.99,
+      "continent": 3,
+      "art": {
+        "d": "M654 340 L670 364 L698 375 L676 410 L666 449 L646 471 L625 449 L641 415 L611 407 L622 373 L642 365 Z",
+        "center": [
+          654,
+          399
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 10,
+              "x": 656,
+              "y": 384.8,
+              "text": "East Africa"
+            }
+          ],
+          "count": {
+            "size": 19,
+            "x": 656,
+            "y": 402.2
+          }
+        }
+      }
+    },
+    {
+      "id": "congo",
+      "name": "Congo",
+      "region": "D",
+      "x": 6.08,
+      "y": 4.49,
+      "continent": 3,
+      "art": {
+        "d": "M568 411 L611 407 L641 415 L625 449 L646 471 L620 492 L589 473 L578 447 Z",
+        "center": [
+          608,
+          449
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 600,
+              "y": 424.8,
+              "text": "Congo"
+            }
+          ],
+          "count": {
+            "size": 19,
+            "x": 600,
+            "y": 442.2
+          }
+        }
+      }
+    },
+    {
+      "id": "south-africa",
+      "name": "South Africa",
+      "region": "D",
+      "x": 6.22,
+      "y": 5.16,
+      "continent": 3,
+      "art": {
+        "d": "M589 473 L620 492 L646 471 L666 449 L661 494 L646 530 L616 560 L594 543 L581 513 Z",
+        "center": [
+          622,
+          516
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 615,
+              "y": 506.3,
+              "text": "South"
+            },
+            {
+              "size": 12,
+              "x": 615,
+              "y": 519.3,
+              "text": "Africa"
+            }
+          ],
+          "count": {
+            "size": 19,
+            "x": 615,
+            "y": 536.7
+          }
+        }
+      }
+    },
+    {
+      "id": "madagascar",
+      "name": "Madagascar",
+      "region": "D",
+      "x": 7.02,
+      "y": 4.9,
+      "continent": 3,
+      "art": {
+        "d": "M691 471 L710 458 L720 478 L706 510 L690 524 L684 502 Z",
+        "center": [
+          702,
+          490
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 11,
+              "x": 762,
+              "y": 523,
+              "text": "Madagascar"
+            }
+          ],
+          "count": {
+            "size": 15,
+            "x": 700.7,
+            "y": 495
+          },
+          "leader": "730,519 710,507"
+        }
+      }
+    },
+    {
+      "id": "ural",
+      "name": "Ural",
+      "region": "E",
+      "x": 7.2,
+      "y": 1.51,
+      "continent": 4,
+      "art": {
+        "d": "M658 122 L678 95 L702 101 L716 82 L746 99 L754 132 L742 169 L758 190 L789 256.5 L728 216 L694 207 L708 171 L688 142 Z",
+        "center": [
+          720,
+          151
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 722,
+              "y": 132,
+              "text": "Ural"
+            }
+          ],
+          "count": {
+            "size": 21,
+            "x": 722,
+            "y": 151
+          }
+        }
+      }
+    },
+    {
+      "id": "siberia",
+      "name": "Siberia",
+      "region": "E",
+      "x": 7.98,
+      "y": 1.42,
+      "continent": 4,
+      "art": {
+        "d": "M746 99 L770 79 L795 88 L812 68 L843 83 L849 114 L833 145 L849 173 L831 201 L788 208 L800 243 L789 256.5 L758 190 L742 169 L754 132 Z",
+        "center": [
+          798,
+          142
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 796,
+              "y": 138,
+              "text": "Siberia"
+            }
+          ],
+          "count": {
+            "size": 21,
+            "x": 796,
+            "y": 157
+          }
+        }
+      }
+    },
+    {
+      "id": "yakutsk",
+      "name": "Yakutsk",
+      "region": "E",
+      "x": 9.01,
+      "y": 1.1,
+      "continent": 4,
+      "art": {
+        "d": "M843 83 L877 75 L912 91 L939 82 L960 105 L949 140 L902 146 L877 130 L849 114 Z",
+        "center": [
+          901,
+          110
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 900,
+              "y": 108,
+              "text": "Yakutsk"
+            }
+          ],
+          "count": {
+            "size": 21,
+            "x": 900,
+            "y": 127
+          }
+        }
+      }
+    },
+    {
+      "id": "irkutsk",
+      "name": "Irkutsk",
+      "region": "E",
+      "x": 8.95,
+      "y": 1.57,
+      "continent": 4,
+      "art": {
+        "d": "M849 114 L877 130 L902 146 L949 140 L966 167 L940 191 L903 184 L849 173 L833 145 Z",
+        "center": [
+          895,
+          157
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 915,
+              "y": 160,
+              "text": "Irkutsk"
+            }
+          ],
+          "count": {
+            "size": 21,
+            "x": 915,
+            "y": 179
+          }
+        }
+      }
+    },
+    {
+      "id": "kamchatka",
+      "name": "Kamchatka",
+      "region": "E",
+      "x": 10.3,
+      "y": 1.44,
+      "continent": 4,
+      "art": {
+        "d": "M960 105 L990 102 L1011 117 L1041 110 L1071 129 L1095 131 L1107 151 L1085 168 L1062 161 L1050 191 L1024 224 L1006 214 L1020 181 L997 164 L966 167 L949 140 Z",
+        "center": [
+          1030,
+          144
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 1029,
+              "y": 143,
+              "text": "Kamchatka"
+            }
+          ],
+          "count": {
+            "size": 21,
+            "x": 1029,
+            "y": 162
+          }
+        }
+      }
+    },
+    {
+      "id": "afghanistan",
+      "name": "Afghanistan",
+      "region": "E",
+      "x": 7.35,
+      "y": 2.42,
+      "continent": 4,
+      "art": {
+        "d": "M694 207 L728 216 L789 256.5 L778 270 L737 274 L707 255 L668 222 Z",
+        "center": [
+          735,
+          242
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 9,
+              "x": 729,
+              "y": 242,
+              "text": "Afghanistan"
+            }
+          ],
+          "count": {
+            "size": 15,
+            "x": 740,
+            "y": 258
+          }
+        }
+      }
+    },
+    {
+      "id": "mongolia",
+      "name": "Mongolia",
+      "region": "E",
+      "x": 9.07,
+      "y": 2.09,
+      "continent": 4,
+      "art": {
+        "d": "M788 208 L831 201 L849 173 L903 184 L940 191 L966 167 L997 164 L1020 181 L1006 214 L983 237 L927 242 L872 231 L820 244 L800 243 Z",
+        "center": [
+          907,
+          209
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 905,
+              "y": 205,
+              "text": "Mongolia"
+            }
+          ],
+          "count": {
+            "size": 21,
+            "x": 905,
+            "y": 224
+          }
+        }
+      }
+    },
+    {
+      "id": "china",
+      "name": "China",
+      "region": "E",
+      "x": 9,
+      "y": 2.7,
+      "continent": 4,
+      "art": {
+        "d": "M800 243 L820 244 L872 231 L927 242 L983 237 L1000 263 L982 300 L954 323 L905 316 L879 289 L836 295 L805 281 L778 270 L789 256.5 Z",
+        "center": [
+          900,
+          270
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 899,
+              "y": 264,
+              "text": "China"
+            }
+          ],
+          "count": {
+            "size": 21,
+            "x": 899,
+            "y": 283
+          }
+        }
+      }
+    },
+    {
+      "id": "middle-east",
+      "name": "Middle East",
+      "region": "E",
+      "x": 6.86,
+      "y": 2.9,
+      "continent": 4,
+      "art": {
+        "d": "M645 243 L668 222 L707 255 L737 274 L732 305 L708 317 L711 345 L687 360 L670 341 L654 309 L634 265 Z",
+        "center": [
+          686,
+          290
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 687,
+              "y": 284,
+              "text": "Middle East"
+            }
+          ],
+          "count": {
+            "size": 21,
+            "x": 687,
+            "y": 303
+          }
+        }
+      }
+    },
+    {
+      "id": "india",
+      "name": "India",
+      "region": "E",
+      "x": 7.95,
+      "y": 3.21,
+      "continent": 4,
+      "art": {
+        "d": "M737 274 L778 270 L805 281 L836 295 L849 329 L830 358 L812 389 L798 369 L787 336 L758 328 L732 305 Z",
+        "center": [
+          795,
+          321
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 800,
+              "y": 311,
+              "text": "India"
+            }
+          ],
+          "count": {
+            "size": 21,
+            "x": 800,
+            "y": 330
+          }
+        }
+      }
+    },
+    {
+      "id": "siam",
+      "name": "Siam",
+      "region": "E",
+      "x": 8.75,
+      "y": 3.32,
+      "continent": 4,
+      "art": {
+        "d": "M836 295 L879 289 L905 316 L895 341 L912 362 L899 385 L882 377 L868 348 L849 329 Z",
+        "center": [
+          875,
+          332
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 875,
+              "y": 318.3,
+              "text": "Siam"
+            }
+          ],
+          "count": {
+            "size": 15,
+            "x": 875,
+            "y": 332.7
+          }
+        }
+      }
+    },
+    {
+      "id": "japan",
+      "name": "Japan",
+      "region": "E",
+      "x": 10.61,
+      "y": 2.52,
+      "continent": 4,
+      "art": {
+        "d": "M1054 233 L1071 218 L1085 230 L1077 254 L1060 269 L1049 287 L1035 276 L1043 256 Z",
+        "center": [
+          1061,
+          252
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 11,
+              "x": 1111,
+              "y": 260,
+              "text": "Japan"
+            }
+          ],
+          "count": {
+            "size": 15,
+            "x": 1064.7,
+            "y": 248.5
+          },
+          "leader": "1091,257 1073,254"
+        }
+      }
+    },
+    {
+      "id": "indonesia",
+      "name": "Indonesia",
+      "region": "F",
+      "x": 9.17,
+      "y": 4.41,
+      "continent": 5,
+      "art": {
+        "d": "M850 414 L873 399 L895 413 L909 435 L937 439 L957 421 L980 428 L973 453 L945 469 L916 464 L893 453 L871 449 Z",
+        "center": [
+          917,
+          441
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 11,
+              "x": 833,
+              "y": 474,
+              "text": "Indonesia"
+            }
+          ],
+          "count": {
+            "size": 15,
+            "x": 883.6,
+            "y": 436.5
+          },
+          "leader": "857,466 878,448"
+        }
+      }
+    },
+    {
+      "id": "new-guinea",
+      "name": "New Guinea",
+      "region": "F",
+      "x": 10.65,
+      "y": 4.44,
+      "continent": 5,
+      "art": {
+        "d": "M1014 432 L1045 419 L1072 431 L1102 427 L1115 448 L1097 466 L1067 461 L1045 471 L1020 457 Z",
+        "center": [
+          1065,
+          444
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 11,
+              "x": 1065,
+              "y": 443.8,
+              "text": "New Guinea"
+            }
+          ],
+          "count": {
+            "size": 15,
+            "x": 1065,
+            "y": 458.2
+          }
+        }
+      }
+    },
+    {
+      "id": "western-australia",
+      "name": "Western Australia",
+      "region": "F",
+      "x": 9.95,
+      "y": 5.46,
+      "continent": 5,
+      "art": {
+        "d": "M974 505 L1004 481 L1034 486 L1050 519 L1035 553 L1045 585 L1017 599 L990 582 L958 582 L947 552 Z",
+        "center": [
+          995,
+          546
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 996,
+              "y": 534.5,
+              "text": "Western"
+            },
+            {
+              "size": 12,
+              "x": 996,
+              "y": 547.5,
+              "text": "Australia"
+            }
+          ],
+          "count": {
+            "size": 21,
+            "x": 996,
+            "y": 566.5
+          }
+        }
+      }
+    },
+    {
+      "id": "eastern-australia",
+      "name": "Eastern Australia",
+      "region": "F",
+      "x": 10.83,
+      "y": 5.5,
+      "continent": 5,
+      "art": {
+        "d": "M1034 486 L1065 480 L1084 503 L1102 496 L1129 529 L1126 565 L1107 598 L1076 613 L1045 585 L1035 553 L1050 519 Z",
+        "center": [
+          1083,
+          550
+        ],
+        "labels": {
+          "name": [
+            {
+              "size": 12,
+              "x": 1083,
+              "y": 537.5,
+              "text": "Eastern"
+            },
+            {
+              "size": 12,
+              "x": 1083,
+              "y": 550.5,
+              "text": "Australia"
+            }
+          ],
+          "count": {
+            "size": 21,
+            "x": 1083,
+            "y": 569.5
+          }
+        }
+      }
+    }
+  ],
+  "regions": [
+    {
+      "id": "A",
+      "name": "North America",
+      "bonus": 5,
+      "color": "#d5a057",
+      "art": {
+        "d": "M375 155 L401 153 L414 124 L436 115 L450 89 L421 65 L382 62 L344 84 L342 112 L366 127 Z M326 183 L334 153 L310 128 L320 97 L289 82 L250 94 L237 76 L197 79 L181 109 L150 104 L106 120 L65 120 L42 155 L55 174 L38 195 L61 202 L80 181 L113 181 L136 222 L126 258 L150 286 L164 322 L188 329 L220 352 L250 352 L276 370 L289 360 L270 333 L239 333 L218 320 L224 299 L250 280 L258 246 L287 240 L309 208 Z",
+        "label": [
+          194,
+          52
+        ],
+        "anchor": [
+          215,
+          79
+        ],
+        "leader": "M194 71 L215 79"
+      }
+    },
+    {
+      "id": "B",
+      "name": "South America",
+      "bonus": 2,
+      "color": "#91be78",
+      "art": {
+        "d": "M289 360 L276 370 L267 397 L277 437 L288 460 L304 493 L324 514 L304 529 L314 548 L312 577 L325 603 L347 575 L359 534 L371 503 L387 474 L413 451 L425 418 L402 388 L384 388 L357 368 L328 350 Z",
+        "label": [
+          211,
+          480
+        ],
+        "anchor": [
+          277,
+          437
+        ],
+        "leader": "M211 499 L277 437"
+      }
+    },
+    {
+      "id": "C",
+      "name": "Europe",
+      "bonus": 5,
+      "color": "#78b9de",
+      "art": {
+        "d": "M579 91 L551 118 L542 145 L564 145 L551 168 L540 207 L520 236 L503 248 L513 269 L546 273 L565 254 L589 271 L603 286 L609 263 L634 265 L645 243 L668 222 L694 207 L708 171 L688 142 L658 122 L624 123 L608 96 Z M504 159 L512 136 L493 121 L468 130 L462 147 L478 161 Z M514 239 L528 220 L514 204 L522 187 L510 168 L489 180 L483 209 L491 230 Z",
+        "label": [
+          507,
+          75
+        ],
+        "anchor": [
+          551,
+          118
+        ],
+        "leader": "M507 94 L551 118"
+      }
+    },
+    {
+      "id": "D",
+      "name": "Africa",
+      "bonus": 3,
+      "color": "#b893c9",
+      "art": {
+        "d": "M612 298 L578 301 L553 287 L520 302 L498 339 L494 374 L520 405 L551 395 L568 411 L578 447 L589 473 L581 513 L594 543 L616 560 L646 530 L661 494 L666 449 L676 410 L698 375 L670 364 L654 340 L637 313 Z M706 510 L720 478 L710 458 L691 471 L684 502 L690 524 Z",
+        "label": [
+          493,
+          477
+        ],
+        "anchor": [
+          589,
+          473
+        ],
+        "leader": "M493 496 L589 473"
+      }
+    },
+    {
+      "id": "E",
+      "name": "Asia",
+      "bonus": 7,
+      "color": "#d7c76a",
+      "art": {
+        "d": "M812 68 L795 88 L770 79 L746 99 L716 82 L702 101 L678 95 L658 122 L688 142 L708 171 L694 207 L668 222 L645 243 L634 265 L654 309 L670 341 L687 360 L711 345 L708 317 L732 305 L758 328 L787 336 L798 369 L812 389 L830 358 L849 329 L868 348 L882 377 L899 385 L912 362 L895 341 L905 316 L954 323 L982 300 L1000 263 L983 237 L1006 214 L1024 224 L1050 191 L1062 161 L1085 168 L1107 151 L1095 131 L1071 129 L1041 110 L1011 117 L990 102 L960 105 L939 82 L912 91 L877 75 L843 83 Z M1060 269 L1077 254 L1085 230 L1071 218 L1054 233 L1043 256 L1035 276 L1049 287 Z",
+        "label": [
+          929,
+          40
+        ],
+        "anchor": [
+          912,
+          91
+        ],
+        "leader": "M929 59 L912 91"
+      }
+    },
+    {
+      "id": "F",
+      "name": "Australia",
+      "bonus": 2,
+      "color": "#c85a65",
+      "art": {
+        "d": "M893 453 L916 464 L945 469 L973 453 L980 428 L957 421 L937 439 L909 435 L895 413 L873 399 L850 414 L871 449 Z M1045 471 L1067 461 L1097 466 L1115 448 L1102 427 L1072 431 L1045 419 L1014 432 L1020 457 Z M974 505 L947 552 L958 582 L990 582 L1017 599 L1045 585 L1076 613 L1107 598 L1126 565 L1129 529 L1102 496 L1084 503 L1065 480 L1034 486 L1004 481 Z",
+        "label": [
+          1047,
+          655
+        ],
+        "anchor": [
+          1076,
+          613
+        ],
+        "leader": "M1047 674 L1076 613"
+      }
+    }
+  ],
+  "edges": [
+    [
+      "alaska",
+      "northwest-territory"
+    ],
+    [
+      "alaska",
+      "alberta"
+    ],
+    [
+      "alaska",
+      "kamchatka"
+    ],
+    [
+      "northwest-territory",
+      "alberta"
+    ],
+    [
+      "northwest-territory",
+      "ontario"
+    ],
+    [
+      "northwest-territory",
+      "greenland"
+    ],
+    [
+      "alberta",
+      "ontario"
+    ],
+    [
+      "alberta",
+      "western-us"
+    ],
+    [
+      "ontario",
+      "quebec"
+    ],
+    [
+      "ontario",
+      "greenland"
+    ],
+    [
+      "ontario",
+      "western-us"
+    ],
+    [
+      "ontario",
+      "eastern-us"
+    ],
+    [
+      "quebec",
+      "greenland"
+    ],
+    [
+      "quebec",
+      "eastern-us"
+    ],
+    [
+      "western-us",
+      "eastern-us"
+    ],
+    [
+      "western-us",
+      "central-america"
+    ],
+    [
+      "eastern-us",
+      "central-america"
+    ],
+    [
+      "central-america",
+      "venezuela"
+    ],
+    [
+      "greenland",
+      "iceland"
+    ],
+    [
+      "venezuela",
+      "peru"
+    ],
+    [
+      "venezuela",
+      "brazil"
+    ],
+    [
+      "peru",
+      "brazil"
+    ],
+    [
+      "peru",
+      "argentina"
+    ],
+    [
+      "brazil",
+      "argentina"
+    ],
+    [
+      "brazil",
+      "north-africa"
+    ],
+    [
+      "iceland",
+      "great-britain"
+    ],
+    [
+      "iceland",
+      "scandinavia"
+    ],
+    [
+      "great-britain",
+      "scandinavia"
+    ],
+    [
+      "great-britain",
+      "northern-europe"
+    ],
+    [
+      "great-britain",
+      "western-europe"
+    ],
+    [
+      "scandinavia",
+      "northern-europe"
+    ],
+    [
+      "scandinavia",
+      "ukraine"
+    ],
+    [
+      "northern-europe",
+      "ukraine"
+    ],
+    [
+      "northern-europe",
+      "western-europe"
+    ],
+    [
+      "northern-europe",
+      "southern-europe"
+    ],
+    [
+      "western-europe",
+      "southern-europe"
+    ],
+    [
+      "western-europe",
+      "north-africa"
+    ],
+    [
+      "southern-europe",
+      "ukraine"
+    ],
+    [
+      "southern-europe",
+      "middle-east"
+    ],
+    [
+      "southern-europe",
+      "egypt"
+    ],
+    [
+      "southern-europe",
+      "north-africa"
+    ],
+    [
+      "ukraine",
+      "ural"
+    ],
+    [
+      "ukraine",
+      "afghanistan"
+    ],
+    [
+      "ukraine",
+      "middle-east"
+    ],
+    [
+      "north-africa",
+      "egypt"
+    ],
+    [
+      "north-africa",
+      "east-africa"
+    ],
+    [
+      "north-africa",
+      "congo"
+    ],
+    [
+      "egypt",
+      "east-africa"
+    ],
+    [
+      "egypt",
+      "middle-east"
+    ],
+    [
+      "east-africa",
+      "middle-east"
+    ],
+    [
+      "east-africa",
+      "congo"
+    ],
+    [
+      "east-africa",
+      "south-africa"
+    ],
+    [
+      "east-africa",
+      "madagascar"
+    ],
+    [
+      "congo",
+      "south-africa"
+    ],
+    [
+      "south-africa",
+      "madagascar"
+    ],
+    [
+      "ural",
+      "siberia"
+    ],
+    [
+      "ural",
+      "china"
+    ],
+    [
+      "ural",
+      "afghanistan"
+    ],
+    [
+      "siberia",
+      "yakutsk"
+    ],
+    [
+      "siberia",
+      "irkutsk"
+    ],
+    [
+      "siberia",
+      "mongolia"
+    ],
+    [
+      "siberia",
+      "china"
+    ],
+    [
+      "yakutsk",
+      "irkutsk"
+    ],
+    [
+      "yakutsk",
+      "kamchatka"
+    ],
+    [
+      "irkutsk",
+      "kamchatka"
+    ],
+    [
+      "irkutsk",
+      "mongolia"
+    ],
+    [
+      "kamchatka",
+      "mongolia"
+    ],
+    [
+      "kamchatka",
+      "japan"
+    ],
+    [
+      "mongolia",
+      "japan"
+    ],
+    [
+      "mongolia",
+      "china"
+    ],
+    [
+      "afghanistan",
+      "china"
+    ],
+    [
+      "afghanistan",
+      "india"
+    ],
+    [
+      "afghanistan",
+      "middle-east"
+    ],
+    [
+      "middle-east",
+      "india"
+    ],
+    [
+      "india",
+      "china"
+    ],
+    [
+      "india",
+      "siam"
+    ],
+    [
+      "china",
+      "siam"
+    ],
+    [
+      "siam",
+      "indonesia"
+    ],
+    [
+      "indonesia",
+      "new-guinea"
+    ],
+    [
+      "indonesia",
+      "western-australia"
+    ],
+    [
+      "new-guinea",
+      "western-australia"
+    ],
+    [
+      "new-guinea",
+      "eastern-australia"
+    ],
+    [
+      "western-australia",
+      "eastern-australia"
+    ]
+  ],
+  "seaCrossings": [
+    [
+      "alaska",
+      "kamchatka"
+    ],
+    [
+      "northwest-territory",
+      "greenland"
+    ],
+    [
+      "ontario",
+      "greenland"
+    ],
+    [
+      "quebec",
+      "greenland"
+    ],
+    [
+      "greenland",
+      "iceland"
+    ],
+    [
+      "brazil",
+      "north-africa"
+    ],
+    [
+      "iceland",
+      "great-britain"
+    ],
+    [
+      "iceland",
+      "scandinavia"
+    ],
+    [
+      "great-britain",
+      "scandinavia"
+    ],
+    [
+      "great-britain",
+      "northern-europe"
+    ],
+    [
+      "great-britain",
+      "western-europe"
+    ],
+    [
+      "western-europe",
+      "north-africa"
+    ],
+    [
+      "southern-europe",
+      "egypt"
+    ],
+    [
+      "southern-europe",
+      "north-africa"
+    ],
+    [
+      "egypt",
+      "middle-east"
+    ],
+    [
+      "east-africa",
+      "middle-east"
+    ],
+    [
+      "east-africa",
+      "madagascar"
+    ],
+    [
+      "south-africa",
+      "madagascar"
+    ],
+    [
+      "ural",
+      "china"
+    ],
+    [
+      "kamchatka",
+      "japan"
+    ],
+    [
+      "mongolia",
+      "japan"
+    ],
+    [
+      "siam",
+      "indonesia"
+    ],
+    [
+      "indonesia",
+      "new-guinea"
+    ],
+    [
+      "indonesia",
+      "western-australia"
+    ],
+    [
+      "new-guinea",
+      "western-australia"
+    ],
+    [
+      "new-guinea",
+      "eastern-australia"
+    ]
+  ],
+  "art": {
+    "viewBox": [
+      0,
+      0,
+      1150,
+      690
+    ],
+    "crossingPaths": [
+      "M83 151 L0 151 M1150 144 L1030 144"
+    ],
+    "wrapEdge": [
+      "alaska",
+      "kamchatka"
+    ]
+  }
+}

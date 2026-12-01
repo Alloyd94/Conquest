@@ -9,7 +9,7 @@ import {fileURLToPath} from 'node:url';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json'};
 let servedRelease=null,breakAsset=false;
-const prior='4ae1b3bcd1aff165a871fbf1e12867b7eddafd37';
+const prior='204e2afebb4d763b38f6c4446a55a02002b8750c';
 const server=createServer(async(req,res)=>{
  try{
   const url=new URL(req.url,'http://localhost');
@@ -56,24 +56,27 @@ async function run(name,options,fn){
 try{
  browser=await chromium.launch({headless:true});
  await run('desktop-pass-and-play',{viewport:{width:1280,height:800}},async page=>{
-  assert.equal(await page.locator('#map').inputValue(),'crown-isles');
+  assert.equal(await page.locator('#map').inputValue(),'world-classic');
+  assert.equal(await page.locator('#map option[value="six-realms"]').count(),0);
   await button(page,'Rules & instructions').click();
   await visible(page.getByRole('heading',{name:'Rules & instructions',exact:true}));
   assert.equal(await page.locator('.rules-guide h3').count(),11);
   await page.locator('#close-overlay').click();
-  await page.locator('#map').selectOption('six-realms');
-  assert.equal(await page.locator('#count').inputValue(),'3');
-  assert.equal(await page.locator('#troops').inputValue(),'30');
+  await page.locator('#map').selectOption('world-classic');
+  assert.equal(await page.locator('#count').inputValue(),'5');
+  assert.equal(await page.locator('#troops').inputValue(),'35');
   await page.locator('#count').selectOption('2');
   await page.locator('#humans').selectOption('2');
-  await page.locator('#troops').fill('15');
+  await page.locator('#troops').fill('21');
   await page.locator('#cards').uncheck();
   await page.getByLabel('Faction 1 color').selectOption('1');
   assert.equal(await page.getByLabel('Faction 2 color').inputValue(),'0');
   assert.equal(await page.getByLabel('Faction 1 personality').locator('option:checked').textContent(),'Player');
   await button(page,'New campaign').click();
   await visible(page.locator('#game'));
-  assert.equal(await page.locator('#board .tile').count(),30);
+  assert.equal(await page.locator('#board .tile').count(),42);
+  assert.equal(await page.locator('#board .cart-custom-count').count(),42);
+  assert.equal(await page.locator('#board .cart-custom-name').filter({hasText:'Madagascar'}).count(),1);
   const initial=await save(page);
   assert.equal(initial.state.cards,false);
   await button(page,'Menu').click();
@@ -86,8 +89,8 @@ try{
   assert.equal(await button(page,'Claim territory').isEnabled(),true);
   await button(page,'Claim territory').click();
   await waitSave(page,s=>s.state.events.length===1);
-  for(let i=1;i<30;i++){
-   await tile(page).click();
+  for(let i=1;i<42;i++){
+   await tile(page).focus();await page.keyboard.press('Enter');
    await button(page,'Claim territory').click();
    await waitSave(page,s=>s.state.events.filter(e=>e.type==='claim').length===i+1);
   }
@@ -171,6 +174,7 @@ try{
   await visible(page.locator('#report'));
  });
  await run('mobile-spectator',{viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:2},async page=>{
+  await page.locator('#map').selectOption('crown-isles');
   await page.locator('#count').selectOption('6');
   await page.locator('#humans').selectOption('0');
   await page.getByLabel('Faction 1 personality').selectOption('Disruptor');
@@ -215,7 +219,7 @@ try{
  await run('offline-campaign',{serviceWorkers:'allow',viewport:{width:1280,height:800}},async page=>{
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await page.getByText('Offline ready · You can play without a connection.',{exact:true}).waitFor();
-  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-009a5');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
+  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-010a1');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
   await page.context().setOffline(true);
   try{
    await page.goto(url+'index.html?v=offline-test');
@@ -239,7 +243,7 @@ try{
    assert.equal((await save(page)).id,original.id);
    assert.deepEqual((await save(page)).state.territories,original.state.territories);
    await button(page,'Menu').click();await button(page,'Save & return to menu').click();await visible(page.locator('#menu'));
-   await page.locator('#map').selectOption('six-realms');
+   await page.locator('#map').selectOption('world-classic');
    await page.locator('#count').selectOption('2');
    await page.locator('#humans').selectOption('0');
    await page.locator('#troops').fill('30');
@@ -258,7 +262,7 @@ try{
    const downloadPromise=page.waitForEvent('download');await button(page,'Export report').click();
    const downloaded=await downloadPromise;assert.ok((await readFile(await downloaded.path(),'utf8')).includes('CHRONICLES JSON'));
    await button(page,'Return to menu').click();await page.reload();await button(page,'Campaign history').click();
-   await page.getByRole('button',{name:/The Six Realms.*R\d+/}).click();await visible(page.locator('#report'));
+   await page.getByRole('button',{name:/The World.*R\d+/}).click();await visible(page.locator('#report'));
   }finally{await page.context().setOffline(false);}
  });
  // Exercise actual previous release on the same origin, then a failed and successful update.
@@ -273,14 +277,14 @@ try{
   servedRelease=null;breakAsset=true;
   await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();await reg.update();});
   await page.waitForFunction(async()=>{const r=await navigator.serviceWorker.getRegistration();return !r.installing&&!r.waiting;});
-  assert.equal(await page.evaluate(async()=> (await caches.keys()).includes('conquest-shell-009a4')),true);
-  await page.reload();await page.getByText(/v0.0.9-alpha.4/).waitFor();
+  assert.equal(await page.evaluate(async()=> (await caches.keys()).includes('conquest-shell-009a5')),true);
+  await page.reload();await page.getByText(/v0.0.9-alpha.5/).waitFor();
   breakAsset=false;
   await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();await reg.update();});
   await page.waitForFunction(async()=>!!(await navigator.serviceWorker.getRegistration()).waiting,{},{timeout:30000});
   const context=page.context();await page.goto('about:blank');
   await page.waitForTimeout(1000);
-  await page.goto(url);await page.getByText(/v0.0.9-alpha.5/).waitFor({timeout:30000});
+  await page.goto(url);await page.getByText(/v0.1.0-alpha.1/).waitFor({timeout:30000});
   await context.setOffline(true);
   try{await button(page,'Resume campaign').click();await visible(page.locator('#game'));assert.equal((await save(page)).id,saved.id);assert.deepEqual((await save(page)).state.territories,saved.state.territories);}
   finally{await context.setOffline(false);}
