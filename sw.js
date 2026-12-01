@@ -60,7 +60,7 @@ const hashes={
   "js/cards.js": "28cd12a445e27b511949da7b52b28f3874ae1372",
   "js/chronicles.js": "c70b6e30987156207fbf2e530e7c400b048c01b7",
   "js/combat.js": "3f0b23d4aef2e488ccb4e90082f26a39639de802",
-  "js/disruptor.js": "eb5653b63bfbe80a89acc17d6a608570e4ebdd90",
+  "js/disruptor.js": "33153d8aeeb16967d028c467f464583144d6b3e4",
   "js/dom.js": "4c00f2eda9694e0ec645c16e0c78ea07bcf78875",
   "js/engine.js": "c9c557815881d7894062ebe7fd0cd09a18d6de58",
   "js/honors.js": "fad633636deaff15ee35b6d09f98d8bbbcef5662",

@@ -15,7 +15,7 @@ export function eliminationRoutes(c,budget=0){
    function walk(path,cost){
     if(path.length===targets.length){
      if(available<cost+3)return;
-     const j=path[0],score=4+cards*2.5+Math.min(5,(available-cost)/Math.max(1,cost)*2);
+     const j=path[0],score=4+cards*3.5+path.length*.8+Math.min(5,(available-cost)/Math.max(1,cost)*2);
      const key=i+'>'+j,old=result.get(key);
      if(!old||old.score<score)result.set(key,{i,j,path:[...path],cost,score});
      return;
