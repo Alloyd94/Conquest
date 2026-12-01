@@ -50,6 +50,7 @@ const hashes={
   "icons/conquest-192.png": "c88a10411c7bd48317cbe0c7d98d2f755628e517",
   "icons/conquest-512.png": "23c47765ec46ee78cc11be89068c6e00e014d642",
   "js/ai.js": "092e7e9a733371add834e98598b5eee31dbf6cc2",
+  "js/architect.js": "01fbf37250e3d3b789feaab7ea65a73dc2a5919f",
   "js/backup-view.js": "e31840be7a90619135056c34060781b03dc3d7d5",
   "js/backup.js": "901a07fe780fdf568ee85322f27952db612812d3",
   "js/board-view.js": "40e77b025228e1de850d49a57ff75529c97aa8bc",
@@ -76,8 +77,7 @@ const hashes={
   "maps/six-realms.json": "5b368c803c6cf513d0fbbd691a7a184dd80a1c9e",
   "js/offline.js": "a1f710b5768e6a0c436a560fad8194b85a3fe924",
   "js/campaign-lock.js": "0fbef15f5b62d254ad4e06f88e21cd5a635ea3c3",
-  "js/save-validation.js": "9405e70bc728d69eb4faeb4b7ee59f379af14295",
-  "js/architect.js": "01fbf37250e3d3b789feaab7ea65a73dc2a5919f"
+  "js/save-validation.js": "9405e70bc728d69eb4faeb4b7ee59f379af14295"
 };
 async function verified(path){
  const response=await fetch(new Request(url(path),{cache:'reload'}));
