@@ -1,0 +1,27 @@
+name: Global Awareness baseline
+on:
+  push:
+    branches: [dev]
+    paths: ['tools/awareness-study.mjs']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  study:
+    strategy:
+      fail-fast: false
+      matrix:
+        cohort: [Architect, Balanced, Disruptor, Strategist, Mixed]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node tools/awareness-study.mjs ${{ matrix.cohort }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: awareness-${{ matrix.cohort }}
+          path: awareness-results/
+          retention-days: 90

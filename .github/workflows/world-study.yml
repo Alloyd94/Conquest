@@ -1,0 +1,27 @@
+name: Classic World AI study
+on:
+  push:
+    branches: [dev]
+    paths: ['tools/world-study.mjs']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  study:
+    strategy:
+      fail-fast: false
+      matrix:
+        factions: [4, 5, 7]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node tools/world-study.mjs ${{ matrix.factions }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: world-study-${{ matrix.factions }}
+          path: world-results/
+          retention-days: 90

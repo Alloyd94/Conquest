@@ -3,6 +3,7 @@ import {adjacency,attack,advanceTroops,fortify,connected} from './combat.js';
 import {bestSet,exchange} from './cards.js';
 
 import {PROFILES} from './personalities.js';
+import {assessWorld,awarenessValue,preparation} from './awareness.js';
 import {disruptorPlan} from './disruptor.js';
 import {frontier,architectRegion,architectDraft,architectReserve,architectAttack,architectDefense,architectOffense} from './architect.js';
 export {PROFILES} from './personalities.js';
@@ -48,6 +49,7 @@ function context(map,state){
  const reserve=i=>{const e=enemies(i);return e.length?Math.max(1,Math.ceil((Math.max(...e.map(j=>t[j].troops))+Math.max(0,e.length-1)*1.1)*(w.guard+(held[g.byId[i].region]===p?.13:0)))):1;};
  const c={...g,p,w,t,land,held,powers,enemies,reserve,state,posture,leader,architect,disruptor:state.players[p].personality==='Disruptor'};
  if(architect){c.reserve=i=>architectReserve(c,i,reserve(i));c.frontier=frontier(c,land);}
+ c.world=assessWorld(c);
  return c;
 }
 function chooseGoal(c){
@@ -75,7 +77,7 @@ function candidates(c,ready){
  const extra=c.architect?architectAttack(c,i,j,ready):0;
  if(extra===-Infinity)continue;
  const cost=c.architect?0:d*.2+Math.max(0,r-1)*.35;
- result.push({i,j,v:targetValue(c,j)+Math.min(4,a/d)*1.6-cost+extra});
+ result.push({i,j,v:targetValue(c,j)+Math.min(4,a/d)*1.6-cost+extra+awarenessValue(c,i,j)});
  }return result.sort((a,b)=>b.v-a.v);
 }
 function draftChoice(c,rng){
@@ -127,6 +129,8 @@ export function aiStep(map,s,rng=Math.random){
  if(!s.aiTurn||s.aiTurn.player!==s.turn||s.aiTurn.round!==s.round){s.aiTurn={player:s.turn,round:s.round,rolls:0,cardChecked:false};}
  if(!s.aiTurn.cardChecked){s.aiTurn.cardChecked=true;if(maybeExchange(c))return true;}
  if(s.reinforcements>0){
+ const interventionPlan=preparation(c,s.reinforcements);
+ if(interventionPlan){deploy(s,interventionPlan.i,interventionPlan.need);return true;}
  if(c.disruptor){
  const turn=s.aiTurn;turn.defenseBudget??=Math.floor(s.reinforcements*.33);turn.defenseSpent??=0;
  const vulnerable=c.land.filter(i=>c.enemies(i).length&&c.held[c.byId[i].region]===c.p&&c.t[i].troops<c.reserve(i)).sort((a,b)=>(c.reserve(b)-c.t[b].troops)-(c.reserve(a)-c.t[a].troops));
