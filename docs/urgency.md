@@ -1,0 +1,3 @@
+# Awareness III.2 — experimental urgency
+
+Only attack candidates below their normal strength threshold qualify. Requires a stronger rival with at least two more income, a direct bonus break or regional completion, sufficient projected surviving troops, no existing completed-region defensive deficit, and no independent hostile neighbor at a held-region source. Personality-weighted relaxation is bounded; ordinary attacks and reserves are unchanged. No forced attacks, general breakout routing, or historical trend tracking. Simulations record relaxed rolls, losses, captures and bonus breaks (not full campaign causal impact).

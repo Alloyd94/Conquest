@@ -20,7 +20,7 @@ for(let i=0;i<games;i++){
  const first=Math.floor(rng()*n),s=createGame(map,{factions:order.map(personality=>({type:'ai',personality})),startingTroops:35,first,cards:true});
  const stats=order.map(personality=>({personality,turns:0,inactive:0,conquests:0,breaks:0,threatTurns:0,threatAttackTurns:0,threatBreakTurns:0,affordableTurns:0,affordableAttemptTurns:0,affordableSuccessTurns:0,affordableCost:0,affordableBonus:0,otherTargetTurns:0,otherTargetRolls:0,threatTargetRolls:0,breakLosses:0,bonusValueBroken:0,exposedBreaks:0,regionalIncome:0,dominantIncomeTurns:0,maxDominantStreak:0}));
  const streak=Array(n).fill(0),exposures=[],plans=Array(n).fill(null);
- for(const a of stats)Object.assign(a,{plansStarted:0,plansRetained:0,plansAbandoned:0,plansTargetCaptured:0,plansRegionCompleted:0,plansPending:0,plansAttempted:0,preparationTroops:0,preparationTurns:0,preparationInactiveTurns:0,stagingChanges:0,planTurnTotal:0});
+ for(const a of stats)Object.assign(a,{urgentRolls:0,urgentCaptures:0,urgentBonusBreaks:0,urgentLosses:0,plansStarted:0,plansRetained:0,plansAbandoned:0,plansTargetCaptured:0,plansRegionCompleted:0,plansPending:0,plansAttempted:0,preparationTroops:0,preparationTurns:0,preparationInactiveTurns:0,stagingChanges:0,planTurnTotal:0});
  function finishPlan(p,reason){const x=plans[p];if(!x)return;stats[p][reason]++;stats[p].planTurnTotal+=x.turns;plans[p]=null;}
  function observePlan(p){const a=stats[p],v=s.players[p].commitment,old=plans[p];
  if(old&&s.territories[old.j].owner===p)finishPlan(p,'plansTargetCaptured');
@@ -58,7 +58,9 @@ for(let i=0;i<games;i++){
   // Remember the pre-roll border situation to measure exposure after a successful capture.
   const before=s.phase==='attack'&&!s.pendingAdvance?Object.fromEntries(Object.entries(s.territories).map(([id,t])=>[id,{...t}])):null;
   const pBefore=s.turn, phaseBefore=s.phase, checkedBefore=s.aiTurn?.player===pBefore&&s.aiTurn?.round===s.round&&s.aiTurn?.commitmentChecked, spentBefore=checkedBefore?(s.aiTurn.commitmentSpent??0):0;
+  const urgentBefore=s.aiTurn?.urgentRolls??0;
   if(!aiStep(map,s,rng))break;actions++;validateState(map,s);
+  const urgentRoll=phaseBefore==='attack'&&(s.aiTurn?.urgentRolls??0)>urgentBefore;
   if(phaseBefore==='reinforce'&&s.aiTurn?.player===pBefore&&s.aiTurn?.commitmentChecked){
    if(!checkedBefore)observePlan(pBefore);
    if(turn&&turn.p===pBefore)turn.prep=(turn.prep??0)+Math.max(0,(s.aiTurn.commitmentSpent??0)-spentBefore);
@@ -73,6 +75,7 @@ for(let i=0;i<games;i++){
     if(leader===e.player&&e.regional>0){a.dominantIncomeTurns++;streak[e.player]++;a.maxDominantStreak=Math.max(a.maxDominantStreak,streak[e.player]);}else streak[e.player]=0;
    }
    if(e.type==='battle'){
+    if(urgentRoll){a.urgentRolls+=e.rolls??1;a.urgentLosses+=e.attackerLoss;if(e.captured)a.urgentCaptures++;if(e.captured&&e.bonusBroken)a.urgentBonusBreaks++;}
     const plan=plans[e.player];if(plan&&e.from===plan.i&&e.to===plan.j&&!plan.attempted){plan.attempted=true;a.plansAttempted++;}if(plan&&e.captured&&e.to===plan.j){if(regionOf[e.to].ids.every(id=>s.territories[id].owner===e.player))a.plansRegionCompleted++;finishPlan(e.player,'plansTargetCaptured');}
     if(turn){turn.rolls+=e.rolls??1;if(turn.threat!==null){if(e.defender===turn.threat)turn.threatRolls+=e.rolls??1;else turn.otherRolls+=e.rolls??1;}if(turn.options?.some(o=>o.a===e.from&&o.b===e.to)){turn.attempt=true;if(e.captured&&e.bonusBroken)turn.success=true;}}
     if(previousBattle?.player===e.player&&previousBattle.from===e.from&&previousBattle.to===e.to)previousBattle.losses+=e.attackerLoss;else previousBattle={player:e.player,from:e.from,to:e.to,losses:e.attackerLoss};
