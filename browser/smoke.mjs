@@ -200,7 +200,7 @@ try{
  await run('offline-campaign',{serviceWorkers:'allow',viewport:{width:1280,height:800}},async page=>{
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await page.getByText('Offline ready · You can play without a connection.',{exact:true}).waitFor();
-  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-008a21');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
+  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-008a22');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
   await page.context().setOffline(true);
   try{
    await page.goto(url+'index.html?v=offline-test');
@@ -255,7 +255,7 @@ try{
   await page.waitForFunction(async()=>!!(await navigator.serviceWorker.getRegistration()).waiting,{},{timeout:30000});
   const context=page.context();await page.goto('about:blank');
   await page.waitForTimeout(1000);
-  await page.goto(url);await page.getByText(/v0.0.8-alpha.21/).waitFor({timeout:30000});
+  await page.goto(url);await page.getByText(/v0.0.8-alpha.22/).waitFor({timeout:30000});
   await context.setOffline(true);
   try{await button(page,'Resume campaign').click();await visible(page.locator('#game'));assert.equal((await save(page)).id,saved.id);assert.deepEqual((await save(page)).state.territories,saved.state.territories);}
   finally{await context.setOffline(false);}
