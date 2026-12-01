@@ -3,7 +3,7 @@ import {adjacency,attack,advanceTroops,fortify,connected} from './combat.js';
 import {bestSet,exchange} from './cards.js';
 
 import {PROFILES} from './personalities.js';
-import {frontier,architectRegion,architectDraft,architectReserve,architectAttack,architectDefense} from './architect.js';
+import {frontier,architectRegion,architectDraft,architectReserve,architectAttack,architectDefense,architectOffense} from './architect.js';
 export {PROFILES} from './personalities.js';
 // A Strategist changes posture as the balance of power changes.
 export function strategicPosture({ownPower,rivalPower,frontPressure,land,total,alive}){
@@ -73,7 +73,8 @@ function candidates(c,ready){
  if(ready&&(a<Math.max(3,Math.ceil(d*c.w.attack)+1)||a-Math.max(1,d*.8)<Math.min(2,r-1)))continue;
  const extra=c.architect?architectAttack(c,i,j,ready):0;
  if(extra===-Infinity)continue;
- result.push({i,j,v:targetValue(c,j)+Math.min(4,a/d)*1.6-d*.2-Math.max(0,r-1)*.35+extra});
+ const cost=c.architect?0:d*.2+Math.max(0,r-1)*.35;
+ result.push({i,j,v:targetValue(c,j)+Math.min(4,a/d)*1.6-cost+extra});
  }return result.sort((a,b)=>b.v-a.v);
 }
 function draftChoice(c,rng){
@@ -105,10 +106,11 @@ function maybeExchange(c){
  return false;
 }
 function fortifyChoice(map,c){
+ const offensive=c.architect?architectOffense(c,0):null;
  let best=null,value=1;
  for(const a of c.land){const spare=c.t[a].troops-c.reserve(a);if(spare<1)continue;
  for(const b of c.land){if(a===b||!c.enemies(b).length||!connected(map,c.state,a,b))continue;
- const need=Math.max(0,c.reserve(b)-c.t[b].troops),goal=Math.max(0,...c.enemies(b).map(j=>targetValue(c,j))),v=Math.min(spare,need)*3+goal*.65+Math.min(spare,8)*.4-(c.enemies(a).length?2:0);
+ const need=Math.max(0,c.reserve(b)-c.t[b].troops),goal=Math.max(0,...c.enemies(b).map(j=>targetValue(c,j))),v=Math.min(spare,need)*3+goal*.65+Math.min(spare,8)*.4-(c.enemies(a).length?2:0)+(offensive?.i===b?Math.min(spare,12)*.6:0);
  if(v>=value){value=v;best={a,b,n:need>0?Math.min(spare,Math.max(need,Math.ceil(spare*.65))):spare};}
  }}return best;
 }
@@ -124,9 +126,14 @@ export function aiStep(map,s,rng=Math.random){
  if(!s.aiTurn||s.aiTurn.player!==s.turn||s.aiTurn.round!==s.round){s.aiTurn={player:s.turn,round:s.round,rolls:0,cardChecked:false};}
  if(!s.aiTurn.cardChecked){s.aiTurn.cardChecked=true;if(maybeExchange(c))return true;}
  if(s.reinforcements>0){
+ if(c.architect){
+ const turn=s.aiTurn;turn.defenseBudget??=Math.floor(s.reinforcements*.5);turn.defenseSpent??=0;
+ const defense=architectDefense(c),remaining=turn.defenseBudget-turn.defenseSpent;
+ if(defense!==undefined&&remaining>0){const n=Math.min(s.reinforcements,remaining,Math.max(1,c.reserve(defense)-c.t[defense].troops));turn.defenseSpent+=n;deploy(s,defense,n);return true;}
+ const plan=architectOffense(c,s.reinforcements);deploy(s,plan?.i??c.land[0],s.reinforcements);return true;
+ }
  const plan=candidates(c,false)[0],v=c.land.filter(i=>c.enemies(i).length&&c.held[c.byId[i].region]===c.p&&c.t[i].troops<c.reserve(i)).sort((a,b)=>(c.reserve(b)-c.t[b].troops)-(c.reserve(a)-c.t[a].troops));
- const defense=c.architect?architectDefense(c):undefined;
- const i=v[0]??defense??plan?.i??c.land[0],n=v.length||defense!==undefined?Math.min(s.reinforcements,Math.max(1,c.reserve(i)-c.t[i].troops)):s.reinforcements;
+ const i=v[0]??plan?.i??c.land[0],n=v.length?Math.min(s.reinforcements,Math.max(1,c.reserve(i)-c.t[i].troops)):s.reinforcements;
  deploy(s,i,n);return true;
  }beginAttack(s);return true;
  }
