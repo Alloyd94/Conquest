@@ -78,3 +78,7 @@ for(let i=0;i<games;i++){
 const profiles=Object.fromEntries([...new Set(roster)].map(p=>{const a=matches.flatMap(m=>m.stats.filter(s=>s.personality===p)),keys=Object.keys(a[0]).filter(k=>!['personality','place','maxDominantStreak'].includes(k));return [p,{entries:a.length,wins:matches.filter(m=>m.winner===p).length,...Object.fromEntries(keys.map(k=>[k,sum(a,k)])),meanMaxDominantStreak:sum(a,'maxDominantStreak')/a.length,longestDominantStreak:Math.max(...a.map(s=>s.maxDominantStreak))}];}));
 const summary={cohort,games,seed,completed:matches.filter(m=>m.finished).length,meanRounds:sum(matches,'round')/games,profiles};
 mkdirSync('awareness-results',{recursive:true});writeFileSync('awareness-results/'+cohort+'.json',JSON.stringify({summary,matches},null,2));console.log(JSON.stringify(summary));
+
+// Awareness II: identical cohort and diagnostic comparison against Awareness I.
+
+// Recheck after discounting completion proximity by acquisition effort and preserving prior goals.
