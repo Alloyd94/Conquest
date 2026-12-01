@@ -1,6 +1,6 @@
 import {validateLoadedState} from './save-validation.js';
 import {personalityLabel} from './personalities.js';
-import {campaignHonors} from './honors.js';
+import {campaignHonors,currentHonors} from './honors.js';
 import {validateState} from './engine.js';
 import {chronicles} from './chronicles.js';
 const PREFIX='conquest.v1.';
@@ -59,6 +59,6 @@ export function reportText(report){
  '  Regular reinforcements: '+p.regularIncome+' | Card reinforcements: '+p.cardIncome+' | Sets exchanged: '+p.exchanges,
  '  Cards earned: '+p.cardsEarned+' | Cards inherited: '+p.cardsInherited+' | Cards remaining: '+p.hand,
  '  Additional troops advanced: '+p.advanced+' | Enemy bonuses broken: '+p.bonusesBroken,'']),
- 'CAMPAIGN HONORS:',...(report.honors??campaignHonors(report)).display.flatMap(f=>f.awards.map(a=>report.factions[f.faction].name+' — '+a.title+': '+a.detail)), 'ALL QUALIFYING HONORS (JSON):',JSON.stringify((report.honors??campaignHonors(report)).earned),'',
+ 'CAMPAIGN HONORS:',...currentHonors(report).display.flatMap(f=>f.awards.map(a=>report.factions[f.faction].name+' — '+a.title+': '+a.detail)), 'ALL QUALIFYING HONORS (JSON):',JSON.stringify(currentHonors(report).earned),'',
  'Event log (JSON):',...report.events.map(e=>JSON.stringify(e))].join('\n');
 }

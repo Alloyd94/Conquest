@@ -10,7 +10,7 @@ export function fortifySelection(source,target,id,canSource,isConnected){
 }
 export function reedWinners(territories){
  const best=Math.max(0,...territories.map(t=>t.longestDefense??0));
- return best?territories.filter(t=>t.longestDefense===best):[];
+ return best>=5?territories.filter(t=>t.longestDefense===best):[];
 }
 export function roundTicks(last){
  const step=Math.max(1,Math.ceil(last/6));
