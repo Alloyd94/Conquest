@@ -1,11 +1,11 @@
 // Bump this release and all entry URLs together for every deployed patch.
-const RELEASE='010a5';
+const RELEASE='010a6';
 const PREFIX='conquest-shell-';
 const CACHE=PREFIX+RELEASE;
 const base=new URL('./',self.location.href);
 const assets=[
   "index.html",
-  "style.css?v=010a5",
+  "style.css?v=010a6",
   "manifest.webmanifest",
   "icons/conquest.svg",
   "icons/conquest-192.png",
@@ -24,7 +24,7 @@ const assets=[
   "js/dom.js",
   "js/engine.js",
   "js/honors.js",
-  "js/main.js?v=010a5",
+  "js/main.js?v=010a6",
   "js/maps.js",
   "js/personalities.js",
   "js/player-controls.js",
@@ -49,8 +49,8 @@ const assets=[
 const url=p=>new URL(p,base).href;
 const known=new Set(assets.map(url));
 const hashes={
-  "index.html": "e309e2056d596043625b9df57a7f3e6cc1f9fa17",
-  "style.css?v=010a5": "44e89b01217e5b5869b553d94735beb07bd5183d",
+  "index.html": "f12742efb57d1fbdcc1c78bc6c2e4d0e023b23f4",
+  "style.css?v=010a6": "44e89b01217e5b5869b553d94735beb07bd5183d",
   "manifest.webmanifest": "e9106c00b691b61a19648a17f7d845fbfb158d39",
   "icons/conquest.svg": "07ff042078d4e05d5e1e61e2fdc00256aa71990a",
   "icons/conquest-192.png": "c88a10411c7bd48317cbe0c7d98d2f755628e517",
@@ -64,12 +64,12 @@ const hashes={
   "js/campaign-store.js": "f89317a3c2f7dda32beba1acff0b6cbdf188eab7",
   "js/cards.js": "28cd12a445e27b511949da7b52b28f3874ae1372",
   "js/chronicles.js": "c70b6e30987156207fbf2e530e7c400b048c01b7",
-  "js/combat.js": "3f0b23d4aef2e488ccb4e90082f26a39639de802",
+  "js/combat.js": "3aeb2e7d72e5f56cf9dd09563f0ba1756196d04a",
   "js/disruptor.js": "2ab1471dc489806a5e780618fa1caea3bca2e0c0",
   "js/dom.js": "4c00f2eda9694e0ec645c16e0c78ea07bcf78875",
   "js/engine.js": "c9c557815881d7894062ebe7fd0cd09a18d6de58",
-  "js/honors.js": "b734f56ef6aef3ebd73b64038373589d7ea9120d",
-  "js/main.js?v=010a5": "1261978bfc5063703ffc63ed4107e25417c7fa22",
+  "js/honors.js": "1bec21e1854ededdcdfec67745525ed2a3c01471",
+  "js/main.js?v=010a6": "1261978bfc5063703ffc63ed4107e25417c7fa22",
   "js/maps.js": "34fa4f657892e8325002afdbfa2015b7929615d6",
   "js/personalities.js": "cccc574ba5cd15f94b96b2b608a23ec531eb6fb4",
   "js/player-controls.js": "add318e1f87281454efd047a40fc2d2be918fafd",
