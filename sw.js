@@ -1,11 +1,11 @@
 // Bump this release and all entry URLs together for every deployed patch.
-const RELEASE='010a16';
+const RELEASE='010a17';
 const PREFIX='conquest-shell-';
 const CACHE=PREFIX+RELEASE;
 const base=new URL('./',self.location.href);
 const assets=[
   "index.html",
-  "style.css?v=010a16",
+  "style.css?v=010a17",
   "manifest.webmanifest",
   "icons/conquest.svg",
   "icons/conquest-192.png",
@@ -24,7 +24,7 @@ const assets=[
   "js/dom.js",
   "js/engine.js",
   "js/honors.js",
-  "js/main.js?v=010a16",
+  "js/main.js?v=010a17",
   "js/maps.js",
   "js/personalities.js",
   "js/player-controls.js",
@@ -47,13 +47,14 @@ const assets=[
   "js/commitment.js",
   "js/urgency.js",
   "maps/europe.json",
-  "maps/europe-balance-iii.json"
+  "maps/europe-balance-iii.json",
+  "js/opening.js"
 ];
 const url=p=>new URL(p,base).href;
 const known=new Set(assets.map(url));
 const hashes={
-  "index.html": "35c40abda4ef9c44b2868bef14ad61ca5659c322",
-  "style.css?v=010a16": "c4eb81dcb5b693d5da6b68d397c493df3c675647",
+  "index.html": "fc008abc77b439378c70a9879ce882516c628ddd",
+  "style.css?v=010a17": "51c63559fb580712f47879795021a75fee4a6857",
   "manifest.webmanifest": "e9106c00b691b61a19648a17f7d845fbfb158d39",
   "icons/conquest.svg": "07ff042078d4e05d5e1e61e2fdc00256aa71990a",
   "icons/conquest-192.png": "c88a10411c7bd48317cbe0c7d98d2f755628e517",
@@ -72,15 +73,15 @@ const hashes={
   "js/dom.js": "4c00f2eda9694e0ec645c16e0c78ea07bcf78875",
   "js/engine.js": "a867c184db60c784cf22f40814228b1750a870f5",
   "js/honors.js": "d99f853df58170fe5b2bf93a8ad1c4a55630e0cf",
-  "js/main.js?v=010a16": "1261978bfc5063703ffc63ed4107e25417c7fa22",
-  "js/maps.js": "1797441523fbda09144a596ecf4bb020cc3485cd",
+  "js/main.js?v=010a17": "c39a05c9cc13fbaaa5b48087b4e0a90afdb6bb6a",
+  "js/maps.js": "832de9ba0d21f291df104da0d2816010a5748bcc",
   "js/personalities.js": "cccc574ba5cd15f94b96b2b608a23ec531eb6fb4",
   "js/player-controls.js": "add318e1f87281454efd047a40fc2d2be918fafd",
   "js/qol.js": "e029b2f3cf0bbfe5598bd6ab81444c0b62c6b1da",
   "js/report-view.js": "1726b63873b4a26ee47273812d80703d1d662ff5",
   "js/selection.js": "5f57a09d78da87bf934be735a2f21126eca31f11",
   "js/settings.js?v=007a4": "01af0d062dd85891ff08ef99badee459a4db5354",
-  "js/setup-view.js": "1573663148fc73c1a0191dbfc0ac104d9fe4d38f",
+  "js/setup-view.js": "e42d6ff99a5be1cf48290d588efe55e6250f19fd",
   "js/setup.js": "5a1b5eadbb4dadb86ded7a76f0727edaf09dfc6c",
   "js/storage.js": "b19124d2e245ffe410acc73b06f168dfe218c2b2",
   "maps/crown-isles.json": "411fd9ea9984904f7902b4a0e0bc6a8af21dc485",
@@ -95,7 +96,8 @@ const hashes={
   "js/commitment.js": "e1022864ce473d524e4219263c1caa6e5855626a",
   "js/urgency.js": "58f9e6923cf0d7737bc680ce67189fd036eef6b0",
   "maps/europe.json": "a6e123edd5230276aa11f6b21cc01662d52e6f56",
-  "maps/europe-balance-iii.json": "6e7b1e876cd0d056fe4b38c87e94fe17febf1031"
+  "maps/europe-balance-iii.json": "6e7b1e876cd0d056fe4b38c87e94fe17febf1031",
+  "js/opening.js": "05eeaa2b480149bc1adc9831843fc287f15f0c0b"
 };
 async function verified(path){
  const response=await fetch(new Request(url(path),{cache:'reload'}));
