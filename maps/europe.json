@@ -4679,7 +4679,7 @@
     },
     {
       "id": "eu-153",
-      "name": "White Russia",
+      "name": "Belarus",
       "region": "O",
       "x": 11.007,
       "y": 2.311,
@@ -4693,15 +4693,9 @@
         "labels": {
           "name": [
             {
-              "text": "White",
+              "text": "Belarus",
               "x": 1100.7,
-              "y": 223.5,
-              "size": 9
-            },
-            {
-              "text": "Russia",
-              "x": 1100.7,
-              "y": 232.5,
+              "y": 227.1,
               "size": 9
             }
           ],
@@ -4841,7 +4835,7 @@
     },
     {
       "id": "eu-158",
-      "name": "Little Russia",
+      "name": "Ukraine",
       "region": "O",
       "x": 11.482999999999999,
       "y": 3.27,
@@ -4855,15 +4849,9 @@
         "labels": {
           "name": [
             {
-              "text": "Little",
+              "text": "Ukraine",
               "x": 1148.3,
-              "y": 319.4,
-              "size": 9
-            },
-            {
-              "text": "Russia",
-              "x": 1148.3,
-              "y": 328.4,
+              "y": 323,
               "size": 9
             }
           ],
@@ -4937,7 +4925,7 @@
     },
     {
       "id": "eu-161",
-      "name": "Ukraine",
+      "name": "Southern Ukraine",
       "region": "O",
       "x": 11.860999999999999,
       "y": 4.181,
@@ -4951,9 +4939,15 @@
         "labels": {
           "name": [
             {
+              "text": "Southern",
+              "x": 1186.1,
+              "y": 410.5,
+              "size": 9
+            },
+            {
               "text": "Ukraine",
               "x": 1186.1,
-              "y": 414.1,
+              "y": 419.5,
               "size": 9
             }
           ],
@@ -5659,7 +5653,7 @@
     },
     {
       "id": "F",
-      "name": "Egypt & Levant",
+      "name": "Middle East",
       "bonus": 4,
       "color": "#ea965e",
       "art": {
@@ -5677,7 +5671,7 @@
     },
     {
       "id": "G",
-      "name": "Anatolia",
+      "name": "Turkey",
       "bonus": 5,
       "color": "#d3bf69",
       "art": {
@@ -5695,7 +5689,7 @@
     },
     {
       "id": "H",
-      "name": "Balkans",
+      "name": "Greece",
       "bonus": 5,
       "color": "#a391d9",
       "art": {

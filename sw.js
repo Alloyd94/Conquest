@@ -1,11 +1,11 @@
 // Bump this release and all entry URLs together for every deployed patch.
-const RELEASE='010a12';
+const RELEASE='010a13';
 const PREFIX='conquest-shell-';
 const CACHE=PREFIX+RELEASE;
 const base=new URL('./',self.location.href);
 const assets=[
   "index.html",
-  "style.css?v=010a12",
+  "style.css?v=010a13",
   "manifest.webmanifest",
   "icons/conquest.svg",
   "icons/conquest-192.png",
@@ -24,7 +24,7 @@ const assets=[
   "js/dom.js",
   "js/engine.js",
   "js/honors.js",
-  "js/main.js?v=010a12",
+  "js/main.js?v=010a13",
   "js/maps.js",
   "js/personalities.js",
   "js/player-controls.js",
@@ -51,8 +51,8 @@ const assets=[
 const url=p=>new URL(p,base).href;
 const known=new Set(assets.map(url));
 const hashes={
-  "index.html": "875906970f69b9da2166ba3b3c58fa487abc500e",
-  "style.css?v=010a12": "44e89b01217e5b5869b553d94735beb07bd5183d",
+  "index.html": "f3fdcdfdd4e31f5c41dc05af2e36c803c729b6ea",
+  "style.css?v=010a13": "44e89b01217e5b5869b553d94735beb07bd5183d",
   "manifest.webmanifest": "e9106c00b691b61a19648a17f7d845fbfb158d39",
   "icons/conquest.svg": "07ff042078d4e05d5e1e61e2fdc00256aa71990a",
   "icons/conquest-192.png": "c88a10411c7bd48317cbe0c7d98d2f755628e517",
@@ -71,7 +71,7 @@ const hashes={
   "js/dom.js": "4c00f2eda9694e0ec645c16e0c78ea07bcf78875",
   "js/engine.js": "a867c184db60c784cf22f40814228b1750a870f5",
   "js/honors.js": "d99f853df58170fe5b2bf93a8ad1c4a55630e0cf",
-  "js/main.js?v=010a12": "1261978bfc5063703ffc63ed4107e25417c7fa22",
+  "js/main.js?v=010a13": "1261978bfc5063703ffc63ed4107e25417c7fa22",
   "js/maps.js": "7e10d0cc1ca00e62134497514810e5a9de97bba4",
   "js/personalities.js": "cccc574ba5cd15f94b96b2b608a23ec531eb6fb4",
   "js/player-controls.js": "add318e1f87281454efd047a40fc2d2be918fafd",
@@ -93,7 +93,7 @@ const hashes={
   "js/strategy.js": "aba26a7c6b2f2a096470bd28a3f44e08b8d2b7de",
   "js/commitment.js": "e1022864ce473d524e4219263c1caa6e5855626a",
   "js/urgency.js": "58f9e6923cf0d7737bc680ce67189fd036eef6b0",
-  "maps/europe.json": "e072983c5748e482f7499beccabdfd10aa208532"
+  "maps/europe.json": "a6e123edd5230276aa11f6b21cc01662d52e6f56"
 };
 async function verified(path){
  const response=await fetch(new Request(url(path),{cache:'reload'}));
