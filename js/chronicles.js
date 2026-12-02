@@ -42,3 +42,31 @@ export function expectedKills(a,d){
  function visit(values){if(values.length===a+d){const x=values.slice(0,a).sort((a,b)=>b-a),y=values.slice(a).sort((a,b)=>b-a);for(let i=0;i<Math.min(a,d);i++)if(x[i]>y[i])total++;count++;return;}for(let n=1;n<=6;n++)visit([...values,n]);}
  visit([]);const result=total/count;expectedCache.set(key,result);return result;
 }
+
+// Derived report analytics: no additional save fields or gameplay changes.
+export function campaignAnalytics(rep){
+ const ids=new Set(rep.factions.map(f=>f.id)),economy=new Map(),rivalries=new Map(),rounds=new Map();
+ for(const f of rep.factions){const c=rep.chronicles?.factions?.find(x=>x.id===f.id);economy.set(f.id,{base:c?.baseIncome??null,regional:c?.regionalIncome??null,cards:f.cardIncome??0});rivalries.set(f.id,new Map([...ids].map(id=>[id,0])));}
+ const events=Array.isArray(rep.events)?rep.events:[],income=new Map();
+ let battle=null,deadliestBattle=null;
+ const finish=()=>{if(battle&&(!deadliestBattle||battle.total>deadliestBattle.total))deadliestBattle=battle;battle=null;};
+ for(const e of events){
+  if(e.type==='income'&&ids.has(e.player)&&Number.isFinite(e.base)&&Number.isFinite(e.regional)){const a=income.get(e.player)??{base:0,regional:0};a.base+=e.base;a.regional+=e.regional;income.set(e.player,a);}
+  // Elimination is recorded just before its final capture roll; it is not a sequence boundary.
+  if(e.type==='elimination')continue;
+  if(e.type!=='battle'){finish();continue;}
+  if(!ids.has(e.player)||!ids.has(e.defender)||!Number.isFinite(e.round)||!Number.isFinite(e.attackerLoss)||!Number.isFinite(e.defenderLoss)){finish();continue;}
+  const r=rounds.get(e.round)??{round:e.round,total:0,captures:0,losses:new Map(),engaged:new Set()};
+  const total=e.attackerLoss+e.defenderLoss;r.total+=total;r.captures+=Number(!!e.captured);r.engaged.add(e.player);r.engaged.add(e.defender);
+  for(const [id,n] of [[e.player,e.attackerLoss],[e.defender,e.defenderLoss]])r.losses.set(id,(r.losses.get(id)??0)+n);
+  rounds.set(e.round,r);
+  if(e.captured){const row=rivalries.get(e.player);row.set(e.defender,row.get(e.defender)+1);}
+  if(!battle||['round','player','defender','from','to'].some(k=>battle[k]!==e[k])){finish();battle={round:e.round,player:e.player,defender:e.defender,from:e.from,to:e.to,attackerLoss:0,defenderLoss:0,total:0,rolls:0,captured:false};}
+  battle.attackerLoss+=e.attackerLoss;battle.defenderLoss+=e.defenderLoss;battle.total+=total;battle.rolls+=e.rolls??0;battle.captured=!!e.captured;
+  if(e.captured)finish();
+ }
+ finish();
+ for(const f of rep.factions){const a=economy.get(f.id),b=income.get(f.id);if(a.base===null&&b)a.base=b.base;if(a.regional===null&&b)a.regional=b.regional;if(a.base===null&&f.regularIncome===0){a.base=0;a.regional=0;}}
+ const deadliestRound=[...rounds.values()].sort((a,b)=>b.total-a.total||a.round-b.round)[0]??null;
+ return {economy,rivalries,deadliestRound,deadliestBattle,hasBattles:rounds.size>0};
+}

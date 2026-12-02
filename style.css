@@ -44,3 +44,6 @@
 
 #board .cart-custom-name{font-family:Arial,sans-serif;font-weight:700;fill:#f4f5ef;stroke-width:1.5px;letter-spacing:0}
 #board .cart-custom-count{font-family:Arial,sans-serif;font-weight:800;stroke-width:2px;font-variant-numeric:tabular-nums}
+
+/* Campaign analytics: compact and horizontally scrollable on narrow screens. */
+.analytics-legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;margin:6px 0}.economy-row{margin:10px 0}.economy-heading{display:flex;justify-content:space-between;font-size:13px}.economy-bar{display:flex;height:15px;background:#243544;border-radius:4px;overflow:hidden;margin:4px 0}.economy-bar span{flex:none}.rivalry-scroll{overflow-x:auto;max-width:100%}.report .rivalry-matrix{width:max-content;min-width:100%;font-size:12px}.report .rivalry-matrix th,.report .rivalry-matrix td{min-width:48px;text-align:center;padding:6px;white-space:nowrap}.report .rivalry-matrix th:first-child{text-align:left;position:sticky;left:0;background:#17232e}.milestone{border-left:3px solid #b65b54;font-size:13px}.milestone strong{display:block;color:#e6bd9b;margin-bottom:3px}
