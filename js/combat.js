@@ -1,6 +1,6 @@
 import {validateMap} from './maps.js';
 import {owned,endTurn} from './engine.js';
-import {inheritCards} from './cards.js';
+import {inheritCards,bestSet} from './cards.js';
 import {checkpoint} from './chronicles.js';
 const cache=new WeakMap();
 export function adjacency(map){if(!cache.has(map))cache.set(map,validateMap(map));return cache.get(map);}
@@ -28,7 +28,7 @@ export function attack(map,state,from,to,{dice=3,blitz=false,rng=Math.random}={}
   if(b.troops===0){
    const minimum=Math.min(lastAttack.length,a.troops-1);
    a.troops-=minimum;b.troops=minimum;b.owner=attacker;captured=true;state.captured=true;
-   if(!owned(state,defender).length){const inherited=inheritCards(state,attacker,defender);state.events.push({type:'elimination',player:attacker,defender,inherited,round:state.round});}
+   if(!owned(state,defender).length){const redeemableAtElimination=bestSet(state.players[defender].hand).value>0;const inherited=inheritCards(state,attacker,defender);state.events.push({type:'elimination',player:attacker,defender,inherited,redeemableAtElimination,round:state.round});}
    if(owned(state,attacker).length===map.territories.length){state.winner=attacker;state.phase='finished';state.pendingAdvance=null;}
    else if(a.troops>1)state.pendingAdvance={from,to};
    break;

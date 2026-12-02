@@ -18,6 +18,35 @@ test('legacy archived awards are recomputed without rewriting report',()=>{
  r.honors={version:1,display:[{faction:0,awards:[{key:'phoenix'}]}]};
  const before=JSON.stringify(r);
  assert.ok(!currentHonors(r).earned.some(a=>a.key==='phoenix'));
- assert.equal(currentHonors(r).version,2);
+ assert.equal(currentHonors(r).version,3);
  assert.equal(JSON.stringify(r),before);
+});
+
+const has=(r,key,id)=>campaignHonors(r).earned.some(a=>a.key===key&&a.faction===id);
+const fight=(p,d,al,dl,captured=false)=>({...battle(p,d),attackerLoss:al,defenderLoss:dl,captured});
+test('Unbreakable requires meaningful volume and ratio, including zero losses and ties',()=>{
+ const r=structuredClone(report);r.events=[fight(0,1,113,116)];assert.equal(has(r,'unbreakable',1),false);
+ r.events=[fight(0,1,29,0)];assert.equal(has(r,'unbreakable',1),false);
+ r.events=[fight(0,1,39,30),fight(0,2,39,30)];assert.ok(has(r,'unbreakable',1)&&has(r,'unbreakable',2));
+ r.events=[fight(0,1,30,0)];assert.ok(has(r,'unbreakable',1));
+});
+test('early elimination distinctions are conditional and initial claims are not conquests',()=>{
+ const r=structuredClone(report);r.factions[1].conquests=0;r.events=[{type:'elimination',player:0,defender:1,round:2},{type:'elimination',player:0,defender:2,round:3}];
+ assert.ok(has(r,'forgotten',1)&&has(r,'forgotten',2)&&has(r,'never-was',1)&&has(r,'never-was',2));
+ r.events.unshift(battle(1,0));assert.equal(has(r,'never-was',1),false);
+});
+test('failed offensives exclude successful attacks on same target within turn',()=>{
+ const r=structuredClone(report);r.events=[fight(1,0,25,1),fight(1,0,0,1,true),{type:'turn-end',player:1,round:1}];assert.equal(has(r,'wasted',1),false);
+ r.events=[fight(1,0,25,1),{type:'turn-end',player:1,round:1}];assert.ok(has(r,'wasted',1)&&has(r,'butchered',1));
+});
+test('inactivity counts completed turns and unsuccessful attacks reset streak',()=>{
+ const r=structuredClone(report);r.events=Array.from({length:6},(_,i)=>({type:'turn-end',player:1,round:i+1}));assert.ok(has(r,'silent',1));
+ r.events.splice(3,0,fight(1,0,1,0));assert.equal(has(r,'silent',1),false);
+});
+test('card set distinction uses explicit evidence or guaranteed legacy sets',()=>{
+ const r=structuredClone(report);const death={type:'elimination',player:0,defender:1,round:2};
+ r.events=[death];assert.equal(has(r,'last-to-know',1),false);
+ r.events=[{...death,redeemableAtElimination:true}];assert.ok(has(r,'last-to-know',1));
+ r.events=[...Array.from({length:3},()=>({type:'card-earned',player:1,card:'circle'})),death];assert.ok(has(r,'last-to-know',1));
+ r.events.shift();assert.equal(has(r,'last-to-know',1),false);
 });
