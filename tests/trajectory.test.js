@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {strategicTrajectory} from '../js/trajectory.js';
+import {strategicTrajectory} from '../tools/trajectory.mjs';
 function state(lands,troops,regional=0){
  return {round:lands.length+1,checkpoints:lands.map((land,i)=>({kind:'round-end',round:i+1,factions:[{id:0,territories:land,troops:troops[i],baseIncome:Math.max(3,Math.floor(land/3)),regionalIncome:regional},{id:1,territories:40-land,troops:50,baseIncome:Math.floor((40-land)/3),regionalIncome:4}]})),events:[]};
 }

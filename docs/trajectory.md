@@ -4,3 +4,5 @@ Read-only assessment of the last eight completed round-end checkpoints. Requires
 Status labels: progressing, accumulating, declining, stagnating, stable, eliminated, insufficient-history. Army growth does not prove productive preparation; territorial churn does not prove a bad strategy. A stable productive heartland may be strategically appropriate. Independent flags retain overlapping evidence. No automatic abandonment or anti-leader targeting.
 
 Next: verify the observer against actual engine checkpoint kinds and campaign data; evaluate false positives before integrating into objectives, reserves or allocation. Functional defensive value and strategic exposure remain separate stages.
+
+The observer lives in `tools/trajectory.mjs` until runtime integration, keeping the offline release asset manifest unchanged.
