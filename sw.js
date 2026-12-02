@@ -87,11 +87,11 @@ const hashes={
   "js/campaign-lock.js": "0fbef15f5b62d254ad4e06f88e21cd5a635ea3c3",
   "js/save-validation.js": "9405e70bc728d69eb4faeb4b7ee59f379af14295",
   "maps/world-classic.json": "03a534b10e04f16e7ac55ea592f593f0f565e1cf",
+  "maps/united-states.json": "ade62952a55e23ac50b0db24120699c15354affb",
   "js/awareness.js": "1e7241e52b5addcb078fa870fa29068eb0c0e02e",
   "js/strategy.js": "aba26a7c6b2f2a096470bd28a3f44e08b8d2b7de",
   "js/commitment.js": "e1022864ce473d524e4219263c1caa6e5855626a",
-  "js/urgency.js": "58f9e6923cf0d7737bc680ce67189fd036eef6b0",
-  "maps/united-states.json": "ade62952a55e23ac50b0db24120699c15354affb"
+  "js/urgency.js": "58f9e6923cf0d7737bc680ce67189fd036eef6b0"
 };
 async function verified(path){
  const response=await fetch(new Request(url(path),{cache:'reload'}));
