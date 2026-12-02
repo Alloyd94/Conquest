@@ -30,16 +30,17 @@ function renderCartography({board:b,map,state:s,camera,source,target,paused,show
  const byId=Object.fromEntries(map.territories.map(t=>[t.id,t]));
  const regionById=Object.fromEntries(map.regions.map(r=>[r.id,r]));
  for(const d of map.art.crossingPaths??[])svg('path',{d,fill:'none',stroke:'#c7bda0','stroke-width':2.5,'stroke-dasharray':'6 6'},decor);
- for(const [a,c] of map.seaCrossings){if(map.art.wrapEdge?.includes(a)&&map.art.wrapEdge?.includes(c))continue;const [x1,y1]=byId[a].art.center,[x2,y2]=byId[c].art.center;svg('line',{x1,y1,x2,y2,stroke:'#c7bda0','stroke-width':2.5,'stroke-dasharray':'6 6'},decor);}
+ for(const [a,c] of map.art.compact?[]:map.seaCrossings){if(map.art.wrapEdge?.includes(a)&&map.art.wrapEdge?.includes(c))continue;const [x1,y1]=byId[a].art.center,[x2,y2]=byId[c].art.center;svg('line',{x1,y1,x2,y2,stroke:'#c7bda0','stroke-width':2.5,'stroke-dasharray':'6 6'},decor);}
  const human=s.players[s.turn].type==='human'&&!paused;
  const tiles=svg('g',{},root),outlines=svg('g',{'pointer-events':'none'},root),highlights=svg('g',{'pointer-events':'none'},root),labels=svg('g',{'pointer-events':'none','text-anchor':'middle'},root),callouts=svg('g',{'pointer-events':'none','aria-label':'Region names and bonuses'},root);
+ if(map.art.compact){const routes=svg('g',{'pointer-events':'none'},root);root.insertBefore(routes,outlines);for(const [a,c] of map.seaCrossings){const [x1,y1]=byId[a].art.center,[x2,y2]=byId[c].art.center;svg('line',{x1,y1,x2,y2,stroke:'#c7bda0','stroke-width':1.7,'stroke-dasharray':'4 5',opacity:.82},routes);}}
  const regionFills=['#536b80','#7d6557','#5a7969','#79637d','#8a794f','#4e7582','#6a798e','#8c675e','#526d54','#786b95','#8d805b','#437e78','#8b7142'];
  for(const t of map.territories){
   const a=s.territories[t.id],r=regionById[t.region],[cx,cy]=t.art.center;
   const selected=t.id===source||t.id===target||s.pendingAdvance?.from===t.id||s.pendingAdvance?.to===t.id,legal=human&&canSelect(t.id);
   const owner=a.owner===null?null:s.players[a.owner];
   const g=svg('g',{class:'tile','data-territory':t.id,...(legal?{tabindex:0}:{}),role:'button','aria-label':t.name+', '+(owner?.name??'unclaimed')+', '+a.troops+' troops','aria-disabled':!legal},tiles);
-  svg('path',{class:'cart-tile',d:t.art.d,fill:showRegions?regionFills[t.region.charCodeAt(0)-65]:owner?.color??'#53616a',stroke:'#25323a','stroke-width':1.8,'stroke-linejoin':'round',opacity:human&&!legal&&!selected?.72:1},g);
+  svg('path',{class:'cart-tile',d:t.art.d,fill:showRegions?(map.art.compact?r.color:regionFills[t.region.charCodeAt(0)-65]):owner?.color??'#53616a',stroke:'#25323a','stroke-width':1.8,'stroke-linejoin':'round',opacity:human&&!legal&&!selected?.72:1},g);
   svg('title',{},g).textContent=t.name+' · '+r.name+' +'+r.bonus;
   if(selected)svg('path',{d:t.art.d,fill:'none',stroke:'#fff0a8','stroke-width':4.5,'stroke-linejoin':'round'},highlights);
   const custom=t.art.labels;
@@ -56,7 +57,8 @@ function renderCartography({board:b,map,state:s,camera,source,target,paused,show
  }
  for(const r of map.regions){
   const clip=svg('clipPath',{id:'cart-clip-'+r.id},defs);svg('path',{d:r.art.d,'fill-rule':'evenodd'},clip);
-  svg('path',{d:r.art.d,fill:'none',stroke:r.color,'stroke-width':7,'clip-path':'url(#cart-clip-'+r.id+')'},outlines);
+  svg('path',{d:r.art.d,fill:'none',stroke:r.color,'stroke-width':map.art.compact?4:7,'clip-path':'url(#cart-clip-'+r.id+')'},outlines);
+  if(map.art.compact)continue;
   svg('path',{d:r.art.leader,stroke:r.color,'stroke-width':1.5,fill:'none'},callouts);
   svg('circle',{cx:r.art.anchor[0],cy:r.art.anchor[1],r:2.6,fill:r.color},callouts);
   const label=svg('text',{class:'cart-region-title',fill:r.color,'text-anchor':'middle',x:r.art.label[0],y:r.art.label[1]},callouts);
