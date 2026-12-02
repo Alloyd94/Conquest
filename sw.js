@@ -75,7 +75,7 @@ const hashes={
   "js/honors.js": "d99f853df58170fe5b2bf93a8ad1c4a55630e0cf",
   "js/main.js?v=010a18": "c39a05c9cc13fbaaa5b48087b4e0a90afdb6bb6a",
   "js/maps.js": "832de9ba0d21f291df104da0d2816010a5748bcc",
-  "js/personalities.js": "cccc574ba5cd15f94b96b2b608a23ec531eb6fb4",
+  "js/personalities.js": "9353149025c9402246b2a39fa8bc378b89769411",
   "js/player-controls.js": "add318e1f87281454efd047a40fc2d2be918fafd",
   "js/qol.js": "e029b2f3cf0bbfe5598bd6ab81444c0b62c6b1da",
   "js/report-view.js": "1726b63873b4a26ee47273812d80703d1d662ff5",

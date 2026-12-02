@@ -1,8 +1,5 @@
 name: Awareness IV.1 matched campaign study
 on:
-  push:
-    branches: [dev]
-    paths: ['tools/survival-study.mjs']
   workflow_dispatch:
 permissions:
   contents: read

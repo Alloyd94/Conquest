@@ -4,7 +4,8 @@ import {createGame,validateState,income} from '../js/engine.js';
 import {aiStep} from '../js/ai.js';
 import {aiStep as controlStep} from './alpha17-control/ai.js';
 import {prepareOpening} from '../js/opening.js';
-import {RANDOM_PERSONALITIES} from '../js/personalities.js';
+// Original six-profile experiment, retained for reproducibility.
+const RANDOM_PERSONALITIES=['Consolidator','Geographer','Economist','Strategist','Balanced','Architect'];
 import {seeded} from './simulation.mjs';
 const [kind,opening]=process.argv.slice(2),offset=Number(process.argv[4]),games=Number(process.argv[5]??20);
 assert(['world','europe'].includes(kind)&&['strategic','random'].includes(opening)&&Number.isInteger(offset)&&offset>=0&&Number.isInteger(games)&&games>0);
