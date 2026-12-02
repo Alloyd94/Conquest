@@ -277,7 +277,7 @@ try{
  await run('offline-upgrade',{serviceWorkers:'allow',viewport:{width:1280,height:800}},async page=>{
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await page.getByText('Offline ready · You can play without a connection.',{exact:true}).waitFor();
-  await page.locator('#map').selectOption('world-classic');await page.locator('#count').selectOption('2');await page.locator('#humans').selectOption('2');await page.locator('#troops').fill('25');
+  await page.locator('#open-new').click();await page.locator('[data-map="world-classic"]').click();await page.locator('#configure').click();await page.locator('#count').selectOption('2');await page.locator('#humans').selectOption('2');await page.locator('#troops').fill('25');
   await button(page,'New campaign').click();await visible(page.locator('#game'));await tile(page).click();await button(page,'Claim territory').click();
   const saved=await waitSave(page,s=>s.state.events.length===1);
   await button(page,'Menu').click();await button(page,'Save & return to menu').click();await visible(page.locator('#menu'));
