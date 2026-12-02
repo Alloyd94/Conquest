@@ -1,5 +1,9 @@
-import test from 'node:test';import assert from 'node:assert/strict';import {campaignResult} from '../js/report-view.js';
+import test from 'node:test';import assert from 'node:assert/strict';import {campaignResult,campaignLeaderboard} from '../js/report-view.js';
 const rep={winner:1,factions:[{id:0,name:'Amber',type:'human'},{id:1,name:'Azure',type:'ai'},{id:2,name:'Jade',type:'ai'}],chronicles:{finishOrder:[1,0,2],factions:[{id:0,eliminatedRound:11}]}};
 test('solo defeat uses recorded faction, elimination round and placement',()=>{const r=campaignResult(rep);assert.equal(r.outcome,'defeat');assert.equal(r.subject.id,0);assert.equal(r.winner.id,1);assert.equal(r.placement,2);assert.equal(r.eliminated,11);});
 test('solo victory, spectator and local multiplayer are distinct',()=>{const r=structuredClone(rep);r.winner=0;r.chronicles.finishOrder=[0,1,2];assert.equal(campaignResult(r).outcome,'victory');r.factions[0].type='ai';assert.equal(campaignResult(r).outcome,'complete');r.factions[1].type='human';r.factions[2].type='human';assert.equal(campaignResult(r).outcome,'complete');});
 test('missing old checkpoints do not invent a placement',()=>{const r=campaignResult({...rep,chronicles:undefined});assert.equal(r.placement,0);assert.equal(r.eliminated,undefined);});
+
+test('leaderboard follows recorded finish order without mutating faction order',()=>{assert.deepEqual(campaignLeaderboard(rep).map(x=>[x.faction.id,x.rank]),[[1,1],[0,2],[2,3]]);assert.deepEqual(rep.factions.map(f=>f.id),[0,1,2]);});
+test('leaderboard recovers exact elimination order for legacy reports, including same-round eliminations',()=>{const r={...rep,chronicles:undefined,events:[{type:'elimination',defender:2,round:9},{type:'elimination',defender:0,round:9}]};assert.deepEqual(campaignLeaderboard(r).map(x=>[x.faction.id,x.rank]),[[1,1],[0,2],[2,3]]);});
+test('leaderboard never invents missing or invalid historical placements',()=>{const r={...rep,chronicles:{finishOrder:[1,0,0]}};assert.deepEqual(campaignLeaderboard(r).map(x=>[x.faction.id,x.rank]),[[1,1],[0,null],[2,null]]);});
