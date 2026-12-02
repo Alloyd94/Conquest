@@ -1,0 +1,6 @@
+# Awareness IV.2.1 — Strategic trajectory (experimental)
+Read-only assessment of the last eight completed round-end checkpoints. Requires at least four consecutive samples. Reports territory, army, regular income and relative shares, regional-income samples, territorial turnover, casualties and bonus breaks. No changes to gameplay, saves, RNG or personality decisions. Not yet imported by the live AI; subsequent IV.2 stages may consume the exported function after validation. Thresholds are provisional descriptive heuristics, not policy.
+
+Status labels: progressing, accumulating, declining, stagnating, stable, eliminated, insufficient-history. Army growth does not prove productive preparation; territorial churn does not prove a bad strategy. A stable productive heartland may be strategically appropriate. Independent flags retain overlapping evidence. No automatic abandonment or anti-leader targeting.
+
+Next: verify the observer against actual engine checkpoint kinds and campaign data; evaluate false positives before integrating into objectives, reserves or allocation. Functional defensive value and strategic exposure remain separate stages.

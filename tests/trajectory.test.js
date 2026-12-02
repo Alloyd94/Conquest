@@ -1,0 +1,31 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {strategicTrajectory} from '../js/trajectory.js';
+function state(lands,troops,regional=0){
+ return {round:lands.length+1,checkpoints:lands.map((land,i)=>({kind:'round-end',round:i+1,factions:[{id:0,territories:land,troops:troops[i],baseIncome:Math.max(3,Math.floor(land/3)),regionalIncome:regional},{id:1,territories:40-land,troops:50,baseIncome:Math.floor((40-land)/3),regionalIncome:4}]})),events:[]};
+}
+test('repeated exchanges without growth signal stagnation',()=>{
+ const s=state([5,5,5,5,5],[20,20,20,20,20]);
+ for(let round=2;round<=5;round++)for(const player of [0,1])s.events.push({type:'battle',round,player,defender:1-player,captured:true,attackerLoss:1,defenderLoss:1});
+ const before=JSON.stringify(s),a=strategicTrajectory(s,0);
+ assert.equal(a.status,'stagnating');assert.equal(a.turnover,8);assert.equal(a.netEfficiency,0);assert.equal(JSON.stringify(s),before);
+});
+test('army accumulation is distinct from stagnation',()=>{
+ assert.equal(strategicTrajectory(state([5,5,5,5],[10,12,14,17]),0).status,'accumulating');
+});
+test('stable productive heartland is not stagnation by default',()=>{
+ assert.equal(strategicTrajectory(state([6,6,6,6],[20,20,20,20],5),0).status,'stable');
+});
+test('growth and decline distinguished',()=>{
+ assert.equal(strategicTrajectory(state([5,6,7,8],[20,20,20,20]),0).status,'progressing');
+ assert.equal(strategicTrajectory(state([8,7,6,5],[20,20,20,20]),0).status,'declining');
+});
+test('insufficient history and incomplete checkpoint sequences are safe',()=>{
+ assert.equal(strategicTrajectory(state([5,5],[20,20]),0).status,'insufficient-history');
+ const s=state([5,5,5,5,5],[20,20,20,20,20]);s.checkpoints.splice(2,1);
+ assert.equal(strategicTrajectory(s,0).status,'insufficient-history');
+});
+test('current-round events cannot leak into completed history',()=>{
+ const s=state([5,5,5,5],[20,20,20,20]);s.events.push({type:'battle',round:5,player:0,defender:1,captured:true,attackerLoss:2,defenderLoss:1});
+ assert.equal(strategicTrajectory(s,0).captures,0);
+});
