@@ -9,7 +9,7 @@ import {fileURLToPath} from 'node:url';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json'};
 let servedRelease=null,breakAsset=false;
-const prior='7588e038fc7666b4771f7fc5d3233aef0b954f8a';
+const prior='b9a3945daa5785896f65b9a20f6ea598cdd7e08f';
 const server=createServer(async(req,res)=>{
  try{
   const url=new URL(req.url,'http://localhost');
@@ -219,7 +219,7 @@ try{
  await run('offline-campaign',{serviceWorkers:'allow',viewport:{width:1280,height:800}},async page=>{
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await page.getByText('Offline ready · You can play without a connection.',{exact:true}).waitFor();
-  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-010a13');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
+  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-010a14');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
   await page.context().setOffline(true);
   try{
    await page.goto(url+'index.html?v=offline-test');
@@ -256,7 +256,7 @@ try{
    await visible(page.getByRole('heading',{name:'CAMPAIGN COMPLETE',exact:true}));
    assert.equal(await page.locator('#report-content svg[role="img"]').count(),3);
    assert.equal(await page.locator('#report-content .campaign-result').count(),1);
-   await visible(page.getByRole('heading',{name:'Campaign Chronicles',exact:true}));
+   await visible(page.getByRole('heading',{name:'Campaign Leaderboard',exact:true}));
    const finished=await save(page);assert.equal(finished.state.phase,'finished');assert.equal(finished.state.players[1].personality,'Architect');
    const history=JSON.parse(await readRecord(page,'conquest.v1.history'));assert.ok(history.some(r=>r.id===finished.id));
    const downloadPromise=page.waitForEvent('download');await button(page,'Export report').click();
@@ -277,14 +277,14 @@ try{
   servedRelease=null;breakAsset=true;
   await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();await reg.update();});
   await page.waitForFunction(async()=>{const r=await navigator.serviceWorker.getRegistration();return !r.installing&&!r.waiting;});
-  assert.equal(await page.evaluate(async()=> (await caches.keys()).includes('conquest-shell-010a12')),true);
-  await page.reload();await page.getByText(/v0.1.0-alpha.12/).waitFor();
+  assert.equal(await page.evaluate(async()=> (await caches.keys()).includes('conquest-shell-010a13')),true);
+  await page.reload();await page.getByText(/v0.1.0-alpha.13/).waitFor();
   breakAsset=false;
   await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();await reg.update();});
   await page.waitForFunction(async()=>!!(await navigator.serviceWorker.getRegistration()).waiting,{},{timeout:30000});
   const context=page.context();await page.goto('about:blank');
   await page.waitForTimeout(1000);
-  await page.goto(url);await page.getByText(/v0.1.0-alpha.13/).waitFor({timeout:30000});
+  await page.goto(url);await page.getByText(/v0.1.0-alpha.14/).waitFor({timeout:30000});
   await context.setOffline(true);
   try{await button(page,'Resume campaign').click();await visible(page.locator('#game'));assert.equal((await save(page)).id,saved.id);assert.deepEqual((await save(page)).state.territories,saved.state.territories);}
   finally{await context.setOffline(false);}
