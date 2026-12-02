@@ -16,12 +16,12 @@ export function territorialRecovery(history){
  return best;
 }
 // Old archived reports are derived again rather than mutating saved records.
-export function currentHonors(report){return report.honors?.version===3?report.honors:campaignHonors(report);}
+export function currentHonors(report){return report.honors?.version===4?report.honors:campaignHonors(report);}
 
 // Derived entirely from archived events and checkpoints; no gameplay mutations.
 export function campaignHonors(report){
  const factions=report.factions??[],c=report.chronicles??{},events=report.events??[],winner=report.winner;
- if(winner==null)return {version:3,metrics:[],earned:[],display:[]};
+ if(winner==null)return {version:4,metrics:[],earned:[],display:[]};
  const metrics=factions.map((f,i)=>({id:f.id??i,conquests:f.conquests??0,lost:f.lost??0,casualties:f.casualties??0,cardIncome:f.cardIncome??0,bonusesBroken:f.bonusesBroken??0,regionalIncome:0,kills:0,attackKills:0,attackLoss:0,defenseKills:0,defenseLoss:0,attackComparisons:0,defenseComparisons:0,expected:0,actual:0,fortified:0,eliminations:0,usurped:0,peakLand:0,peakArmy:0,recovery:0,recoveryFrom:0,recoveryTo:0,bastion:0,failedCost:0,regions:new Set()}));
  const byId=new Map(metrics.map(f=>[f.id,f])),history=metrics.map(()=>[]),land=metrics.map(()=>0);
  const initial=c.snapshots?.find(s=>s.kind==='initial');
@@ -55,7 +55,7 @@ export function campaignHonors(report){
  a.regions=a.regions.size;
  }
  // Sequence-based distinctions use only observed events, not inferred motives.
- const extra=new Map(metrics.map(a=>[a.id,{turns:0,silent:0,silentRun:0,attacked:false,failed:0,death:null,landAtDeath:null,hand:0,redeemable:false,handKnown:true,captures:0,lossRun:0,besieged:0,fall:0,relocations:0}]));
+ const extra=new Map(metrics.map(a=>[a.id,{turns:0,silent:0,silentRun:0,attacked:false,failed:0,death:null,landAtDeath:null,hand:0,redeemable:false,missedSet:0,handKnown:true,captures:0,lossRun:0,besieged:0,fall:0,relocations:0}]));
  const initialLand=new Map((initial?.factions??[]).map(f=>[f.id,f.territories]));
  const totalLand=[...initialLand.values()].reduce((a,b)=>a+b,0);
  const regionOf=new Map();
@@ -66,7 +66,7 @@ export function campaignHonors(report){
  function finishAttacks(id){for(const [key,v] of pending)if(v.player===id){extra.get(id).failed+=v.loss;pending.delete(key);}}
  for(const e of events){
   const x=extra.get(e.player);if(!x)continue;
-  if(e.type==='income'){finishAttacks(e.player);x.attacked=false;}
+  if(e.type==='income'){finishAttacks(e.player);x.attacked=false;x.missedSet=Number.isInteger(e.redeemableValue)?e.redeemableValue:(x.handKnown&&x.hand>=3?4:0);}
   if(e.type==='battle'){
    x.attacked=true;
    const key=JSON.stringify([e.player,e.to]),v=pending.get(key)??{player:e.player,loss:0};
@@ -75,7 +75,7 @@ export function campaignHonors(report){
   }
   if(e.type==='turn-end'){finishAttacks(e.player);x.turns++;x.silentRun=x.attacked?0:x.silentRun+1;x.silent=Math.max(x.silent,x.silentRun);x.attacked=false;}
   if(e.type==='card-earned')x.hand++;
-  if(e.type==='exchange'){const n=e.value===4?2:[8,12].includes(e.value)?3:null;if(n===null||x.hand<n)x.handKnown=false;else x.hand-=n;}
+  if(e.type==='exchange'){x.missedSet=0;const n=e.value===4?2:[8,12].includes(e.value)?3:null;if(n===null||x.hand<n)x.handKnown=false;else x.hand-=n;}
   if(e.type==='elimination'){
    const d=extra.get(e.defender);if(!d)continue;
    d.death=e.round??null;
@@ -135,22 +135,22 @@ export function campaignHonors(report){
  award('meat','The Meat Grinder',45,positive('casualties'),a=>a.casualties,a=>a.casualties+' combat casualties',true);
  award('door','The Revolving Door',40,positive('lost'),a=>a.lost,a=>a.lost+' territories lost',true);
  award('tourist','The Regional Tourist',42,a=>a.regions>=2&&a.regionalIncome===0,a=>a.regions,a=>'Captured territory in '+a.regions+' regions without regional income',true);
- // Conditional distinctions apply to every qualifying faction.
- function distinction(key,title,priority,eligible,detail){
-  for(const a of metrics){const x=extra.get(a.id);if(eligible(a,x))earned.push({key,title,faction:a.id,priority,negative:true,detail:detail(a,x),value:1});}
+ // Every distinction competes on its own metric; exact ties remain shared.
+ function distinction(key,title,priority,eligible,detail,score){
+  award(key,title,priority,a=>eligible(a,extra.get(a.id)),a=>score(a,extra.get(a.id)),a=>detail(a,extra.get(a.id)),true);
  }
- distinction('forgotten','The Forgotten Kingdom',65,(a,x)=>x.death!=null&&x.death<=3,(a,x)=>'Eliminated in Round '+x.death);
- distinction('never-was','The Empire That Never Was',70,(a,x)=>x.death!=null&&a.conquests===0&&x.captures===0,(a,x)=>'Eliminated in Round '+x.death+' without a single territorial conquest');
- distinction('broken-shield','The Broken Shield',48,a=>a.defenseComparisons>=25&&a.defenseKills*10<=a.defenseLoss*6,a=>a.defenseKills+' enemy troops repelled at the cost of '+a.defenseLoss+' defenders');
- distinction('butchered','The Butchered',48,a=>a.attackComparisons>=25&&a.attackKills*4<=a.attackLoss*3,a=>a.attackLoss+' offensive losses for '+a.attackKills+' enemy troops killed');
- distinction('bankrupt','The Bankrupt Crown',44,(a,x)=>x.turns>=12&&a.regionalIncome===0,(a,x)=>x.turns+' completed turns without regional income');
- distinction('besieged','The Besieged',49,(a,x)=>x.besieged>=4,(a,x)=>'Lost '+x.besieged+' territories across consecutive declining rounds');
- distinction('wasted','The Wasted Arsenal',52,(a,x)=>x.failed>=20,(a,x)=>x.failed+' troops lost attacking targets not captured that turn');
- distinction('false-dawn','The False Dawn',60,(a,x)=>x.fall>0,(a,x)=>'Lost '+x.fall+' territories within three rounds of a major territorial peak');
- distinction('last-to-know','The Last to Know',54,(a,x)=>x.death!=null&&x.redeemable,(a,x)=>'Eliminated with a redeemable card set');
- distinction('silent','The Silent Banner',47,(a,x)=>x.silent>=6,(a,x)=>x.silent+' consecutive completed turns without attacking');
- distinction('nomad','The Nomad',51,(a,x)=>x.relocations>=2&&a.regionalIncome===0,(a,x)=>x.relocations+' complete regional displacements without regional income');
- distinction('pyrrhic','The Pyrrhic Conqueror',53,a=>a.conquests>=15&&a.attackLoss>=3*a.conquests&&a.attackLoss>a.attackKills,a=>a.conquests+' conquests at a cost of '+a.attackLoss+' offensive troops');
+ distinction('forgotten','The Forgotten Kingdom',65,(a,x)=>x.death!=null&&x.death<=3,(a,x)=>'Eliminated in Round '+x.death,(a,x)=>-x.death);
+ distinction('never-was','The Empire That Never Was',70,(a,x)=>x.death!=null&&a.conquests===0&&x.captures===0,(a,x)=>'Eliminated in Round '+x.death+' without a single territorial conquest',(a,x)=>-x.death);
+ distinction('broken-shield','The Broken Shield',48,a=>a.defenseComparisons>=25&&a.defenseKills*10<=a.defenseLoss*6,a=>a.defenseKills+' enemy troops repelled at the cost of '+a.defenseLoss+' defenders',a=>a.defenseLoss/a.defenseComparisons);
+ distinction('butchered','The Butchered',48,a=>a.attackComparisons>=25&&a.attackKills*4<=a.attackLoss*3,a=>a.attackLoss+' offensive losses for '+a.attackKills+' enemy troops killed',a=>a.attackLoss/a.attackComparisons);
+ distinction('bankrupt','The Bankrupt Crown',44,(a,x)=>x.turns>=12&&a.regionalIncome===0,(a,x)=>x.turns+' completed turns without regional income',(a,x)=>x.turns);
+ distinction('besieged','The Besieged',49,(a,x)=>x.besieged>=4,(a,x)=>'Lost '+x.besieged+' territories across consecutive declining rounds',(a,x)=>x.besieged);
+ distinction('wasted','The Wasted Arsenal',52,(a,x)=>x.failed>=20,(a,x)=>x.failed+' troops lost attacking targets not captured that turn',(a,x)=>x.failed);
+ distinction('false-dawn','The False Dawn',60,(a,x)=>x.fall>0,(a,x)=>'Lost '+x.fall+' territories within three rounds of a major territorial peak',(a,x)=>x.fall);
+ distinction('last-to-know','The Last to Know',54,(a,x)=>x.death!=null&&x.redeemable&&x.missedSet>0,(a,x)=>'Eliminated after passing up a redeemable set worth at least '+x.missedSet+' reinforcement troops',(a,x)=>x.missedSet);
+ distinction('silent','The Silent Banner',47,(a,x)=>x.silent>=6,(a,x)=>x.silent+' consecutive completed turns without attacking',(a,x)=>x.silent);
+ distinction('nomad','The Nomad',51,(a,x)=>x.relocations>=2&&a.regionalIncome===0,(a,x)=>x.relocations+' complete regional displacements without regional income',(a,x)=>x.relocations);
+ distinction('pyrrhic','The Pyrrhic Conqueror',53,a=>a.conquests>=15&&a.attackLoss>=3*a.conquests&&a.attackLoss>a.attackKills,a=>a.conquests+' conquests at a cost of '+a.attackLoss+' offensive troops',a=>a.attackLoss/a.conquests);
  const first=events.find(e=>e.type==='elimination');
  if(first&&byId.has(first.defender))earned.push({key:'first',title:'The First Casualty',faction:first.defender,priority:35,negative:true,detail:'First faction eliminated · Round '+first.round,value:1});
  const display=metrics.map(a=>{
@@ -160,5 +160,5 @@ export function campaignHonors(report){
  if(awards.length===0)awards.push({key:'record',title:'Campaign distinction',faction:a.id,detail:a.conquests+' conquests · '+a.kills+' enemy troops eliminated · '+a.bonusesBroken+' bonuses broken',negative:false});
  return {faction:a.id,awards};
  });
- return {version:3,metrics,earned,display};
+ return {version:4,metrics,earned,display};
 }

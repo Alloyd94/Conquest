@@ -1,5 +1,5 @@
 import {validateMap} from './maps.js';
-import {earnCard} from './cards.js';
+import {earnCard,bestSet} from './cards.js';
 import {checkpoint} from './chronicles.js';
 import {PERSONALITIES} from './personalities.js';
 export {PERSONALITIES} from './personalities.js';
@@ -45,7 +45,7 @@ export function startTurn(map,state){
   if(state.round===1&&!state.checkpoints?.length)checkpoint(map,state,'initial',0);
   state.reinforcements=income(map,state,state.turn);state.turnStarted=true;state.exchanged=false;state.captured=false;
   const base=Math.max(3,Math.floor(owned(state,state.turn).length/3));
-  state.events.push({type:'income',player:state.turn,round:state.round,value:state.reinforcements,base,regional:state.reinforcements-base});return state.reinforcements;
+  state.events.push({type:'income',player:state.turn,round:state.round,value:state.reinforcements,base,regional:state.reinforcements-base,redeemableValue:state.cards?bestSet(state.players[state.turn].hand).value:0});return state.reinforcements;
 }
 export function deploy(state,id,n){
   const t=state.territories[id];
