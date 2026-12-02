@@ -1,11 +1,11 @@
 // Bump this release and all entry URLs together for every deployed patch.
-const RELEASE='010a6';
+const RELEASE='010a7';
 const PREFIX='conquest-shell-';
 const CACHE=PREFIX+RELEASE;
 const base=new URL('./',self.location.href);
 const assets=[
   "index.html",
-  "style.css?v=010a6",
+  "style.css?v=010a7",
   "manifest.webmanifest",
   "icons/conquest.svg",
   "icons/conquest-192.png",
@@ -24,7 +24,7 @@ const assets=[
   "js/dom.js",
   "js/engine.js",
   "js/honors.js",
-  "js/main.js?v=010a6",
+  "js/main.js?v=010a7",
   "js/maps.js",
   "js/personalities.js",
   "js/player-controls.js",
@@ -49,8 +49,8 @@ const assets=[
 const url=p=>new URL(p,base).href;
 const known=new Set(assets.map(url));
 const hashes={
-  "index.html": "f12742efb57d1fbdcc1c78bc6c2e4d0e023b23f4",
-  "style.css?v=010a6": "44e89b01217e5b5869b553d94735beb07bd5183d",
+  "index.html": "80ace0357741a76137f7ee75e2d92b7f94679a5e",
+  "style.css?v=010a7": "44e89b01217e5b5869b553d94735beb07bd5183d",
   "manifest.webmanifest": "e9106c00b691b61a19648a17f7d845fbfb158d39",
   "icons/conquest.svg": "07ff042078d4e05d5e1e61e2fdc00256aa71990a",
   "icons/conquest-192.png": "c88a10411c7bd48317cbe0c7d98d2f755628e517",
@@ -67,9 +67,9 @@ const hashes={
   "js/combat.js": "3aeb2e7d72e5f56cf9dd09563f0ba1756196d04a",
   "js/disruptor.js": "2ab1471dc489806a5e780618fa1caea3bca2e0c0",
   "js/dom.js": "4c00f2eda9694e0ec645c16e0c78ea07bcf78875",
-  "js/engine.js": "c9c557815881d7894062ebe7fd0cd09a18d6de58",
-  "js/honors.js": "1bec21e1854ededdcdfec67745525ed2a3c01471",
-  "js/main.js?v=010a6": "1261978bfc5063703ffc63ed4107e25417c7fa22",
+  "js/engine.js": "a867c184db60c784cf22f40814228b1750a870f5",
+  "js/honors.js": "d99f853df58170fe5b2bf93a8ad1c4a55630e0cf",
+  "js/main.js?v=010a7": "1261978bfc5063703ffc63ed4107e25417c7fa22",
   "js/maps.js": "34fa4f657892e8325002afdbfa2015b7929615d6",
   "js/personalities.js": "cccc574ba5cd15f94b96b2b608a23ec531eb6fb4",
   "js/player-controls.js": "add318e1f87281454efd047a40fc2d2be918fafd",
