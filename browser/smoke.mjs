@@ -254,7 +254,11 @@ try{
    await button(page,'Watch campaign').click();
    await page.locator('#report').waitFor({state:'visible',timeout:180000});
    await visible(page.getByRole('heading',{name:'CAMPAIGN COMPLETE',exact:true}));
-   assert.equal(await page.locator('#report-content svg[role="img"]').count(),3);
+   assert.equal(await page.locator('#report-content svg[role="img"]').count(),1);
+   await visible(page.getByRole('img',{name:'Territorial control by round',exact:true}));
+   assert.equal(await page.locator('#report-content .economy-bar').count(),2);
+   assert.equal(await page.locator('#report-content .rivalry-matrix').count(),1);
+   assert.equal(await page.locator('#report-content .milestone').count(),2);
    assert.equal(await page.locator('#report-content .campaign-result').count(),1);
    await visible(page.getByRole('heading',{name:'Campaign Leaderboard',exact:true}));
    await visible(page.getByRole('heading',{name:'Economic Breakdown',exact:true}));
