@@ -6,7 +6,7 @@ import {PROFILES} from './personalities.js';
 import {assessWorld,awarenessValue,preparation} from './awareness.js';
 import {strategicObjective,objectiveValue,strategicPreparation} from './strategy.js';
 import {commitment,committedDeployment,committedFortification} from './commitment.js';
-import {urgentAttack} from './urgency.js';
+import {urgentAttack,survivalPressure,survivalAttack} from './urgency.js';
 import {disruptorPlan} from './disruptor.js';
 import {frontier,architectRegion,architectDraft,architectReserve,architectAttack,architectDefense,architectOffense} from './architect.js';
 export {PROFILES} from './personalities.js';
@@ -53,6 +53,7 @@ function context(map,state){
  const c={...g,p,w,t,land,held,powers,enemies,reserve,state,posture,leader,architect,disruptor:state.players[p].personality==='Disruptor'};
  if(architect){c.reserve=i=>architectReserve(c,i,reserve(i));c.frontier=frontier(c,land);}
  c.world=assessWorld(c);
+ c.survival=survivalPressure(c);
  const turn=state.aiTurn;
  if(turn?.player===p&&turn.round===state.round&&turn.objectiveRegion){const r=g.byRegion[turn.objectiveRegion];if(r&&held[r.id]!==p)c.objective={id:r.id,score:turn.objectiveScore,effort:turn.objectiveEffort};}
  return c;
@@ -78,12 +79,12 @@ function candidates(c,ready){
  for(const i of c.land)for(const j of c.enemies(i)){
  const a=c.t[i].troops-1,d=c.t[j].troops,r=c.reserve(i);
  if(ready&&c.posture==='recover'&&c.held[c.byId[i].region]===c.p&&a-Math.ceil(d*.9)<r&&c.held[c.byId[j].region]!==c.leader)continue;
- const normal=Math.max(3,Math.ceil(d*c.w.attack)+1),urgent=ready?urgentAttack(c,i,j,normal):null;
+ const normal=Math.max(3,Math.ceil(d*c.w.attack)+1),urgent=ready?(urgentAttack(c,i,j,normal)??survivalAttack(c,i,j,normal)):null;
  if(ready&&((a<normal&&!urgent)||a-Math.max(1,d*.8)<Math.min(2,r-1)))continue;
  const extra=c.architect?architectAttack(c,i,j,ready):0;
  if(extra===-Infinity)continue;
  const cost=c.architect?0:d*.2+Math.max(0,r-1)*.35;
- result.push({i,j,v:targetValue(c,j)+Math.min(4,a/d)*1.6-cost+extra+awarenessValue(c,i,j)+objectiveValue(c,i,j)+(urgent?.score??0),urgent:!!urgent});
+ result.push({i,j,v:targetValue(c,j)+Math.min(4,a/d)*1.6-cost+extra+awarenessValue(c,i,j)+objectiveValue(c,i,j)+(urgent?.score??0),urgent:!!urgent,survival:!!urgent?.survival});
  }return result.sort((a,b)=>b.v-a.v);
 }
 function draftChoice(c,rng){
@@ -175,7 +176,7 @@ export function aiStep(map,s,rng=Math.random){
  const plan=c.disruptor?disruptorPlan(c,0,true):candidates(c,true)[0];
  // Re-evaluate after each roll; conservative cap prevents runaway turns.
  if(!plan||plan.v<0||s.aiTurn.rolls>=map.territories.length*12){beginFortify(s);return true;}
- s.aiTurn.rolls++;if(plan.urgent)s.aiTurn.urgentRolls=(s.aiTurn.urgentRolls??0)+1;attack(map,s,plan.i,plan.j,{rng});return true;
+ s.aiTurn.rolls++;if(plan.survival)s.aiTurn.survivalRolls=(s.aiTurn.survivalRolls??0)+1;if(plan.urgent)s.aiTurn.urgentRolls=(s.aiTurn.urgentRolls??0)+1;attack(map,s,plan.i,plan.j,{rng});return true;
  }
  if(s.phase==='fortify'){const m=fortifyChoice(map,c);if(m)fortify(map,s,m.a,m.b,m.n,rng);else endTurn(map,s,rng);return true;}
  throw Error('Unknown AI phase: '+s.phase);
