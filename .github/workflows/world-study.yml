@@ -1,4 +1,4 @@
-name: Classic World AI study
+name: Classic World comparative balance study
 on:
   push:
     branches: [dev]
@@ -11,17 +11,18 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        factions: [4, 5, 7]
+        factions: [5, 6, 8, 12]
+        offset: [0, 20, 40, 60, 80]
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with:
           node-version: '22'
-      - run: node tools/world-study.mjs ${{ matrix.factions }}
+      - run: node tools/world-study.mjs ${{ matrix.factions }} 20 ${{ matrix.offset }}
       - uses: actions/upload-artifact@v4
         with:
-          name: world-study-${{ matrix.factions }}
+          name: world-study-${{ matrix.factions }}-${{ matrix.offset }}
           path: world-results/
           retention-days: 90
