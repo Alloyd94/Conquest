@@ -58,7 +58,14 @@ function renderCartography({board:b,map,state:s,camera,source,target,paused,show
  for(const r of map.regions){
   const clip=svg('clipPath',{id:'cart-clip-'+r.id},defs);svg('path',{d:r.art.d,'fill-rule':'evenodd'},clip);
   svg('path',{d:r.art.d,fill:'none',stroke:r.color,'stroke-width':map.art.compact?4:7,'clip-path':'url(#cart-clip-'+r.id+')'},outlines);
-  if(map.art.compact)continue;
+  if(map.art.compact){
+   const [lx,ly]=r.art.label,caption=r.name+' +'+r.bonus,wide=caption.length*6.1+12;
+   svg('path',{d:r.art.leader,stroke:r.color,'stroke-width':1.2,'stroke-opacity':.9,fill:'none'},callouts);
+   svg('circle',{cx:r.art.anchor[0],cy:r.art.anchor[1],r:2,fill:r.color},callouts);
+   svg('rect',{x:lx-wide/2,y:ly-11,width:wide,height:17,rx:3,fill:'#14232d','fill-opacity':.94,stroke:r.color,'stroke-width':.8},callouts);
+   svg('text',{x:lx,y:ly+1,'text-anchor':'middle','font-size':10,'font-weight':700,fill:r.color},callouts).textContent=caption;
+   continue;
+  }
   svg('path',{d:r.art.leader,stroke:r.color,'stroke-width':1.5,fill:'none'},callouts);
   svg('circle',{cx:r.art.anchor[0],cy:r.art.anchor[1],r:2.6,fill:r.color},callouts);
   const label=svg('text',{class:'cart-region-title',fill:r.color,'text-anchor':'middle',x:r.art.label[0],y:r.art.label[1]},callouts);

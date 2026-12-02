@@ -9,7 +9,7 @@ import {fileURLToPath} from 'node:url';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json'};
 let servedRelease=null,breakAsset=false;
-const prior='efb42b618a45bd165c2c479999192b2d389542b9';
+const prior='4afbe31ee8abe10db9f23b08c80c519a61ba43e4';
 const server=createServer(async(req,res)=>{
  try{
   const url=new URL(req.url,'http://localhost');
@@ -219,7 +219,7 @@ try{
  await run('offline-campaign',{serviceWorkers:'allow',viewport:{width:1280,height:800}},async page=>{
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await page.getByText('Offline ready · You can play without a connection.',{exact:true}).waitFor();
-  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-010a10');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
+  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-010a11');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
   await page.context().setOffline(true);
   try{
    await page.goto(url+'index.html?v=offline-test');
@@ -277,14 +277,14 @@ try{
   servedRelease=null;breakAsset=true;
   await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();await reg.update();});
   await page.waitForFunction(async()=>{const r=await navigator.serviceWorker.getRegistration();return !r.installing&&!r.waiting;});
-  assert.equal(await page.evaluate(async()=> (await caches.keys()).includes('conquest-shell-010a9')),true);
-  await page.reload();await page.getByText(/v0.1.0-alpha.9/).waitFor();
+  assert.equal(await page.evaluate(async()=> (await caches.keys()).includes('conquest-shell-010a10')),true);
+  await page.reload();await page.getByText(/v0.1.0-alpha.10/).waitFor();
   breakAsset=false;
   await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();await reg.update();});
   await page.waitForFunction(async()=>!!(await navigator.serviceWorker.getRegistration()).waiting,{},{timeout:30000});
   const context=page.context();await page.goto('about:blank');
   await page.waitForTimeout(1000);
-  await page.goto(url);await page.getByText(/v0.1.0-alpha.10/).waitFor({timeout:30000});
+  await page.goto(url);await page.getByText(/v0.1.0-alpha.11/).waitFor({timeout:30000});
   await context.setOffline(true);
   try{await button(page,'Resume campaign').click();await visible(page.locator('#game'));assert.equal((await save(page)).id,saved.id);assert.deepEqual((await save(page)).state.territories,saved.state.territories);}
   finally{await context.setOffline(false);}
