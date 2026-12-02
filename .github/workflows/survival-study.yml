@@ -1,0 +1,26 @@
+name: Awareness IV.1 matched campaign study
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  study:
+    strategy:
+      fail-fast: false
+      matrix:
+        map: [world, europe]
+        opening: [strategic, random]
+        offset: [0, 20, 40, 60, 80]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node tools/survival-study.mjs ${{ matrix.map }} ${{ matrix.opening }} ${{ matrix.offset }} 20
+      - uses: actions/upload-artifact@v4
+        with:
+          name: survival-${{ matrix.map }}-${{ matrix.opening }}-${{ matrix.offset }}
+          path: survival-results/
+          retention-days: 90

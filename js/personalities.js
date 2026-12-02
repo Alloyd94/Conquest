@@ -8,8 +8,8 @@ export const PROFILES=Object.freeze({
  Architect:{region:1.8,link:1.9,deny:1,geo:1,econ:1.4,noise:1.5,attack:1.45,guard:.65,goal:1.2,break:1}
 });
 export const PERSONALITIES=Object.freeze(Object.keys(PROFILES));
-// Experimental personalities are opt-in until playtesting confirms readiness.
-export const RANDOM_PERSONALITIES=Object.freeze(PERSONALITIES.filter(p=>p!=='Disruptor'));
+// All seven personalities participate in random selection.
+export const RANDOM_PERSONALITIES=PERSONALITIES;
 export const DESCRIPTIONS=Object.freeze({
   "Consolidator": "Builds connected holdings and reinforces vulnerable borders.",
   "Disruptor": "Breaks rival bonuses and exploits openings to eliminate weakened factions.",

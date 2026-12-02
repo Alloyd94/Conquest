@@ -1,4 +1,4 @@
-import {urgentAttack} from './urgency.js';
+import {urgentAttack,survivalAttack} from './urgency.js';
 import {objectiveValue} from './strategy.js';
 import {awarenessValue} from './awareness.js';
 // Bounded single-army elimination planning. Uses only public board state and hand counts.
@@ -54,14 +54,14 @@ export function disruptorPlan(c,budget=0,ready=false){
  let best=null;
  for(const i of c.land)for(const j of c.enemies(i)){
   const a=c.t[i].troops+budget-1,d=c.t[j].troops;
-  const normal=Math.max(3,Math.ceil(d*1.35)+1),urgent=ready?urgentAttack(c,i,j,normal):null;
+  const normal=Math.max(3,Math.ceil(d*1.35)+1),urgent=ready?(urgentAttack(c,i,j,normal)??survivalAttack(c,i,j,normal)):null;
   if(ready&&a<normal&&!urgent)continue;
   const route=routes.get(i+'>'+j);
   const value=disruptorValue(c,i,j,budget,route);
   // During deployment, prefer openings which the available budget can actually fund.
   const v=value-(ready?0:Math.min(8,Math.max(0,Math.ceil(d*1.35)+1-a)*.8));
   const adjusted=v+(urgent?.score??0);
-  if(!best||adjusted>best.v)best={i,j,v:adjusted,route,urgent:!!urgent};
+  if(!best||adjusted>best.v)best={i,j,v:adjusted,route,urgent:!!urgent,survival:!!urgent?.survival};
  }
  return best;
 }
