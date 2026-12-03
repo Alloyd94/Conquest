@@ -1,0 +1,61 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {strategicAssessment} from '../tools/strategic-assessment.mjs';
+import {regionalInvestments} from '../tools/regional-investment.mjs';
+import {comparePersonalities} from '../tools/personality-interpretation.mjs';
+const world=JSON.parse(readFileSync(new URL('../maps/world-classic.json',import.meta.url)));
+function board(map,own,stacks={}){
+ return {round:9,territories:Object.fromEntries(map.territories.map(t=>[t.id,{owner:own.includes(t.id)?0:1,troops:stacks[t.id]??1}]))};
+}
+const south=()=>board(world,['central-america','venezuela','peru'],{'central-america':12,'western-us':15,peru:8,brazil:4,argentina:3});
+const prospects=(map,s)=>regionalInvestments(map,s,0,strategicAssessment(map,s,0));
+const brazil=(map,s)=>prospects(map,s).find(r=>r.from==='peru'&&r.to==='brazil');
+test('South American regional investment recognizes both missing territories and recurring income',()=>{
+ const s=south(),r=brazil(world,s);
+ assert.equal(r.bonus,2);assert.equal(r.missing.length,2);assert.equal(r.completePocket,true);
+ assert.equal(r.captureCost,9);assert.ok(r.potential>0);assert.ok(r.defenseProxy>0);
+ const result=comparePersonalities(world,s,0);
+ const local=result.evidence.candidates.find(c=>c.id==='capture:peru>brazil');
+ const op=result.evidence.candidates.find(c=>c.kind==='region'&&c.from==='peru'&&c.to==='brazil');
+ assert.equal(local.evidence.economicGain,0);
+ assert.ok(op.evidence.economicGain>0);
+ assert.equal(op.prospect.bonus,2);
+ assert.equal(op.feasibility.conditionalOnRegionalCompletion,true);
+});
+test('expensive regional development has lower potential and higher preparation cost',()=>{
+ const s=south(),cheap=brazil(world,s);s.territories.argentina.troops=40;
+ const expensive=brazil(world,s);
+ assert.ok(expensive.potential<cheap.potential);
+ assert.ok(expensive.additional>cheap.additional);
+ assert.ok(expensive.returnRatio<cheap.returnRatio);
+});
+test('disconnected missing pockets cannot be treated as one-army regional operation',()=>{
+ const map={schemaVersion:1,territories:[{id:'a',region:'R'},{id:'b',region:'R'},{id:'x',region:'R'},{id:'y',region:'S'}],regions:[{id:'R',bonus:3},{id:'S',bonus:1}],edges:[['a','x'],['a','b'],['a','y']]};
+ const s=board(map,['a'],{a:15});
+ // The hostile R territories b and x are separated by the friendly source.
+ const r=prospects(map,s).filter(r=>r.region==='R');
+ assert.equal(r.length,2);assert.ok(r.every(r=>!r.completePocket&&r.potential===0));
+ assert.ok(!comparePersonalities(map,s,0).evidence.candidates.some(c=>c.kind==='region'&&c.region==='R'));
+});
+test('independent source pressure reduces investment capacity',()=>{
+ const s=south(),before=brazil(world,s);
+ s.territories.argentina.troops=3;
+ // Argentina is itself an independent adjacency for the Brazil entry.
+ // Use the Venezuela entry to check an independent non-target stack on a real map.
+ const map={schemaVersion:1,territories:[{id:'a',region:'H'},{id:'b',region:'R'},{id:'c',region:'R'},{id:'d',region:'H'}],regions:[{id:'H',bonus:1},{id:'R',bonus:3}],edges:[['a','b'],['b','c'],['a','d']]};
+ const t=board(map,['a'],{a:12,b:2,c:2,d:1});
+ const get=()=>prospects(map,t).find(r=>r.to==='b');
+ const low=get();t.territories.d.troops=20;const high=get();
+ assert.ok(high.surplus<low.surplus);assert.ok(high.additional>low.additional);
+ assert.ok(high.potential<low.potential);assert.ok(before.potential>0);
+});
+test('regional alternatives are deterministic, shared and separately attributed',()=>{
+ const s=south(),before=JSON.stringify(s),r=comparePersonalities(world,s,0);
+ assert.deepEqual(r,comparePersonalities(world,s,0));assert.equal(JSON.stringify(s),before);
+ const op=r.evidence.candidates.find(c=>c.kind==='region'&&c.from==='peru'&&c.to==='brazil');
+ const evalFor=p=>r.interpretations.find(x=>x.personality===p).evaluations.find(x=>x.id===op.id);
+ assert.deepEqual(evalFor('Economist').evidence,evalFor('Balanced').evidence);
+ assert.ok(evalFor('Economist').terms.economy>evalFor('Balanced').terms.economy);
+ assert.ok(Number.isFinite(evalFor('Economist').score));
+});

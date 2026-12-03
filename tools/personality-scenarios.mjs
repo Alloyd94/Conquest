@@ -11,5 +11,5 @@ for(const spec of scenarios){
  const own=new Set([...spec.own,...map.territories.filter(t=>t.region===spec.region).map(t=>t.id)]);
  const state={round:9,territories:Object.fromEntries(map.territories.map(t=>[t.id,{owner:own.has(t.id)?0:1,troops:spec.stacks[t.id]??1}]))};
  const r=comparePersonalities(map,state,0);
- console.log('PERSONALITY_SCENARIO '+JSON.stringify({name:spec.name,context:r.evidence.context,alternatives:r.evidence.candidates.length,interpretations:r.interpretations.map(i=>({personality:i.personality,top:i.evaluations.slice(0,3).map(e=>({id:e.id,score:e.score,terms:e.terms,feasibility:e.feasibility}))}))}));
+ console.log('PERSONALITY_SCENARIO '+JSON.stringify({name:spec.name,context:r.evidence.context,alternatives:r.evidence.candidates.length,interpretations:r.interpretations.map(i=>({personality:i.personality,top:i.evaluations.slice(0,3).map(e=>({id:e.id,score:e.score,terms:e.terms,feasibility:e.feasibility,prospect:e.prospect}))}))}));
 }
