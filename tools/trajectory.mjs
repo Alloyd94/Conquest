@@ -30,5 +30,17 @@ export function strategicTrajectory(state,p,{window=8}={}){
  const declining=delta.land< -landTolerance||delta.regional<0||delta.incomeShare< -.025;
  const churn=turnover>=Math.max(4,samples.length-1)&&Math.abs(netEfficiency)<=.2;
  const status=last.land===0?'eliminated':progress?'progressing':preparing?'accumulating':declining?'declining':churn?'stagnating':'stable';
- return {status,samples,delta,captures,losses,turnover,netEfficiency,attackLosses,defenseLosses,breaks,regionalTurns,preparing,declining,churn};
+ const direction=(v,t,up,down,flat)=>v>=t?up:v<=-t?down:flat;
+ const dimensions={
+  territorial:direction(delta.land,landTolerance+1,'expanding','contracting',churn?'exchanging':'maintaining'),
+  military:direction(delta.troops,armyGrowth,'accumulating','depleting','maintaining'),
+  economic:delta.regional>0||delta.income>1?'improving':delta.regional<0||delta.income< -1?'weakening':regionalTurns===samples.length?'sustaining-regional-income':regionalTurns===0?'no-regional-income':'intermittent-regional-income',
+  relative:direction(delta.incomeShare,.025,'improving','weakening','maintaining')
+ };
+ // Sustained evidence, not a timer or a directive. Productive defense and disruption remain distinct.
+ const midpoint=samples[Math.floor(samples.length/2)];
+ const weakEconomy=regionalTurns===0&&delta.income<=0;
+ const persistentChurn=samples.length>=8&&churn&&Math.abs(midpoint.land-first.land)<=landTolerance&&Math.abs(last.land-midpoint.land)<=landTolerance;
+ const reassessmentSignal=persistentChurn&&weakEconomy&&!preparing&&delta.incomeShare<=0;
+ return {dimensions,persistentChurn,reassessmentSignal,status,samples,delta,captures,losses,turnover,netEfficiency,attackLosses,defenseLosses,breaks,regionalTurns,preparing,declining,churn};
 }

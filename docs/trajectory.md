@@ -8,3 +8,5 @@ Next: verify the observer against actual engine checkpoint kinds and campaign da
 The observer lives in `tools/trajectory.mjs` until runtime integration, keeping the offline release asset manifest unchanged.
 
 Validation uses the engine's actual `kind: 'round'` checkpoints (not `round-end`). The study records per-faction rolling observations without changing AI behavior.
+
+Refinement: retain the original responsive label for comparability; expose independent economic, territorial, military and relative dimensions. A separate conservative reassessment signal requires eight completed rounds, repeated turnover, limited net land change in both halves, no regional income, no regular-income growth, no substantial army accumulation and no relative income-share gain. This is a hypothesis, not proof of a bad strategy. Disruption counts remain visible. No hysteresis or forced stability.
