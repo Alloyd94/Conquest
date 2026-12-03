@@ -1,4 +1,4 @@
-name: Awareness IV.2.7a investment scenarios
+name: Awareness IV.2.7a investment horizon scenarios
 on:
   push:
     branches: [dev]

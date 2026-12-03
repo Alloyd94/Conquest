@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {strategicAssessment} from '../tools/strategic-assessment.mjs';
-import {regionalInvestments} from '../tools/regional-investment.mjs';
+import {regionalInvestments,investmentReturns} from '../tools/regional-investment.mjs';
 import {comparePersonalities} from '../tools/personality-interpretation.mjs';
 const world=JSON.parse(readFileSync(new URL('../maps/world-classic.json',import.meta.url)));
 function board(map,own,stacks={}){
@@ -58,4 +58,44 @@ test('regional alternatives are deterministic, shared and separately attributed'
  assert.deepEqual(evalFor('Economist').evidence,evalFor('Balanced').evidence);
  assert.ok(evalFor('Economist').terms.economy>evalFor('Balanced').terms.economy);
  assert.ok(Number.isFinite(evalFor('Economist').score));
+});
+
+test('conditional horizon arithmetic includes preparation delay, acquisition and upkeep once',()=>{
+ const r=investmentReturns({bonus:2,income:3,captureCost:5,defenseProxy:2,additional:4,missingCount:2});
+ assert.equal(r.delay,2);assert.equal(r.establishmentCost,7);
+ assert.deepEqual(r.horizons.map(h=>h.paidRounds),[1,4,8]);
+ assert.deepEqual(r.horizons.map(h=>h.grossIncome),[2,8,16]);
+ assert.deepEqual(r.horizons.map(h=>h.delayedIncome),[4,4,4]);
+ for(const h of r.horizons)assert.equal(h.net,h.grossIncome-r.establishmentCost-h.upkeep);
+ assert.ok(r.horizons[2].net>r.horizons[0].net);
+});
+test('return horizon distinguishes cheap development from prohibitive acquisition',()=>{
+ const cheap=investmentReturns({bonus:2,income:3,captureCost:4,defenseProxy:2,additional:0});
+ const expensive=investmentReturns({bonus:2,income:3,captureCost:40,defenseProxy:2,additional:30});
+ assert.ok(cheap.benefit>expensive.benefit);assert.ok(expensive.cost>cheap.cost);
+ assert.equal(expensive.benefit,0);
+ assert.ok(expensive.horizons.every(h=>h.net<0));
+});
+test('regional source threat does not count another planned capture twice',()=>{
+ const r=brazil(world,south());
+ assert.equal(r.independent,0);
+ assert.equal(r.surplus,7);
+});
+test('Economist recognizes a modest affordable two-capture economic operation',()=>{
+ const map={schemaVersion:1,territories:[{id:'a',region:'H'},{id:'b',region:'R'},{id:'c',region:'R'},{id:'d',region:'S'}],regions:[{id:'H',bonus:0},{id:'R',bonus:2},{id:'S',bonus:0}],edges:[['a','b'],['b','c'],['a','d']]};
+ const s=board(map,['a'],{a:9,b:1,c:1,d:1});
+ const best=()=>comparePersonalities(map,s,0).interpretations.find(i=>i.personality==='Economist').evaluations[0];
+ assert.equal(best().kind,'region');
+ s.territories.c.troops=40;
+ assert.notEqual(best().kind,'region');
+});
+test('productive waiting differs from stagnant waiting without inventing new income',()=>{
+ const s=south(),stagnant=comparePersonalities(world,s,0);
+ const own=world.territories.filter(t=>t.region==='F').map(t=>t.id).concat('siam');
+ const t=board(world,own,{siam:40,india:10});
+ t.checkpoints=Array.from({length:8},(_,i)=>({kind:'round',round:i+1,factions:[{id:0,territories:5,troops:44,baseIncome:3,regionalIncome:2},{id:1,territories:37,troops:70,baseIncome:12,regionalIncome:4}]}));
+ const productive=comparePersonalities(world,t,0);
+ const hold=r=>r.interpretations.find(i=>i.personality==='Architect').evaluations.find(e=>e.id==='hold');
+ assert.ok(hold(productive).score>hold(stagnant).score);
+ assert.equal(hold(productive).terms.economy,0);
 });
