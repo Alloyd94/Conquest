@@ -1,0 +1,77 @@
+name: Strategic inaction ablation study
+on:
+  push:
+    branches: [dev]
+    paths: ['.github/workflows/inaction-ablation.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ablation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: [alpha25, no-defensive-veto, legacy-attack, legacy-movement, legacy-attack-movement, alpha18, alpha24]
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Apply isolated experimental policy
+        env:
+          VARIANT: ${{ matrix.variant }}
+        run: |
+          git show 25af64026724df0c2047ef6d64def46db6961e5f:js/ai.js > /tmp/alpha24-ai.js
+          if [ "$VARIANT" = alpha18 ]; then
+            git archive 259c8a683d64c355878fb6d80c482b4b65d2ebca js | tar -x
+          elif [ "$VARIANT" = alpha24 ]; then
+            git archive 25af64026724df0c2047ef6d64def46db6961e5f js | tar -x
+          else
+            node --input-type=module <<'JS'
+          import {readFileSync,writeFileSync} from 'node:fs';
+          import assert from 'node:assert/strict';
+          const variant=process.env.VARIANT;
+          let s=readFileSync('js/ai.js','utf8'),old=readFileSync('/tmp/alpha24-ai.js','utf8');
+          function replace(src,a,b){assert.equal(src.split(a).length,2,'Unique ablation anchor: '+a);return src.replace(a,b);}
+          function block(src,start,end){const a=src.indexOf(start),b=src.indexOf(end,a);assert.ok(a>=0&&b>a);return src.slice(a,b);}
+          if(variant==='no-defensive-veto'){
+            const path='js/attack-planner.js';
+            writeFileSync(path,replace(readFileSync(path,'utf8'),'if(defense.dangerous)continue;','// Experiment only: omit absolute defensive veto.'));
+          }
+          if(['legacy-attack','legacy-attack-movement'].includes(variant)){
+            s=replace(s,'const plan=chooseStrategicAttack(map,s,c,c.disruptor?disruptorCandidates(c,0,true):candidates(c,true));','const plan=c.disruptor?disruptorCandidates(c,0,true)[0]:candidates(c,true)[0];');
+            s=replace(s,'if(!plan||s.aiTurn.rolls>=map.territories.length*12)','if(!plan||plan.v<0||s.aiTurn.rolls>=map.territories.length*12)');
+            s=replace(s,'const battle=attack(map,s,plan.i,plan.j,{rng});battle.intent=plan.decision;','attack(map,s,plan.i,plan.j,{rng});');
+          }
+          if(['legacy-movement','legacy-attack-movement'].includes(variant)){
+            const helper=block(old,'function fortifyChoice(','// One bounded');
+            s=replace(s,'// One bounded',helper+'// One bounded');
+            s=replace(s,block(s,'if(s.pendingAdvance){','if(!s.aiTurn'),block(old,'if(s.pendingAdvance){','if(!s.aiTurn'));
+            s=replace(s,block(s,"if(s.phase==='fortify'){","throw Error('Unknown AI phase"),block(old,"if(s.phase==='fortify'){","throw Error('Unknown AI phase"));
+          }
+          writeFileSync('js/ai.js',s);
+          JS
+          fi
+      - name: Replay matched failure campaigns
+        env:
+          VARIANT: ${{ matrix.variant }}
+        run: |
+          set -o pipefail
+          node tools/movement-regression.mjs | tee ablation.jsonl
+          node --input-type=module <<'JS'
+          import {readFileSync} from 'node:fs';
+          for(const line of readFileSync('ablation.jsonl','utf8').trim().split('\n')){
+            const x=JSON.parse(line.slice('MOVEMENT_REGRESSION '.length));
+            const last=x.windows.filter(w=>w.rolls>0).at(-1);
+            console.log('ABLATION_SUMMARY '+JSON.stringify({variant:x.variant,map:x.spec.map,seed:x.spec.seed,...x.result,largestStack:Math.max(...x.final.map(t=>t.troops)),lastActiveWindow:last??null,totalRolls:x.windows.reduce((n,w)=>n+w.rolls,0),totalCaptures:x.windows.reduce((n,w)=>n+w.captures,0)}));
+          }
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: inaction-${{ matrix.variant }}
+          path: ablation.jsonl
