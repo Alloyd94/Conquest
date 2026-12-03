@@ -87,7 +87,10 @@ function candidates(c,ready){
  if(ready&&((a<normal&&!urgent)||a-Math.max(1,d*.8)<Math.min(2,r-1)))continue;
  const extra=c.architect?architectAttack(c,i,j,ready):0;
  if(extra===-Infinity)continue;
- const cost=c.architect?0:d*.2+Math.max(0,r-1)*.35;
+ // Evaluate costs in proportion to the available stack. Preserve the old
+ // scoring at opening scale; a large reserve is affordable if the army can
+ // both pay for the attack and leave troops behind.
+ const cost=c.architect?0:(d*.2+Math.max(0,r-1)*.35)/Math.max(1,a/24);
  result.push({i,j,v:targetValue(c,j)+Math.min(4,a/d)*1.6-cost+extra+awarenessValue(c,i,j)+objectiveValue(c,i,j)+(urgent?.score??0),urgent:!!urgent,survival:!!urgent?.survival});
  }return result.sort((a,b)=>b.v-a.v);
 }

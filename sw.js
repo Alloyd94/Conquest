@@ -71,7 +71,7 @@ const hashes={
   "icons/conquest.svg": "07ff042078d4e05d5e1e61e2fdc00256aa71990a",
   "icons/conquest-192.png": "c88a10411c7bd48317cbe0c7d98d2f755628e517",
   "icons/conquest-512.png": "23c47765ec46ee78cc11be89068c6e00e014d642",
-  "js/ai.js": "1883cab7310d8eac7443e8bd1d5592a44a0c6c27",
+  "js/ai.js": "189707c649ca6a4df96c4f8658547d1973f64d37",
   "js/architect.js": "b7dcb938f2dbeca1819fe15e4eabb2628682a9db",
   "js/backup-view.js": "e31840be7a90619135056c34060781b03dc3d7d5",
   "js/backup.js": "901a07fe780fdf568ee85322f27952db612812d3",

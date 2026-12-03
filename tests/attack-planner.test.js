@@ -67,3 +67,22 @@ test('overwhelming surplus can attack despite projected independent exposure',()
  const plan=chooseStrategicAttack(map,s,ctx(s),[{i:'gate',j:'target',v:20}]);
  assert.ok(plan);assert.equal(JSON.stringify(s),before);
 });
+
+test('Balanced can spend a small fraction of a large stack without abandoning a reserve',()=>{
+ const s=fixture('Balanced',{gate:2000,target:100,side:400,far:80});
+ const before=s.events.length;
+ assert.ok(aiStep(map,s,()=>.5));
+ validateState(map,s);
+ const battle=s.events.slice(before).find(e=>e.type==='battle');
+ assert.equal(battle?.from,'gate');
+ assert.equal(battle?.to,'target');
+ assert.ok(battle.intent.sourceTroops>=240);
+});
+
+test('large absolute army size does not bypass normal attack readiness at parity',()=>{
+ const s=fixture('Balanced',{gate:2000,target:2000,side:2000,far:1});
+ assert.ok(aiStep(map,s,()=>.5));
+ validateState(map,s);
+ assert.equal(s.phase,'fortify');
+ assert.ok(!s.events.some(e=>e.type==='battle'));
+});
