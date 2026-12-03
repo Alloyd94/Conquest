@@ -22,9 +22,18 @@ test('all seven personalities use identical alternatives and retain every strate
  }
 });
 test('isolated equal-scale benefits distinguish specialist preferences',()=>{
- for(const [p,want] of Object.entries({Consolidator:'cohesion',Disruptor:'denial',Geographer:'access',Economist:'economy',Architect:'security'})){
+ for(const [p,want] of Object.entries({Consolidator:'cohesion',Disruptor:'denial',Geographer:'access',Economist:'economy'})){
   assert.equal(evaluate(p).evaluations[0].id,want,p);
  }
+});
+test('Architect values defensible economic development over isolated security, but prefers security to exposed development',()=>{
+ const options=[candidate('secure-economy',{economicGain:1,defendability:1}),candidate('security',{security:1},'defend'),candidate('exposed-economy',{economicGain:1,defendability:.2,exposure:2})];
+ const architect=evaluate('Architect',options).evaluations;
+ assert.deepEqual(architect.map(x=>x.id),['secure-economy','security','exposed-economy']);
+ const economist=evaluate('Economist',options).evaluations;
+ const term=(xs,id,k)=>xs.find(x=>x.id===id).terms[k];
+ assert.ok(term(architect,'security','security')>term(economist,'security','security'));
+ assert.ok(term(architect,'secure-economy','interaction')>term(architect,'exposed-economy','interaction'));
 });
 test('everyone can agree on overwhelming opportunity outside their specialization',()=>{
  const options=[...alternatives,candidate('exceptional',{economicGain:3,denial:3,access:2,cohesion:2,security:2})];
