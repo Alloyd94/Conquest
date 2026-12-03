@@ -3,9 +3,10 @@ import {adjacency,attack,advanceTroops,fortify,connected} from './combat.js';
 import {bestSet,exchange} from './cards.js';
 
 import {PROFILES} from './personalities.js';
-import {assessWorld,awarenessValue,preparation} from './awareness.js';
-import {strategicObjective,objectiveValue,strategicPreparation} from './strategy.js';
-import {commitment,committedDeployment,committedFortification} from './commitment.js';
+import {reinforcementPlan} from './reinforcement-planner.js';
+import {assessWorld,awarenessValue} from './awareness.js';
+import {strategicObjective,objectiveValue} from './strategy.js';
+import {commitment,committedFortification} from './commitment.js';
 import {urgentAttack,survivalPressure,survivalAttack} from './urgency.js';
 import {disruptorPlan} from './disruptor.js';
 import {frontier,architectRegion,architectDraft,architectReserve,architectAttack,architectDefense,architectOffense} from './architect.js';
@@ -144,28 +145,14 @@ export function aiStep(map,s,rng=Math.random){
  if(!s.aiTurn.commitmentChecked){s.aiTurn.commitmentChecked=true;const p=commitment(c);player.commitment=p?{region:p.region,i:p.i,j:p.j}:null;}
  if(!s.aiTurn.cardChecked){s.aiTurn.cardChecked=true;if(maybeExchange(c))return true;}
  if(s.reinforcements>0){
- const interventionPlan=preparation(c,s.reinforcements);
- if(interventionPlan){deploy(s,interventionPlan.i,interventionPlan.need);return true;}
- const committed=committedDeployment(c,s.reinforcements);
- if(committed){s.aiTurn.commitmentBudget=committed.cap;s.aiTurn.commitmentSpent=(s.aiTurn.commitmentSpent??0)+committed.n;deploy(s,committed.i,committed.n);return true;}
- const strategicPlan=strategicPreparation(c,s.reinforcements);
- if(strategicPlan){deploy(s,strategicPlan.i,strategicPlan.need);return true;}
- if(c.disruptor){
- const turn=s.aiTurn;turn.defenseBudget??=Math.floor(s.reinforcements*.33);turn.defenseSpent??=0;
- const vulnerable=c.land.filter(i=>c.enemies(i).length&&c.held[c.byId[i].region]===c.p&&c.t[i].troops<c.reserve(i)).sort((a,b)=>(c.reserve(b)-c.t[b].troops)-(c.reserve(a)-c.t[a].troops));
- const remaining=turn.defenseBudget-turn.defenseSpent;
- if(vulnerable.length&&remaining>0){const i=vulnerable[0],n=Math.min(s.reinforcements,remaining,c.reserve(i)-c.t[i].troops);turn.defenseSpent+=n;deploy(s,i,n);return true;}
- const plan=disruptorPlan(c,s.reinforcements);deploy(s,plan?.i??c.land[0],s.reinforcements);return true;
- }
- if(c.architect){
- const turn=s.aiTurn;turn.defenseBudget??=Math.floor(s.reinforcements*.5);turn.defenseSpent??=0;
- const defense=architectDefense(c),remaining=turn.defenseBudget-turn.defenseSpent;
- if(defense!==undefined&&remaining>0){const n=Math.min(s.reinforcements,remaining,Math.max(1,c.reserve(defense)-c.t[defense].troops));turn.defenseSpent+=n;deploy(s,defense,n);return true;}
- const plan=architectOffense(c,s.reinforcements);deploy(s,plan?.i??c.land[0],s.reinforcements);return true;
- }
- const plan=candidates(c,false)[0],v=c.land.filter(i=>c.enemies(i).length&&c.held[c.byId[i].region]===c.p&&c.t[i].troops<c.reserve(i)).sort((a,b)=>(c.reserve(b)-c.t[b].troops)-(c.reserve(a)-c.t[a].troops));
- const i=v[0]??plan?.i??c.land[0],n=v.length?Math.min(s.reinforcements,Math.max(1,c.reserve(i)-c.t[i].troops)):s.reinforcements;
- deploy(s,i,n);return true;
+ const plan=reinforcementPlan(map,s,c);
+ if(!plan)throw Error('No legal reinforcement investment');
+ deploy(s,plan.i,plan.n);
+ // Persist compact evidence on the existing deploy event for later studies.
+ const event=s.events.at(-1);
+ event.investment={id:plan.id,kind:plan.kind,priority:plan.priority,score:plan.score,need:plan.need,alternatives:plan.alternatives};
+ if(plan.j!==undefined)event.investment.target=plan.j;
+ return true;
  }beginAttack(s);return true;
  }
  if(s.phase==='attack'){

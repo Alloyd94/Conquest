@@ -1,0 +1,18 @@
+name: Awareness IV.2.7b reinforcement scenarios
+on:
+  push:
+    branches: [dev]
+    paths: ['js/reinforcement-planner.js', 'tests/reinforcement-planner.test.js', 'tools/reinforcement-scenarios.mjs', '.github/workflows/reinforcement-scenarios.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scenarios:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node --test tests/reinforcement-planner.test.js
+      - run: node tools/reinforcement-scenarios.mjs
