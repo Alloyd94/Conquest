@@ -1,8 +1,8 @@
-name: Awareness IV.2.7b reinforcement scenarios
+name: Awareness IV.2.7b operational continuity scenarios
 on:
   push:
     branches: [dev]
-    paths: ['js/reinforcement-planner.js', 'tests/reinforcement-planner.test.js', 'tools/reinforcement-scenarios.mjs', '.github/workflows/reinforcement-scenarios.yml']
+    paths: ['js/operational-intent.js', 'js/reinforcement-planner.js', 'tests/reinforcement-planner.test.js', 'tools/reinforcement-scenarios.mjs', '.github/workflows/reinforcement-scenarios.yml']
   workflow_dispatch:
 permissions:
   contents: read

@@ -6,6 +6,7 @@ import {aiStep} from '../js/ai.js';
 import {validateLoadedState} from '../js/save-validation.js';
 import {adjacency} from '../js/combat.js';
 import {reinforcementPlan} from '../js/reinforcement-planner.js';
+import {currentInvestments,fundedObjectives,overlapFor,recordInvestment} from '../js/operational-intent.js';
 import {PROFILES} from '../js/personalities.js';
 const world=JSON.parse(readFileSync(new URL('../maps/world-classic.json',import.meta.url)));
 function fixture(map,own,stacks,personality='Economist',budget=3){
@@ -54,4 +55,43 @@ test('setup and human turns cannot enter reinforcement planner',()=>{
  const s=fixture(mini,['a'],{a:3},'Economist',3);
  s.phase='deployment';assert.equal(reinforcementPlan(mini,s,context(mini,s)),null);
  s.phase='reinforce';s.players[0].type='human';assert.equal(aiStep(mini,s,()=>.5),false);
+});
+
+test('funded regional prospects suppress duplicate economic investment without banning independent local attacks',()=>{
+ const full={id:'region:R:a>b',from:'a',to:'b',score:2,prospect:{region:'R',completePocket:true,missing:['b','c']}};
+ const duplicate={...full,from:'d',to:'c'};
+ const funded=fundedObjectives([full,duplicate],e=>e.from==='a'?0:5);
+ assert.deepEqual(overlapFor(duplicate,funded,.1),{duplicateRegion:true,coveredTarget:true});
+ assert.deepEqual(overlapFor({from:'d',to:'c'},funded,.1),{duplicateRegion:false,coveredTarget:true});
+ assert.deepEqual(overlapFor({from:'d',to:'x'},funded,.1),{duplicateRegion:false,coveredTarget:false});
+ assert.equal(overlapFor(duplicate,funded,3).duplicateRegion,false);
+});
+test('ledger preserves purpose and totals across deployment actions and save roundtrip',()=>{
+ const s=fixture(world,['central-america','venezuela','peru'],{'central-america':12,'western-us':15,peru:8,brazil:4,argentina:3},'Economist',11);
+ let steps=0;
+ while(s.phase==='reinforce'){assert.ok(aiStep(world,s,()=>.5));assert.ok(++steps<=13);}
+ const records=currentInvestments(s);
+ assert.ok(records.length>0);assert.equal(records.reduce((n,r)=>n+r.spent,0),11);
+ assert.deepEqual(currentInvestments(JSON.parse(JSON.stringify(s))),records);
+ assert.ok(records.filter(r=>r.kind==='region').every(r=>r.region&&r.target));
+ assert.ok(records.filter(r=>r.kind==='defend'||r.kind==='preserve').every(r=>Array.isArray(r.protectedRegions)&&Array.isArray(r.threats)));
+ assert.equal(currentInvestments({...s,round:s.round+1}).length,0);
+ assert.equal(currentInvestments({...s,turn:1}).length,0);
+});
+test('larger budget does not purchase a fully funded South America objective twice',()=>{
+ for(const personality of PERSONALITIES){
+  const s=fixture(world,['central-america','venezuela','peru'],{'central-america':12,'western-us':15,peru:8,brazil:4,argentina:3},personality,11);
+  let steps=0;
+  while(s.phase==='reinforce'){assert.ok(aiStep(world,s,()=>.5));assert.ok(++steps<=13);}
+  const regional=currentInvestments(s).filter(r=>r.kind==='region'&&r.region==='B');
+  assert.ok(new Set(regional.map(r=>r.source)).size<=1,personality);
+  assert.equal(currentInvestments(s).reduce((n,r)=>n+r.spent,0),11);
+ }
+});
+test('defensive purpose is an asset record, not a permanent prohibition on attacking',()=>{
+ const s=fixture(world,world.territories.filter(t=>t.region==='F').map(t=>t.id).concat('siam'),{siam:22,india:33},'Architect',5);
+ s.aiTurn={player:0,round:s.round};
+ recordInvestment(s,{id:'defend:siam',kind:'defend',i:'siam',n:5,need:8,priority:1,protectedRegions:['F'],threats:['india']});
+ const [r]=currentInvestments(s);assert.deepEqual(r.protectedRegions,['F']);assert.deepEqual(r.threats,['india']);
+ assert.equal(r.estimatedRemaining,3);assert.equal(r.spent,5);assert.ok(!('attackForbidden' in r));
 });

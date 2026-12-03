@@ -4,6 +4,7 @@ import {bestSet,exchange} from './cards.js';
 
 import {PROFILES} from './personalities.js';
 import {reinforcementPlan} from './reinforcement-planner.js';
+import {recordInvestment} from './operational-intent.js';
 import {assessWorld,awarenessValue} from './awareness.js';
 import {strategicObjective,objectiveValue} from './strategy.js';
 import {commitment,committedFortification} from './commitment.js';
@@ -148,10 +149,14 @@ export function aiStep(map,s,rng=Math.random){
  const plan=reinforcementPlan(map,s,c);
  if(!plan)throw Error('No legal reinforcement investment');
  deploy(s,plan.i,plan.n);
+ recordInvestment(s,plan);
  // Persist compact evidence on the existing deploy event for later studies.
  const event=s.events.at(-1);
  event.investment={id:plan.id,kind:plan.kind,priority:plan.priority,score:plan.score,need:plan.need,alternatives:plan.alternatives};
  if(plan.j!==undefined)event.investment.target=plan.j;
+ if(plan.region!==undefined)event.investment.region=plan.region;
+ if(plan.protectedRegions)event.investment.protectedRegions=plan.protectedRegions;
+ if(plan.threats)event.investment.threats=plan.threats;
  return true;
  }beginAttack(s);return true;
  }
