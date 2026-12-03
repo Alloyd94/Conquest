@@ -30,11 +30,17 @@ test('breakthrough reveals nearby income without crediting an unbroken bonus as 
  assert.equal(a.deniedIncome,0);assert.ok(a.nextThreatenedRegions.includes('F'));assert.equal(a.nextThreatenedIncome,2);
  assert.ok(a.nextEnemyTerritories.includes('indonesia'));assert.ok(a.newEnemyFronts.includes('indonesia'));
 });
-test('capture can deny income while weakening the attackers remaining frontier',()=>{
+test('capture in an already incomplete enemy region cannot deny its bonus',()=>{
  const s=board(['central-america',...south],{'central-america':20,'western-us':3,'eastern-us':15});
  const a=breakthroughExposure(map,s,0,'central-america','western-us',{sourceTroops:2,targetTroops:15});
- assert.equal(a.deniedIncome,5);assert.ok(a.brokenRegions.includes('A'));
+ assert.equal(a.deniedIncome,0);assert.ok(!a.brokenRegions.includes('A'));
  assert.ok(a.weakerOwnFronts.includes('central-america'));
+});
+test('capture can break a genuinely held bonus while weakening the attackers remaining frontier',()=>{
+ const s=board(['venezuela','peru','argentina'],{venezuela:20,'central-america':3,brazil:15});
+ const a=breakthroughExposure(map,s,0,'venezuela','central-america',{sourceTroops:2,targetTroops:15});
+ assert.equal(a.deniedIncome,5);assert.ok(a.brokenRegions.includes('A'));
+ assert.ok(a.weakerOwnFronts.includes('venezuela'));
 });
 test('hypothetical capture is deterministic and read-only',()=>{
  const s=board(['central-america',...south],{'central-america':20});
