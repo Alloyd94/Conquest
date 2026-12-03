@@ -2,7 +2,7 @@
 // No scoring, RNG, state mutation, or changes to AI decisions.
 export function strategicTrajectory(state,p,{window=8}={}){
  const end=state.round-1;
- const snapshots=(state.checkpoints??[]).filter(s=>s.kind==='round-end'&&s.round<=end&&s.round>end-window).sort((a,b)=>a.round-b.round);
+ const snapshots=(state.checkpoints??[]).filter(s=>s.kind==='round'&&s.round<=end&&s.round>end-window).sort((a,b)=>a.round-b.round);
  const samples=snapshots.map(s=>{
   const f=s.factions?.find(f=>f.id===p);
   if(!f)return null;

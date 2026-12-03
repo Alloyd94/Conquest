@@ -6,3 +6,5 @@ Status labels: progressing, accumulating, declining, stagnating, stable, elimina
 Next: verify the observer against actual engine checkpoint kinds and campaign data; evaluate false positives before integrating into objectives, reserves or allocation. Functional defensive value and strategic exposure remain separate stages.
 
 The observer lives in `tools/trajectory.mjs` until runtime integration, keeping the offline release asset manifest unchanged.
+
+Validation uses the engine's actual `kind: 'round'` checkpoints (not `round-end`). The study records per-faction rolling observations without changing AI behavior.

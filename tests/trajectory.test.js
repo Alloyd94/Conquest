@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {strategicTrajectory} from '../tools/trajectory.mjs';
 function state(lands,troops,regional=0){
- return {round:lands.length+1,checkpoints:lands.map((land,i)=>({kind:'round-end',round:i+1,factions:[{id:0,territories:land,troops:troops[i],baseIncome:Math.max(3,Math.floor(land/3)),regionalIncome:regional},{id:1,territories:40-land,troops:50,baseIncome:Math.floor((40-land)/3),regionalIncome:4}]})),events:[]};
+ return {round:lands.length+1,checkpoints:lands.map((land,i)=>({kind:'round',round:i+1,factions:[{id:0,territories:land,troops:troops[i],baseIncome:Math.max(3,Math.floor(land/3)),regionalIncome:regional},{id:1,territories:40-land,troops:50,baseIncome:Math.floor((40-land)/3),regionalIncome:4}]})),events:[]};
 }
 test('repeated exchanges without growth signal stagnation',()=>{
  const s=state([5,5,5,5,5],[20,20,20,20,20]);
@@ -29,3 +29,5 @@ test('current-round events cannot leak into completed history',()=>{
  const s=state([5,5,5,5],[20,20,20,20]);s.events.push({type:'battle',round:5,player:0,defender:1,captured:true,attackerLoss:2,defenderLoss:1});
  assert.equal(strategicTrajectory(s,0).captures,0);
 });
+
+test('initial checkpoint is not a completed round',()=>{const s=state([5,5,5],[20,20,20]);s.checkpoints.unshift({...s.checkpoints[0],kind:'initial',round:0});assert.equal(strategicTrajectory(s,0).status,'insufficient-history');});
