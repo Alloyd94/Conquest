@@ -32,10 +32,12 @@ test('defensive army can remove a threat and improve security',()=>{
  const plan=chooseStrategicAttack(map,s,ctx(s),[{i:'gate',j:'target',v:2}]);
  assert.equal(plan?.decision.mode,'offensive-defense');
 });
-test('newly exposed strong hostile army makes the same attack dangerous',()=>{
+test('projected danger remains evidence but cannot veto a high-value attack',()=>{
  const s=fixture('Architect',{far:50});
  assert.equal(evaluate(s).dangerous,true);
- assert.equal(chooseStrategicAttack(map,s,ctx(s),[{i:'gate',j:'target',v:20}]),null);
+ const plan=chooseStrategicAttack(map,s,ctx(s),[{i:'gate',j:'target',v:20}]);
+ assert.ok(plan);assert.equal(plan.decision.defense.dangerous,true);
+ assert.equal(chooseStrategicAttack(map,s,ctx(s),[{i:'gate',j:'target',v:-20}]),null);
 });
 test('independent threat can make abandoning the source unsafe',()=>{
  const s=fixture('Architect',{side:20});
@@ -56,4 +58,12 @@ test('live attack decisions produce legal rolls and serializable diagnostic evid
   if(battle){assert.ok(battle.intent);assert.equal(battle.rolls,1);assert.deepEqual(JSON.parse(JSON.stringify(s)),s);}
   else assert.equal(s.phase,'fortify');
  }
+});
+
+test('overwhelming surplus can attack despite projected independent exposure',()=>{
+ const s=fixture('Architect',{gate:2000,target:100,side:400});
+ const before=JSON.stringify(s);
+ assert.equal(evaluate(s).dangerous,true);
+ const plan=chooseStrategicAttack(map,s,ctx(s),[{i:'gate',j:'target',v:20}]);
+ assert.ok(plan);assert.equal(JSON.stringify(s),before);
 });

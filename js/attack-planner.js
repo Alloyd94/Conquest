@@ -59,7 +59,7 @@ export function chooseStrategicAttack(map,state,c,eligible){
   if(!projection){if(base.v>=0)options.push({...base,rank:base.v,decision:{mode:'legacy-risk',hold}});continue;}
   const after=strategicExposure(map,projection.next,c.p);
   const defense=defenseConsequence(before,after,records,i,j);
-  if(defense.dangerous)continue;
+  // Alpha.26: exposure is evidence, not an absolute veto. Existing interpretation scores retain exposure and cost.
   const region=c.byId[j].region;
   const matching=records.filter(r=>r.source===i&&(r.kind==='capture'&&r.target===j||r.kind==='region'&&r.region===region));
   const regional=byId.get('region:'+region+':'+i+'>'+j);
