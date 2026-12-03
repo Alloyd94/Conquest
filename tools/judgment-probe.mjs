@@ -1,0 +1,3 @@
+import {stoppingValue,compareAllocations} from './comparative-judgment.mjs';
+for(const attackers of [1,2,5,9,19,39])for(const captureReturn of [1,4,8,15])console.log('JUDGMENT_PROBE '+JSON.stringify({attackers,defenders:5,captureReturn,...stoppingValue({attackers,defenders:5,captureReturn})}));
+for(const ownLossPrice of [.5,1,2])console.log('JUDGMENT_PROBE '+JSON.stringify({ownLossPrice,allocation:compareAllocations({budget:5,ownLossPrice,options:[{id:'route',attackers:20,defenders:[5,5,5],stepReturns:[8,8,8],additional:5},{id:'peripheral',attackers:3,defenders:[1],stepReturns:[4],additional:5}]})}));
