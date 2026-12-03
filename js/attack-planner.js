@@ -1,6 +1,6 @@
 // IV.2.7c: bounded comparative attack evaluation. No combat or state mutation.
 import {interpretationEvidence,interpretEvidence} from './personality-interpretation.js';
-import {currentInvestments} from './operational-intent.js';
+import {positionedInvestments} from './operational-intent.js';
 import {strategicExposure} from './strategic-exposure.js';
 const clamp=(v,lo=0,hi=1)=>Math.max(lo,Math.min(hi,v));
 const max=xs=>Math.max(0,...xs);
@@ -47,7 +47,7 @@ export function chooseStrategicAttack(map,state,c,eligible){
  if(!eligible.length)return null;
  const evidence=interpretationEvidence(map,state,c.p),personality=state.players[c.p].personality;
  const interpreted=interpretEvidence(evidence,personality),hold=interpreted.evaluations.find(e=>e.kind==='hold').score;
- const records=currentInvestments(state,c.p),before=strategicExposure(map,state,c.p);
+ const records=positionedInvestments(state,c.p),before=strategicExposure(map,state,c.p);
  const byId=new Map(interpreted.evaluations.map(e=>[e.id,e]));
  const options=[];
  for(const base of eligible){

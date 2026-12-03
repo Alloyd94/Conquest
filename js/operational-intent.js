@@ -43,3 +43,27 @@ export function recordInvestment(state,plan){
  record.estimatedRemaining=Math.max(0,plan.need-plan.n);
  return record;
 }
+
+// Inherited purpose is a reference to the original investment, never a second
+// expenditure. Preserve the original ledger and expose a current-position view.
+export function positionedInvestments(state,p=state.turn){
+ const records=currentInvestments(state,p),links=state.aiTurn?.player===p&&state.aiTurn?.round===state.round?state.aiTurn.purposePositions??[]:[];
+ return [...records,...links.flatMap(l=>{
+  const r=records.find(r=>r.id===l.id);
+  return r&&state.territories[l.source]?.owner===p&&l.source!==r.source?[{...r,source:l.source,spent:0,inherited:true}]:[];
+ })];
+}
+export function inheritPurpose(state,from,to){
+ const turn=state.aiTurn;
+ if(!turn||turn.player!==state.turn||turn.round!==state.round)return [];
+ const records=positionedInvestments(state).filter(r=>r.source===from);
+ const links=turn.purposePositions??(turn.purposePositions=[]);
+ const inherited=[];
+ for(const r of records){
+  if(r.kind==='capture'&&r.target===to)continue; // completed local purpose
+  if(r.kind==='region'&&!r.region)continue;
+  if(!links.some(l=>l.id===r.id&&l.source===to))links.push({id:r.id,source:to});
+  inherited.push(r.id);
+ }
+ return [...new Set(inherited)];
+}
