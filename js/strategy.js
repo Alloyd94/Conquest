@@ -1,3 +1,4 @@
+import {reconsiderObjective} from './reassessment.js';
 // Global Awareness II: bounded economic alternatives, using only public board state.
 // Evaluate an entire candidate region, not merely the next cheap capture.
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
@@ -31,7 +32,7 @@ export function strategicObjective(c){
  const weight=preferences[player.personality]??.85;
  // Keep existing objectives unless the alternative is materially more viable.
  // Completion proximity is discounted by effort, so a costly near-completion is not a sunk-cost trap.
- if(old&&best.id!==old.id&&best.score-old.score<2.5/weight)return old;
+ if(old&&best.id!==old.id&&best.score-old.score<2.5/weight)return reconsiderObjective(c,prospects,2.5/weight)??old;
  return best;
 }
 export function objectiveValue(c,i,j,budget=0){
