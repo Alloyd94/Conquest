@@ -289,9 +289,16 @@ try{
   breakAsset=false;
   await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();await reg.update();});
   await page.waitForFunction(async()=>!!(await navigator.serviceWorker.getRegistration()).waiting,{},{timeout:30000});
-  const context=page.context();await page.goto('about:blank');
-  await page.waitForTimeout(1000);
-  await page.goto(url);await page.getByText(/v0.1.0-alpha.26/).waitFor({timeout:30000});
+  const context=page.context();
+  // A single fixed delay is not a synchronization point for worker activation.
+  // Release the old controlled client between retries; never force skipWaiting.
+  let upgraded=false;
+  for(let attempt=0;attempt<15;attempt++){
+   await page.goto('about:blank');await page.waitForTimeout(1000);
+   await page.goto(url);
+   if(await page.getByText(/v0.1.0-alpha.26/).isVisible()){upgraded=true;break;}
+  }
+  assert.ok(upgraded,'New offline release did not activate after releasing old client');
   await context.setOffline(true);
   try{await button(page,'Resume campaign').click();await visible(page.locator('#game'));assert.equal((await save(page)).id,saved.id);assert.deepEqual((await save(page)).state.territories,saved.state.territories);}
   finally{await context.setOffline(false);}
