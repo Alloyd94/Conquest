@@ -53,3 +53,38 @@ test('equal territorial and economic positions do not produce an artificial lead
  assert.equal(a.relative[0].troopGap,0);assert.equal(a.relative[0].landShare,.5);
  assert.ok(a.opportunities.every(x=>x.defender===1));assert.ok(!('target' in a));
 });
+
+test('shared hostile stack is counted once across two European frontier positions',()=>{
+ const s=board(europe,['eu-54','eu-59'],{'eu-55':33,'eu-54':10,'eu-59':12});
+ const a=strategicAssessment(europe,s,0),n=a.geography.threatNetworks.find(n=>n.fronts.includes('eu-54'));
+ assert.ok(n.fronts.includes('eu-59'));assert.equal(n.troops,22);
+ assert.ok(n.sharedThreats.includes('eu-55'));
+ assert.equal(n.hostiles.filter(h=>h.territory==='eu-55').length,1);
+ assert.equal(n.hostileTroops,n.hostiles.reduce((v,h)=>v+h.troops,0));
+ assert.equal(a.availability.largestNetworkShare,1);
+});
+test('absolute gains and falling income share coexist',()=>{
+ const s=board(world,['central-america','venezuela','peru']);
+ s.checkpoints=Array.from({length:8},(_,i)=>({kind:'round',round:i+1,factions:[
+ {id:0,territories:3,troops:3+i,baseIncome:3,regionalIncome:0},
+ {id:1,territories:39,troops:40+i,baseIncome:13,regionalIncome:i}]}));
+ const a=strategicAssessment(world,s,0);
+ assert.equal(a.relativeContext.absoluteGainRelativeDecline,true);
+ assert.equal(a.relativeContext.absoluteIncomeDelta,0);
+ assert.ok(a.relativeContext.incomeShareDelta<0);
+});
+test('capture geometry identifies new frontier obligations without assuming combat success',()=>{
+ const s=board(world,['central-america','venezuela','peru']);
+ const a=strategicAssessment(world,s,0);
+ const o=a.opportunities.find(x=>x.from==='peru'&&x.to==='argentina');
+ assert.ok(o.sourceRemainsFrontier);assert.ok(o.targetIsFrontier);
+ assert.equal(o.frontierCountDelta,1);
+ assert.ok(o.networkFronts.includes('peru'));
+ assert.equal(o.attackableTroops,0);
+});
+test('frontier networks partition friendly frontier troops; interior availability is an upper bound',()=>{
+ const s=board(world,world.territories.filter(x=>x.region==='F').map(x=>x.id).concat('siam'),{siam:22});
+ const a=strategicAssessment(world,s,0);
+ assert.equal(a.geography.threatNetworks.reduce((v,n)=>v+n.troops,0),a.military.frontier);
+ assert.equal(a.availability.interiorAboveGarrison,0);
+});
