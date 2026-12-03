@@ -1,0 +1,8 @@
+# Awareness IV.2.3 — Strategic exposure (experimental)
+Guardrails: shared awareness, individual judgment; success earns advantages; persistence needs purpose; factions pursue their own victory. No automatic leader targeting, forced aggression, coalitions or policy changes.
+
+The read-only observer reports total, frontier and interior troops, largest stack, local hostile armies, direct and exclusively buffered regional entrances, and local coverage (defenders divided by the largest adjacent hostile stack minus its required garrison, floored at one). Coverage below one is a descriptive disparity, not combat odds or a recommendation. Regional bonuses are counted once per region. Exclusive buffers reuse IV.2.2; multi-gateway protection is not fully valued.
+
+The optional one-capture projection accepts explicit hypothetical surviving garrisons. It compares current and projected frontiers, immediate bonus denial, adjacent enemy territories and still-held regions newly reachable from the captured tile, weakened existing friendly fronts and newly weak friendly economic entrances. It does not assume a particular combat outcome or subsequent attack, predict enemy redeployment, simulate deeper routes, or assign a strategic score. New enemy frontier tiles measure geographic changes, not actual resource expenditure. No live AI imports, cache changes or save changes.
+
+Next: verify scenarios, then integrate evidence into IV.2.4 only after defining decision guardrails and evaluating counterfactual costs.
