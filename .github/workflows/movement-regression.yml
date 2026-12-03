@@ -1,0 +1,52 @@
+name: Awareness IV.2.7d regression diagnosis
+on:
+  push:
+    branches: [dev]
+    paths: ['tools/movement-regression.mjs','.github/workflows/movement-regression.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: [alpha24, alpha25, legacy-advance, legacy-fortify]
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Isolate movement decision changes
+        env:
+          VARIANT: ${{ matrix.variant }}
+        run: |
+          git show 25af64026724df0c2047ef6d64def46db6961e5f:js/ai.js > /tmp/alpha24-ai.js
+          if [ "$VARIANT" = alpha24 ]; then
+            git archive 25af64026724df0c2047ef6d64def46db6961e5f js | tar -x
+          elif [ "$VARIANT" = legacy-advance ] || [ "$VARIANT" = legacy-fortify ]; then
+            node --input-type=module <<'JS'
+          import {readFileSync,writeFileSync} from 'node:fs';
+          let s=readFileSync('js/ai.js','utf8'),old=readFileSync('/tmp/alpha24-ai.js','utf8');
+          if(process.env.VARIANT==='legacy-advance'){
+            const a=s.indexOf('if(s.pendingAdvance){'),b=s.indexOf('if(!s.aiTurn',a);
+            if(a<0||b<0)throw Error('Missing advance block');
+            s=s.slice(0,a)+old.slice(old.indexOf('if(s.pendingAdvance){'),old.indexOf('if(!s.aiTurn',old.indexOf('if(s.pendingAdvance){')))+s.slice(b);
+          }else{
+            const a=old.indexOf('function fortifyChoice('),b=old.indexOf('// One bounded',a);
+            s=s.replace('// One bounded',old.slice(a,b)+'// One bounded');
+            const start=s.indexOf("if(s.phase==='fortify'){"),end=s.indexOf("throw Error('Unknown AI phase",start);
+            const x=old.indexOf("if(s.phase==='fortify'){"),y=old.indexOf("throw Error('Unknown AI phase",x);
+            s=s.slice(0,start)+old.slice(x,y)+s.slice(end);
+          }
+          writeFileSync('js/ai.js',s);
+          JS
+          fi
+          node tools/movement-regression.mjs | tee regression.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: movement-${{ matrix.variant }}
+          path: regression.jsonl
