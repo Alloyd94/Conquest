@@ -2,6 +2,7 @@
 import {PERSONALITIES} from '../js/personalities.js';
 import {adjacency} from '../js/combat.js';
 import {strategicAssessment} from './strategic-assessment.mjs';
+import {regionalInvestments} from './regional-investment.mjs';
 const clamp=(x,lo=0,hi=1)=>Math.max(lo,Math.min(hi,x));
 const sum=a=>a.reduce((s,x)=>s+x,0);
 const max=a=>Math.max(0,...a);
@@ -17,7 +18,7 @@ export const INTERPRETATION=Object.freeze(Object.fromEntries(Object.entries({
  Architect:{economy:1.3,denial:.8,access:1.0,cohesion:1.1,security:1.8,exposure:1.5,cost:1.1,interaction:.65}
 }).map(([k,v])=>[k,Object.freeze(v)])));
 // Inputs are public evidence. No inference of hidden cards or enemy intentions.
-// All opportunities are one-capture investment comparisons, not combat forecasts.
+// Local captures and bounded regional investments are not combat forecasts.
 export function interpretationEvidence(map,state,p){
  const a=strategicAssessment(map,state,p),t=state.territories,adj=adjacency(map);
  const income=a.economy.income,scale=Math.max(3,income);
@@ -29,6 +30,7 @@ export function interpretationEvidence(map,state,p){
  const fragmentation=clamp((a.geography.components.length-1)/Math.max(1,own.territories/3));
  const weakEconomicGates=new Set(own.exposedRegions.flatMap(r=>r.weakGates));
  const economicExposure=clamp(sum(own.exposedRegions.filter(r=>r.weakGates.length).map(r=>r.bonus))/scale);
+ const regional=regionalInvestments(map,state,p,a);
  const candidates=a.opportunities.map(o=>{
   const linked=a.geography.components.filter(c=>adj[o.to].some(i=>c.territories.includes(i)));
   const otherThreat=max(o.independentThreats.map(h=>Math.max(0,h.troops-1)));
@@ -54,6 +56,20 @@ export function interpretationEvidence(map,state,p){
     ownSurplus,otherThreat,newThreat,completionIncome:o.potentialCompletionIncome,deniedIncome:o.immediateDenialIncome,frontierDelta:o.frontierCountDelta,linkedComponents:linked.length},
    feasibility:{canRoll:ownSurplus>=1,estimatedAdditionalTroops:preparation,conditionalOnCapture:true}};
  });
+ // A regional operation is a separate alternative, not extra credit added to
+ // every local capture. Only multi-capture connected pockets qualify.
+ for(const r of regional){
+  if(!r.completePocket||r.missing.length<2)continue;
+  const local=candidates.find(c=>c.from===r.from&&c.to===r.to),x=local.evidence;
+  const exposure=clamp(r.defenseProxy/scale,0,3)*.45+clamp(r.independent/scale)*clamp(a.geography.commitments.find(f=>f.territory===r.from).protectedIncome/scale);
+  // Count operation costs once, amortized against expected recurring benefit.
+  // No predicted gains in other regions, denial or connectivity after later captures.
+  candidates.push({id:'region:'+r.region+':'+r.from+'>'+r.to,kind:'region',from:r.from,to:r.to,defender:local.defender,region:r.region,prospect:r,
+   evidence:{...x,economicGain:clamp(r.potential,0,3),progress:0,denial:0,access:0,cohesion:0,security:0,
+    exposure,cost:clamp((r.captureCost+r.defenseProxy)/scale,0,6)*.35+clamp(r.incomeTurns,0,6)*.35,
+    defendability:1/(1+exposure),preparation:r.additional,captureCost:r.captureCost,completionIncome:r.bonus,deniedIncome:0},
+   feasibility:{canRoll:local.feasibility.canRoll,estimatedAdditionalTroops:r.additional,conditionalOnCapture:true,conditionalOnRegionalCompletion:true}});
+ }
  // Reinforcement alternatives include defensive investment and waiting, not only attacks.
  for(const f of a.geography.commitments){
   const deficit=Math.max(0,f.maxThreat-1-f.troops);
@@ -88,7 +104,7 @@ export function interpretEvidence(evidence,personality){
    security:weights.security*x.security,
    exposure:-weights.exposure*x.exposure,
    cost:-weights.cost*x.cost*.55,
-   context: o.kind==='capture'?.25*c.pressure*(x.economicGain+x.progress+x.denial):0,
+   context: (o.kind==='capture'||o.kind==='region')?.25*c.pressure*(x.economicGain+x.progress+x.denial):0,
    interaction:0
   };
   // Interactions express philosophy, not exclusive capabilities. Common terms
