@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {strategicAssessment} from '../tools/strategic-assessment.mjs';
 import {regionalInvestments,investmentReturns} from '../tools/regional-investment.mjs';
-import {comparePersonalities} from '../tools/personality-interpretation.mjs';
+import {comparePersonalities,interpretEvidence} from '../tools/personality-interpretation.mjs';
 const world=JSON.parse(readFileSync(new URL('../maps/world-classic.json',import.meta.url)));
 function board(map,own,stacks={}){
  return {round:9,territories:Object.fromEntries(map.territories.map(t=>[t.id,{owner:own.includes(t.id)?0:1,troops:stacks[t.id]??1}]))};
@@ -96,6 +96,23 @@ test('productive waiting differs from stagnant waiting without inventing new inc
  t.checkpoints=Array.from({length:8},(_,i)=>({kind:'round',round:i+1,factions:[{id:0,territories:5,troops:44,baseIncome:3,regionalIncome:2},{id:1,territories:37,troops:70,baseIncome:12,regionalIncome:4}]}));
  const productive=comparePersonalities(world,t,0);
  const hold=r=>r.interpretations.find(i=>i.personality==='Architect').evaluations.find(e=>e.id==='hold');
- assert.ok(hold(productive).score>hold(stagnant).score);
+ assert.ok(hold(productive).terms.security>hold(stagnant).terms.security);
  assert.equal(hold(productive).terms.economy,0);
+ assert.ok(hold(productive).terms.context<=0);
+});
+test('holding preservation and foregone opportunity are independent contributions',()=>{
+ const context={income:5,pressure:.7,economicExposure:0,fragmentation:0,regionalIncome:0,historyKnown:true,sampleRounds:8,regionalRounds:0};
+ const base={economicGain:0,progress:0,denial:0,access:0,cohesion:0,security:0,exposure:0,cost:0,defendability:1,rivalLead:0};
+ const hold={id:'hold',kind:'hold',evidence:base};
+ const score=(c,candidates)=>interpretEvidence({context:c,candidates},'Architect').evaluations.find(e=>e.id==='hold');
+ const stagnant=score(context,[hold]);
+ const productive={...context,regionalIncome:2,regionalRounds:8};
+ const preserved=score(productive,[hold]);
+ assert.ok(preserved.score>stagnant.score);
+ assert.equal(preserved.terms.economy,0);
+ const prospect={id:'region',kind:'region',evidence:base,prospect:{completePocket:true,bonus:2,returns:{delay:0,upkeepPerRound:.2,horizons:[{rounds:6,net:5}]}}};
+ const forgone=score(productive,[hold,prospect]);
+ assert.equal(forgone.terms.security,preserved.terms.security);
+ assert.ok(forgone.terms.context<0);
+ assert.ok(forgone.score<preserved.score);
 });
