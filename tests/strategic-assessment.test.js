@@ -90,7 +90,7 @@ test('frontier networks partition friendly frontier troops; interior availabilit
 });
 
 test('direct threats do not absorb distant defenders through a connected chain',()=>{
- const map={territories:['a','b','c','x','y'].map(id=>({id,region:'R'})),regions:[{id:'R',bonus:2}],edges:[['a','x'],['b','x'],['b','y'],['c','y']]};
+ const map={schemaVersion:1,territories:['a','b','c','x','y'].map(id=>({id,region:'R'})),regions:[{id:'R',bonus:2}],edges:[['a','x'],['b','x'],['b','y'],['c','y']]};
  const s=board(map,['a','b','c'],{a:12,b:10,c:20,x:33,y:8});
  const a=strategicAssessment(map,s,0);
  assert.equal(a.geography.threatNetworks.length,1);
@@ -99,7 +99,7 @@ test('direct threats do not absorb distant defenders through a connected chain',
  assert.equal(a.geography.directThreats.find(t=>t.hostile==='y').troops,30);
 });
 test('capture relieves every friendly frontier whose only hostile neighbor was target',()=>{
- const map={territories:['a','b','x','y'].map(id=>({id,region:'R'})),regions:[{id:'R',bonus:2}],edges:[['a','x'],['b','x'],['x','y']]};
+ const map={schemaVersion:1,territories:['a','b','x','y'].map(id=>({id,region:'R'})),regions:[{id:'R',bonus:2}],edges:[['a','x'],['b','x'],['x','y']]};
  const a=strategicAssessment(map,board(map,['a','b'],{a:10}),0);
  const o=a.opportunities.find(o=>o.from==='a'&&o.to==='x');
  assert.deepEqual(o.relievedFronts,['a','b']);assert.equal(o.frontierCountDelta,-1);
