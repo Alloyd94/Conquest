@@ -1,0 +1,18 @@
+name: Mathematical Foundations II
+on:
+  push:
+    branches: [dev]
+    paths: ['tools/resource-valuation.mjs','tools/resource-probe.mjs','tests/resource-valuation.test.js','.github/workflows/resource-valuation.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  properties:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node --test tests/resource-valuation.test.js
+      - run: node tools/resource-probe.mjs
