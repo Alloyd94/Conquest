@@ -1,0 +1,72 @@
+name: Scout isolated AI experiment
+on:
+  push:
+    branches: ['scout/ai-stagnation']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node --test
+      - run: npm install --no-save --package-lock=false playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: node browser/smoke.mjs
+  study:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        input: ['six-realms 3','six-realms 5','crown-isles 5','crown-isles 6','world-classic 4','world-classic 6','united-states 4','united-states 6','europe-balance-iii 6','europe-balance-iii 8','europe-balance-iii 12']
+        offset: [0, 10]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node tools/judgment-study.mjs ${{ matrix.input }} scaled-cost ${{ matrix.offset }} 10
+      - uses: actions/upload-artifact@v4
+        with:
+          name: experiment-${{ strategy.job-index }}
+          path: judgment-results/
+  summary:
+    runs-on: ubuntu-latest
+    needs: study
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: experiment-*
+          path: trial
+          merge-multiple: true
+      - run: gh run download 47157680879 --repo Alloyd94/Conquest -n judgment-summary -D baseline
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: |
+          python3 - <<'PY' | tee -a "$GITHUB_STEP_SUMMARY"
+          import json, pathlib, math
+          baseline=json.loads(pathlib.Path('baseline/judgment-summary.json').read_text())
+          rows=[r for p in pathlib.Path('trial').glob('*.json') for r in json.loads(p.read_text())]
+          def key(r): return (r['map'], r['n'], r['seed'])
+          fails={key(r) for r in baseline['failures'] if r['version']=='alpha26'}
+          assert len(rows)==len({key(r) for r in rows})==220
+          assert len(fails)==78 and fails <= {key(r) for r in rows}
+          def metrics(cases):
+              def p90(field): return sorted(r[field] for r in cases)[math.ceil(.9*len(cases))-1]
+              return dict(n=len(cases), alpha26=sum(key(r) not in fails for r in cases), trial=sum(r['finished'] for r in cases),
+                 recovered=sum(r['finished'] and key(r) in fails for r in cases),
+                 newly_unfinished=sum(not r['finished'] and key(r) not in fails for r in cases),
+                 p90Peak=p90('peakStack'), maxPeak=max(r['peakStack'] for r in cases), p90Quiet=p90('maxQuiet'))
+          print('SCOUT_MATCHED '+json.dumps({'all':metrics(rows),'maps':{m:metrics([r for r in rows if r['map']==m]) for m in sorted({r['map'] for r in rows})},
+                 'newlyUnfinished':[r for r in rows if not r['finished'] and key(r) not in fails],
+                 'europe260014':next(r for r in rows if key(r)==('europe-balance-iii',8,260014))}))
+          PY
