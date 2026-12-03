@@ -5,11 +5,12 @@ import {bestSet,exchange} from './cards.js';
 import {PROFILES} from './personalities.js';
 import {reinforcementPlan} from './reinforcement-planner.js';
 import {recordInvestment} from './operational-intent.js';
+import {chooseStrategicAttack} from './attack-planner.js';
 import {assessWorld,awarenessValue} from './awareness.js';
 import {strategicObjective,objectiveValue} from './strategy.js';
 import {commitment,committedFortification} from './commitment.js';
 import {urgentAttack,survivalPressure,survivalAttack} from './urgency.js';
-import {disruptorPlan} from './disruptor.js';
+import {disruptorPlan,disruptorCandidates} from './disruptor.js';
 import {frontier,architectRegion,architectDraft,architectReserve,architectAttack,architectDefense,architectOffense} from './architect.js';
 export {PROFILES} from './personalities.js';
 // A Strategist changes posture as the balance of power changes.
@@ -165,10 +166,10 @@ export function aiStep(map,s,rng=Math.random){
  if(!s.aiTurn||s.aiTurn.player!==s.turn||s.aiTurn.round!==s.round)s.aiTurn={player:s.turn,round:s.round,rolls:0,cardChecked:true};
  if(c.objective)player.goal=c.objective.id;
  else if(player.goal===null||player.goal===undefined||c.held[player.goal]===c.p)chooseGoal(c);
- const plan=c.disruptor?disruptorPlan(c,0,true):candidates(c,true)[0];
+ const plan=chooseStrategicAttack(map,s,c,c.disruptor?disruptorCandidates(c,0,true):candidates(c,true));
  // Re-evaluate after each roll; conservative cap prevents runaway turns.
- if(!plan||plan.v<0||s.aiTurn.rolls>=map.territories.length*12){beginFortify(s);return true;}
- s.aiTurn.rolls++;if(plan.survival)s.aiTurn.survivalRolls=(s.aiTurn.survivalRolls??0)+1;if(plan.urgent)s.aiTurn.urgentRolls=(s.aiTurn.urgentRolls??0)+1;attack(map,s,plan.i,plan.j,{rng});return true;
+ if(!plan||s.aiTurn.rolls>=map.territories.length*12){beginFortify(s);return true;}
+ s.aiTurn.rolls++;if(plan.survival)s.aiTurn.survivalRolls=(s.aiTurn.survivalRolls??0)+1;if(plan.urgent)s.aiTurn.urgentRolls=(s.aiTurn.urgentRolls??0)+1;const battle=attack(map,s,plan.i,plan.j,{rng});battle.intent=plan.decision;return true;
  }
  if(s.phase==='fortify'){const m=fortifyChoice(map,c);if(m)fortify(map,s,m.a,m.b,m.n,rng);else endTurn(map,s,rng);return true;}
  throw Error('Unknown AI phase: '+s.phase);

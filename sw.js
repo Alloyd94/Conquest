@@ -1,11 +1,11 @@
 // Bump this release and all entry URLs together for every deployed patch.
-const RELEASE='010a23';
+const RELEASE='010a24';
 const PREFIX='conquest-shell-';
 const CACHE=PREFIX+RELEASE;
 const base=new URL('./',self.location.href);
 const assets=[
   "index.html",
-  "style.css?v=010a23",
+  "style.css?v=010a24",
   "manifest.webmanifest",
   "icons/conquest.svg",
   "icons/conquest-192.png",
@@ -24,7 +24,7 @@ const assets=[
   "js/dom.js",
   "js/engine.js",
   "js/honors.js",
-  "js/main.js?v=010a23",
+  "js/main.js?v=010a24",
   "js/maps.js",
   "js/personalities.js",
   "js/player-controls.js",
@@ -58,18 +58,19 @@ const assets=[
   "js/regional-investment.js",
   "js/personality-interpretation.js",
   "js/reinforcement-planner.js",
-  "js/operational-intent.js"
+  "js/operational-intent.js",
+  "js/attack-planner.js"
 ];
 const url=p=>new URL(p,base).href;
 const known=new Set(assets.map(url));
 const hashes={
-  "index.html": "aabd09023012ca6f2c7db9c8bdfa92815e82addf",
-  "style.css?v=010a23": "51c63559fb580712f47879795021a75fee4a6857",
+  "index.html": "ef0489a2a72115979ccaacca132b2f080bcfe5e8",
+  "style.css?v=010a24": "51c63559fb580712f47879795021a75fee4a6857",
   "manifest.webmanifest": "e9106c00b691b61a19648a17f7d845fbfb158d39",
   "icons/conquest.svg": "07ff042078d4e05d5e1e61e2fdc00256aa71990a",
   "icons/conquest-192.png": "c88a10411c7bd48317cbe0c7d98d2f755628e517",
   "icons/conquest-512.png": "23c47765ec46ee78cc11be89068c6e00e014d642",
-  "js/ai.js": "1da9f5c8a176b6eedd1596c92cd6fa9ce6803c40",
+  "js/ai.js": "980b961ccaa1fcd42da876ef37c9bd97e72ef741",
   "js/architect.js": "b7dcb938f2dbeca1819fe15e4eabb2628682a9db",
   "js/backup-view.js": "e31840be7a90619135056c34060781b03dc3d7d5",
   "js/backup.js": "901a07fe780fdf568ee85322f27952db612812d3",
@@ -79,11 +80,11 @@ const hashes={
   "js/cards.js": "28cd12a445e27b511949da7b52b28f3874ae1372",
   "js/chronicles.js": "9a7e9fc7fd41bba19d9055567adea2a05a14d5e6",
   "js/combat.js": "3aeb2e7d72e5f56cf9dd09563f0ba1756196d04a",
-  "js/disruptor.js": "4b6839da74c50d30a11a48c41edde02f2ee4dd18",
+  "js/disruptor.js": "da52fc205b10d815173b0e7b0259285813b6800d",
   "js/dom.js": "4c00f2eda9694e0ec645c16e0c78ea07bcf78875",
   "js/engine.js": "a867c184db60c784cf22f40814228b1750a870f5",
   "js/honors.js": "d99f853df58170fe5b2bf93a8ad1c4a55630e0cf",
-  "js/main.js?v=010a23": "c39a05c9cc13fbaaa5b48087b4e0a90afdb6bb6a",
+  "js/main.js?v=010a24": "c39a05c9cc13fbaaa5b48087b4e0a90afdb6bb6a",
   "js/maps.js": "832de9ba0d21f291df104da0d2816010a5748bcc",
   "js/personalities.js": "9353149025c9402246b2a39fa8bc378b89769411",
   "js/player-controls.js": "add318e1f87281454efd047a40fc2d2be918fafd",
@@ -117,7 +118,8 @@ const hashes={
   "js/regional-investment.js": "0f6af64db6e1df6425eb0526102a944fb691b75e",
   "js/personality-interpretation.js": "0b8bc7eaf8e560e7289a03f6c4bc74e5a246fdc0",
   "js/reinforcement-planner.js": "940b1bb0c88f9b63d8ff0901c63021302a50969e",
-  "js/operational-intent.js": "1bdac57af495db7c5b78cba274ee6fd1a5189f77"
+  "js/operational-intent.js": "1bdac57af495db7c5b78cba274ee6fd1a5189f77",
+  "js/attack-planner.js": "78b10fd5fb3084730e35e1bd9dc8668fd961592d"
 };
 async function verified(path){
  const response=await fetch(new Request(url(path),{cache:'reload'}));
