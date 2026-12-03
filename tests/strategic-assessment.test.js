@@ -88,3 +88,43 @@ test('frontier networks partition friendly frontier troops; interior availabilit
  assert.equal(a.geography.threatNetworks.reduce((v,n)=>v+n.troops,0),a.military.frontier);
  assert.equal(a.availability.interiorAboveGarrison,0);
 });
+
+test('direct threats do not absorb distant defenders through a connected chain',()=>{
+ const map={territories:['a','b','c','x','y'].map(id=>({id,region:'R'})),regions:[{id:'R',bonus:2}],edges:[['a','x'],['b','x'],['b','y'],['c','y']]};
+ const s=board(map,['a','b','c'],{a:12,b:10,c:20,x:33,y:8});
+ const a=strategicAssessment(map,s,0);
+ assert.equal(a.geography.threatNetworks.length,1);
+ const x=a.geography.directThreats.find(t=>t.hostile==='x');
+ assert.deepEqual(x.fronts,['a','b']);assert.equal(x.troops,22);assert.equal(x.hostileTroops,33);
+ assert.equal(a.geography.directThreats.find(t=>t.hostile==='y').troops,30);
+});
+test('capture relieves every friendly frontier whose only hostile neighbor was target',()=>{
+ const map={territories:['a','b','x','y'].map(id=>({id,region:'R'})),regions:[{id:'R',bonus:2}],edges:[['a','x'],['b','x'],['x','y']]};
+ const a=strategicAssessment(map,board(map,['a','b'],{a:10}),0);
+ const o=a.opportunities.find(o=>o.from==='a'&&o.to==='x');
+ assert.deepEqual(o.relievedFronts,['a','b']);assert.equal(o.frontierCountDelta,-1);
+});
+test('continuous economy remains visible despite territorial churn and missing historical boards',()=>{
+ const own=world.territories.filter(x=>x.region==='F').map(x=>x.id).concat('siam');
+ const s=board(world,own,{siam:22});
+ s.checkpoints=Array.from({length:8},(_,i)=>({kind:'round',round:i+1,factions:[
+ {id:0,territories:own.length,troops:26+i,baseIncome:3,regionalIncome:2},
+ {id:1,territories:42-own.length,troops:60,baseIncome:12,regionalIncome:4}
+ ]}));
+ s.events=Array.from({length:8},(_,i)=>({type:'battle',round:2+Math.floor(i/2),player:i%2,defender:1-i%2,captured:true}));
+ const a=strategicAssessment(world,s,0);
+ assert.equal(a.continuity.uninterruptedRegionalIncome,true);
+ assert.equal(a.continuity.minimumRegionalIncome,2);assert.equal(a.continuity.continuouslyHeldRegions,null);
+ assert.equal(a.continuity.captures,4);assert.equal(a.continuity.losses,4);
+ s.checkpoints.forEach(c=>c.board=world.territories.map(t=>[s.territories[t.id].owner,s.territories[t.id].troops]));
+ const b=strategicAssessment(world,s,0);
+ assert.deepEqual(b.continuity.continuouslyHeldRegions,['F']);assert.equal(b.continuity.continuouslyHeldIncome,2);
+});
+test('intermittent economic control is not treated as uninterrupted income',()=>{
+ const s=board(world,['central-america','venezuela','peru']);
+ s.checkpoints=Array.from({length:8},(_,i)=>({kind:'round',round:i+1,factions:[
+ {id:0,territories:3,troops:3,baseIncome:3,regionalIncome:i===3?0:2},
+ {id:1,territories:39,troops:40,baseIncome:13,regionalIncome:4}]}));
+ const a=strategicAssessment(world,s,0);
+ assert.equal(a.continuity.uninterruptedRegionalIncome,false);assert.equal(a.continuity.regionalRounds,7);
+});

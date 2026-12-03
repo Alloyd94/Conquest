@@ -59,6 +59,33 @@ export function strategicAssessment(map,state,p){
    sharedThreats:[...hostiles].filter(i=>members.filter(f=>f.hostileArmies.some(h=>h.territory===i)).length>1),
    shelteredTerritories:[...new Set(members.flatMap(f=>f.shelteredTerritories))]});
  }
+ // Direct threat groups overlap deliberately: each hostile stack has its own
+ // neighboring defenders. Unlike connected networks these never absorb distant
+ // positions by transitive adjacency. Do not sum troops across these groups.
+ const directThreats=[...new Set(commitments.flatMap(f=>f.hostileArmies.map(h=>h.territory)))].map(i=>{
+  const members=commitments.filter(f=>f.hostileArmies.some(h=>h.territory===i));
+  const protectedRegions=[...new Set(members.flatMap(f=>f.protectedRegions))];
+  const troops=sum(members.map(f=>f.troops));
+  return {hostile:i,owner:t[i].owner,hostileTroops:t[i].troops,fronts:members.map(f=>f.territory),
+   troops,armyShare:troops/own.exposure.totalTroops,protectedRegions,
+   protectedIncome:sum(protectedRegions.map(id=>regions.find(r=>r.id===id).bonus)),
+   shared:members.length>1,largestDefender:Math.max(...members.map(f=>f.troops))};
+ });
+ // Economic continuity is independent of territorial churn and endpoint growth.
+ // Exact regional ownership continuity is available only with complete boards.
+ const samples=own.trajectory.samples??[];
+ const known=own.trajectory.status!=='insufficient-history';
+ const historicalBoards=samples.map(s=>(state.checkpoints??[]).find(c=>c.kind==='round'&&c.round===s.round)?.board);
+ const boardsKnown=known&&historicalBoards.every(b=>Array.isArray(b)&&b.length===map.territories.length&&b.every(x=>Array.isArray(x)&&x.length>=2));
+ const continuouslyHeld=boardsKnown?regions.filter(r=>r.ids.every(i=>historicalBoards.every(b=>b[map.territories.findIndex(x=>x.id===i)][0]===p))):null;
+ const continuity={historyKnown:known,regionalRounds:known?samples.filter(s=>s.regional>0).length:null,
+  sampleRounds:known?samples.length:null,minimumRegionalIncome:known?Math.min(...samples.map(s=>s.regional)):null,
+  averageRegionalIncome:known?sum(samples.map(s=>s.regional))/samples.length:null,
+  uninterruptedRegionalIncome:known?samples.every(s=>s.regional>0):null,
+  continuouslyHeldRegions:continuouslyHeld?.map(r=>r.id)??null,
+  continuouslyHeldIncome:continuouslyHeld?sum(continuouslyHeld.map(r=>r.bonus)):null,
+  territorialChange:own.trajectory.delta?.land??null,captures:own.trajectory.captures??null,losses:own.trajectory.losses??null,
+  militaryChange:own.trajectory.delta?.troops??null,incomeShareChange:own.trajectory.delta?.incomeShare??null};
  // No reserve, target score, combat prediction or policy: only measurable competing demands.
  const opportunities=[];
  for(const i of own.land)for(const j of adj[i]){
@@ -76,9 +103,10 @@ export function strategicAssessment(map,state,p){
   const newlyExposedRivalTerritories=next.filter(k=>!adj[k].some(l=>t[l].owner===p));
   const sourceRemainsFrontier=independent.length>0;
   const targetIsFrontier=next.length>0;
+  const relievedFronts=adj[j].filter(k=>t[k].owner===p&&adj[k].every(l=>l===j||t[l].owner===p));
   opportunities.push({networkFronts:network.fronts,networkArmyShare:network.armyShare,networkProtectedIncome:network.protectedIncome,
    newHostiles,newlyExposedRivalTerritories,sourceRemainsFrontier,targetIsFrontier,
-   frontierCountDelta:Number(targetIsFrontier)-Number(!sourceRemainsFrontier),
+   relievedFronts,frontierCountDelta:Number(targetIsFrontier)-relievedFronts.length,
    from:i,to:j,defender:q,region:r.id,attackableTroops:Math.max(0,t[i].troops-1),defenderTroops:t[j].troops,
    potentialCompletionIncome:missing.length===1?r.bonus:0,immediateDenialIncome:lostIncome,
    regionMissing:missing.length,regionMissingTroops:sum(missing.map(k=>t[k].troops)),
@@ -92,12 +120,13 @@ export function strategicAssessment(map,state,p){
   ownRelativeIncomeTrend:own.trajectory.delta&&f.trajectory.delta?own.trajectory.delta.incomeShare-f.trajectory.delta.incomeShare:null}));
  return {player:p,round:state.round,economy:{base:own.base,regional:own.bonus,income:own.income,share:own.income/totalIncome,held:own.held},
   military:{total:own.exposure.totalTroops,frontier:own.exposure.frontierTroops,interior:own.exposure.interiorTroops,largestStack:own.exposure.largestStack},
-  geography:{components,commitments,threatNetworks},
+  geography:{components,commitments,threatNetworks,directThreats},
   availability:{frontierTroops:own.exposure.frontierTroops,interiorTroops:own.exposure.interiorTroops,
    interiorAboveGarrison:sum(own.land.filter(i=>!commitments.some(f=>f.territory===i)).map(i=>Math.max(0,t[i].troops-1))),
    largestNetworkShare:Math.max(0,...threatNetworks.map(n=>n.armyShare)),
+   largestDirectThreatShare:Math.max(0,...directThreats.map(n=>n.armyShare)),
    components:components.map(c=>({territories:c.territories,interiorAboveGarrison:sum(c.territories.filter(i=>!c.frontier.includes(i)).map(i=>Math.max(0,t[i].troops-1)))}))},
-  trajectory:own.trajectory,
+  trajectory:own.trajectory,continuity,
   relativeContext:{dimensions:own.trajectory.dimensions??null,absoluteIncomeDelta:own.trajectory.delta?.income??null,
    incomeShareDelta:own.trajectory.delta?.incomeShare??null,
    absoluteGainRelativeDecline:own.trajectory.delta?((own.trajectory.delta.land>0||own.trajectory.delta.troops>0||own.trajectory.delta.income>0)&&own.trajectory.delta.incomeShare<0):null},relative,
