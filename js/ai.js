@@ -2,6 +2,7 @@ import {owned,income,claim,deployInitial,startTurn,deploy,beginAttack,beginForti
 import {adjacency,attack,advanceTroops,fortify,connected} from './combat.js';
 import {bestSet,exchange} from './cards.js';
 
+import {defensiveInvestment} from './investment.js';
 import {PROFILES} from './personalities.js';
 import {assessWorld,awarenessValue,preparation} from './awareness.js';
 import {strategicObjective,objectiveValue,strategicPreparation} from './strategy.js';
@@ -148,6 +149,11 @@ export function aiStep(map,s,rng=Math.random){
  if(interventionPlan){deploy(s,interventionPlan.i,interventionPlan.need);return true;}
  const committed=committedDeployment(c,s.reinforcements);
  if(committed){s.aiTurn.commitmentBudget=committed.cap;s.aiTurn.commitmentSpent=(s.aiTurn.commitmentSpent??0)+committed.n;deploy(s,committed.i,committed.n);return true;}
+ if(!s.aiTurn.investmentChecked){
+  s.aiTurn.investmentChecked=true;
+  const investment=defensiveInvestment(map,c,s.reinforcements);
+  if(investment){s.aiTurn.investment={i:investment.i,j:investment.j,n:investment.n,need:investment.need,anchor:investment.anchor};deploy(s,investment.i,investment.n);return true;}
+ }
  const strategicPlan=strategicPreparation(c,s.reinforcements);
  if(strategicPlan){deploy(s,strategicPlan.i,strategicPlan.need);return true;}
  if(c.disruptor){

@@ -1,0 +1,29 @@
+name: Awareness IV.2.4b matched investment study
+on:
+  push:
+    branches: [dev]
+    paths: ['tools/investment-study.mjs']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  study:
+    strategy:
+      fail-fast: false
+      matrix:
+        map: [world, europe]
+        opening: [strategic, random]
+        offset: [0, 10, 20, 30, 40]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node tools/investment-study.mjs ${{ matrix.map }} ${{ matrix.opening }} ${{ matrix.offset }} 10
+      - uses: actions/upload-artifact@v4
+        with:
+          name: investment-${{ matrix.map }}-${{ matrix.opening }}-${{ matrix.offset }}
+          path: investment-results/
+          retention-days: 90
