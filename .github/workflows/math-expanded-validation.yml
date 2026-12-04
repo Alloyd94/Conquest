@@ -1,0 +1,86 @@
+name: Mathematical Foundations V — expanded validation
+on:
+  push:
+    branches: [dev]
+    paths: ['.github/workflows/math-expanded-validation.yml','tools/math-expanded-summary.mjs']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  study:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        version: [relative, relative-open]
+        scenario:
+          - {map: six-realms, factions: 3}
+          - {map: six-realms, factions: 5}
+          - {map: crown-isles, factions: 5}
+          - {map: crown-isles, factions: 6}
+          - {map: world-classic, factions: 4}
+          - {map: world-classic, factions: 6}
+          - {map: united-states, factions: 4}
+          - {map: united-states, factions: 6}
+          - {map: europe-balance-iii, factions: 6}
+          - {map: europe-balance-iii, factions: 8}
+          - {map: europe-balance-iii, factions: 12}
+        offset: [0, 5, 10, 15]
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Apply isolated candidate policy
+        run: |
+          git archive bce004c2ef79c7e1b5bb49f449d625ccfd62a173 js | tar -x
+          node tools/attack-ablation.mjs ${{ matrix.version }}
+      - run: node tools/judgment-study.mjs ${{ matrix.scenario.map }} ${{ matrix.scenario.factions }} ${{ matrix.version }} ${{ matrix.offset }} 5
+      - uses: actions/upload-artifact@v4
+        with:
+          name: judgment-${{ matrix.version }}-${{ matrix.scenario.map }}-${{ matrix.scenario.factions }}-${{ matrix.offset }}
+          path: judgment-results/
+  engine:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        version: [relative, relative-open]
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: |
+          git archive bce004c2ef79c7e1b5bb49f449d625ccfd62a173 js | tar -x
+          node tools/attack-ablation.mjs ${{ matrix.version }}
+          npm test
+  aggregate:
+    needs: study
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: judgment-*
+          path: study-downloads
+      - name: Retrieve matched historical controls
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh run download 47067789189 --dir study-downloads
+      - run: node tools/math-expanded-summary.mjs study-downloads
+      - uses: actions/upload-artifact@v4
+        with:
+          name: expanded-judgment-summary
+          path: judgment-summary.json

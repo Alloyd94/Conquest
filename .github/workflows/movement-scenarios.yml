@@ -1,0 +1,18 @@
+name: Awareness IV.2.7d movement scenarios
+on:
+  push:
+    branches: [dev]
+    paths: ['js/movement-planner.js','js/operational-intent.js','js/ai.js','tests/movement-planner.test.js','tools/movement-scenarios.mjs','.github/workflows/movement-scenarios.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scenarios:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node --test tests/movement-planner.test.js
+      - run: node tools/movement-scenarios.mjs

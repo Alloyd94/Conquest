@@ -1,0 +1,9 @@
+# Mathematical Foundations III — Strategic Return
+
+Stage II passed all five properties. Twenty attackable troops against three consecutive five-troop defenders: first capture 99.912%, complete route 80.720%, expected captures 2.776. Ten attackable troops: first capture 91.628%, route 13.445%. Full-route readiness is never an eligibility requirement. Partial progress is independently valuable; reassess after real losses. The isolated 20 vs 5 vs 5 vs 5 board is a future integration regression fixture, not a universal stopping threshold.
+
+Research-only ownership deltas use the engine's actual income function and map adjacency. Each prefix is evaluated against the initial board, with mutually exclusive probability mass from the Stage II route forecast. Income loss from breaking a region is counted once per outcome; territory, base income, regional income and positional changes are observations, not additive independent rewards. No durability forecast, opponent responses, troop allocation or hidden hand inference. Victory is terminal; future income is not an additional victory incentive.
+
+Card probe uses actual symbols, hand cap and set rules: incremental expected best currently redeemable set after one uniform draw, zero if disabled, already captured or full. This is NOT lifetime card value: an empty hand has zero immediate redeemable increment but a first card has future option value. Do not use this alone as a production score. No inherited cards or elimination incentives modeled. Weak rivals' future disruption is circumstantial, monitor only.
+
+Next: comparative judgment with common reference state, explicit hold alternative and bounded opportunity forecasts. Keep physical facts separate from preferences. Historical comparison remains outstanding. No production import, no release bump, no main changes.

@@ -1,0 +1,5 @@
+# Awareness IV.2.2 — Functional defensive value (experimental)
+The observer distinguishes immediate frontier threats, direct regional income, exclusively sheltered friendly territory behind a gateway, buffered regional income, nearby regional prospects and last-territory survival. It uses public map topology and ownership, not map names. Alternate enemy entry points are represented conservatively: a position is not credited with exclusive shelter if another friendly frontier can reach the asset without passing through it. This is not a full invasion simulation; it does not estimate battle odds, account for allied diplomacy, identify every multi-gateway buffer, or prescribe a garrison size. A region with no income may still be worth protecting. No gameplay changes, scoring or reserve changes.
+
+## Scenario validation
+Tests use the actual Classic World and Europe map data. Central America by itself cannot exclusively shelter South America while Brazil is exposed to North Africa; the Australia/Siam scenario tests a true single-gateway buffer. Multiple entrances are deliberately treated conservatively. No reserve changes are made.

@@ -9,7 +9,7 @@ import {fileURLToPath} from 'node:url';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json'};
 let servedRelease=null,breakAsset=false;
-const prior='5a2aaca0f24b7b444d541214c6f8b4bc538b3d5e';
+const prior='25af64026724df0c2047ef6d64def46db6961e5f';
 const server=createServer(async(req,res)=>{
  try{
   const url=new URL(req.url,'http://localhost');
@@ -219,7 +219,7 @@ try{
  await run('offline-campaign',{serviceWorkers:'allow',viewport:{width:1280,height:800}},async page=>{
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await page.getByText('Offline ready · You can play without a connection.',{exact:true}).waitFor();
-  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-010a18');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
+  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-010a27');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
   await page.context().setOffline(true);
   try{
    await page.goto(url+'index.html?v=offline-test');
@@ -284,14 +284,21 @@ try{
   servedRelease=null;breakAsset=true;
   await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();await reg.update();});
   await page.waitForFunction(async()=>{const r=await navigator.serviceWorker.getRegistration();return !r.installing&&!r.waiting;});
-  assert.equal(await page.evaluate(async()=> (await caches.keys()).includes('conquest-shell-010a17')),true);
-  await page.reload();await page.getByText(/v0.1.0-alpha.17/).waitFor();
+  assert.equal(await page.evaluate(async()=> (await caches.keys()).includes('conquest-shell-010a24')),true);
+  await page.reload();await page.getByText(/v0.1.0-alpha.24/).waitFor();
   breakAsset=false;
   await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();await reg.update();});
   await page.waitForFunction(async()=>!!(await navigator.serviceWorker.getRegistration()).waiting,{},{timeout:30000});
-  const context=page.context();await page.goto('about:blank');
-  await page.waitForTimeout(1000);
-  await page.goto(url);await page.getByText(/v0.1.0-alpha.18/).waitFor({timeout:30000});
+  const context=page.context();
+  // A single fixed delay is not a synchronization point for worker activation.
+  // Release the old controlled client between retries; never force skipWaiting.
+  let upgraded=false;
+  for(let attempt=0;attempt<15;attempt++){
+   await page.goto('about:blank');await page.waitForTimeout(1000);
+   await page.goto(url);
+   if(await page.getByText(/v0.1.0-alpha.27/).isVisible()){upgraded=true;break;}
+  }
+  assert.ok(upgraded,'New offline release did not activate after releasing old client');
   await context.setOffline(true);
   try{await button(page,'Resume campaign').click();await visible(page.locator('#game'));assert.equal((await save(page)).id,saved.id);assert.deepEqual((await save(page)).state.territories,saved.state.territories);}
   finally{await context.setOffline(false);}

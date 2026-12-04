@@ -49,9 +49,9 @@ export function disruptorValue(c,i,j,budget=0,route=null){
  const cost=5*d/Math.max(1,a+d)+Math.min(10,exposure);
  return returnValue-cost+(route?.score??0)+awarenessValue(c,i,j,budget)+objectiveValue(c,i,j,budget);
 }
-export function disruptorPlan(c,budget=0,ready=false){
+export function disruptorCandidates(c,budget=0,ready=false){
  const routes=eliminationRoutes(c,budget);
- let best=null;
+ const result=[];
  for(const i of c.land)for(const j of c.enemies(i)){
   const a=c.t[i].troops+budget-1,d=c.t[j].troops;
   const normal=Math.max(3,Math.ceil(d*1.35)+1),urgent=ready?(urgentAttack(c,i,j,normal)??survivalAttack(c,i,j,normal)):null;
@@ -61,7 +61,8 @@ export function disruptorPlan(c,budget=0,ready=false){
   // During deployment, prefer openings which the available budget can actually fund.
   const v=value-(ready?0:Math.min(8,Math.max(0,Math.ceil(d*1.35)+1-a)*.8));
   const adjusted=v+(urgent?.score??0);
-  if(!best||adjusted>best.v)best={i,j,v:adjusted,route,urgent:!!urgent,survival:!!urgent?.survival};
+  result.push({i,j,v:adjusted,route,urgent:!!urgent,survival:!!urgent?.survival});
  }
- return best;
+ return result.sort((a,b)=>b.v-a.v);
 }
+export function disruptorPlan(c,budget=0,ready=false){return disruptorCandidates(c,budget,ready)[0]??null;}

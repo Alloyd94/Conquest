@@ -3,11 +3,15 @@ import {adjacency,attack,advanceTroops,fortify,connected} from './combat.js';
 import {bestSet,exchange} from './cards.js';
 
 import {PROFILES} from './personalities.js';
-import {assessWorld,awarenessValue,preparation} from './awareness.js';
-import {strategicObjective,objectiveValue,strategicPreparation} from './strategy.js';
-import {commitment,committedDeployment,committedFortification} from './commitment.js';
+import {reinforcementPlan} from './reinforcement-planner.js';
+import {recordInvestment,inheritPurpose} from './operational-intent.js';
+import {chooseStrategicAttack} from './attack-planner.js';
+import {chooseAdvance,chooseFortification} from './movement-planner.js';
+import {assessWorld,awarenessValue} from './awareness.js';
+import {strategicObjective,objectiveValue} from './strategy.js';
+import {commitment,committedFortification} from './commitment.js';
 import {urgentAttack,survivalPressure,survivalAttack} from './urgency.js';
-import {disruptorPlan} from './disruptor.js';
+import {disruptorPlan,disruptorCandidates} from './disruptor.js';
 import {frontier,architectRegion,architectDraft,architectReserve,architectAttack,architectDefense,architectOffense} from './architect.js';
 export {PROFILES} from './personalities.js';
 // A Strategist changes posture as the balance of power changes.
@@ -83,8 +87,9 @@ function candidates(c,ready){
  if(ready&&((a<normal&&!urgent)||a-Math.max(1,d*.8)<Math.min(2,r-1)))continue;
  const extra=c.architect?architectAttack(c,i,j,ready):0;
  if(extra===-Infinity)continue;
- const cost=c.architect?0:d*.2+Math.max(0,r-1)*.35;
- result.push({i,j,v:targetValue(c,j)+Math.min(4,a/d)*1.6-cost+extra+awarenessValue(c,i,j)+objectiveValue(c,i,j)+(urgent?.score??0),urgent:!!urgent,survival:!!urgent?.survival});
+ const independent=Math.max(0,...c.enemies(i).filter(k=>k!==j).map(k=>c.t[k].troops));
+ const cost=c.architect?0:!ready?d*.2+Math.max(0,r-1)*.35:4*d/(Math.max(0,a)+d)+4*independent/(Math.max(0,a)+d+independent);
+ result.push({i,j,v:targetValue(c,j)+(c.architect||!ready?Math.min(4,a/d)*1.6:6.4*Math.max(0,a)/(Math.max(0,a)+d))-cost+extra+awarenessValue(c,i,j)+objectiveValue(c,i,j)+(urgent?.score??0),urgent:!!urgent,survival:!!urgent?.survival});
  }return result.sort((a,b)=>b.v-a.v);
 }
 function draftChoice(c,rng){
@@ -115,16 +120,6 @@ function maybeExchange(c){
  if(h.length>=5||b.value===12||pressured||(name==='Strategist'&&(c.posture==='recover'||(c.posture==='contain'&&opportunity&&b.value>=8)))||(name==='Disruptor'&&opportunity)||(b.value>=8&&(name!=='Economist'||h.length>=4))||(name==='Geographer'&&opportunity&&h.length>=4)){exchange(s,b.indices);return true;}
  return false;
 }
-function fortifyChoice(map,c){
- const committed=committedFortification(c);if(committed)return committed;
- const offensive=c.architect?architectOffense(c,0):c.disruptor?disruptorPlan(c,0):null;
- let best=null,value=1;
- for(const a of c.land){const spare=c.t[a].troops-c.reserve(a);if(spare<1)continue;
- for(const b of c.land){if(a===b||!c.enemies(b).length||!connected(map,c.state,a,b))continue;
- const need=Math.max(0,c.reserve(b)-c.t[b].troops),goal=Math.max(0,...c.enemies(b).map(j=>targetValue(c,j))),v=Math.min(spare,need)*3+goal*.65+Math.min(spare,8)*.4-(c.enemies(a).length?2:0)+(offensive?.i===b?Math.min(spare,12)*.6:0)+Math.max(0,...c.enemies(b).map(j=>objectiveValue(c,b,j,spare)))*.65;
- if(v>=value){value=v;best={a,b,n:need>0?Math.min(spare,Math.max(need,Math.ceil(spare*.65))):spare};}
- }}return best;
-}
 // One bounded, synchronous action; the interface controls pacing between actions.
 export function aiStep(map,s,rng=Math.random){
  if(s.phase==='finished'||s.players[s.turn].type!=='ai')return false;
@@ -144,41 +139,34 @@ export function aiStep(map,s,rng=Math.random){
  if(!s.aiTurn.commitmentChecked){s.aiTurn.commitmentChecked=true;const p=commitment(c);player.commitment=p?{region:p.region,i:p.i,j:p.j}:null;}
  if(!s.aiTurn.cardChecked){s.aiTurn.cardChecked=true;if(maybeExchange(c))return true;}
  if(s.reinforcements>0){
- const interventionPlan=preparation(c,s.reinforcements);
- if(interventionPlan){deploy(s,interventionPlan.i,interventionPlan.need);return true;}
- const committed=committedDeployment(c,s.reinforcements);
- if(committed){s.aiTurn.commitmentBudget=committed.cap;s.aiTurn.commitmentSpent=(s.aiTurn.commitmentSpent??0)+committed.n;deploy(s,committed.i,committed.n);return true;}
- const strategicPlan=strategicPreparation(c,s.reinforcements);
- if(strategicPlan){deploy(s,strategicPlan.i,strategicPlan.need);return true;}
- if(c.disruptor){
- const turn=s.aiTurn;turn.defenseBudget??=Math.floor(s.reinforcements*.33);turn.defenseSpent??=0;
- const vulnerable=c.land.filter(i=>c.enemies(i).length&&c.held[c.byId[i].region]===c.p&&c.t[i].troops<c.reserve(i)).sort((a,b)=>(c.reserve(b)-c.t[b].troops)-(c.reserve(a)-c.t[a].troops));
- const remaining=turn.defenseBudget-turn.defenseSpent;
- if(vulnerable.length&&remaining>0){const i=vulnerable[0],n=Math.min(s.reinforcements,remaining,c.reserve(i)-c.t[i].troops);turn.defenseSpent+=n;deploy(s,i,n);return true;}
- const plan=disruptorPlan(c,s.reinforcements);deploy(s,plan?.i??c.land[0],s.reinforcements);return true;
- }
- if(c.architect){
- const turn=s.aiTurn;turn.defenseBudget??=Math.floor(s.reinforcements*.5);turn.defenseSpent??=0;
- const defense=architectDefense(c),remaining=turn.defenseBudget-turn.defenseSpent;
- if(defense!==undefined&&remaining>0){const n=Math.min(s.reinforcements,remaining,Math.max(1,c.reserve(defense)-c.t[defense].troops));turn.defenseSpent+=n;deploy(s,defense,n);return true;}
- const plan=architectOffense(c,s.reinforcements);deploy(s,plan?.i??c.land[0],s.reinforcements);return true;
- }
- const plan=candidates(c,false)[0],v=c.land.filter(i=>c.enemies(i).length&&c.held[c.byId[i].region]===c.p&&c.t[i].troops<c.reserve(i)).sort((a,b)=>(c.reserve(b)-c.t[b].troops)-(c.reserve(a)-c.t[a].troops));
- const i=v[0]??plan?.i??c.land[0],n=v.length?Math.min(s.reinforcements,Math.max(1,c.reserve(i)-c.t[i].troops)):s.reinforcements;
- deploy(s,i,n);return true;
+ const plan=reinforcementPlan(map,s,c);
+ if(!plan)throw Error('No legal reinforcement investment');
+ deploy(s,plan.i,plan.n);
+ recordInvestment(s,plan);
+ // Persist compact evidence on the existing deploy event for later studies.
+ const event=s.events.at(-1);
+ event.investment={id:plan.id,kind:plan.kind,priority:plan.priority,score:plan.score,need:plan.need,alternatives:plan.alternatives};
+ if(plan.j!==undefined)event.investment.target=plan.j;
+ if(plan.region!==undefined)event.investment.region=plan.region;
+ if(plan.protectedRegions)event.investment.protectedRegions=plan.protectedRegions;
+ if(plan.threats)event.investment.threats=plan.threats;
+ return true;
  }beginAttack(s);return true;
  }
  if(s.phase==='attack'){
- if(s.pendingAdvance){const a=s.pendingAdvance.from;advanceTroops(s,Math.max(0,c.t[a].troops-c.reserve(a)));return true;}
+ if(s.pendingAdvance){
+ const m=chooseAdvance(map,s,c),inherited=inheritPurpose(s,m.a,m.b);
+ advanceTroops(s,m.n);s.events.at(-1).movement={mode:m.mode,score:m.score,inherited};return true;
+ }
  if(!s.aiTurn||s.aiTurn.player!==s.turn||s.aiTurn.round!==s.round)s.aiTurn={player:s.turn,round:s.round,rolls:0,cardChecked:true};
  if(c.objective)player.goal=c.objective.id;
  else if(player.goal===null||player.goal===undefined||c.held[player.goal]===c.p)chooseGoal(c);
- const plan=c.disruptor?disruptorPlan(c,0,true):candidates(c,true)[0];
+ const plan=chooseStrategicAttack(map,s,c,c.disruptor?disruptorCandidates(c,0,true):candidates(c,true));
  // Re-evaluate after each roll; conservative cap prevents runaway turns.
- if(!plan||plan.v<0||s.aiTurn.rolls>=map.territories.length*12){beginFortify(s);return true;}
- s.aiTurn.rolls++;if(plan.survival)s.aiTurn.survivalRolls=(s.aiTurn.survivalRolls??0)+1;if(plan.urgent)s.aiTurn.urgentRolls=(s.aiTurn.urgentRolls??0)+1;attack(map,s,plan.i,plan.j,{rng});return true;
+ if(!plan||s.aiTurn.rolls>=map.territories.length*12){beginFortify(s);return true;}
+ s.aiTurn.rolls++;if(plan.survival)s.aiTurn.survivalRolls=(s.aiTurn.survivalRolls??0)+1;if(plan.urgent)s.aiTurn.urgentRolls=(s.aiTurn.urgentRolls??0)+1;const battle=attack(map,s,plan.i,plan.j,{rng});battle.intent=plan.decision;return true;
  }
- if(s.phase==='fortify'){const m=fortifyChoice(map,c);if(m)fortify(map,s,m.a,m.b,m.n,rng);else endTurn(map,s,rng);return true;}
+ if(s.phase==='fortify'){const m=chooseFortification(map,s,c);if(m){const index=s.events.length;fortify(map,s,m.a,m.b,m.n,rng);s.events[index].movement={mode:m.mode,score:m.score};}else endTurn(map,s,rng);return true;}
  throw Error('Unknown AI phase: '+s.phase);
 }
 export function simulate(map,state,{maxRounds=150,maxActions=100000,rng=Math.random}={}){

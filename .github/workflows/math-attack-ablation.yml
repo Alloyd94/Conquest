@@ -1,0 +1,30 @@
+name: Mathematical Foundations V — attack ablation
+on:
+  push:
+    branches: [dev]
+    paths: ['tools/attack-ablation.mjs','tools/attack-ablation-study.mjs','.github/workflows/math-attack-ablation.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  experiment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: [control, relative, relative-open, relative-open-direct]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node tools/attack-ablation.mjs ${{ matrix.variant }}
+      - run: |
+          set -o pipefail
+          node tools/attack-ablation-study.mjs ${{ matrix.variant }} | tee attack-results.jsonl
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: attack-${{ matrix.variant }}
+          path: attack-results.jsonl

@@ -1,0 +1,18 @@
+name: Awareness IV.2.7a investment horizon scenarios
+on:
+  push:
+    branches: [dev]
+    paths: ['tools/personality-interpretation.mjs', 'tools/personality-scenarios.mjs', 'tests/personality-interpretation.test.js', 'tools/regional-investment.mjs', 'tests/regional-investment.test.js']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scenarios:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node --test tests/personality-interpretation.test.js tests/regional-investment.test.js
+      - run: node tools/personality-scenarios.mjs

@@ -1,0 +1,44 @@
+name: Awareness IV.2.5 diagnostic assessment
+on:
+  push:
+    branches: [dev]
+    paths: ['tools/assessment-study.mjs']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  study:
+    strategy:
+      fail-fast: false
+      matrix:
+        map: [world, europe]
+        opening: [strategic, random]
+        offset: [0, 5, 10, 15, 20]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node tools/assessment-study.mjs ${{ matrix.map }} ${{ matrix.opening }} ${{ matrix.offset }} 5
+      - uses: actions/upload-artifact@v4
+        with:
+          name: assessment-${{ matrix.map }}-${{ matrix.opening }}-${{ matrix.offset }}
+          path: assessment-results/
+          retention-days: 90
+  aggregate:
+    needs: study
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: assessment-*
+          path: assessment-aggregate
+          merge-multiple: true
+      - run: node tools/assessment-aggregate.mjs assessment-aggregate

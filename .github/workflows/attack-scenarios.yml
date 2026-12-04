@@ -1,0 +1,18 @@
+name: Awareness IV.2.7c attack scenarios
+on:
+  push:
+    branches: [dev]
+    paths: ['js/attack-planner.js','js/ai.js','tests/attack-planner.test.js','tools/attack-scenarios.mjs','.github/workflows/attack-scenarios.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scenarios:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node --test tests/attack-planner.test.js
+      - run: node tools/attack-scenarios.mjs
