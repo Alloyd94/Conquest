@@ -17,7 +17,7 @@ export function inspectMap(map){
  for(const [a,b] of map.seaCrossings){const k=pair(a,b);if(!ids.has(a)||!ids.has(b)||!edges.has(k)||sea.has(k))throw Error('Invalid sea crossing: '+a+' / '+b);sea.add(k);}
  const byId=Object.fromEntries(map.territories.map(t=>[t.id,t]));
  const regions=map.regions.map(r=>{
-  if(!/^[A-M]$/.test(r.id)||!r.name||!/^#[0-9a-f]{6}$/i.test(r.color)||!path(r.art?.d)||!path(r.art?.leader)||!inside(r.art?.label)||!inside(r.art?.anchor))throw Error('Invalid region: '+r.id);
+  if(!/^[A-Z]$/.test(r.id)||!r.name||!/^#[0-9a-f]{6}$/i.test(r.color)||!path(r.art?.d)||!path(r.art?.leader)||!inside(r.art?.label)||!inside(r.art?.anchor))throw Error('Invalid region: '+r.id);
   const members=map.territories.filter(t=>t.region===r.id);
   const borders=members.filter(t=>adj[t.id].some(id=>byId[id].region!==r.id));
   const seen=new Set(),q=[members[0].id];while(q.length){const id=q.pop();if(seen.has(id))continue;seen.add(id);q.push(...adj[id].filter(n=>byId[n].region===r.id));}
