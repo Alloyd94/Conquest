@@ -4,7 +4,8 @@ export const BATTLEFIELDS=Object.freeze([
  Object.freeze({retired:true,id:'europe',name:'Europe — Grand Campaign',territories:181,defaultTroops:65,defaultFactions:8,orientation:'native'}),
  Object.freeze({retired:true,id:'europe-balance-iii',name:'Europe — Grand Campaign',territories:181,defaultTroops:65,defaultFactions:8,orientation:'native'}),
  Object.freeze({retired:true,id:'europe-balance-iii-fixed',name:'Europe — Grand Campaign',territories:181,defaultTroops:65,defaultFactions:8,orientation:'native'}),
- Object.freeze({id:'europe-balance-iii-audited',name:'Europe — Grand Campaign',territories:181,defaultTroops:65,defaultFactions:8,orientation:'native'}),
+ Object.freeze({retired:true,id:'europe-balance-iii-audited',name:'Europe — Grand Campaign',territories:181,defaultTroops:65,defaultFactions:8,orientation:'native'}),
+ Object.freeze({id:'europe-balance-iii-final',name:'Europe — Grand Campaign',territories:181,defaultTroops:65,defaultFactions:8,orientation:'native'}),
  Object.freeze({retired:true,id:'six-realms',name:'The Six Realms',territories:30,defaultTroops:30,defaultFactions:3,orientation:'native'}),
  Object.freeze({id:'crown-isles',name:'The Crown Isles',territories:63,defaultTroops:36,defaultFactions:5,orientation:'quarter-turn'})
 ]);
