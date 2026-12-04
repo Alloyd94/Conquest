@@ -177,6 +177,15 @@ try{
   await page.getByRole('button',{name:/The Six Realms.*Amber.*R0/}).click();
   await visible(page.locator('#report'));
  });
+ await run('europe-audited-map',{viewport:{width:1280,height:800}},async page=>{
+  await page.locator('#open-new').click();await page.locator('[data-map="europe-balance-iii-audited"]').click();await page.locator('#configure').click();
+  assert.equal(await page.locator('#map').inputValue(),'europe-balance-iii-audited');
+  assert.equal(await page.locator('#troops').inputValue(),'65');
+  await page.locator('#humans').selectOption('8');
+  await button(page,'New campaign').click();await visible(page.locator('#game'));
+  assert.equal(await page.locator('#board .cart-tile').count(),181);
+  const s=await save(page);assert.equal(s.state.mapId,'europe-balance-iii-audited');
+ });
  await run('mobile-spectator',{viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:2},async page=>{
   await page.locator('#open-new').click();await page.locator('[data-map="crown-isles"]').click();await page.locator('#configure').click();
   await page.locator('#count').selectOption('6');
@@ -225,7 +234,7 @@ try{
  await run('offline-campaign',{serviceWorkers:'allow',viewport:{width:1280,height:800}},async page=>{
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await page.getByText('Offline ready · You can play without a connection.',{exact:true}).waitFor();
-  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-010a30');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
+  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-010a31');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
   await page.context().setOffline(true);
   try{
    await page.goto(url+'index.html?v=offline-test');
@@ -303,7 +312,7 @@ try{
   for(let attempt=0;attempt<15;attempt++){
    await page.goto('about:blank');await page.waitForTimeout(1000);
    await page.goto(url);
-   if(await page.getByText(/v0.1.0-alpha.30/).isVisible()){upgraded=true;break;}
+   if(await page.getByText(/v0.1.0-alpha.31/).isVisible()){upgraded=true;break;}
   }
   assert.ok(upgraded,'New offline release did not activate after releasing old client');
   await context.setOffline(true);
