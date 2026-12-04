@@ -77,6 +77,7 @@ try{
   await button(page,'New campaign').click();
   await visible(page.locator('#game'));
   assert.equal(await page.locator('#board .tile').count(),42);
+  assert.equal(await page.locator('.faction.active[aria-current="true"]').count(),1);assert.equal(await page.locator('.faction.next .faction-next').textContent(),'Up Next');assert.equal(await button(page,'Skip to End').count(),0);
   assert.equal(await page.locator('#board .cart-custom-count').count(),42);
   assert.equal(await page.locator('#board .cart-custom-name').filter({hasText:'Madagascar'}).count(),1);
   const initial=await save(page);
@@ -187,6 +188,7 @@ try{
   await visible(page.locator('#game'));
   await button(page,'Pause').tap();
   await visible(button(page,'Resume'));
+  await visible(button(page,'Skip to End'));
   await page.locator('#log-toggle').tap();await visible(page.locator('#campaign-log'));await page.locator('#log-close').tap();assert.equal(await page.locator('#campaign-log').isVisible(),false);
   const before=await save(page);
   assert.equal(before.state.players[0].personality,'Disruptor');
@@ -223,7 +225,7 @@ try{
  await run('offline-campaign',{serviceWorkers:'allow',viewport:{width:1280,height:800}},async page=>{
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await page.getByText('Offline ready · You can play without a connection.',{exact:true}).waitFor();
-  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-010a29');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
+  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-010a30');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
   await page.context().setOffline(true);
   try{
    await page.goto(url+'index.html?v=offline-test');
@@ -256,6 +258,7 @@ try{
    await page.evaluate(()=>{const e=document.getElementById('ai-speed');e.value='4';e.dispatchEvent(new Event('change'));});
    page.once('dialog',d=>d.accept());
    await button(page,'Watch campaign').click();
+   await visible(button(page,'Skip to End'));await button(page,'Skip to End').click();
    await page.locator('#report').waitFor({state:'visible',timeout:180000});
    await visible(page.getByRole('heading',{name:'CAMPAIGN COMPLETE',exact:true}));
    assert.equal(await page.locator('#report-content svg[role="img"]').count(),1);
@@ -300,7 +303,7 @@ try{
   for(let attempt=0;attempt<15;attempt++){
    await page.goto('about:blank');await page.waitForTimeout(1000);
    await page.goto(url);
-   if(await page.getByText(/v0.1.0-alpha.29/).isVisible()){upgraded=true;break;}
+   if(await page.getByText(/v0.1.0-alpha.30/).isVisible()){upgraded=true;break;}
   }
   assert.ok(upgraded,'New offline release did not activate after releasing old client');
   await context.setOffline(true);

@@ -1,11 +1,11 @@
 // Bump this release and all entry URLs together for every deployed patch.
-const RELEASE='010a29';
+const RELEASE='010a30';
 const PREFIX='conquest-shell-';
 const CACHE=PREFIX+RELEASE;
 const base=new URL('./',self.location.href);
 const assets=[
   "index.html",
-  "style.css?v=010a29",
+  "style.css?v=010a30",
   "manifest.webmanifest",
   "icons/conquest.svg",
   "icons/conquest-192.png",
@@ -25,7 +25,7 @@ const assets=[
   "js/dom.js",
   "js/engine.js",
   "js/honors.js",
-  "js/main.js?v=010a29",
+  "js/main.js?v=010a30",
   "js/maps.js",
   "js/personalities.js",
   "js/player-controls.js",
@@ -61,13 +61,14 @@ const assets=[
   "js/reinforcement-planner.js",
   "js/operational-intent.js",
   "js/attack-planner.js",
-  "js/movement-planner.js"
+  "js/movement-planner.js",
+  "maps/europe-balance-iii-fixed.json"
 ];
 const url=p=>new URL(p,base).href;
 const known=new Set(assets.map(url));
 const hashes={
-  "index.html": "f4dbf1f5586dc0e3c9f80bf9e67acd5927ef521f",
-  "style.css?v=010a29": "447ff0753e83b777b0ce679a99ac36785f0235df",
+  "index.html": "5ed773a6160701395a02fef4647083111c47cb1a",
+  "style.css?v=010a30": "62209fe04b86dcd3cecef6b767f55acea495031a",
   "manifest.webmanifest": "e9106c00b691b61a19648a17f7d845fbfb158d39",
   "icons/conquest.svg": "07ff042078d4e05d5e1e61e2fdc00256aa71990a",
   "icons/conquest-192.png": "c88a10411c7bd48317cbe0c7d98d2f755628e517",
@@ -87,11 +88,11 @@ const hashes={
   "js/dom.js": "4c00f2eda9694e0ec645c16e0c78ea07bcf78875",
   "js/engine.js": "a867c184db60c784cf22f40814228b1750a870f5",
   "js/honors.js": "d99f853df58170fe5b2bf93a8ad1c4a55630e0cf",
-  "js/main.js?v=010a29": "d04f2455e3e3b756b320124bbf6c16d81af9bd59",
-  "js/maps.js": "832de9ba0d21f291df104da0d2816010a5748bcc",
+  "js/main.js?v=010a30": "2e34391a6ba1039ada2af9f7a8483e4b1053d8fb",
+  "js/maps.js": "a9d9f3ecadf79400c14542aef0b29b6d71bc7658",
   "js/personalities.js": "9353149025c9402246b2a39fa8bc378b89769411",
   "js/player-controls.js": "40aefc59915a14eef701ddce9496b15d4fcb596c",
-  "js/qol.js": "e029b2f3cf0bbfe5598bd6ab81444c0b62c6b1da",
+  "js/qol.js": "1a92f91f72b635fa8bba02deec38032e9d88d36d",
   "js/report-view.js": "1726b63873b4a26ee47273812d80703d1d662ff5",
   "js/selection.js": "5f57a09d78da87bf934be735a2f21126eca31f11",
   "js/settings.js?v=007a4": "01af0d062dd85891ff08ef99badee459a4db5354",
@@ -123,7 +124,8 @@ const hashes={
   "js/reinforcement-planner.js": "940b1bb0c88f9b63d8ff0901c63021302a50969e",
   "js/operational-intent.js": "8d87936958e8dc4423c875a08d68ec55ff5d4d89",
   "js/attack-planner.js": "a9ad5363f620765821ac8421e08dbad367c9429b",
-  "js/movement-planner.js": "29075cb3809cbbdc6789eafb99f9393f81c5df3b"
+  "js/movement-planner.js": "29075cb3809cbbdc6789eafb99f9393f81c5df3b",
+  "maps/europe-balance-iii-fixed.json": "9a9b6e043ebba714287b4a2e039228183cca6f23"
 };
 async function verified(path){
  const response=await fetch(new Request(url(path),{cache:'reload'}));
