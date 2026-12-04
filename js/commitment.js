@@ -1,3 +1,4 @@
+import {baseIncome} from './economy.js';
 // Awareness III, stage 1: persistent preparation of one attainable objective.
 // No urgency modifier, no change to combat thresholds or defensive reserves.
 const fraction={Architect:.45,Consolidator:.65,Economist:.7,Geographer:.6,Strategist:.7,Balanced:.65,Disruptor:.5};
@@ -15,7 +16,7 @@ function required(c,i,j){
 function valid(c,p){return p&&p.region===c.objective?.id&&c.t[p.i]?.owner===c.p&&c.enemies(p.i).includes(p.j)&&c.byId[p.j].region===p.region;}
 function options(c){
  if(!c.objective||c.objective.effort>3)return [];
- const income=Math.max(3,Math.floor(c.land.length/3))+c.regions.reduce((n,r)=>n+(c.held[r.id]===c.p?r.bonus:0),0);
+ const income=baseIncome(c.map,c.land.length)+c.regions.reduce((n,r)=>n+(c.held[r.id]===c.p?r.bonus:0),0);
  const f=fraction[c.state.players[c.p].personality]??.65;
  const r=c.byRegion[c.objective.id],missing=r.ids.filter(j=>c.t[j].owner!==c.p).length;
  // Restrict persistent preparation to substantial economic opportunities, not every local attack.

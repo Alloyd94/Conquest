@@ -1,0 +1,50 @@
+name: Europe economy study II — reinforcement curves
+on:
+  push:
+    branches: [dev]
+    paths: ['.github/workflows/europe-economy-ii-study.yml','tools/europe-economy-ii-study.mjs','tools/europe-economy-ii-isolation.mjs','tools/europe-economy-ii-summary.mjs']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  study:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [control, D, H, I, J, K]
+        factions: [6, 8, 12]
+        offset: [0, 5, 10, 15]
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: 1070d70b60f83821952d11f4ade2d83fe941f29a
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node tools/europe-economy-ii-isolation.mjs ${{ matrix.model }}
+      - run: node tools/europe-economy-ii-study.mjs ${{ matrix.model }} ${{ matrix.factions }} ${{ matrix.offset }} 5
+      - uses: actions/upload-artifact@v4
+        with:
+          name: economy-ii-${{ matrix.model }}-${{ matrix.factions }}-${{ matrix.offset }}
+          path: economy-ii-results/
+  aggregate:
+    needs: study
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: 1070d70b60f83821952d11f4ade2d83fe941f29a
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: economy-ii-*
+          path: study-downloads
+      - run: node tools/europe-economy-ii-summary.mjs study-downloads
+      - uses: actions/upload-artifact@v4
+        with:
+          name: economy-ii-summary
+          path: economy-ii-summary.json

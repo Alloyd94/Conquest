@@ -1,8 +1,9 @@
+import {baseIncome} from './economy.js';
 // Compact chronological checkpoints and deterministic post-game summaries.
 export function checkpoint(map,state,kind,round=state.round){
  const factions=state.players.map(p=>({id:p.id,territories:0,troops:0,baseIncome:0,regionalIncome:0,regions:[]}));
  const board=map.territories.map(t=>{const a=state.territories[t.id];if(a.owner!==null){factions[a.owner].territories++;factions[a.owner].troops+=a.troops;}return [a.owner,a.troops];});
- for(const f of factions)if(f.territories)f.baseIncome=Math.max(3,Math.floor(f.territories/3));
+ for(const f of factions)if(f.territories)f.baseIncome=baseIncome(map,f.territories);
  for(const r of map.regions){const ids=map.territories.filter(t=>t.region===r.id);const owner=state.territories[ids[0].id].owner;if(owner!==null&&ids.every(t=>state.territories[t.id].owner===owner)){factions[owner].regions.push(r.id);factions[owner].regionalIncome+=r.bonus;}}
  const history=state.checkpoints??(state.checkpoints=[]);
  if(history.some(x=>x.kind===kind&&x.round===round))return;

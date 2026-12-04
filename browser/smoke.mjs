@@ -178,24 +178,42 @@ try{
   await visible(page.locator('#report'));
  });
  await run('europe-audited-map',{viewport:{width:1280,height:800}},async page=>{
-  await page.locator('#open-new').click();await page.locator('[data-map="europe-balance-iii-audited"]').click();await page.locator('#configure').click();
-  assert.equal(await page.locator('#map').inputValue(),'europe-balance-iii-audited');
+  await page.locator('#open-new').click();await page.locator('[data-map="europe-balance-iii-final"]').click();await page.locator('#configure').click();
+  assert.equal(await page.locator('#map').inputValue(),'europe-balance-iii-final');
   assert.equal(await page.locator('#troops').inputValue(),'65');
   await page.locator('#humans').selectOption('8');
   await button(page,'New campaign').click();await visible(page.locator('#game'));
   assert.equal(await page.locator('#board .cart-tile').count(),181);
-  const s=await save(page);assert.equal(s.state.mapId,'europe-balance-iii-audited');
-  const map=await page.evaluate(async()=>await (await fetch('/maps/europe-balance-iii-audited.json')).json());
+  const s=await save(page);assert.equal(s.state.mapId,'europe-balance-iii-final');
+  const map=await page.evaluate(async()=>await (await fetch('/maps/europe-balance-iii-final.json')).json());
   const by=Object.fromEntries(map.territories.map(t=>[t.id,t]));
   for(const id of ['eu-13','eu-16','eu-166','eu-123','eu-126','eu-128']){
    assert.equal(await page.locator('#board [data-territory="'+id+'"] .cart-tile').getAttribute('d'),by[id].art.d);
   }
   const route=(a,b)=>{const [x1,y1]=by[a].art.center,[x2,y2]=by[b].art.center;return page.locator('#board line[stroke-dasharray="4 5"][x1="'+x1+'"][y1="'+y1+'"][x2="'+x2+'"][y2="'+y2+'"]');};
   assert.equal(await route('eu-101','eu-102').count(),1);
+  assert.equal(await route('eu-97','eu-100').count(),1);
+  assert.equal(await route('eu-97','eu-98').count(),1);
+  assert.equal(await route('eu-10','eu-25').count(),0);
+  assert.equal(await route('eu-102','eu-95').count(),1);
   assert.equal(await route('eu-99','eu-102').count(),0);
   assert.equal(await route('eu-102','eu-99').count(),0);
   await mkdir('browser-artifacts',{recursive:true});
   await page.screenshot({path:'browser-artifacts/europe-audited-desktop.png'});
+ });
+ await run('europe-economy-k',{viewport:{width:1280,height:800}},async page=>{
+  await page.locator('#open-new').click();
+  assert.equal(await page.locator('[data-map="europe-balance-iii-final"]').count(),1);
+  await page.locator('[data-map="europe-economy-k"]').click();
+  await page.locator('#configure').click();
+  assert.equal(await page.locator('#map').inputValue(),'europe-economy-k');
+  assert.equal(await page.locator('#troops').inputValue(),'65');
+  await page.locator('#humans').selectOption('8');
+  await button(page,'New campaign').click();await visible(page.locator('#game'));
+  assert.equal(await page.locator('#board .cart-tile').count(),181);
+  const s=await save(page);assert.equal(s.state.mapId,'europe-economy-k');
+  await button(page,'Regions').click();
+  await visible(page.getByText('Scandinavia +6 · Contested',{exact:true}));
  });
  await run('mobile-spectator',{viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:2},async page=>{
   await page.locator('#open-new').click();await page.locator('[data-map="crown-isles"]').click();await page.locator('#configure').click();
@@ -245,7 +263,7 @@ try{
  await run('offline-campaign',{serviceWorkers:'allow',viewport:{width:1280,height:800}},async page=>{
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await page.getByText('Offline ready · You can play without a connection.',{exact:true}).waitFor();
-  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-010a31');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
+  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-010a33');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
   await page.context().setOffline(true);
   try{
    await page.goto(url+'index.html?v=offline-test');
@@ -323,7 +341,7 @@ try{
   for(let attempt=0;attempt<15;attempt++){
    await page.goto('about:blank');await page.waitForTimeout(1000);
    await page.goto(url);
-   if(await page.getByText(/v0.1.0-alpha.31/).isVisible()){upgraded=true;break;}
+   if(await page.getByText(/v0.1.0-alpha.33/).isVisible()){upgraded=true;break;}
   }
   assert.ok(upgraded,'New offline release did not activate after releasing old client');
   await context.setOffline(true);

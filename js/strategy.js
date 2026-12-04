@@ -1,10 +1,11 @@
+import {baseIncome} from './economy.js';
 // Global Awareness II: bounded economic alternatives, using only public board state.
 // Evaluate an entire candidate region, not merely the next cheap capture.
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 const preferences={Architect:1.15,Economist:1.2,Strategist:1.1,Balanced:.85,Geographer:.9,Consolidator:.65,Disruptor:.55};
 export function regionProspects(c){
  if(['draft','deployment','finished'].includes(c.state.phase))return [];
- const income=Math.max(3,Math.floor(c.land.length/3))+c.regions.reduce((n,r)=>n+(c.held[r.id]===c.p?r.bonus:0),0);
+ const income=baseIncome(c.map,c.land.length)+c.regions.reduce((n,r)=>n+(c.held[r.id]===c.p?r.bonus:0),0);
  const results=[];
  for(const r of c.regions){
   const missing=r.ids.filter(i=>c.t[i].owner!==c.p);

@@ -38,3 +38,7 @@ Method: compare nearby parallel segments, then sample nearest unobstructed polyg
 396 → 409 edges; 361 → 374 land edges, 35 sea crossings; 181 territories, 18 regions, 72 total regional bonus troops. Map remains connected. Net +13 land edges relative to Alpha 30. Local art changes only to six territory paths and two regional outlines. No changes to labels, bonuses, AI or engine. Previous live map IDs/assets remain unchanged for existing saves. This modifies the unreleased Alpha 31 revision before merging PR 53. New edges may alter strategic balance; evaluate after playtests, not by silently tuning bonuses.
 
 Reproduce diagnostics: node tools/europe-adjacency-audit.mjs maps/europe-balance-iii-audited.json
+
+## Alpha 32 sea route decision
+
+Remove Munster–Guyenne, add Corsica–Sardinia and Corsica–Rome, retain Sicily–Crete and Munster–Galicia. New map ID europe-balance-iii-final; prior live maps preserved. 410 edges, 36 sea crossings. Geometry and regional bonuses unchanged. This map is the shared baseline for the economy study. No economic changes in the live game.

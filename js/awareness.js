@@ -1,3 +1,4 @@
+import {baseIncome} from './economy.js';
 // Shared public-board strategic assessment. No RNG, extra actions, map-specific rules or human bias.
 // Version I: direct, affordable economic intervention. Multi-hop expeditions are deliberately deferred.
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
@@ -6,7 +7,7 @@ export function assessWorld(c){
  const lands=c.state.players.map(()=>0),troops=c.state.players.map(()=>0),regional=c.state.players.map(()=>0);
  for(const v of Object.values(c.t))if(v.owner!==null){lands[v.owner]++;troops[v.owner]+=v.troops;}
  for(const r of c.regions)if(c.held[r.id]!==null&&c.held[r.id]!==undefined)regional[c.held[r.id]]+=r.bonus;
- const incomes=lands.map((n,i)=>n?Math.max(3,Math.floor(n/3))+regional[i]:0);
+ const incomes=lands.map((n,i)=>n?baseIncome(c.map,n)+regional[i]:0);
  const ranked=lands.map((n,i)=>i).filter(i=>lands[i]>0).sort((a,b)=>c.powers[b]-c.powers[a]);
  if(ranked.length<3)return null;
  const [leader,second]=ranked;

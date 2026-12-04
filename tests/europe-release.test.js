@@ -18,7 +18,7 @@ test('audited Europe applies reviewed topology and local art changes, preserves 
  for(const id of territoryArt)assert.notEqual(m.territories.find(x=>x.id===id).art.d,old.territories.find(x=>x.id===id).art.d);
  for(const id of regionArt)assert.notEqual(m.regions.find(x=>x.id===id).art.d,old.regions.find(x=>x.id===id).art.d);
  assert.equal(m.edges.length,409);assert.equal(m.seaCrossings.length,35);
- assert.equal(battlefield(old.id).retired,true);assert.ok(!battlefield(m.id).retired);assert.equal(battlefield(m.id).defaultTroops,65);
+ assert.equal(battlefield(old.id).retired,true);assert.equal(battlefield(m.id).retired,true);assert.equal(battlefield(m.id).defaultTroops,65);
  const a=validateMap(m);
  for(const [i,j] of [...add,...extra]){assert.ok(a[i].includes(j));assert.ok(a[j].includes(i));}
  for(const [i,j] of [...remove,['eu-13','eu-112'],['eu-41','eu-48'],['eu-176','eu-177']]){assert.ok(!a[i].includes(j));assert.ok(!a[j].includes(i));}
@@ -28,4 +28,14 @@ test('audited Europe applies reviewed topology and local art changes, preserves 
  assert.deepEqual(report.missingCandidates.map(v=>v.ids).sort(),['eu-176|eu-177']);
  for(const e of [['eu-13','eu-112'],['eu-148','eu-166'],['eu-119','eu-126']])assert.equal(report.boundarySupport[key(e)]??0,0);
  assert.ok(report.boundarySupport[key(['eu-123','eu-128'])]>=15);
+});
+
+test('final Europe sea routes preserve strategic Sicily–Crete corridor and older saves',()=>{
+ const old=read('maps/europe-balance-iii-audited.json'),m=read('maps/europe-balance-iii-final.json');
+ const key=e=>e.slice().sort().join('|'),remove=key(['eu-10','eu-25']),add=[['eu-97','eu-100'],['eu-97','eu-98']];
+ assert.deepEqual(m,{...old,id:m.id,edges:old.edges.filter(e=>key(e)!==remove).concat(add),seaCrossings:old.seaCrossings.filter(e=>key(e)!==remove).concat(add)});
+ assert.equal(m.edges.length,410);assert.equal(m.seaCrossings.length,36);
+ assert.equal(battlefield(old.id).retired,true);assert.ok(!battlefield(m.id).retired);assert.equal(battlefield(m.id).defaultTroops,65);
+ const a=validateMap(m);assert.ok(a['eu-95'].includes('eu-102'));assert.ok(a['eu-10'].includes('eu-29'));assert.ok(!a['eu-10'].includes('eu-25'));
+ const report=auditEurope(m);assert.deepEqual(report.invalidSeaCrossings,[]);assert.deepEqual(report.weakLandEdges,[]);assert.deepEqual(report.missingCandidates.map(v=>v.ids).sort(),['eu-176|eu-177']);
 });

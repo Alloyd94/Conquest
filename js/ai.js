@@ -54,7 +54,7 @@ function context(map,state){
  }
  const architect=state.players[p].personality==='Architect';
  const reserve=i=>{const e=enemies(i);return e.length?Math.max(1,Math.ceil((Math.max(...e.map(j=>t[j].troops))+Math.max(0,e.length-1)*1.1)*(w.guard+(held[g.byId[i].region]===p?.13:0)))):1;};
- const c={...g,p,w,t,land,held,powers,enemies,reserve,state,posture,leader,architect,disruptor:state.players[p].personality==='Disruptor'};
+ const c={...g,map,p,w,t,land,held,powers,enemies,reserve,state,posture,leader,architect,disruptor:state.players[p].personality==='Disruptor'};
  if(architect){c.reserve=i=>architectReserve(c,i,reserve(i));c.frontier=frontier(c,land);}
  c.world=assessWorld(c);
  c.survival=survivalPressure(c);

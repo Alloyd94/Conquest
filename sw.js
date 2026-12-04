@@ -1,11 +1,11 @@
 // Bump this release and all entry URLs together for every deployed patch.
-const RELEASE='010a31';
+const RELEASE='010a33';
 const PREFIX='conquest-shell-';
 const CACHE=PREFIX+RELEASE;
 const base=new URL('./',self.location.href);
 const assets=[
   "index.html",
-  "style.css?v=010a31",
+  "style.css?v=010a33",
   "manifest.webmanifest",
   "icons/conquest.svg",
   "icons/conquest-192.png",
@@ -25,7 +25,7 @@ const assets=[
   "js/dom.js",
   "js/engine.js",
   "js/honors.js",
-  "js/main.js?v=010a31",
+  "js/main.js?v=010a33",
   "js/maps.js",
   "js/personalities.js",
   "js/player-controls.js",
@@ -63,19 +63,22 @@ const assets=[
   "js/attack-planner.js",
   "js/movement-planner.js",
   "maps/europe-balance-iii-fixed.json",
-  "maps/europe-balance-iii-audited.json"
+  "maps/europe-balance-iii-audited.json",
+  "maps/europe-balance-iii-final.json",
+  "js/economy.js",
+  "maps/europe-economy-k.json"
 ];
 const url=p=>new URL(p,base).href;
 const known=new Set(assets.map(url));
 const hashes={
-  "index.html": "98d0573d2636533b8956930f7623f0e3aa54b434",
-  "style.css?v=010a31": "62209fe04b86dcd3cecef6b767f55acea495031a",
+  "index.html": "0d7d36a44f5152d8fbab1bbb93207f99438a6fe3",
+  "style.css?v=010a33": "62209fe04b86dcd3cecef6b767f55acea495031a",
   "manifest.webmanifest": "e9106c00b691b61a19648a17f7d845fbfb158d39",
   "icons/conquest.svg": "07ff042078d4e05d5e1e61e2fdc00256aa71990a",
   "icons/conquest-192.png": "c88a10411c7bd48317cbe0c7d98d2f755628e517",
   "icons/conquest-512.png": "23c47765ec46ee78cc11be89068c6e00e014d642",
   "js/campaign-log.js": "6c3f4d86624070e2c29d48278e55aca2e03587ca",
-  "js/ai.js": "c47f2a4105d7133a8cd656bdd98d0ee50edad0d7",
+  "js/ai.js": "a42decf016fa8d07c51f8e4bacab10fd2a9fd93c",
   "js/architect.js": "b7dcb938f2dbeca1819fe15e4eabb2628682a9db",
   "js/backup-view.js": "e31840be7a90619135056c34060781b03dc3d7d5",
   "js/backup.js": "901a07fe780fdf568ee85322f27952db612812d3",
@@ -83,21 +86,21 @@ const hashes={
   "js/camera.js": "7ebb7112004229d08803ec2234f2a4cc20d152b3",
   "js/campaign-store.js": "f89317a3c2f7dda32beba1acff0b6cbdf188eab7",
   "js/cards.js": "28cd12a445e27b511949da7b52b28f3874ae1372",
-  "js/chronicles.js": "9a7e9fc7fd41bba19d9055567adea2a05a14d5e6",
+  "js/chronicles.js": "83b204b133b9b265facda7dc6ee5bd33a0093f2b",
   "js/combat.js": "3aeb2e7d72e5f56cf9dd09563f0ba1756196d04a",
   "js/disruptor.js": "da52fc205b10d815173b0e7b0259285813b6800d",
   "js/dom.js": "4c00f2eda9694e0ec645c16e0c78ea07bcf78875",
-  "js/engine.js": "a867c184db60c784cf22f40814228b1750a870f5",
+  "js/engine.js": "d8e908f57e4b65b356b7f5f042f168c1bf44a697",
   "js/honors.js": "d99f853df58170fe5b2bf93a8ad1c4a55630e0cf",
-  "js/main.js?v=010a31": "2e34391a6ba1039ada2af9f7a8483e4b1053d8fb",
-  "js/maps.js": "388013c77dc67fc3464b1aed8f1465a09c2132ee",
+  "js/main.js?v=010a33": "27366a30d286bf419c512fd81b9099d87ee60349",
+  "js/maps.js": "4f69473c822afe1c0fd95754306e41825fd99119",
   "js/personalities.js": "9353149025c9402246b2a39fa8bc378b89769411",
   "js/player-controls.js": "40aefc59915a14eef701ddce9496b15d4fcb596c",
   "js/qol.js": "1a92f91f72b635fa8bba02deec38032e9d88d36d",
   "js/report-view.js": "1726b63873b4a26ee47273812d80703d1d662ff5",
   "js/selection.js": "5f57a09d78da87bf934be735a2f21126eca31f11",
   "js/settings.js?v=007a4": "01af0d062dd85891ff08ef99badee459a4db5354",
-  "js/setup-view.js": "e42d6ff99a5be1cf48290d588efe55e6250f19fd",
+  "js/setup-view.js": "bb914a2cd29ec0d73ad0aa0263ac749edfa54ae0",
   "js/setup.js": "5a1b5eadbb4dadb86ded7a76f0727edaf09dfc6c",
   "js/storage.js": "b19124d2e245ffe410acc73b06f168dfe218c2b2",
   "maps/crown-isles.json": "411fd9ea9984904f7902b4a0e0bc6a8af21dc485",
@@ -107,10 +110,10 @@ const hashes={
   "js/save-validation.js": "9405e70bc728d69eb4faeb4b7ee59f379af14295",
   "maps/world-classic.json": "03a534b10e04f16e7ac55ea592f593f0f565e1cf",
   "maps/united-states.json": "fb5fe79c9be6b2c1056dbcc5eb2d2cfcc1dbd834",
-  "js/awareness.js": "1e7241e52b5addcb078fa870fa29068eb0c0e02e",
-  "js/strategy.js": "aba26a7c6b2f2a096470bd28a3f44e08b8d2b7de",
-  "js/commitment.js": "e1022864ce473d524e4219263c1caa6e5855626a",
-  "js/urgency.js": "d7add51885744cbdff4b4d10a6294e6406b92181",
+  "js/awareness.js": "5da385ae86506b7133b9cc9404e0417133f7bb46",
+  "js/strategy.js": "873584422a87ec395c0d5cbb10e5ab752343216b",
+  "js/commitment.js": "57cad317ba1c1e155220821197fc05387d467800",
+  "js/urgency.js": "7f9e87b3db49a9fa5931102021647499af61c8e0",
   "maps/europe.json": "a6e123edd5230276aa11f6b21cc01662d52e6f56",
   "maps/europe-balance-iii.json": "6e7b1e876cd0d056fe4b38c87e94fe17febf1031",
   "js/opening.js": "05eeaa2b480149bc1adc9831843fc287f15f0c0b",
@@ -118,7 +121,7 @@ const hashes={
   "js/reassessment.js": "62f37a0d482650b915de1b194e158188578d705c",
   "js/defensive-value.js": "48ffb176c767cc2b161d1c9556660a49088400ad",
   "js/investment.js": "09ce987bc53eab8a453844195fa369f8b22d9eb4",
-  "js/strategic-assessment.js": "1e6faeef8c0c11c48231e0c6bebaee98dfea9ee6",
+  "js/strategic-assessment.js": "eaf3112f97fbebd02259ee7b452d8a7db8751f62",
   "js/strategic-exposure.js": "628975f238142ac65b90d4bfdbaca341f8b37f64",
   "js/regional-investment.js": "0f6af64db6e1df6425eb0526102a944fb691b75e",
   "js/personality-interpretation.js": "0b8bc7eaf8e560e7289a03f6c4bc74e5a246fdc0",
@@ -127,7 +130,10 @@ const hashes={
   "js/attack-planner.js": "a9ad5363f620765821ac8421e08dbad367c9429b",
   "js/movement-planner.js": "29075cb3809cbbdc6789eafb99f9393f81c5df3b",
   "maps/europe-balance-iii-fixed.json": "9a9b6e043ebba714287b4a2e039228183cca6f23",
-  "maps/europe-balance-iii-audited.json": "f922c26cc5de5e770554c94e85264033fa8ec884"
+  "maps/europe-balance-iii-audited.json": "f922c26cc5de5e770554c94e85264033fa8ec884",
+  "maps/europe-balance-iii-final.json": "87b518f1b7f7b742785e2a853761a063dc36b0a9",
+  "js/economy.js": "e6bfd8058c8ed7e654188c2357b7b38132ea9e66",
+  "maps/europe-economy-k.json": "84a7ea40373a5368320e40dbf3e5159cc13388f8"
 };
 async function verified(path){
  const response=await fetch(new Request(url(path),{cache:'reload'}));
