@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {renderPlayerControls,renderDice} from '../js/player-controls.js';
 class Element{
- constructor(tag){this.tag=tag;this.children=[];this.style={};}
+ constructor(tag){this.tag=tag;this.children=[];this.style={};this.dataset={};}
  append(...nodes){this.children.push(...nodes);}
 }
 test('player controls delegate every phase to controller callbacks',()=>{
@@ -14,6 +14,9 @@ test('player controls delegate every phase to controller callbacks',()=>{
  const draw=(phase,source='a',target='b')=>{
  state.phase=phase;const left=new Element('div'),right=new Element('div'),feedback=new Element('div');
  renderPlayerControls({state,left,right,feedback,source,target,dice:3,name:id=>id,slider:(_,max,min)=>calls.push(['slider',max,min]),showDice:()=>calls.push(['dice']),commands});
+ const eligible=right.children.filter(b=>b.dataset.spaceConfirm==='true'&&!b.disabled);
+ const expected=state.pendingAdvance?'Advance':phase==='draft'?(source?'Claim territory':null):phase==='deployment'?(source?'Deploy 1':null):phase==='reinforce'?(state.reinforcements?(source?'Deploy':null):'Attack →'):phase==='attack'?(source&&target&&state.territories[target].owner!==state.turn?'Roll attack':null):phase==='fortify'?(source&&target?'Move troops':null):null;
+ assert.deepEqual(eligible.map(b=>b.textContent),expected?[expected]:[]);
  return {left,right,feedback};
  };
  let ui=draw('draft',null,null);assert.equal(ui.right.children[0].disabled,true);
