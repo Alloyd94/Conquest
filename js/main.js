@@ -1,3 +1,4 @@
+import {createCampaignLog} from './campaign-log.js';
 import {acquireCampaignLock} from './campaign-lock.js';
 import {initializeOffline} from './offline.js';
 import {openCampaignStore} from './campaign-store.js';
@@ -24,6 +25,8 @@ let store,storageFailed=false,restoring=false;
 let map,session,source=null,target=null,amount=null,dice=3,speed=2,paused=false,timer=null,screen='menu',lastBattle=null,showRegions=false,report=null,lastClock=performance.now(),clockActive=false,busy=false;
 const S=()=>session.state;
 const camera=createCamera($('board'));
+const campaignLog=createCampaignLog({layout:$('battlefield-layout'),panel:$('campaign-log'),entries:$('log-entries'),toggle:$('log-toggle'),close:$('log-close'),live:$('log-live')});
+let battleFeedback=null,battleTimer=null;
 function changeSpeed(value){if(!store||storageFailed||restoring)return;speed=writeSpeed(store,value);store.flush().catch(saveFailure);$('ai-speed').value=String(speed);liveSpeed.value=String(speed);schedule();}
 function speedSelect(){const input=el('select');input.setAttribute('aria-label','AI speed');SPEEDS.forEach((s,i)=>input.append(new Option(s.label,String(i))));input.value=String(speed);input.onchange=()=>changeSpeed(input.value);return input;}
 SPEEDS.forEach((s,i)=>$('ai-speed').append(new Option(s.label,String(i))));
@@ -41,15 +44,15 @@ async function persist(){session=saveSession(store,map,session);try{await store.
 function saveFailure(e){storageFailed=true;paused=true;clearTimeout(timer);timer=null;$('storage-recovery').hidden=false;$('storage-message').textContent='Save not confirmed. Gameplay is locked until retry succeeds. '+e.message;for(const id of ['new','resume','history','backup'])$(id).disabled=true;if(screen==='game')render();}
 $('retry-save').onclick=async()=>{if(busy||restoring||!store)return;busy=true;try{await store.flush();storageFailed=false;$('storage-recovery').hidden=true;clearError();if(screen==='game'){if(S().phase==='finished')await finish();else render();}else{$('new').disabled=false;$('backup').disabled=false;menu();}}catch(e){saveFailure(e);}finally{busy=false;schedule();}};
 function selectReset(){source=null;target=null;amount=null;}
-async function action(fn,{reset=false}={}){if(storageFailed||restoring||busy||screen!=='game')return;busy=true;try{tick();const s=S(),old=s.turn,phase=s.phase,priorPending=s.pendingAdvance,priorReinforcements=s.reinforcements,was=s.events.length;fn();advanceOpening(map,s);if(s.phase==='reinforce'&&!s.turnStarted)startTurn(map,s);for(const e of s.events.slice(was))if(e.type==='battle')lastBattle=e;if(reset||old!==s.turn||phase!==s.phase)selectReset();if((!priorPending&&s.pendingAdvance)||priorReinforcements!==s.reinforcements)amount=null;await persist();if(s.phase==='finished'){await finish();return;}render();}catch(e){error(e);}finally{busy=false;schedule();}}
+async function action(fn,{reset=false}={}){if(storageFailed||restoring||busy||screen!=='game')return;busy=true;try{tick();const s=S(),old=s.turn,phase=s.phase,priorPending=s.pendingAdvance,priorReinforcements=s.reinforcements,was=s.events.length;fn();advanceOpening(map,s);if(s.phase==='reinforce'&&!s.turnStarted)startTurn(map,s);for(const e of s.events.slice(was))if(e.type==='battle'){lastBattle=e;battleFeedback={...e,until:performance.now()+850};clearTimeout(battleTimer);battleTimer=setTimeout(()=>{battleFeedback=null;if(screen==='game')renderBoard();},900);}if(reset||old!==s.turn||phase!==s.phase)selectReset();if((!priorPending&&s.pendingAdvance)||priorReinforcements!==s.reinforcements)amount=null;await persist();if(s.phase==='finished'){await finish();return;}render();}catch(e){error(e);}finally{busy=false;schedule();}}
 function schedule(){clearTimeout(timer);timer=null;if(storageFailed||restoring||busy||screen!=='game'||paused||document.hidden||S().phase==='finished'||S().players[S().turn].type!=='ai'||$('overlay').open)return;timer=setTimeout(()=>{timer=null;if(screen==='game'&&!paused&&!document.hidden&&!$('overlay').open&&S().players[S().turn].type==='ai')action(()=>aiStep(map,S()));},Math.max(16,SPEEDS[speed].delay));}
 function setPause(value){if(storageFailed)return;clearTimeout(timer);timer=null;tick();paused=value;clockActive=screen==='game'&&!paused&&!document.hidden&&S().phase!=='finished';render();schedule();}
 const setupView=createSetupView($);
 function menu(){show('menu');setupView.home();clearError();try{$('resume').disabled=!peekSession(store);$('history').disabled=!listHistory(store).length;}catch(e){error(e);}}
-async function enter(s,m,review=false){controlKey=null;map=m;session=s;camera.reset();selectReset();lastBattle=[...S().events].reverse().find(e=>e.type==='battle')??null;paused=review;clearError();if(S().phase==='reinforce'&&!S().turnStarted)startTurn(map,S());await persist();show('game');if(S().phase==='finished')await finish();else{render();schedule();}}
+async function enter(s,m,review=false){controlKey=null;campaignLog.reset();battleFeedback=null;map=m;session=s;camera.reset();selectReset();lastBattle=[...S().events].reverse().find(e=>e.type==='battle')??null;paused=review;clearError();if(S().phase==='reinforce'&&!S().turnStarted)startTurn(map,S());await persist();show('game');if(S().phase==='finished')await finish();else{render();schedule();}}
 $('new').onclick=async()=>{if(!store||busy||restoring||storageFailed)return;busy=true;try{clearError();if(peekSession(store)&&!confirm('Replace the current saved campaign?'))return;const m=await loadMap($('map').value),{n,startingTroops,factions,cards,allocation,deployment,firstMode}=setupView.read();const state=prepareOpening(m,createGame(m,{factions,startingTroops,first:firstMode==='ordered'?0:Math.floor(Math.random()*n),cards}),{allocation,deployment});await enter(createSession(state),m,allocation!=='manual');}catch(e){error(e);}finally{busy=false;schedule();}};
 $('resume').onclick=async()=>{if(!store||busy||restoring||storageFailed)return;busy=true;try{const info=peekSession(store);if(!info)throw Error('No saved campaign');const m=await loadMap(info.mapId);await enter(loadSession(store,m),m);}catch(e){error(e);}finally{busy=false;schedule();}};
-function renderBoard(){renderBattlefield({board:$('board'),map,state:S(),camera,source,target,paused,showRegions,canSelect,choose});}
+function renderBoard(){renderBattlefield({board:$('board'),map,state:S(),camera,source,target,paused,showRegions,canSelect,choose,battleFeedback:battleFeedback?.until>performance.now()?battleFeedback:null});}
 function canSelect(id){return canSelectTerritory(map,S(),source,target,id);}
 function choose(id){if(busy||storageFailed)return;const next=chooseTerritory(map,S(),source,target,id,paused);if(!next)return;({source,target}=next);amount=null;render();}
 function name(id){return map.territories.find(t=>t.id===id)?.name??'Select territory';}
@@ -73,7 +76,7 @@ function render(){if(screen!=='game')return;const s=S(),p=s.players[s.turn],huma
  const rebuild=!aiControls||controlKey!==key||!l.contains(aiSpeedLabel);controlKey=key;
  if(rebuild){l.replaceChildren();r.replaceChildren();}f.replaceChildren();$('standings').replaceChildren();for(const q of s.players){const land=owned(s,q.id),troops=land.reduce((n,i)=>n+s.territories[i].troops,0),e=el('div',undefined,'faction'+(q.id===s.turn?' active':'')+(!land.length&&s.phase!=='draft'?' dead':''));e.style.setProperty('--faction',q.color);e.append(el('strong',q.name),el('span',land.length+' land · '+troops+' troops','faction-numbers'),el('div',s.phase==='draft'||s.phase==='deployment'?'Pool '+q.pool:'+'+income(map,s,q.id)+' income'));$('standings').append(e);}
  $('turn').textContent=(s.round?'Round '+s.round:'Setup')+' · '+p.name+' · '+(s.pendingAdvance?'advance':s.phase);
- renderBoard();if(rebuild){button(l,'Menu',menuPanel);button(l,'Regions',regions);if(s.cards){const available=human&&!paused&&s.phase==='reinforce'&&!s.exchanged?bestSet(p.hand).value:0;const b=button(l,'Cards '+p.hand.length+'/5'+(available?' · +'+available:''),cardPanel);b.dataset.cards='true';if(available)b.classList.add('trade-ready');}if(human&&!paused&&!s.pendingAdvance&&(source||target))button(l,'Clear selection',()=>{selectReset();render();});
+ renderBoard();campaignLog.update(s,map);if(rebuild){button(l,'Menu',menuPanel);button(l,'Regions',regions);if(s.cards){const available=human&&!paused&&s.phase==='reinforce'&&!s.exchanged?bestSet(p.hand).value:0;const b=button(l,'Cards '+p.hand.length+'/5'+(available?' · +'+available:''),cardPanel);b.dataset.cards='true';if(available)b.classList.add('trade-ready');}if(human&&!paused&&!s.pendingAdvance&&(source||target))button(l,'Clear selection',()=>{selectReset();render();});
  }if(aiControls){const cardsButton=l.querySelector('[data-cards]');if(cardsButton)cardsButton.textContent='Cards '+p.hand.length+'/5';if(rebuild){l.append(aiSpeedLabel);r.append(pauseButton);}liveSpeed.value=String(speed);pauseButton.textContent=paused?'Resume':'Pause';f.append(el('strong',paused?'Paused':p.name+' · '+p.personality),el('div',s.phase,'muted'));showDice(f);return;}
  renderPlayerControls({state:s,left:l,right:r,feedback:f,source,target,dice,name,slider,showDice,commands:{
  advance:()=>action(()=>advanceTroops(s,amount),{reset:true}),
@@ -89,6 +92,11 @@ function render(){if(screen!=='game')return;const s=S(),p=s.players[s.turn],huma
  endTurn:()=>action(()=>endTurn(map,s),{reset:true})
  }});
 }
+document.addEventListener('keydown',e=>{
+ if(e.code!=='Space'||e.repeat||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||e.defaultPrevented||screen!=='game'||busy||paused||storageFailed||restoring||$('overlay').open||S().players[S().turn].type!=='human')return;
+ if(e.target?.closest?.('input,select,textarea,button,[contenteditable],#log-entries,[role=button]'))return;
+ const b=$('right').querySelector('[data-space-confirm]:not(:disabled)');if(b){e.preventDefault();b.click();}
+});
 function showDice(f){renderDice(f,lastBattle,S().players);}
 async function finish(){tick();try{await persist();report=archiveMatch(store,map,session);await store.flush();}catch(e){saveFailure(e);return;}renderReport(report);}
 function renderReport(rep){report=rep;show('report');renderChronicles($('report-content'),rep);}
