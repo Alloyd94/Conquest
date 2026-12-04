@@ -1,0 +1,46 @@
+name: Europe economy study
+on:
+  push:
+    branches: [dev]
+    paths: ['.github/workflows/europe-economy-study.yml','tools/europe-economy-study.mjs','tools/europe-economy-isolation.mjs','tools/europe-economy-summary.mjs']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  study:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [control, A, B, C, D, E, F, G]
+        factions: [6, 8, 12]
+        offset: [0, 5, 10, 15]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node tools/europe-economy-isolation.mjs ${{ matrix.model }}
+      - run: node tools/europe-economy-study.mjs ${{ matrix.model }} ${{ matrix.factions }} ${{ matrix.offset }} 5
+      - uses: actions/upload-artifact@v4
+        with:
+          name: economy-${{ matrix.model }}-${{ matrix.factions }}-${{ matrix.offset }}
+          path: economy-results/
+  aggregate:
+    needs: study
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: economy-*
+          path: study-downloads
+      - run: node tools/europe-economy-summary.mjs study-downloads
+      - uses: actions/upload-artifact@v4
+        with:
+          name: economy-summary
+          path: economy-summary.json
