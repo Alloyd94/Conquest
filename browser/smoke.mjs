@@ -185,6 +185,17 @@ try{
   await button(page,'New campaign').click();await visible(page.locator('#game'));
   assert.equal(await page.locator('#board .cart-tile').count(),181);
   const s=await save(page);assert.equal(s.state.mapId,'europe-balance-iii-audited');
+  const map=await page.evaluate(async()=>await (await fetch('/maps/europe-balance-iii-audited.json')).json());
+  const by=Object.fromEntries(map.territories.map(t=>[t.id,t]));
+  for(const id of ['eu-13','eu-16','eu-166','eu-123','eu-126','eu-128']){
+   assert.equal(await page.locator('#board [data-territory="'+id+'"] .cart-tile').getAttribute('d'),by[id].art.d);
+  }
+  const route=(a,b)=>{const [x1,y1]=by[a].art.center,[x2,y2]=by[b].art.center;return page.locator('#board line[stroke-dasharray="4 5"][x1="'+x1+'"][y1="'+y1+'"][x2="'+x2+'"][y2="'+y2+'"]');};
+  assert.equal(await route('eu-101','eu-102').count(),1);
+  assert.equal(await route('eu-99','eu-102').count(),0);
+  assert.equal(await route('eu-102','eu-99').count(),0);
+  await mkdir('browser-artifacts',{recursive:true});
+  await page.screenshot({path:'browser-artifacts/europe-audited-desktop.png'});
  });
  await run('mobile-spectator',{viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:2},async page=>{
   await page.locator('#open-new').click();await page.locator('[data-map="crown-isles"]').click();await page.locator('#configure').click();

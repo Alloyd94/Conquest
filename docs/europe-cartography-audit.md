@@ -23,16 +23,18 @@ Method: compare nearby parallel segments, then sample nearest unobstructed polyg
 | Champagne – Palatinate | 9.1 |
 | Moravia – South Prussia | 8.9 |
 
-## Retained / deferred
+## Designer adjudication and local artwork corrections
 
-- Picardy–Palatinate: only ~4 units of nearest-boundary support; ambiguous junction, not added.
-- Copenhagen–Schleswig-Holstein and Basilicata–Sicily: water separation, not missing land borders. Preserve established sea-route design (including Naples–Sicily); new sea routes require deliberate balance review.
-- Saint Petersburg–Lavonia and Bavaria–Vienna: higher-resolution boundary sampling supports both short existing connections. Retained; consider visual clarification.
-- All 35 existing sea crossings remain in the graph. No sea route additions or deletions.
-- All territory label anchors inside the viewBox. Nine center anchors outside their own polygons (Morocco, Baghdad, Arabia, Mecca & Medina, Cairo, Armenia, Saint Petersburg, Circassia, Mingrelia); diagnostic, not proof of a label error. Visual review of callouts, labels at mobile/fit zoom and route line clarity remains outstanding. No artwork changes in this topology patch.
+- Picardy–Palatinate: keep disconnected; trim Picardy's eastern tip, adjust Champagne's adjoining corner and France's region outline. This clarifies the junction without adding a diagonal connection.
+- Copenhagen–Schleswig-Holstein: unchanged, intentional water separation.
+- Sicily: replace the Naples–Sicily edge and sea route with Basilicata–Sicily.
+- Saint Petersburg–Lavonia: remove the edge, trim Lavonia's northeastern corner, and align the Baltic region outline.
+- Bavaria–Vienna: remove the edge, retract Vienna's western extension and redistribute the local area to Bohemia and Carinthia, adding a Bohemia–Carinthia land edge. Bavaria's other edges remain.
+- Refined audit after edits: zero sampled boundary support for Picardy–Palatinate, Saint Petersburg–Lavonia and Bavaria–Vienna; Bohemia–Carinthia has approximately 21.3 drawing units of support. No weak land edges. Only the intentionally disconnected Copenhagen–Schleswig-Holstein remains a missing candidate at the default threshold.
+- Nine center anchors outside their own polygons remain a diagnostic, not proof of a label error. All label anchors inside the map viewBox. Human visual review of the revised junctions, mobile label readability, and sea-route presentation remains outstanding.
 
 ## Result
 
-396 → 410 edges; 361 → 375 land edges, 35 sea crossings; 181 territories, 18 regions, 72 total regional bonus troops. Map remains connected. No changes to geometry, labels, bonuses, AI or engine. Retain previous map IDs/assets for existing saves; newly selected Europe uses audited map. New edges may alter strategic balance; evaluate after playtests, not by silently tuning bonuses.
+396 → 409 edges; 361 → 374 land edges, 35 sea crossings; 181 territories, 18 regions, 72 total regional bonus troops. Map remains connected. Net +13 land edges relative to Alpha 30. Local art changes only to six territory paths and two regional outlines. No changes to labels, bonuses, AI or engine. Previous live map IDs/assets remain unchanged for existing saves. This modifies the unreleased Alpha 31 revision before merging PR 53. New edges may alter strategic balance; evaluate after playtests, not by silently tuning bonuses.
 
 Reproduce diagnostics: node tools/europe-adjacency-audit.mjs maps/europe-balance-iii-audited.json

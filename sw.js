@@ -127,7 +127,7 @@ const hashes={
   "js/attack-planner.js": "a9ad5363f620765821ac8421e08dbad367c9429b",
   "js/movement-planner.js": "29075cb3809cbbdc6789eafb99f9393f81c5df3b",
   "maps/europe-balance-iii-fixed.json": "9a9b6e043ebba714287b4a2e039228183cca6f23",
-  "maps/europe-balance-iii-audited.json": "a41df251c35d0632fbf016d24d5da646a31ced44"
+  "maps/europe-balance-iii-audited.json": "f922c26cc5de5e770554c94e85264033fa8ec884"
 };
 async function verified(path){
  const response=await fetch(new Request(url(path),{cache:'reload'}));
