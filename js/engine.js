@@ -1,3 +1,4 @@
+import {baseIncome} from './economy.js';
 import {validateMap} from './maps.js';
 import {earnCard,bestSet} from './cards.js';
 import {checkpoint} from './chronicles.js';
@@ -36,7 +37,7 @@ export function deployInitial(state,id){
 export function income(map,state,id){
   const land=Object.values(state.territories).filter(t=>t.owner===id).length;
   if(!land)return 0;
-  return Math.max(3,Math.floor(land/3))+map.regions.reduce((n,r)=>n+(map.territories.filter(t=>t.region===r.id).every(t=>state.territories[t.id].owner===id)?r.bonus:0),0);
+  return baseIncome(map,land)+map.regions.reduce((n,r)=>n+(map.territories.filter(t=>t.region===r.id).every(t=>state.territories[t.id].owner===id)?r.bonus:0),0);
 }
 
 export const owned = (state,id) => Object.keys(state.territories).filter(k=>state.territories[k].owner===id);
@@ -44,7 +45,7 @@ export function startTurn(map,state){
   if(state.phase!=='reinforce'||state.turnStarted||state.winner!==null||!owned(state,state.turn).length)throw Error('Cannot start turn');
   if(state.round===1&&!state.checkpoints?.length)checkpoint(map,state,'initial',0);
   state.reinforcements=income(map,state,state.turn);state.turnStarted=true;state.exchanged=false;state.captured=false;
-  const base=Math.max(3,Math.floor(owned(state,state.turn).length/3));
+  const base=baseIncome(map,owned(state,state.turn).length);
   state.events.push({type:'income',player:state.turn,round:state.round,value:state.reinforcements,base,regional:state.reinforcements-base,redeemableValue:state.cards?bestSet(state.players[state.turn].hand).value:0});return state.reinforcements;
 }
 export function deploy(state,id,n){

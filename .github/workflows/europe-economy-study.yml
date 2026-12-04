@@ -18,6 +18,8 @@ jobs:
         offset: [0, 5, 10, 15]
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: 635cbd1c17690fd7e5bf9bd64a05bb14d8c68fc6
       - uses: actions/setup-node@v5
         with:
           node-version: '22'
@@ -32,6 +34,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: 635cbd1c17690fd7e5bf9bd64a05bb14d8c68fc6
       - uses: actions/setup-node@v5
         with:
           node-version: '22'

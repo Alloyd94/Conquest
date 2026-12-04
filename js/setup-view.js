@@ -18,7 +18,7 @@ function highlight(){for(const b of $('map-cards').children){const yes=b.dataset
 for(const b of BATTLEFIELDS.filter(b=>!b.retired)){
  const card=el('button',undefined,'map-card');card.type='button';card.dataset.map=b.id;
  const preview=svg('svg',{viewBox:'0 0 100 60','aria-hidden':'true'},card);
- const info=el('span',undefined,'map-info');info.append(el('strong',b.name),el('small',b.territories+' territories · '+b.defaultFactions+' recommended factions'));card.append(info);
+ const info=el('span',undefined,'map-info');info.append(el('strong',b.name),el('small',b.territories+' territories · '+b.defaultFactions+' recommended factions'));if(b.economy==='diminishing-k')info.append(el('small','Experimental · diminishing base income · 1.5× regional bonuses'));card.append(info);
  card.onclick=()=>{$('map').value=b.id;$('map').onchange();};$('map-cards').append(card);
  loadMap(b.id).then(m=>{if(!m.art)return;const v=m.art.viewBox;preview.setAttribute('viewBox',Array.isArray(v)?v.join(' '):v);for(const t of m.territories){if(t.art?.d)svg('path',{d:t.art.d,fill:m.regions.find(r=>r.id===t.region)?.color??'#b88b45',stroke:'#101b25','stroke-width':.6},preview);}}).catch(()=>{});
 }

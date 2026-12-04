@@ -1,3 +1,4 @@
+import {baseIncome} from './economy.js';
 // Awareness III.2: local, bounded risk adjustment when waiting has a measurable cost.
 const willingness={Architect:.55,Consolidator:.65,Geographer:.75,Economist:.85,Balanced:.85,Strategist:1,Disruptor:1};
 export function urgentAttack(c,i,j,normal){
@@ -5,9 +6,9 @@ export function urgentAttack(c,i,j,normal){
  if(a>=normal||a<3||!d||q===null||q===c.p)return null;
  const r=c.byRegion[c.byId[j].region],home=c.byRegion[c.byId[i].region];
  const breaks=c.held[r.id]===q,completes=r.ids.every(k=>k===j||c.t[k].owner===c.p);
- const ownIncome=Math.max(3,Math.floor(c.land.length/3))+c.regions.reduce((n,k)=>n+(c.held[k.id]===c.p?k.bonus:0),0);
+ const ownIncome=baseIncome(c.map,c.land.length)+c.regions.reduce((n,k)=>n+(c.held[k.id]===c.p?k.bonus:0),0);
  const rivalLand=Object.values(c.t).filter(t=>t.owner===q).length;
- const rivalIncome=Math.max(3,Math.floor(rivalLand/3))+c.regions.reduce((n,k)=>n+(c.held[k.id]===q?k.bonus:0),0);
+ const rivalIncome=baseIncome(c.map,rivalLand)+c.regions.reduce((n,k)=>n+(c.held[k.id]===q?k.bonus:0),0);
  const gap=rivalIncome-ownIncome;
  if(gap<2||c.powers[q]<c.powers[c.p]*1.15||(!breaks&&!completes))return null;
  // Existing completed home economies must be adequately defended.
@@ -31,7 +32,7 @@ export function survivalPressure(c){
  const n=c.state.players.length,lands=Array(n).fill(0),troops=Array(n).fill(0),regional=Array(n).fill(0);
  for(const t of Object.values(c.t))if(t.owner!==null){lands[t.owner]++;troops[t.owner]+=t.troops;}
  for(const r of c.regions)if(c.held[r.id]!=null)regional[c.held[r.id]]+=r.bonus;
- const incomes=lands.map((l,i)=>l?Math.max(3,Math.floor(l/3))+regional[i]:0);
+ const incomes=lands.map((l,i)=>l?baseIncome(c.map,l)+regional[i]:0);
  const rival=incomes.map((v,i)=>i).filter(i=>i!==c.p&&lands[i]>0).sort((a,b)=>incomes[b]-incomes[a]||troops[b]-troops[a])[0];
  if(rival===undefined||!lands[c.p])return 0;
  const own=incomes[c.p],gap=incomes[rival]-own,ratio=incomes[rival]/own,share=lands[rival]/Object.keys(c.t).length;

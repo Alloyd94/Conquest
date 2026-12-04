@@ -6,12 +6,14 @@ export const BATTLEFIELDS=Object.freeze([
  Object.freeze({retired:true,id:'europe-balance-iii-fixed',name:'Europe — Grand Campaign',territories:181,defaultTroops:65,defaultFactions:8,orientation:'native'}),
  Object.freeze({retired:true,id:'europe-balance-iii-audited',name:'Europe — Grand Campaign',territories:181,defaultTroops:65,defaultFactions:8,orientation:'native'}),
  Object.freeze({id:'europe-balance-iii-final',name:'Europe — Grand Campaign',territories:181,defaultTroops:65,defaultFactions:8,orientation:'native'}),
+ Object.freeze({id:'europe-economy-k',name:'Europe — Experimental Economy K',territories:181,defaultTroops:65,defaultFactions:8,orientation:'native',economy:'diminishing-k'}),
  Object.freeze({retired:true,id:'six-realms',name:'The Six Realms',territories:30,defaultTroops:30,defaultFactions:3,orientation:'native'}),
  Object.freeze({id:'crown-isles',name:'The Crown Isles',territories:63,defaultTroops:36,defaultFactions:5,orientation:'quarter-turn'})
 ]);
 export function battlefield(id){return BATTLEFIELDS.find(m=>m.id===id);}
 export function validateMap(map) {
   if (map.schemaVersion !== 1) throw Error('Unsupported map schema');
+  if(map.economy!==undefined&&map.economy!=='diminishing-k')throw Error('Unsupported economy');
   const ids = new Set(map.territories.map(t => t.id));
   const regions = new Set(map.regions.map(r => r.id));
   if (ids.size !== map.territories.length || regions.size !== map.regions.length || !ids.size) throw Error('Invalid map IDs');

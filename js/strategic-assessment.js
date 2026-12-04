@@ -1,3 +1,4 @@
+import {baseIncome} from './economy.js';
 // IV.2.5 prototype: shared, read-only, map-independent evidence.
 import {adjacency} from './combat.js';
 import {strategicTrajectory} from './trajectory.js';
@@ -13,7 +14,7 @@ export function strategicAssessment(map,state,p){
  const factions=ids.map(id=>{
   const land=map.territories.filter(x=>t[x.id].owner===id).map(x=>x.id);
   const held=regions.filter(r=>r.ids.every(i=>t[i].owner===id));
-  const base=Math.max(3,Math.floor(land.length/3)),bonus=sum(held.map(r=>r.bonus));
+  const base=baseIncome(map,land.length),bonus=sum(held.map(r=>r.bonus));
   const exposure=strategicExposure(map,state,id);
   const trajectory=strategicTrajectory(state,id);
   return {id,land,base,bonus,income:base+bonus,held:held.map(r=>r.id),exposure,trajectory};
