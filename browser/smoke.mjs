@@ -68,7 +68,9 @@ try{
   await page.locator('#count').selectOption('2');
   await page.locator('#humans').selectOption('2');
   await page.locator('#troops').fill('21');
-  await page.locator('#cards').uncheck();
+  assert.equal(await page.locator('#cards').isChecked(),true);
+  await page.locator('.cards-setting').click({position:{x:12,y:12}});
+  assert.equal(await page.locator('#cards').isChecked(),false);
   await page.getByLabel('Faction 1 color').selectOption('1');
   assert.equal(await page.getByLabel('Faction 2 color').inputValue(),'0');
   assert.equal(await page.getByLabel('Faction 1 personality').locator('option:checked').textContent(),'Player');
@@ -221,7 +223,7 @@ try{
  await run('offline-campaign',{serviceWorkers:'allow',viewport:{width:1280,height:800}},async page=>{
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await page.getByText('Offline ready · You can play without a connection.',{exact:true}).waitFor();
-  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-010a28');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
+  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-010a29');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
   await page.context().setOffline(true);
   try{
    await page.goto(url+'index.html?v=offline-test');
@@ -298,7 +300,7 @@ try{
   for(let attempt=0;attempt<15;attempt++){
    await page.goto('about:blank');await page.waitForTimeout(1000);
    await page.goto(url);
-   if(await page.getByText(/v0.1.0-alpha.28/).isVisible()){upgraded=true;break;}
+   if(await page.getByText(/v0.1.0-alpha.29/).isVisible()){upgraded=true;break;}
   }
   assert.ok(upgraded,'New offline release did not activate after releasing old client');
   await context.setOffline(true);
