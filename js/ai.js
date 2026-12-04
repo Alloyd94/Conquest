@@ -87,8 +87,9 @@ function candidates(c,ready){
  if(ready&&((a<normal&&!urgent)||a-Math.max(1,d*.8)<Math.min(2,r-1)))continue;
  const extra=c.architect?architectAttack(c,i,j,ready):0;
  if(extra===-Infinity)continue;
- const cost=c.architect?0:d*.2+Math.max(0,r-1)*.35;
- result.push({i,j,v:targetValue(c,j)+Math.min(4,a/d)*1.6-cost+extra+awarenessValue(c,i,j)+objectiveValue(c,i,j)+(urgent?.score??0),urgent:!!urgent,survival:!!urgent?.survival});
+ const independent=Math.max(0,...c.enemies(i).filter(k=>k!==j).map(k=>c.t[k].troops));
+ const cost=c.architect?0:!ready?d*.2+Math.max(0,r-1)*.35:4*d/(Math.max(0,a)+d)+4*independent/(Math.max(0,a)+d+independent);
+ result.push({i,j,v:targetValue(c,j)+(c.architect||!ready?Math.min(4,a/d)*1.6:6.4*Math.max(0,a)/(Math.max(0,a)+d))-cost+extra+awarenessValue(c,i,j)+objectiveValue(c,i,j)+(urgent?.score??0),urgent:!!urgent,survival:!!urgent?.survival});
  }return result.sort((a,b)=>b.v-a.v);
 }
 function draftChoice(c,rng){

@@ -219,7 +219,7 @@ try{
  await run('offline-campaign',{serviceWorkers:'allow',viewport:{width:1280,height:800}},async page=>{
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await page.getByText('Offline ready · You can play without a connection.',{exact:true}).waitFor();
-  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-010a26');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
+  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-010a27');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
   await page.context().setOffline(true);
   try{
    await page.goto(url+'index.html?v=offline-test');
@@ -296,7 +296,7 @@ try{
   for(let attempt=0;attempt<15;attempt++){
    await page.goto('about:blank');await page.waitForTimeout(1000);
    await page.goto(url);
-   if(await page.getByText(/v0.1.0-alpha.26/).isVisible()){upgraded=true;break;}
+   if(await page.getByText(/v0.1.0-alpha.27/).isVisible()){upgraded=true;break;}
   }
   assert.ok(upgraded,'New offline release did not activate after releasing old client');
   await context.setOffline(true);
