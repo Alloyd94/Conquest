@@ -87,8 +87,9 @@ try{
   await tile(page).focus();
   await page.keyboard.press('Enter');
   assert.equal(await button(page,'Claim territory').isEnabled(),true);
-  await button(page,'Claim territory').click();
+  await page.locator('body').click({position:{x:2,y:2}});await page.keyboard.press('Space');
   await waitSave(page,s=>s.state.events.length===1);
+  assert.ok((await page.locator('#log-entries').textContent()).includes('claimed'));
   for(let i=1;i<42;i++){
    await tile(page).focus();await page.keyboard.press('Enter');
    await button(page,'Claim territory').click();
@@ -97,9 +98,9 @@ try{
   assert.equal((await save(page)).state.phase,'reinforce');
   await tile(page).click();
   await button(page,'All').click();
-  await button(page,'Deploy').click();
+  await page.locator('body').click({position:{x:2,y:2}});await page.keyboard.press('Space');
   await waitSave(page,s=>s.state.reinforcements===0);
-  await button(page,'Attack →').click();
+  await page.keyboard.press('Space');await waitSave(page,s=>s.state.phase==='attack');
   await button(page,'2 dice').click();
   await visible(button(page,'2 dice ✓'));
   await button(page,'Fortify →').click();
@@ -184,6 +185,7 @@ try{
   await visible(page.locator('#game'));
   await button(page,'Pause').tap();
   await visible(button(page,'Resume'));
+  await page.locator('#log-toggle').tap();await visible(page.locator('#campaign-log'));await page.locator('#log-close').tap();assert.equal(await page.locator('#campaign-log').isVisible(),false);
   const before=await save(page);
   assert.equal(before.state.players[0].personality,'Disruptor');
   assert.equal(before.state.players[1].personality,'Strategist');
@@ -219,7 +221,7 @@ try{
  await run('offline-campaign',{serviceWorkers:'allow',viewport:{width:1280,height:800}},async page=>{
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await page.getByText('Offline ready · You can play without a connection.',{exact:true}).waitFor();
-  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-010a27');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
+  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-010a28');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
   await page.context().setOffline(true);
   try{
    await page.goto(url+'index.html?v=offline-test');
@@ -296,7 +298,7 @@ try{
   for(let attempt=0;attempt<15;attempt++){
    await page.goto('about:blank');await page.waitForTimeout(1000);
    await page.goto(url);
-   if(await page.getByText(/v0.1.0-alpha.27/).isVisible()){upgraded=true;break;}
+   if(await page.getByText(/v0.1.0-alpha.28/).isVisible()){upgraded=true;break;}
   }
   assert.ok(upgraded,'New offline release did not activate after releasing old client');
   await context.setOffline(true);
