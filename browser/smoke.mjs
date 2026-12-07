@@ -178,14 +178,14 @@ try{
   await visible(page.locator('#report'));
  });
  await run('europe-audited-map',{viewport:{width:1280,height:800}},async page=>{
-  await page.locator('#open-new').click();await page.locator('[data-map="europe-balance-iii-final"]').click();await page.locator('#configure').click();
-  assert.equal(await page.locator('#map').inputValue(),'europe-balance-iii-final');
+  await page.locator('#open-new').click();await page.locator('[data-map="europe-economy-k"]').click();await page.locator('#configure').click();
+  assert.equal(await page.locator('#map').inputValue(),'europe-economy-k');
   assert.equal(await page.locator('#troops').inputValue(),'65');
   await page.locator('#humans').selectOption('8');
   await button(page,'New campaign').click();await visible(page.locator('#game'));
   assert.equal(await page.locator('#board .cart-tile').count(),181);
-  const s=await save(page);assert.equal(s.state.mapId,'europe-balance-iii-final');
-  const map=await page.evaluate(async()=>await (await fetch('/maps/europe-balance-iii-final.json')).json());
+  const s=await save(page);assert.equal(s.state.mapId,'europe-economy-k');
+  const map=await page.evaluate(async()=>await (await fetch('/maps/europe-economy-k.json')).json());
   const by=Object.fromEntries(map.territories.map(t=>[t.id,t]));
   for(const id of ['eu-13','eu-16','eu-166','eu-123','eu-126','eu-128']){
    assert.equal(await page.locator('#board [data-territory="'+id+'"] .cart-tile').getAttribute('d'),by[id].art.d);
@@ -203,7 +203,10 @@ try{
  });
  await run('europe-economy-k',{viewport:{width:1280,height:800}},async page=>{
   await page.locator('#open-new').click();
-  assert.equal(await page.locator('[data-map="europe-balance-iii-final"]').count(),1);
+  assert.equal(await page.locator('[data-map="europe-balance-iii-final"]').count(),0);
+  assert.equal(await page.locator('[data-map^="europe"]').count(),1);
+  assert.ok((await page.locator('[data-map="europe-economy-k"]').textContent()).includes('Europe — Grand Campaign'));
+  assert.ok(!(await page.locator('[data-map="europe-economy-k"]').textContent()).includes('Experimental'));
   await page.locator('[data-map="europe-economy-k"]').click();
   await page.locator('#configure').click();
   assert.equal(await page.locator('#map').inputValue(),'europe-economy-k');
@@ -263,7 +266,7 @@ try{
  await run('offline-campaign',{serviceWorkers:'allow',viewport:{width:1280,height:800}},async page=>{
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await page.getByText('Offline ready · You can play without a connection.',{exact:true}).waitFor();
-  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-010a33');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
+  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-010a331');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
   await page.context().setOffline(true);
   try{
    await page.goto(url+'index.html?v=offline-test');
@@ -341,7 +344,7 @@ try{
   for(let attempt=0;attempt<15;attempt++){
    await page.goto('about:blank');await page.waitForTimeout(1000);
    await page.goto(url);
-   if(await page.getByText(/v0.1.0-alpha.33/).isVisible()){upgraded=true;break;}
+   if(await page.getByText(/v0.1.0-alpha.33.1/).isVisible()){upgraded=true;break;}
   }
   assert.ok(upgraded,'New offline release did not activate after releasing old client');
   await context.setOffline(true);

@@ -1,11 +1,11 @@
 // Bump this release and all entry URLs together for every deployed patch.
-const RELEASE='010a33';
+const RELEASE='010a331';
 const PREFIX='conquest-shell-';
 const CACHE=PREFIX+RELEASE;
 const base=new URL('./',self.location.href);
 const assets=[
   "index.html",
-  "style.css?v=010a33",
+  "style.css?v=010a331",
   "manifest.webmanifest",
   "icons/conquest.svg",
   "icons/conquest-192.png",
@@ -25,7 +25,7 @@ const assets=[
   "js/dom.js",
   "js/engine.js",
   "js/honors.js",
-  "js/main.js?v=010a33",
+  "js/main.js?v=010a331",
   "js/maps.js",
   "js/personalities.js",
   "js/player-controls.js",
@@ -71,8 +71,8 @@ const assets=[
 const url=p=>new URL(p,base).href;
 const known=new Set(assets.map(url));
 const hashes={
-  "index.html": "0d7d36a44f5152d8fbab1bbb93207f99438a6fe3",
-  "style.css?v=010a33": "62209fe04b86dcd3cecef6b767f55acea495031a",
+  "index.html": "5766684fe182f7573b9da446595e41ad9a2b9d81",
+  "style.css?v=010a331": "62209fe04b86dcd3cecef6b767f55acea495031a",
   "manifest.webmanifest": "e9106c00b691b61a19648a17f7d845fbfb158d39",
   "icons/conquest.svg": "07ff042078d4e05d5e1e61e2fdc00256aa71990a",
   "icons/conquest-192.png": "c88a10411c7bd48317cbe0c7d98d2f755628e517",
@@ -92,15 +92,15 @@ const hashes={
   "js/dom.js": "4c00f2eda9694e0ec645c16e0c78ea07bcf78875",
   "js/engine.js": "d8e908f57e4b65b356b7f5f042f168c1bf44a697",
   "js/honors.js": "d99f853df58170fe5b2bf93a8ad1c4a55630e0cf",
-  "js/main.js?v=010a33": "27366a30d286bf419c512fd81b9099d87ee60349",
-  "js/maps.js": "4f69473c822afe1c0fd95754306e41825fd99119",
+  "js/main.js?v=010a331": "5f93c800b9282c6d836df067cebd63b1e2aba9c4",
+  "js/maps.js": "2c7ee1485bf6ce9e8332a3efda4f5b2ca2d9a3f0",
   "js/personalities.js": "9353149025c9402246b2a39fa8bc378b89769411",
   "js/player-controls.js": "40aefc59915a14eef701ddce9496b15d4fcb596c",
   "js/qol.js": "1a92f91f72b635fa8bba02deec38032e9d88d36d",
   "js/report-view.js": "1726b63873b4a26ee47273812d80703d1d662ff5",
   "js/selection.js": "5f57a09d78da87bf934be735a2f21126eca31f11",
   "js/settings.js?v=007a4": "01af0d062dd85891ff08ef99badee459a4db5354",
-  "js/setup-view.js": "bb914a2cd29ec0d73ad0aa0263ac749edfa54ae0",
+  "js/setup-view.js": "d26abf7070766d2da1062a577198a505336205ba",
   "js/setup.js": "5a1b5eadbb4dadb86ded7a76f0727edaf09dfc6c",
   "js/storage.js": "b19124d2e245ffe410acc73b06f168dfe218c2b2",
   "maps/crown-isles.json": "411fd9ea9984904f7902b4a0e0bc6a8af21dc485",
@@ -133,7 +133,7 @@ const hashes={
   "maps/europe-balance-iii-audited.json": "f922c26cc5de5e770554c94e85264033fa8ec884",
   "maps/europe-balance-iii-final.json": "87b518f1b7f7b742785e2a853761a063dc36b0a9",
   "js/economy.js": "e6bfd8058c8ed7e654188c2357b7b38132ea9e66",
-  "maps/europe-economy-k.json": "84a7ea40373a5368320e40dbf3e5159cc13388f8"
+  "maps/europe-economy-k.json": "57e915ba530b44dc05b3f6f6962f3971bf74da65"
 };
 async function verified(path){
  const response=await fetch(new Request(url(path),{cache:'reload'}));

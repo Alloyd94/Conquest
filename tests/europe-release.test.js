@@ -35,7 +35,7 @@ test('final Europe sea routes preserve strategic Sicily–Crete corridor and old
  const key=e=>e.slice().sort().join('|'),remove=key(['eu-10','eu-25']),add=[['eu-97','eu-100'],['eu-97','eu-98']];
  assert.deepEqual(m,{...old,id:m.id,edges:old.edges.filter(e=>key(e)!==remove).concat(add),seaCrossings:old.seaCrossings.filter(e=>key(e)!==remove).concat(add)});
  assert.equal(m.edges.length,410);assert.equal(m.seaCrossings.length,36);
- assert.equal(battlefield(old.id).retired,true);assert.ok(!battlefield(m.id).retired);assert.equal(battlefield(m.id).defaultTroops,65);
+ assert.equal(battlefield(old.id).retired,true);assert.equal(battlefield(m.id).retired,true);assert.equal(battlefield(m.id).defaultTroops,65);
  const a=validateMap(m);assert.ok(a['eu-95'].includes('eu-102'));assert.ok(a['eu-10'].includes('eu-29'));assert.ok(!a['eu-10'].includes('eu-25'));
  const report=auditEurope(m);assert.deepEqual(report.invalidSeaCrossings,[]);assert.deepEqual(report.weakLandEdges,[]);assert.deepEqual(report.missingCandidates.map(v=>v.ids).sort(),['eu-176|eu-177']);
 });
