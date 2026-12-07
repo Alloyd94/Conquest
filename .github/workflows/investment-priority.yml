@@ -1,0 +1,20 @@
+name: Alpha 34C investment priority diagnosis
+on:
+  push:
+    branches: [dev]
+    paths: ['tools/investment-priority-trace.mjs','tools/investment-priority-audit.mjs','.github/workflows/investment-priority.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  diagnosis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node tools/operational-investment-experiment.mjs
+      - run: node tools/investment-priority-trace.mjs
+      - run: node tools/investment-priority-audit.mjs
+      - run: node --test tests/reinforcement-planner.test.js tests/movement-planner.test.js tests/attack-planner.test.js
