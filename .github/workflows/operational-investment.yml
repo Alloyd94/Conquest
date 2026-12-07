@@ -1,0 +1,27 @@
+name: Alpha 34C1 operational investment isolation
+on:
+  push:
+    branches: [dev]
+    paths: ['tools/operational-investment-experiment.mjs','tools/operational-investment-audit.mjs','.github/workflows/operational-investment.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    strategy:
+      fail-fast: false
+      matrix:
+        policy: [baseline, A1, C1, A1C1]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - if: matrix.policy == 'A1' || matrix.policy == 'A1C1'
+        run: node tools/military-utility-experiment.mjs route
+      - if: matrix.policy == 'C1' || matrix.policy == 'A1C1'
+        run: node tools/operational-investment-experiment.mjs
+      - run: node tools/operational-investment-audit.mjs
+      - run: node tools/military-utility-audit.mjs
+      - run: node --test tests/reinforcement-planner.test.js tests/movement-planner.test.js tests/attack-planner.test.js
