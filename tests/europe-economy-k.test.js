@@ -1,18 +1,18 @@
 import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';
 import {baseIncome} from '../js/economy.js';
 import {income,createGame,startTurn,validateState} from '../js/engine.js';
-import {battlefield,validateMap} from '../js/maps.js';
+import {BATTLEFIELDS,battlefield,validateMap} from '../js/maps.js';
 import {strategicAssessment} from '../js/strategic-assessment.js';
 import {regionProspects} from '../js/strategy.js';
 import {aiStep} from '../js/ai.js';
 import {seeded} from '../tools/simulation.mjs';
 const read=id=>JSON.parse(readFileSync(new URL('../maps/'+id+'.json',import.meta.url)));
 const classic=read('europe-balance-iii-final'),k=read('europe-economy-k');
-test('K is a separate selectable battlefield with identical geometry and exact experimental bonuses',()=>{
+test('official Europe uses K, preserves geometry and bonuses, and retires the standard map',()=>{
  assert.deepEqual(k,{...classic,id:k.id,name:k.name,economy:'diminishing-k',regions:classic.regions.map(r=>({...r,bonus:Math.round(r.bonus*1.5)}))});
  assert.equal(k.regions.reduce((s,r)=>s+r.bonus,0),112);
  assert.equal(validateMap(k)['eu-95'].includes('eu-102'),true);
- assert.ok(!battlefield(classic.id).retired);assert.ok(!battlefield(k.id).retired);
+ assert.equal(battlefield(classic.id).retired,true);assert.ok(!battlefield(k.id).retired);assert.equal(k.name,'Europe — Grand Campaign');assert.equal(battlefield(k.id).name,k.name);assert.deepEqual(BATTLEFIELDS.filter(b=>!b.retired&&b.id.startsWith('europe')).map(b=>b.id),[k.id]);
  assert.throws(()=>validateMap({...classic,economy:'unknown'}));
 });
 test('all land counts, including elimination, follow the correct formula; other maps retain classic',()=>{
