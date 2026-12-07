@@ -1,0 +1,54 @@
+name: Alpha 34B3 continuous initiative
+on:
+  push:
+    branches: [dev]
+    paths: ['tools/continuous-initiative-experiment.mjs','tools/counteroffensive-audit.mjs','tools/allocation-campaign-audit.mjs','.github/workflows/continuous-initiative.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fixtures:
+    strategy:
+      fail-fast: false
+      matrix:
+        policy: [baseline, A1, A1B, A1B2, A1B3]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - if: matrix.policy != 'baseline'
+        run: node tools/military-utility-experiment.mjs route
+      - if: matrix.policy != 'baseline' && matrix.policy != 'A1'
+        run: node tools/comparative-preservation-experiment.mjs
+      - if: matrix.policy == 'A1B2' || matrix.policy == 'A1B3'
+        run: node tools/defensive-viability-experiment.mjs sufficiency
+      - if: matrix.policy == 'A1B3'
+        run: node tools/continuous-initiative-experiment.mjs
+      - run: node tools/counteroffensive-audit.mjs
+      - run: node tools/defensive-viability-audit.mjs
+      - run: node --test tests/movement-planner.test.js tests/reinforcement-planner.test.js tests/attack-planner.test.js
+  campaigns:
+    strategy:
+      fail-fast: false
+      matrix:
+        policy: [baseline, A1, A1B, A1B2, A1B3]
+        map: [world-classic, europe-economy-k]
+        cards: ['true', 'false']
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - if: matrix.policy != 'baseline'
+        run: node tools/military-utility-experiment.mjs route
+      - if: matrix.policy != 'baseline' && matrix.policy != 'A1'
+        run: node tools/comparative-preservation-experiment.mjs
+      - if: matrix.policy == 'A1B2' || matrix.policy == 'A1B3'
+        run: node tools/defensive-viability-experiment.mjs sufficiency
+      - if: matrix.policy == 'A1B3'
+        run: node tools/continuous-initiative-experiment.mjs
+      - run: node tools/allocation-campaign-audit.mjs ${{ matrix.map }} ${{ matrix.cards }}
