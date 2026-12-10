@@ -1,0 +1,12 @@
+name: Actions runner smoke test
+on:
+  push:
+    branches: [diagnostics/actions-smoke-dec10]
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: echo 'Conquest Actions runner is operational'
