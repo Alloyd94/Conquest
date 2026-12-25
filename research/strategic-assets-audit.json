@@ -1,0 +1,1129 @@
+[
+  {
+    "id": "jade-round1",
+    "actual": "hold",
+    "old": {
+      "label": "Hold",
+      "action": "hold",
+      "score": 0
+    },
+    "new": {
+      "label": "Hold",
+      "action": "hold",
+      "score": 0
+    },
+    "status": "conditional-agreement",
+    "assets": {
+      "opportunity": 2.9,
+      "exposure": 0.07160493827160468,
+      "opportunities": [
+        {
+          "id": "E",
+          "bonus": 7,
+          "burden": 37,
+          "value": 2.9,
+          "access": 4,
+          "capacity": 29
+        },
+        {
+          "id": "C",
+          "bonus": 5,
+          "burden": 22,
+          "value": 2.265625,
+          "access": 13,
+          "capacity": 29
+        },
+        {
+          "id": "A",
+          "bonus": 5,
+          "burden": 49,
+          "value": 1.858974358974359,
+          "access": 0,
+          "capacity": 29
+        },
+        {
+          "id": "D",
+          "bonus": 3,
+          "burden": 26,
+          "value": 1.2253521126760563,
+          "access": 16,
+          "capacity": 29
+        },
+        {
+          "id": "F",
+          "bonus": 2,
+          "burden": 17,
+          "value": 0.8656716417910447,
+          "access": 21,
+          "capacity": 29
+        },
+        {
+          "id": "B",
+          "bonus": 2,
+          "burden": 25,
+          "value": 0.8405797101449275,
+          "access": 15,
+          "capacity": 29
+        }
+      ],
+      "matched": [
+        {
+          "asset": "next-region",
+          "launch": "egypt",
+          "site": "middle-east",
+          "value": 0.07160493827160468
+        }
+      ]
+    },
+    "targets": [
+      {
+        "label": "[\"western-us\",\"alberta\"]",
+        "discovered": true,
+        "selected": true,
+        "terminal": false,
+        "results": [
+          {
+            "action": "attack-now",
+            "old": -1.280833333333332,
+            "new": -1.1987390937236122,
+            "captures": 1
+          },
+          {
+            "action": "prepare",
+            "old": -27.806323529411763,
+            "new": -0.884495635609928,
+            "captures": 1
+          }
+        ]
+      },
+      {
+        "label": "[\"western-us\",\"eastern-us\"]",
+        "discovered": true,
+        "selected": true,
+        "terminal": false,
+        "results": [
+          {
+            "action": "attack-now",
+            "old": -5.807303921568627,
+            "new": -1.2442585012992207,
+            "captures": 1
+          },
+          {
+            "action": "prepare",
+            "old": -62.72461397058824,
+            "new": -4.397490643190464,
+            "captures": 1
+          }
+        ]
+      }
+    ],
+    "finalists": [
+      {
+        "label": "Hold",
+        "action": "hold",
+        "score": 0
+      },
+      {
+        "label": "[\"south-africa\",\"congo\"]",
+        "action": "prepare",
+        "score": -0.19552196804647703
+      },
+      {
+        "label": "[\"western-us\",\"alberta\"]",
+        "action": "prepare",
+        "score": -0.884495635609928
+      },
+      {
+        "label": "[\"western-us\",\"alberta\"]",
+        "action": "attack-now",
+        "score": -1.1987390937236122
+      },
+      {
+        "label": "[\"western-us\",\"eastern-us\"]",
+        "action": "attack-now",
+        "score": -1.2442585012992207
+      },
+      {
+        "label": "[\"western-us\",\"eastern-us\"]",
+        "action": "prepare",
+        "score": -4.397490643190464
+      }
+    ]
+  },
+  {
+    "id": "crimson-round6",
+    "actual": "attack-now",
+    "old": {
+      "label": "[\"ontario\",\"alberta\"]",
+      "action": "attack-now",
+      "score": 16.323911016949157,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "new": {
+      "action": "defend",
+      "move": {
+        "from": "great-britain",
+        "to": "northern-europe",
+        "amount": 4,
+        "relief": 0
+      },
+      "label": "[\"defend\",\"great-britain\",\"northern-europe\",4]",
+      "priority": 0,
+      "score": 0.04800459374102781,
+      "closureRate": 0
+    },
+    "status": "conditional-agreement",
+    "assets": {
+      "opportunity": 2.558139534883721,
+      "exposure": 0.094745908699397,
+      "opportunities": [
+        {
+          "id": "C",
+          "bonus": 5,
+          "burden": 21,
+          "value": 2.558139534883721,
+          "access": 0,
+          "capacity": 22
+        },
+        {
+          "id": "A",
+          "bonus": 5,
+          "burden": 35,
+          "value": 1.9298245614035088,
+          "access": 0,
+          "capacity": 22
+        },
+        {
+          "id": "E",
+          "bonus": 7,
+          "burden": 65,
+          "value": 1.7303370786516854,
+          "access": 2,
+          "capacity": 22
+        },
+        {
+          "id": "D",
+          "bonus": 3,
+          "burden": 21,
+          "value": 1.2222222222222223,
+          "access": 11,
+          "capacity": 22
+        },
+        {
+          "id": "B",
+          "bonus": 2,
+          "burden": 8,
+          "value": 1.1891891891891893,
+          "access": 7,
+          "capacity": 22
+        },
+        {
+          "id": "F",
+          "bonus": 2,
+          "burden": 20,
+          "value": 0.676923076923077,
+          "access": 23,
+          "capacity": 22
+        }
+      ],
+      "matched": [
+        {
+          "asset": "next-region",
+          "launch": "southern-europe",
+          "site": "northern-europe",
+          "value": 0.094745908699397
+        }
+      ]
+    },
+    "targets": [
+      {
+        "label": "[\"ontario\",\"eastern-us\",\"central-america\",\"venezuela\"]",
+        "discovered": true,
+        "selected": true,
+        "terminal": false,
+        "results": [
+          {
+            "action": "attack-now",
+            "old": -51.11524576271186,
+            "new": -3.2810139153099622,
+            "captures": 3
+          },
+          {
+            "action": "prepare",
+            "old": -99.83637288135593,
+            "new": -4.376963408550837,
+            "captures": 3
+          }
+        ]
+      },
+      {
+        "label": "[\"ontario\",\"eastern-us\",\"central-america\",\"venezuela\",\"brazil\",\"argentina\",\"peru\"]",
+        "discovered": true,
+        "selected": false,
+        "terminal": false,
+        "results": [
+          {
+            "action": "attack-now",
+            "old": -64.17673305084746,
+            "new": -0.525076798654998,
+            "captures": 6
+          },
+          {
+            "action": "prepare",
+            "old": -119.16226694915254,
+            "new": -3.0344287936696963,
+            "captures": 6
+          }
+        ]
+      }
+    ],
+    "finalists": [
+      {
+        "label": "[\"defend\",\"great-britain\",\"northern-europe\",4]",
+        "action": "defend",
+        "score": 0.04800459374102781
+      },
+      {
+        "label": "Hold",
+        "action": "hold",
+        "score": 0
+      },
+      {
+        "label": "[\"northern-europe\",\"ukraine\"]",
+        "action": "prepare",
+        "score": -0.025462420583670764
+      },
+      {
+        "label": "[\"defend\",\"ontario\",\"greenland\",5]",
+        "action": "defend",
+        "score": -0.8509905254091306
+      },
+      {
+        "label": "[\"mobilize\",\"ontario\",\"northwest-territory\",7,\"[\\\"northwest-territory\\\",\\\"alaska\\\"]\"]",
+        "action": "mobilize",
+        "score": -0.9176695170732405
+      },
+      {
+        "label": "[\"ontario\",\"alberta\"]",
+        "action": "attack-now",
+        "score": -1.428066559122098
+      },
+      {
+        "label": "[\"ontario\",\"eastern-us\",\"central-america\",\"venezuela\"]",
+        "action": "attack-now",
+        "score": -3.2810139153099622
+      },
+      {
+        "label": "[\"ontario\",\"alberta\"]",
+        "action": "prepare",
+        "score": -3.6656564178608857
+      },
+      {
+        "label": "[\"ontario\",\"eastern-us\",\"central-america\",\"venezuela\"]",
+        "action": "prepare",
+        "score": -4.376963408550837
+      },
+      {
+        "label": "[\"mobilize\",\"western-europe\",\"northern-europe\",6,\"[\\\"northern-europe\\\",\\\"southern-europe\\\",\\\"north-africa\\\"]\"]",
+        "action": "mobilize",
+        "score": -5.198582594951363
+      }
+    ]
+  },
+  {
+    "id": "jade-round24",
+    "actual": "hold",
+    "old": {
+      "label": "Hold",
+      "action": "hold",
+      "score": 0
+    },
+    "new": {
+      "label": "[\"middle-east\",\"east-africa\",\"madagascar\",\"south-africa\",\"congo\",\"north-africa\",\"brazil\"]",
+      "action": "prepare",
+      "score": 2.6026013700738897,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "status": "conditional-agreement",
+    "assets": {
+      "opportunity": 1.9642857142857142,
+      "exposure": 0.02822249589490964,
+      "opportunities": [
+        {
+          "id": "C",
+          "bonus": 5,
+          "burden": 34,
+          "value": 1.9642857142857142,
+          "access": 0,
+          "capacity": 22
+        },
+        {
+          "id": "D",
+          "bonus": 3,
+          "burden": 22,
+          "value": 1.5,
+          "access": 0,
+          "capacity": 22
+        },
+        {
+          "id": "A",
+          "bonus": 5,
+          "burden": 67,
+          "value": 1.1111111111111112,
+          "access": 10,
+          "capacity": 22
+        },
+        {
+          "id": "B",
+          "bonus": 2,
+          "burden": 8,
+          "value": 1.0476190476190477,
+          "access": 12,
+          "capacity": 22
+        },
+        {
+          "id": "E",
+          "bonus": 7,
+          "burden": 153,
+          "value": 0.88,
+          "access": 0,
+          "capacity": 22
+        },
+        {
+          "id": "F",
+          "bonus": 2,
+          "burden": 20,
+          "value": 0.6567164179104478,
+          "access": 25,
+          "capacity": 22
+        }
+      ],
+      "matched": [
+        {
+          "asset": "next-region",
+          "launch": "western-europe",
+          "site": "southern-europe",
+          "value": 0.02822249589490964
+        }
+      ]
+    },
+    "targets": [
+      {
+        "label": "[\"southern-europe\",\"egypt\"]",
+        "discovered": true,
+        "selected": false,
+        "terminal": false,
+        "results": [
+          {
+            "action": "attack-now",
+            "old": -32.052000000000014,
+            "new": 4.428233990147781,
+            "captures": 1
+          },
+          {
+            "action": "prepare",
+            "old": -31.70837500000002,
+            "new": 4.361975985221679,
+            "captures": 1
+          }
+        ]
+      },
+      {
+        "label": "[\"southern-europe\",\"egypt\",\"east-africa\",\"madagascar\"]",
+        "discovered": false,
+        "selected": false,
+        "terminal": false,
+        "results": [
+          {
+            "action": "attack-now",
+            "old": -71.53046875000001,
+            "new": 5.093515240147778,
+            "captures": 2.875
+          },
+          {
+            "action": "prepare",
+            "old": -70.40762500000002,
+            "new": 5.437725985221671,
+            "captures": 3
+          }
+        ]
+      }
+    ],
+    "finalists": [
+      {
+        "label": "[\"middle-east\",\"east-africa\",\"madagascar\",\"south-africa\",\"congo\",\"north-africa\",\"brazil\"]",
+        "action": "prepare",
+        "score": 2.6026013700738897
+      },
+      {
+        "label": "[\"mobilize\",\"afghanistan\",\"southern-europe\",6,\"[\\\"southern-europe\\\",\\\"egypt\\\",\\\"north-africa\\\",\\\"brazil\\\",\\\"argentina\\\",\\\"peru\\\",\\\"venezuela\\\"]\"]",
+        "action": "mobilize",
+        "score": 0.648415966935362
+      },
+      {
+        "label": "[\"mobilize\",\"india\",\"southern-europe\",6,\"[\\\"southern-europe\\\",\\\"egypt\\\",\\\"north-africa\\\",\\\"brazil\\\",\\\"argentina\\\",\\\"peru\\\",\\\"venezuela\\\"]\"]",
+        "action": "mobilize",
+        "score": 0.3978843299764269
+      },
+      {
+        "label": "[\"defend\",\"afghanistan\",\"india\",4]",
+        "action": "defend",
+        "score": 0.38016905909564414
+      },
+      {
+        "label": "Hold",
+        "action": "hold",
+        "score": 0
+      },
+      {
+        "label": "[\"defend\",\"afghanistan\",\"ural\",4]",
+        "action": "defend",
+        "score": -0.03488300492610824
+      },
+      {
+        "label": "[\"southern-europe\",\"north-africa\",\"brazil\"]",
+        "action": "prepare",
+        "score": -2.3088605295566564
+      },
+      {
+        "label": "[\"southern-europe\",\"north-africa\",\"brazil\",\"argentina\",\"peru\",\"venezuela\"]",
+        "action": "prepare",
+        "score": -2.824032404556655
+      },
+      {
+        "label": "[\"southern-europe\",\"north-africa\",\"brazil\",\"argentina\",\"peru\",\"venezuela\"]",
+        "action": "attack-now",
+        "score": -5.8156566348522185
+      },
+      {
+        "label": "[\"southern-europe\",\"north-africa\",\"brazil\"]",
+        "action": "attack-now",
+        "score": -5.8156566348522185
+      }
+    ]
+  },
+  {
+    "id": "crimson-round26",
+    "actual": "defend",
+    "old": {
+      "action": "defend",
+      "move": {
+        "from": "western-europe",
+        "to": "great-britain",
+        "amount": 11,
+        "relief": 11
+      },
+      "label": "[\"defend\",\"western-europe\",\"great-britain\",11]",
+      "priority": 11,
+      "score": 54.4,
+      "closureRate": 0
+    },
+    "new": {
+      "label": "[\"western-europe\",\"north-africa\",\"brazil\",\"venezuela\",\"central-america\"]",
+      "action": "attack-now",
+      "score": 3.3237051500570916,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "status": "conditional-agreement",
+    "assets": {
+      "opportunity": 2.051282051282051,
+      "exposure": 0.09096594462448108,
+      "opportunities": [
+        {
+          "id": "C",
+          "bonus": 5,
+          "burden": 23,
+          "value": 2.051282051282051,
+          "access": 0,
+          "capacity": 16
+        },
+        {
+          "id": "D",
+          "bonus": 3,
+          "burden": 14,
+          "value": 1.6,
+          "access": 0,
+          "capacity": 16
+        },
+        {
+          "id": "A",
+          "bonus": 5,
+          "burden": 28,
+          "value": 1.5384615384615385,
+          "access": 8,
+          "capacity": 16
+        },
+        {
+          "id": "B",
+          "bonus": 2,
+          "burden": 8,
+          "value": 1.1428571428571428,
+          "access": 4,
+          "capacity": 16
+        },
+        {
+          "id": "E",
+          "bonus": 7,
+          "burden": 232,
+          "value": 0.448,
+          "access": 2,
+          "capacity": 16
+        },
+        {
+          "id": "F",
+          "bonus": 2,
+          "burden": 20,
+          "value": 0.3595505617977528,
+          "access": 53,
+          "capacity": 16
+        }
+      ],
+      "matched": [
+        {
+          "asset": "next-region",
+          "launch": "iceland",
+          "site": "great-britain",
+          "value": 0.09096594462448108
+        }
+      ]
+    },
+    "targets": [
+      {
+        "label": "[\"western-europe\",\"north-africa\"]",
+        "discovered": false,
+        "selected": false,
+        "terminal": false,
+        "results": [
+          {
+            "action": "attack-now",
+            "old": 6.012867647058817,
+            "new": 5.082885305664819,
+            "captures": 1
+          },
+          {
+            "action": "prepare",
+            "old": -14.13607536764707,
+            "new": -10.001513027755749,
+            "captures": 0.5
+          }
+        ]
+      }
+    ],
+    "finalists": [
+      {
+        "label": "[\"western-europe\",\"north-africa\",\"brazil\",\"venezuela\",\"central-america\"]",
+        "action": "attack-now",
+        "score": 3.3237051500570916
+      },
+      {
+        "label": "[\"defend\",\"western-europe\",\"great-britain\",11]",
+        "action": "defend",
+        "score": 0.07624518854465401
+      },
+      {
+        "label": "Hold",
+        "action": "hold",
+        "score": 0
+      },
+      {
+        "label": "[\"mobilize\",\"western-europe\",\"great-britain\",11,\"[\\\"great-britain\\\",\\\"iceland\\\",\\\"greenland\\\",\\\"northwest-territory\\\",\\\"alaska\\\"]\"]",
+        "action": "mobilize",
+        "score": -0.027995460236437175
+      },
+      {
+        "label": "[\"defend\",\"western-europe\",\"scandinavia\",5]",
+        "action": "defend",
+        "score": -0.3485056832650413
+      },
+      {
+        "label": "[\"western-europe\",\"southern-europe\"]",
+        "action": "attack-now",
+        "score": -0.386400299789335
+      },
+      {
+        "label": "[\"great-britain\",\"iceland\",\"greenland\"]",
+        "action": "prepare",
+        "score": -2.7053813658047066
+      },
+      {
+        "label": "[\"western-europe\",\"southern-europe\"]",
+        "action": "prepare",
+        "score": -4.356538669463772
+      },
+      {
+        "label": "[\"western-europe\",\"north-africa\",\"brazil\",\"venezuela\",\"central-america\"]",
+        "action": "prepare",
+        "score": -9.178302178523712
+      },
+      {
+        "label": "[\"mobilize\",\"western-europe\",\"scandinavia\",11,\"[\\\"scandinavia\\\",\\\"iceland\\\",\\\"greenland\\\"]\"]",
+        "action": "mobilize",
+        "score": -15.13551746995384
+      }
+    ]
+  },
+  {
+    "id": "jade-round36",
+    "actual": "hold",
+    "old": {
+      "label": "Hold",
+      "action": "hold",
+      "score": 0
+    },
+    "new": {
+      "action": "mobilize",
+      "move": {
+        "from": "ural",
+        "to": "middle-east",
+        "amount": 2,
+        "relief": 0
+      },
+      "route": {
+        "label": "[\"middle-east\",\"east-africa\",\"north-africa\",\"brazil\",\"peru\",\"venezuela\",\"central-america\"]",
+        "source": "middle-east",
+        "path": [
+          "east-africa",
+          "north-africa",
+          "brazil",
+          "peru",
+          "venezuela",
+          "central-america"
+        ],
+        "metrics": {
+          "denied": 10,
+          "gained": 0,
+          "eliminated": [],
+          "cut": 0,
+          "removed": 1,
+          "frontier": 2,
+          "margin": -1.5423454481567873,
+          "loss": 19.542345448156787
+        },
+        "screen": {
+          "expectedUnrestrictedLoss": 19.542345448156787,
+          "expectedMargin": -1.5423454481567873,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "preparationOnly": false
+      },
+      "label": "[\"mobilize\",\"ural\",\"middle-east\",2,\"[\\\"middle-east\\\",\\\"east-africa\\\",\\\"north-africa\\\",\\\"brazil\\\",\\\"peru\\\",\\\"venezuela\\\",\\\"central-america\\\"]\"]",
+      "priority": 10,
+      "score": 21.387604324668562,
+      "closureRate": 0
+    },
+    "status": "conditional-agreement",
+    "assets": {
+      "opportunity": 2.586206896551724,
+      "exposure": 0,
+      "opportunities": [
+        {
+          "id": "C",
+          "bonus": 5,
+          "burden": 28,
+          "value": 2.586206896551724,
+          "access": 0,
+          "capacity": 30
+        },
+        {
+          "id": "A",
+          "bonus": 5,
+          "burden": 28,
+          "value": 1.9736842105263157,
+          "access": 18,
+          "capacity": 30
+        },
+        {
+          "id": "D",
+          "bonus": 3,
+          "burden": 42,
+          "value": 1.25,
+          "access": 0,
+          "capacity": 30
+        },
+        {
+          "id": "B",
+          "bonus": 2,
+          "burden": 8,
+          "value": 1.1538461538461537,
+          "access": 14,
+          "capacity": 30
+        },
+        {
+          "id": "E",
+          "bonus": 7,
+          "burden": 161,
+          "value": 1.0994764397905759,
+          "access": 0,
+          "capacity": 30
+        },
+        {
+          "id": "F",
+          "bonus": 2,
+          "burden": 33,
+          "value": 0.9230769230769231,
+          "access": 2,
+          "capacity": 30
+        }
+      ],
+      "matched": []
+    },
+    "targets": [
+      {
+        "label": "[\"middle-east\",\"east-africa\"]",
+        "discovered": false,
+        "selected": false,
+        "terminal": false,
+        "results": [
+          {
+            "action": "attack-now",
+            "old": -20.856354166666673,
+            "new": -3.170451114094597,
+            "captures": 1
+          },
+          {
+            "action": "prepare",
+            "old": -31.823363782051302,
+            "new": 7.6651835012900165,
+            "captures": 1
+          }
+        ]
+      },
+      {
+        "label": "[\"middle-east\",\"east-africa\",\"madagascar\",\"south-africa\",\"congo\"]",
+        "discovered": false,
+        "selected": false,
+        "terminal": false,
+        "results": [
+          {
+            "action": "attack-now",
+            "old": -70.89527564102566,
+            "new": 12.181012026931045,
+            "captures": 4
+          },
+          {
+            "action": "prepare",
+            "old": -74.33763942307695,
+            "new": 9.078792475648994,
+            "captures": 4
+          }
+        ]
+      }
+    ],
+    "finalists": [
+      {
+        "label": "[\"mobilize\",\"ural\",\"middle-east\",2,\"[\\\"middle-east\\\",\\\"east-africa\\\",\\\"north-africa\\\",\\\"brazil\\\",\\\"peru\\\",\\\"venezuela\\\",\\\"central-america\\\"]\"]",
+        "action": "mobilize",
+        "score": 21.387604324668562
+      },
+      {
+        "label": "[\"middle-east\",\"east-africa\",\"north-africa\",\"brazil\",\"venezuela\",\"central-america\"]",
+        "action": "attack-now",
+        "score": 21.051823159140273
+      },
+      {
+        "label": "[\"middle-east\",\"east-africa\",\"north-africa\",\"brazil\",\"venezuela\",\"central-america\"]",
+        "action": "prepare",
+        "score": 19.53524004631492
+      },
+      {
+        "label": "[\"mobilize\",\"afghanistan\",\"middle-east\",21,\"[\\\"middle-east\\\",\\\"east-africa\\\",\\\"north-africa\\\",\\\"brazil\\\",\\\"peru\\\",\\\"venezuela\\\",\\\"central-america\\\"]\"]",
+        "action": "mobilize",
+        "score": 13.414615885753264
+      },
+      {
+        "label": "[\"middle-east\",\"east-africa\",\"south-africa\",\"madagascar\"]",
+        "action": "prepare",
+        "score": 7.065670680777192
+      },
+      {
+        "label": "[\"middle-east\",\"east-africa\",\"south-africa\",\"madagascar\"]",
+        "action": "attack-now",
+        "score": 4.359353373084895
+      },
+      {
+        "label": "[\"india\",\"china\",\"mongolia\",\"kamchatka\",\"alaska\"]",
+        "action": "prepare",
+        "score": 0.4931706807771974
+      },
+      {
+        "label": "Hold",
+        "action": "hold",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "id": "control-heavy-front",
+    "actual": null,
+    "old": {
+      "action": "defend",
+      "move": {
+        "from": "home",
+        "to": "base",
+        "amount": 79,
+        "relief": 46
+      },
+      "label": "[\"defend\",\"home\",\"base\",79]",
+      "priority": 46,
+      "score": 162.52702702702703,
+      "closureRate": 0
+    },
+    "new": {
+      "action": "defend",
+      "move": {
+        "from": "home",
+        "to": "base",
+        "amount": 79,
+        "relief": 46
+      },
+      "label": "[\"defend\",\"home\",\"base\",79]",
+      "priority": 46,
+      "score": 5.043069391649106,
+      "closureRate": 0
+    },
+    "status": "conditional-agreement",
+    "assets": {
+      "opportunity": 1.3636363636363635,
+      "exposure": 2.7551020408163267,
+      "opportunities": [
+        {
+          "id": "r2",
+          "bonus": 3,
+          "burden": 51,
+          "value": 1.3636363636363635,
+          "access": 51,
+          "capacity": 85
+        },
+        {
+          "id": "r1",
+          "bonus": 2,
+          "burden": 51,
+          "value": 1.25,
+          "access": 0,
+          "capacity": 85
+        },
+        {
+          "id": "r4",
+          "bonus": 4,
+          "burden": 51,
+          "value": 1.1764705882352942,
+          "access": 153,
+          "capacity": 85
+        },
+        {
+          "id": "r3",
+          "bonus": 2,
+          "burden": 51,
+          "value": 0.7142857142857143,
+          "access": 102,
+          "capacity": 85
+        }
+      ],
+      "matched": [
+        {
+          "asset": "region:home",
+          "launch": "a",
+          "site": "base",
+          "value": 1.836734693877551
+        },
+        {
+          "asset": "base-income",
+          "launch": "x",
+          "site": "base",
+          "value": 0.9183673469387755
+        }
+      ]
+    },
+    "targets": [
+      {
+        "label": "[\"base\",\"a\"]",
+        "discovered": true,
+        "selected": false,
+        "terminal": false,
+        "results": [
+          {
+            "action": "attack-now",
+            "old": 0.2589030206677263,
+            "new": -0.9614316716266398,
+            "captures": 0
+          },
+          {
+            "action": "prepare",
+            "old": 6.748052464228934,
+            "new": -1.1188779974510341,
+            "captures": 0
+          }
+        ]
+      }
+    ],
+    "finalists": [
+      {
+        "label": "[\"defend\",\"home\",\"base\",79]",
+        "action": "defend",
+        "score": 5.043069391649106
+      },
+      {
+        "label": "[\"defend\",\"home\",\"base\",46]",
+        "action": "defend",
+        "score": 3.8439950525664823
+      },
+      {
+        "label": "Hold",
+        "action": "hold",
+        "score": 0
+      },
+      {
+        "label": "[\"mobilize\",\"home\",\"base\",79,\"[\\\"base\\\",\\\"a\\\",\\\"b\\\",\\\"c\\\",\\\"d\\\",\\\"y\\\"]\"]",
+        "action": "mobilize",
+        "score": -0.24397745267475823
+      },
+      {
+        "label": "[\"mobilize\",\"home\",\"base\",79,\"[\\\"base\\\",\\\"a\\\",\\\"b\\\",\\\"c\\\",\\\"d\\\"]\"]",
+        "action": "mobilize",
+        "score": -0.24397745267475823
+      },
+      {
+        "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+        "action": "attack-now",
+        "score": -0.9614316716266398
+      },
+      {
+        "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+        "action": "attack-now",
+        "score": -0.9614316716266398
+      },
+      {
+        "label": "[\"base\",\"a\",\"b\",\"c\"]",
+        "action": "attack-now",
+        "score": -0.9614316716266398
+      },
+      {
+        "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+        "action": "prepare",
+        "score": -1.1188779974510341
+      },
+      {
+        "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+        "action": "prepare",
+        "score": -1.1188779974510341
+      },
+      {
+        "label": "[\"base\",\"a\",\"b\",\"c\"]",
+        "action": "prepare",
+        "score": -1.1188779974510341
+      }
+    ]
+  },
+  {
+    "id": "control-economically-inferior-deadlock",
+    "actual": null,
+    "old": {
+      "label": "Hold",
+      "action": "hold",
+      "score": 0
+    },
+    "new": {
+      "label": "Hold",
+      "action": "hold",
+      "score": 0
+    },
+    "status": "conditional-agreement",
+    "assets": {
+      "opportunity": 2.019607843137255,
+      "exposure": 0,
+      "opportunities": [
+        {
+          "id": "j",
+          "bonus": 4,
+          "burden": 101,
+          "value": 2.019607843137255,
+          "access": 0,
+          "capacity": 103
+        },
+        {
+          "id": "v",
+          "bonus": 4,
+          "burden": 101,
+          "value": 2.019607843137255,
+          "access": 0,
+          "capacity": 103
+        }
+      ],
+      "matched": []
+    },
+    "targets": [
+      {
+        "label": "[\"base\",\"v\"]",
+        "discovered": true,
+        "selected": true,
+        "terminal": false,
+        "results": [
+          {
+            "action": "attack-now",
+            "old": -264.13295711974104,
+            "new": -62.872981783622166,
+            "captures": 0.875
+          },
+          {
+            "action": "prepare",
+            "old": -362.15480987055014,
+            "new": -83.57514131083063,
+            "captures": 0.5
+          }
+        ]
+      }
+    ],
+    "finalists": [
+      {
+        "label": "Hold",
+        "action": "hold",
+        "score": 0
+      },
+      {
+        "label": "[\"base\",\"v\"]",
+        "action": "attack-now",
+        "score": -62.872981783622166
+      },
+      {
+        "label": "[\"base\",\"j\"]",
+        "action": "attack-now",
+        "score": -63.84434466530911
+      },
+      {
+        "label": "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+        "action": "attack-now",
+        "score": -65.91476914338033
+      },
+      {
+        "label": "[\"base\",\"j\"]",
+        "action": "prepare",
+        "score": -83.57514131083063
+      },
+      {
+        "label": "[\"base\",\"v\"]",
+        "action": "prepare",
+        "score": -83.57514131083063
+      },
+      {
+        "label": "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+        "action": "prepare",
+        "score": -87.15519535083041
+      },
+      {
+        "label": "[\"mobilize\",\"home\",\"base\",1,\"[\\\"base\\\",\\\"j\\\",\\\"jr\\\",\\\"vr\\\",\\\"v\\\"]\"]",
+        "action": "mobilize",
+        "score": -88.24904889406444
+      },
+      {
+        "label": "[\"mobilize\",\"home\",\"base\",1,\"[\\\"base\\\",\\\"v\\\",\\\"vr\\\",\\\"jr\\\",\\\"j\\\"]\"]",
+        "action": "mobilize",
+        "score": -88.24904889406444
+      }
+    ]
+  }
+]

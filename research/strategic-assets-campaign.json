@@ -1,0 +1,1296 @@
+[
+  {
+    "name": "baseline",
+    "turns": 15,
+    "stop": "turn-limit",
+    "winner": null,
+    "actions": {
+      "hold": 4,
+      "defend": 2,
+      "attack-now": 7,
+      "mobilize": 2
+    },
+    "captures": 10,
+    "fallbacks": 0,
+    "final": [
+      {
+        "id": 0,
+        "territories": 7,
+        "troops": 37,
+        "income": 5
+      },
+      {
+        "id": 1,
+        "territories": 12,
+        "troops": 33,
+        "income": 7
+      },
+      {
+        "id": 2,
+        "territories": 4,
+        "troops": 16,
+        "income": 3
+      },
+      {
+        "id": 3,
+        "territories": 10,
+        "troops": 22,
+        "income": 3
+      },
+      {
+        "id": 4,
+        "territories": 9,
+        "troops": 37,
+        "income": 5
+      }
+    ],
+    "records": [
+      {
+        "actor": 2,
+        "round": 1,
+        "action": "hold",
+        "captures": [],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 8,
+            "troops": 35,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 9,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 2,
+            "territories": 9,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 8,
+            "troops": 35,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 8,
+            "troops": 35,
+            "income": 3
+          }
+        ]
+      },
+      {
+        "actor": 3,
+        "round": 1,
+        "action": "defend",
+        "captures": [],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 8,
+            "troops": 35,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 9,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 2,
+            "territories": 9,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 8,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 8,
+            "troops": 35,
+            "income": 3
+          }
+        ]
+      },
+      {
+        "actor": 4,
+        "round": 1,
+        "action": "attack-now",
+        "captures": [
+          "new-guinea"
+        ],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 8,
+            "troops": 35,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 9,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 2,
+            "territories": 8,
+            "troops": 34,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 8,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 33,
+            "income": 5
+          }
+        ]
+      },
+      {
+        "actor": 0,
+        "round": 1,
+        "action": "mobilize",
+        "captures": [],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 8,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 9,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 2,
+            "territories": 8,
+            "troops": 34,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 8,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 33,
+            "income": 5
+          }
+        ]
+      },
+      {
+        "actor": 1,
+        "round": 2,
+        "action": "attack-now",
+        "captures": [
+          "middle-east",
+          "afghanistan",
+          "ural"
+        ],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 8,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 12,
+            "troops": 39,
+            "income": 4
+          },
+          {
+            "id": 2,
+            "territories": 5,
+            "troops": 31,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 8,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 33,
+            "income": 5
+          }
+        ]
+      },
+      {
+        "actor": 2,
+        "round": 2,
+        "action": "hold",
+        "captures": [],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 8,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 12,
+            "troops": 39,
+            "income": 4
+          },
+          {
+            "id": 2,
+            "territories": 5,
+            "troops": 34,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 8,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 33,
+            "income": 5
+          }
+        ]
+      },
+      {
+        "actor": 3,
+        "round": 2,
+        "action": "attack-now",
+        "captures": [
+          "alberta"
+        ],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 7,
+            "troops": 37,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 12,
+            "troops": 39,
+            "income": 4
+          },
+          {
+            "id": 2,
+            "territories": 5,
+            "troops": 14,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 9,
+            "troops": 23,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 33,
+            "income": 5
+          }
+        ]
+      },
+      {
+        "actor": 4,
+        "round": 2,
+        "action": "hold",
+        "captures": [],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 7,
+            "troops": 37,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 12,
+            "troops": 39,
+            "income": 4
+          },
+          {
+            "id": 2,
+            "territories": 5,
+            "troops": 14,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 9,
+            "troops": 23,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 38,
+            "income": 5
+          }
+        ]
+      },
+      {
+        "actor": 0,
+        "round": 2,
+        "action": "mobilize",
+        "captures": [],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 7,
+            "troops": 40,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 12,
+            "troops": 39,
+            "income": 4
+          },
+          {
+            "id": 2,
+            "territories": 5,
+            "troops": 14,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 9,
+            "troops": 23,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 38,
+            "income": 5
+          }
+        ]
+      },
+      {
+        "actor": 1,
+        "round": 3,
+        "action": "defend",
+        "captures": [],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 7,
+            "troops": 40,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 12,
+            "troops": 43,
+            "income": 4
+          },
+          {
+            "id": 2,
+            "territories": 5,
+            "troops": 14,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 9,
+            "troops": 23,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 38,
+            "income": 5
+          }
+        ]
+      },
+      {
+        "actor": 2,
+        "round": 3,
+        "action": "hold",
+        "captures": [],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 7,
+            "troops": 40,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 12,
+            "troops": 43,
+            "income": 4
+          },
+          {
+            "id": 2,
+            "territories": 5,
+            "troops": 17,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 9,
+            "troops": 23,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 38,
+            "income": 5
+          }
+        ]
+      },
+      {
+        "actor": 3,
+        "round": 3,
+        "action": "attack-now",
+        "captures": [
+          "iceland"
+        ],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 7,
+            "troops": 40,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 12,
+            "troops": 43,
+            "income": 4
+          },
+          {
+            "id": 2,
+            "territories": 5,
+            "troops": 17,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 10,
+            "troops": 22,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 8,
+            "troops": 33,
+            "income": 5
+          }
+        ]
+      },
+      {
+        "actor": 4,
+        "round": 3,
+        "action": "attack-now",
+        "captures": [
+          "siberia"
+        ],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 7,
+            "troops": 40,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 11,
+            "troops": 39,
+            "income": 3
+          },
+          {
+            "id": 2,
+            "territories": 5,
+            "troops": 17,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 10,
+            "troops": 22,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 37,
+            "income": 5
+          }
+        ]
+      },
+      {
+        "actor": 0,
+        "round": 3,
+        "action": "attack-now",
+        "captures": [
+          "argentina"
+        ],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 8,
+            "troops": 38,
+            "income": 5
+          },
+          {
+            "id": 1,
+            "territories": 10,
+            "troops": 31,
+            "income": 3
+          },
+          {
+            "id": 2,
+            "territories": 5,
+            "troops": 17,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 10,
+            "troops": 22,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 37,
+            "income": 5
+          }
+        ]
+      },
+      {
+        "actor": 1,
+        "round": 4,
+        "action": "attack-now",
+        "captures": [
+          "congo",
+          "south-africa"
+        ],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 7,
+            "troops": 37,
+            "income": 5
+          },
+          {
+            "id": 1,
+            "territories": 12,
+            "troops": 33,
+            "income": 7
+          },
+          {
+            "id": 2,
+            "territories": 4,
+            "troops": 16,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 10,
+            "troops": 22,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 37,
+            "income": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "assets",
+    "turns": 15,
+    "stop": "turn-limit",
+    "winner": null,
+    "actions": {
+      "hold": 5,
+      "defend": 4,
+      "attack-now": 5,
+      "mobilize": 1
+    },
+    "captures": 6,
+    "fallbacks": 0,
+    "final": [
+      {
+        "id": 0,
+        "territories": 8,
+        "troops": 41,
+        "income": 5
+      },
+      {
+        "id": 1,
+        "territories": 10,
+        "troops": 39,
+        "income": 6
+      },
+      {
+        "id": 2,
+        "territories": 7,
+        "troops": 33,
+        "income": 3
+      },
+      {
+        "id": 3,
+        "territories": 8,
+        "troops": 44,
+        "income": 3
+      },
+      {
+        "id": 4,
+        "territories": 9,
+        "troops": 43,
+        "income": 5
+      }
+    ],
+    "records": [
+      {
+        "actor": 2,
+        "round": 1,
+        "action": "hold",
+        "captures": [],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 8,
+            "troops": 35,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 9,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 2,
+            "territories": 9,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 8,
+            "troops": 35,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 8,
+            "troops": 35,
+            "income": 3
+          }
+        ]
+      },
+      {
+        "actor": 3,
+        "round": 1,
+        "action": "defend",
+        "captures": [],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 8,
+            "troops": 35,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 9,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 2,
+            "territories": 9,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 8,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 8,
+            "troops": 35,
+            "income": 3
+          }
+        ]
+      },
+      {
+        "actor": 4,
+        "round": 1,
+        "action": "attack-now",
+        "captures": [
+          "new-guinea"
+        ],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 8,
+            "troops": 35,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 9,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 2,
+            "territories": 8,
+            "troops": 34,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 8,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 33,
+            "income": 5
+          }
+        ]
+      },
+      {
+        "actor": 0,
+        "round": 1,
+        "action": "defend",
+        "captures": [],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 8,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 9,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 2,
+            "territories": 8,
+            "troops": 34,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 8,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 33,
+            "income": 5
+          }
+        ]
+      },
+      {
+        "actor": 1,
+        "round": 2,
+        "action": "mobilize",
+        "captures": [],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 8,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 9,
+            "troops": 41,
+            "income": 3
+          },
+          {
+            "id": 2,
+            "territories": 8,
+            "troops": 34,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 8,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 33,
+            "income": 5
+          }
+        ]
+      },
+      {
+        "actor": 2,
+        "round": 2,
+        "action": "hold",
+        "captures": [],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 8,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 9,
+            "troops": 41,
+            "income": 3
+          },
+          {
+            "id": 2,
+            "territories": 8,
+            "troops": 37,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 8,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 33,
+            "income": 5
+          }
+        ]
+      },
+      {
+        "actor": 3,
+        "round": 2,
+        "action": "hold",
+        "captures": [],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 8,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 9,
+            "troops": 41,
+            "income": 3
+          },
+          {
+            "id": 2,
+            "territories": 8,
+            "troops": 37,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 8,
+            "troops": 41,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 33,
+            "income": 5
+          }
+        ]
+      },
+      {
+        "actor": 4,
+        "round": 2,
+        "action": "hold",
+        "captures": [],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 8,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 9,
+            "troops": 41,
+            "income": 3
+          },
+          {
+            "id": 2,
+            "territories": 8,
+            "troops": 37,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 8,
+            "troops": 41,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 38,
+            "income": 5
+          }
+        ]
+      },
+      {
+        "actor": 0,
+        "round": 2,
+        "action": "defend",
+        "captures": [],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 8,
+            "troops": 41,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 9,
+            "troops": 41,
+            "income": 3
+          },
+          {
+            "id": 2,
+            "territories": 8,
+            "troops": 37,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 8,
+            "troops": 41,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 38,
+            "income": 5
+          }
+        ]
+      },
+      {
+        "actor": 1,
+        "round": 3,
+        "action": "attack-now",
+        "captures": [
+          "south-africa",
+          "congo"
+        ],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 7,
+            "troops": 40,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 11,
+            "troops": 43,
+            "income": 6
+          },
+          {
+            "id": 2,
+            "territories": 7,
+            "troops": 33,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 8,
+            "troops": 41,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 38,
+            "income": 5
+          }
+        ]
+      },
+      {
+        "actor": 2,
+        "round": 3,
+        "action": "attack-now",
+        "captures": [
+          "egypt"
+        ],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 7,
+            "troops": 40,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 10,
+            "troops": 42,
+            "income": 3
+          },
+          {
+            "id": 2,
+            "territories": 8,
+            "troops": 36,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 8,
+            "troops": 41,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 38,
+            "income": 5
+          }
+        ]
+      },
+      {
+        "actor": 3,
+        "round": 3,
+        "action": "defend",
+        "captures": [],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 7,
+            "troops": 40,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 10,
+            "troops": 42,
+            "income": 3
+          },
+          {
+            "id": 2,
+            "territories": 8,
+            "troops": 36,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 8,
+            "troops": 44,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 38,
+            "income": 5
+          }
+        ]
+      },
+      {
+        "actor": 4,
+        "round": 3,
+        "action": "hold",
+        "captures": [],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 7,
+            "troops": 40,
+            "income": 3
+          },
+          {
+            "id": 1,
+            "territories": 10,
+            "troops": 42,
+            "income": 3
+          },
+          {
+            "id": 2,
+            "territories": 8,
+            "troops": 36,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 8,
+            "troops": 44,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 43,
+            "income": 5
+          }
+        ]
+      },
+      {
+        "actor": 0,
+        "round": 3,
+        "action": "attack-now",
+        "captures": [
+          "argentina"
+        ],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 8,
+            "troops": 41,
+            "income": 5
+          },
+          {
+            "id": 1,
+            "territories": 9,
+            "troops": 38,
+            "income": 3
+          },
+          {
+            "id": 2,
+            "territories": 8,
+            "troops": 36,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 8,
+            "troops": 44,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 43,
+            "income": 5
+          }
+        ]
+      },
+      {
+        "actor": 1,
+        "round": 4,
+        "action": "attack-now",
+        "captures": [
+          "egypt"
+        ],
+        "fallback": null,
+        "after": [
+          {
+            "id": 0,
+            "territories": 8,
+            "troops": 41,
+            "income": 5
+          },
+          {
+            "id": 1,
+            "territories": 10,
+            "troops": 39,
+            "income": 6
+          },
+          {
+            "id": 2,
+            "territories": 7,
+            "troops": 33,
+            "income": 3
+          },
+          {
+            "id": 3,
+            "territories": 8,
+            "troops": 44,
+            "income": 3
+          },
+          {
+            "id": 4,
+            "territories": 9,
+            "troops": 43,
+            "income": 5
+          }
+        ]
+      }
+    ]
+  }
+]

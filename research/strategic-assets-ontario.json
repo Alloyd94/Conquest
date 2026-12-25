@@ -1,0 +1,92 @@
+[
+  {
+    "route": [
+      "ontario",
+      "eastern-us",
+      "central-america",
+      "venezuela"
+    ],
+    "samples": 8,
+    "score": -3.2810139153099622,
+    "parts": {
+      "ownTroops": -3.066737288135593,
+      "rivalTroops": 0.35400000000000503,
+      "income": 0.22799999999999987,
+      "opportunity": -0.8027348381212955,
+      "exposure": 0.0064582109469247355
+    },
+    "attackIncome": 3,
+    "holdIncome": 3,
+    "captures": 3,
+    "complete": true
+  },
+  {
+    "route": [
+      "ontario",
+      "eastern-us",
+      "central-america",
+      "venezuela"
+    ],
+    "samples": 32,
+    "score": -3.485744259135792,
+    "parts": {
+      "ownTroops": -3.2814088983050844,
+      "rivalTroops": 0.35399999999996307,
+      "income": 0.22800000000000256,
+      "opportunity": -0.792736239708323,
+      "exposure": 0.006400878877614475
+    },
+    "attackIncome": 3,
+    "holdIncome": 3,
+    "captures": 3,
+    "complete": true
+  },
+  {
+    "route": [
+      "ontario",
+      "eastern-us",
+      "central-america",
+      "venezuela",
+      "brazil",
+      "argentina",
+      "peru"
+    ],
+    "samples": 8,
+    "score": -0.525076798654998,
+    "parts": {
+      "ownTroops": -2.576059322033898,
+      "rivalTroops": 0.48674999999999746,
+      "income": 4.788,
+      "opportunity": -0.8529534390751903,
+      "exposure": -2.370814037545912
+    },
+    "attackIncome": 6,
+    "holdIncome": 3,
+    "captures": 6,
+    "complete": true
+  },
+  {
+    "route": [
+      "ontario",
+      "eastern-us",
+      "central-america",
+      "venezuela",
+      "brazil",
+      "argentina",
+      "peru"
+    ],
+    "samples": 32,
+    "score": 0.04192243349530672,
+    "parts": {
+      "ownTroops": -2.0547139830508474,
+      "rivalTroops": 0.48674999999999746,
+      "income": 4.788000000000002,
+      "opportunity": -0.7930542808672081,
+      "exposure": -2.3850593025866393
+    },
+    "attackIncome": 6,
+    "holdIncome": 3,
+    "captures": 6,
+    "complete": true
+  }
+]
