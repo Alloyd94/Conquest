@@ -1,0 +1,62 @@
+name: Awareness IV Windows playtest launcher
+on:
+  push:
+    branches: [playtest/awareness-iv-launcher]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows-launcher:
+    runs-on: windows-latest
+    timeout-minutes: 5
+    steps:
+      - name: Preserve release bytes on Windows
+        run: git config --global core.autocrlf false
+      - uses: actions/checkout@v4
+      - name: Assemble the exact packaged runtime and exercise launcher
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $Root = Join-Path $env:RUNNER_TEMP 'Conquest-Awareness-IV'
+          New-Item -ItemType Directory -Force $Root | Out-Null
+          Copy-Item playtest/* $Root
+          foreach ($Name in Get-Content (Join-Path $Root 'runtime-files.txt')) {
+            if (!$Name) { continue }
+            $Target = Join-Path $Root ("game/" + $Name)
+            New-Item -ItemType Directory -Force (Split-Path $Target) | Out-Null
+            Copy-Item -LiteralPath $Name -Destination $Target
+          }
+          $Script = Join-Path $Root 'Launch-Conquest.ps1'
+          $Arguments = '-NoProfile -ExecutionPolicy Bypass -File "' + $Script + '" -NoOpen'
+          $Process = Start-Process powershell.exe -ArgumentList $Arguments -PassThru -RedirectStandardOutput (Join-Path $Root 'launcher.log') -RedirectStandardError (Join-Path $Root 'launcher-error.log')
+          try {
+            $Url = 'http://127.0.0.1:48765/'
+            $Ready = $false
+            for ($i=0; $i -lt 60; $i++) {
+              if ($Process.HasExited) { throw 'Launcher exited early' }
+              try {
+                $Res = Invoke-WebRequest -UseBasicParsing -Uri $Url -TimeoutSec 2
+                if ($Res.StatusCode -eq 200) { $Ready = $true; break }
+              } catch { Start-Sleep -Milliseconds 250 }
+            }
+            if (!$Ready) { throw 'Launcher not ready' }
+            $Connection = Get-NetTCPConnection -LocalPort 48765 -State Listen
+            if ($Connection.LocalAddress -ne '127.0.0.1') { throw 'Listener is not loopback-only' }
+            $Download = Join-Path $Root 'download.tmp'
+            $Count = 0
+            foreach ($Line in Get-Content (Join-Path $Root 'runtime-sha256.txt')) {
+              if (!$Line) { continue }
+              $Hash,$Name = $Line -split '  ',2
+              $Response = Invoke-WebRequest -UseBasicParsing -Uri ($Url + $Name) -OutFile $Download -PassThru
+              if ((Get-FileHash -Algorithm SHA256 $Download).Hash.ToLowerInvariant() -ne $Hash) { throw "Hash mismatch: $Name" }
+              if ($Name.EndsWith('.mjs') -and $Response.Headers['Content-Type'] -notlike 'text/javascript*') { throw 'Wrong module MIME type' }
+              $Count++
+            }
+            if ($Count -ne 91) { throw "Unexpected asset count $Count" }
+            try { Invoke-WebRequest -UseBasicParsing -Uri ($Url+'Launch-Conquest.ps1') | Out-Null; throw 'Launcher file exposed' } catch { if (!$_.Exception.Response -or [int]$_.Exception.Response.StatusCode -ne 404) { throw } }
+            Write-Host "PASS: Windows launcher served $Count verified assets, correct module MIME type, loopback only."
+          } finally {
+            if (!$Process.HasExited) { Stop-Process -Id $Process.Id -Force }
+            Get-Content (Join-Path $Root 'launcher.log') -ErrorAction SilentlyContinue
+            Get-Content (Join-Path $Root 'launcher-error.log') -ErrorAction SilentlyContinue
+          }
