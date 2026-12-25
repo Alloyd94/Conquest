@@ -1,0 +1,237 @@
+[
+  {
+    "name": "Superior chokepoint",
+    "before": {
+      "fronts": 2,
+      "demand": 40,
+      "uniqueThreat": 20
+    },
+    "result": {
+      "path": [
+        "gate"
+      ],
+      "destination": "gate",
+      "estimatedLoss": 17,
+      "estimatedArrival": 22,
+      "frontierDelta": -1,
+      "demandDelta": -28,
+      "localDemandDelta": -28,
+      "uniqueHostileDelta": -8,
+      "lostFronts": [
+        "s",
+        "b"
+      ],
+      "addedFronts": [
+        "gate"
+      ],
+      "removedLaunchSites": [
+        "gate"
+      ],
+      "newLaunchSites": [
+        "enemy"
+      ],
+      "originalObsolete": true,
+      "preservedRegions": true,
+      "recoveryConnected": true,
+      "recoveryPositions": [
+        {
+          "id": "gate",
+          "demand": 12,
+          "stationed": 22,
+          "shortfall": 0
+        }
+      ],
+      "sourceShortfall": 0,
+      "destinationShortfall": 0,
+      "connectedShortfall": 0,
+      "priorConnectedShortfall": 19,
+      "edgeVisits": 18
+    },
+    "transfers": {
+      "options": [
+        {
+          "destination": "gate",
+          "moved": 0,
+          "sourceRemaining": 22,
+          "connectedShortfall": 0,
+          "sourceShortfall": 0,
+          "destinationShortfall": 0
+        }
+      ],
+      "considered": 0,
+      "truncated": false,
+      "assumption": "one connected end-turn transfer; not engine-validated"
+    }
+  },
+  {
+    "name": "False chokepoint",
+    "before": {
+      "fronts": 1,
+      "demand": 10,
+      "uniqueThreat": 15
+    },
+    "result": {
+      "path": [
+        "gate"
+      ],
+      "destination": "gate",
+      "estimatedLoss": 5,
+      "estimatedArrival": 34,
+      "frontierDelta": 1,
+      "demandDelta": 12,
+      "localDemandDelta": 12,
+      "uniqueHostileDelta": 7,
+      "lostFronts": [],
+      "addedFronts": [
+        "gate"
+      ],
+      "removedLaunchSites": [
+        "gate"
+      ],
+      "newLaunchSites": [
+        "enemy"
+      ],
+      "originalObsolete": false,
+      "preservedRegions": true,
+      "recoveryConnected": true,
+      "recoveryPositions": [
+        {
+          "id": "s",
+          "demand": 10,
+          "stationed": 1,
+          "shortfall": 9
+        },
+        {
+          "id": "gate",
+          "demand": 12,
+          "stationed": 34,
+          "shortfall": 0
+        }
+      ],
+      "sourceShortfall": 9,
+      "destinationShortfall": 0,
+      "connectedShortfall": 9,
+      "priorConnectedShortfall": 0,
+      "edgeVisits": 12
+    },
+    "transfers": {
+      "options": [
+        {
+          "destination": "gate",
+          "moved": 0,
+          "sourceRemaining": 34,
+          "connectedShortfall": 9,
+          "sourceShortfall": 0,
+          "destinationShortfall": 0
+        },
+        {
+          "destination": "s",
+          "moved": 9,
+          "sourceRemaining": 25,
+          "connectedShortfall": 0,
+          "sourceShortfall": 0,
+          "destinationShortfall": 0
+        },
+        {
+          "destination": "s",
+          "moved": 33,
+          "sourceRemaining": 1,
+          "connectedShortfall": 11,
+          "sourceShortfall": 11,
+          "destinationShortfall": 0
+        }
+      ],
+      "considered": 1,
+      "truncated": false,
+      "assumption": "one connected end-turn transfer; not engine-validated"
+    }
+  },
+  {
+    "name": "Overextension",
+    "before": {
+      "fronts": 1,
+      "demand": 5,
+      "uniqueThreat": 5
+    },
+    "result": {
+      "path": [
+        "gate",
+        "enemy"
+      ],
+      "destination": "enemy",
+      "estimatedLoss": 14,
+      "estimatedArrival": 24,
+      "frontierDelta": 1,
+      "demandDelta": 15,
+      "localDemandDelta": 15,
+      "uniqueHostileDelta": 15,
+      "lostFronts": [
+        "s"
+      ],
+      "addedFronts": [
+        "gate",
+        "enemy"
+      ],
+      "removedLaunchSites": [
+        "gate"
+      ],
+      "newLaunchSites": [
+        "other",
+        "far"
+      ],
+      "originalObsolete": true,
+      "preservedRegions": true,
+      "recoveryConnected": true,
+      "recoveryPositions": [
+        {
+          "id": "gate",
+          "demand": 10,
+          "stationed": 1,
+          "shortfall": 9
+        },
+        {
+          "id": "enemy",
+          "demand": 10,
+          "stationed": 24,
+          "shortfall": 0
+        }
+      ],
+      "sourceShortfall": 0,
+      "destinationShortfall": 0,
+      "connectedShortfall": 9,
+      "priorConnectedShortfall": 0,
+      "edgeVisits": 16
+    },
+    "transfers": {
+      "options": [
+        {
+          "destination": "enemy",
+          "moved": 0,
+          "sourceRemaining": 24,
+          "connectedShortfall": 9,
+          "sourceShortfall": 0,
+          "destinationShortfall": 0
+        },
+        {
+          "destination": "gate",
+          "moved": 9,
+          "sourceRemaining": 15,
+          "connectedShortfall": 0,
+          "sourceShortfall": 0,
+          "destinationShortfall": 0
+        },
+        {
+          "destination": "gate",
+          "moved": 23,
+          "sourceRemaining": 1,
+          "connectedShortfall": 9,
+          "sourceShortfall": 9,
+          "destinationShortfall": 0
+        }
+      ],
+      "considered": 1,
+      "truncated": false,
+      "assumption": "one connected end-turn transfer; not engine-validated"
+    }
+  }
+]

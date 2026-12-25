@@ -1,0 +1,13 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {expedition} from './lifecycle-fixture.mjs';import {createOutcomeContext} from './unified-outcomes.mjs';import {forecastOperations} from './outcome-forecast.mjs';
+const f=expedition({army:20}),ctx=createOutcomeContext(f.map,f.state),routes=[{label:'Raid',source:'base',path:['a','b','c','d']},{label:'Short',source:'base',path:['a']}],opts={samples:32,seed:17};
+const r=forecastOperations(ctx,routes,opts);
+test('complete weighted outcomes generated for each route and hold',()=>{assert.equal(r.complete,true);assert.equal(r.decisions.length,3);for(const d of r.decisions)assert.ok(Math.abs(d.rows.reduce((s,x)=>s+x.weight,0)-1)<1e-9);});
+test('deterministic independent seed and no board mutation',()=>{assert.deepEqual(forecastOperations(ctx,routes,opts),r);assert.deepEqual(ctx.before,f.state);});
+test('partial and failed outcomes retained rather than discarded',()=>{const a=r.reports[0];assert.equal(a.full+a.partial+a.failed,32);assert.ok(a.partial+a.failed>0);});
+test('hold is zero baseline',()=>assert.equal(r.ranking.find(x=>x.label==='Hold').score,0));
+test('budget exhaustion is unknown not zero probability',()=>{const x=forecastOperations(ctx,routes,{...opts,maxRolls:2});assert.equal(x.complete,false);assert.equal(x.decisions.length,1);assert.ok(x.rolls<=2);assert.ok(x.reports.every(y=>y.status==='unavailable'));});
+test('invalid route rejected before sampling',()=>assert.throws(()=>forecastOperations(ctx,[{label:'bad',source:'base',path:['d']}],opts),/invalid forecast route/));
+test('candidate order preserves per-route results',()=>{const x=forecastOperations(ctx,[...routes].reverse(),opts);assert.deepEqual(x.ranking,r.ranking);});
+test('legal outcomes never create troops',()=>{for(const d of r.decisions)for(const row of d.rows)assert.ok(row.outcome.factions.every(x=>x.troopsLost>=0));});
+test('large army supported by bounded direct engine simulation',()=>{const z=expedition({army:300});const x=forecastOperations(createOutcomeContext(z.map,z.state),routes.slice(1),{samples:8});assert.equal(x.complete,true);assert.equal(x.reports[0].full,8);});

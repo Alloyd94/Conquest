@@ -1,0 +1,256 @@
+TAP version 13
+# Subtest: same strength different local obligations
+ok 1 - same strength different local obligations
+  ---
+  duration_ms: 1.994709
+  type: 'test'
+  ...
+# Subtest: threatened outpost is not automatically surplus
+ok 2 - threatened outpost is not automatically surplus
+  ---
+  duration_ms: 0.283075
+  type: 'test'
+  ...
+# Subtest: threat reduction updates obligation
+ok 3 - threat reduction updates obligation
+  ---
+  duration_ms: 0.111818
+  type: 'test'
+  ...
+# Subtest: new threat increases obligation
+ok 4 - new threat increases obligation
+  ---
+  duration_ms: 0.110436
+  type: 'test'
+  ...
+# Subtest: forward position can replace old border
+ok 5 - forward position can replace old border
+  ---
+  duration_ms: 0.818441
+  type: 'test'
+  ...
+# Subtest: alternate exposed route is not hidden
+ok 6 - alternate exposed route is not hidden
+  ---
+  duration_ms: 0.278699
+  type: 'test'
+  ...
+# Subtest: disconnected armies cannot cover source by pooling
+ok 7 - disconnected armies cannot cover source by pooling
+  ---
+  duration_ms: 0.143526
+  type: 'test'
+  ...
+# Subtest: large army does not increase graph work
+ok 8 - large army does not increase graph work
+  ---
+  duration_ms: 0.173191
+  type: 'test'
+  ...
+# Subtest: read-only assessment
+ok 9 - read-only assessment
+  ---
+  duration_ms: 0.403868
+  type: 'test'
+  ...
+# Subtest: invalid source rejected
+ok 10 - invalid source rejected
+  ---
+  duration_ms: 0.427363
+  type: 'test'
+  ...
+# Subtest: accounts for casualties separately from garrisons
+ok 11 - accounts for casualties separately from garrisons
+  ---
+  duration_ms: 2.974082
+  type: 'test'
+  ...
+# Subtest: partial route yields economic accomplishments
+ok 12 - partial route yields economic accomplishments
+  ---
+  duration_ms: 0.504458
+  type: 'test'
+  ...
+# Subtest: retained original threat requires recovery
+ok 13 - retained original threat requires recovery
+  ---
+  duration_ms: 0.581995
+  type: 'test'
+  ...
+# Subtest: partial return can satisfy both fronts
+ok 14 - partial return can satisfy both fronts
+  ---
+  duration_ms: 0.354403
+  type: 'test'
+  ...
+# Subtest: full return exposes forward position
+ok 15 - full return exposes forward position
+  ---
+  duration_ms: 0.471238
+  type: 'test'
+  ...
+# Subtest: rejects invented friendly troops
+ok 16 - rejects invented friendly troops
+  ---
+  duration_ms: 1.145883
+  type: 'test'
+  ...
+# Subtest: rejects wrong enemy casualty accounting
+ok 17 - rejects wrong enemy casualty accounting
+  ---
+  duration_ms: 0.376076
+  type: 'test'
+  ...
+# Subtest: rejects unrecorded conquest
+ok 18 - rejects unrecorded conquest
+  ---
+  duration_ms: 0.175184
+  type: 'test'
+  ...
+# Subtest: rejects unsettled advance
+ok 19 - rejects unsettled advance
+  ---
+  duration_ms: 0.342736
+  type: 'test'
+  ...
+# Subtest: read only
+ok 20 - read only
+  ---
+  duration_ms: 1.002748
+  type: 'test'
+  ...
+# Subtest: source threat removed when no alternate enemy connection
+ok 21 - source threat removed when no alternate enemy connection
+  ---
+  duration_ms: 0.466631
+  type: 'test'
+  ...
+# Subtest: rejects reversed capture route
+ok 22 - rejects reversed capture route
+  ---
+  duration_ms: 0.17277
+  type: 'test'
+  ...
+# Subtest: rejects enemy ownership changes outside operation
+ok 23 - rejects enemy ownership changes outside operation
+  ---
+  duration_ms: 0.142074
+  type: 'test'
+  ...
+# Subtest: no captures still records inflicted damage
+ok 24 - no captures still records inflicted damage
+  ---
+  duration_ms: 0.171128
+  type: 'test'
+  ...
+# Subtest: one hostile launch site is counted once but both fronts exposed
+ok 25 - one hostile launch site is counted once but both fronts exposed
+  ---
+  duration_ms: 2.074008
+  type: 'test'
+  ...
+# Subtest: strong neighbor does not magically cover weak alternative route
+ok 26 - strong neighbor does not magically cover weak alternative route
+  ---
+  duration_ms: 0.296115
+  type: 'test'
+  ...
+# Subtest: forward capture removes multiple exposed positions
+ok 27 - forward capture removes multiple exposed positions
+  ---
+  duration_ms: 1.040074
+  type: 'test'
+  ...
+# Subtest: deeper choke discovered rather than supplied
+ok 28 - deeper choke discovered rather than supplied
+  ---
+  duration_ms: 0.622526
+  type: 'test'
+  ...
+# Subtest: false chokepoint retains old exposure and source shortfall
+ok 29 - false chokepoint retains old exposure and source shortfall
+  ---
+  duration_ms: 0.264618
+  type: 'test'
+  ...
+# Subtest: overextension creates extra exposed fronts
+ok 30 - overextension creates extra exposed fronts
+  ---
+  duration_ms: 0.269635
+  type: 'test'
+  ...
+# Subtest: suppress launch site even without bonus completion
+ok 31 - suppress launch site even without bonus completion
+  ---
+  duration_ms: 0.286411
+  type: 'test'
+  ...
+# Subtest: disconnected outpost not a recovery destination
+ok 32 - disconnected outpost not a recovery destination
+  ---
+  duration_ms: 0.300101
+  type: 'test'
+  ...
+# Subtest: screening consumes casualties and garrisons without mutating board
+ok 33 - screening consumes casualties and garrisons without mutating board
+  ---
+  duration_ms: 0.390427
+  type: 'test'
+  ...
+# Subtest: reject illegal paths and unaffordable projection
+ok 34 - reject illegal paths and unaffordable projection
+  ---
+  duration_ms: 2.065906
+  type: 'test'
+  ...
+# Subtest: explicit work budgets and deterministic output
+ok 35 - explicit work budgets and deterministic output
+  ---
+  duration_ms: 0.889368
+  type: 'test'
+  ...
+# Subtest: neighbor budget counts even rejected neighbors
+ok 36 - neighbor budget counts even rejected neighbors
+  ---
+  duration_ms: 0.203426
+  type: 'test'
+  ...
+# Subtest: army magnitude does not change graph work when same candidates affordable
+ok 37 - army magnitude does not change graph work when same candidates affordable
+  ---
+  duration_ms: 0.177207
+  type: 'test'
+  ...
+# Subtest: interior army can cover an existing connected deficit by transfer
+ok 38 - interior army can cover an existing connected deficit by transfer
+  ---
+  duration_ms: 0.251688
+  type: 'test'
+  ...
+# Subtest: transfer exposes borrowed defensive force if too much is moved
+ok 39 - transfer exposes borrowed defensive force if too much is moved
+  ---
+  duration_ms: 0.134162
+  type: 'test'
+  ...
+# Subtest: disconnected forces cannot transfer and no move is a candidate
+ok 40 - disconnected forces cannot transfer and no move is a candidate
+  ---
+  duration_ms: 0.134012
+  type: 'test'
+  ...
+# Subtest: after capture forward army can transfer back if original border exposed
+ok 41 - after capture forward army can transfer back if original border exposed
+  ---
+  duration_ms: 0.132039
+  type: 'test'
+  ...
+1..41
+# tests 41
+# suites 0
+# pass 41
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 83.264425

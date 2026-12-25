@@ -1,0 +1,2 @@
+import {expedition,seeded} from './lifecycle-fixture.mjs';import {autonomousTurn} from './autonomous-execution.mjs';
+const rows=[];for(const army of [8,12,20,40,300])for(const seed of [17,37,57,77,97,117]){const f=expedition({army});const r=autonomousTurn(f.map,f.state,{forecast:{seed:17,policies:['hold','focal']},rng:seeded(seed)});rows.push({army,seed,status:r.status,intent:r.intent,reason:r.reason,captured:r.captured,loss:r.loss,kills:r.kills,rolls:r.rolls,resolution:r.resolution});}console.log(JSON.stringify(rows,null,2));

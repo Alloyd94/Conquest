@@ -1,0 +1,260 @@
+{
+  "node": "v22.16.0",
+  "notes": "Actual frozen engine; synthetic maps. 200 paired seeds per size, 25 warmup pairs excluded. Initialization plus combat measured separately from end-turn resolution; order alternates; full state equality outside timed regions. Fixed externally assigned recovery policy. Not integrated production AI or browser performance.",
+  "results": [
+    {
+      "size": 42,
+      "trials": 200,
+      "identicalCombatOutcomes": 200,
+      "identicalResolvedStates": 200,
+      "completed": 200,
+      "rolls": 2909,
+      "steps": 3709,
+      "assessments": 3109,
+      "incomeRecalculations": 800,
+      "plainCombat": {
+        "meanMs": 0.43659512499999636,
+        "medianMs": 0.373422000000005,
+        "p95Ms": 0.7441689999999426,
+        "maxMs": 2.1884509999999864
+      },
+      "integratedCombat": {
+        "meanMs": 2.0097623000000033,
+        "medianMs": 1.8671580000000176,
+        "p95Ms": 3.1793799999999237,
+        "maxMs": 8.331237000000044
+      },
+      "plainResolution": {
+        "meanMs": 0.019764270000001007,
+        "medianMs": 0.016174000000034994,
+        "p95Ms": 0.033861000000001695,
+        "maxMs": 0.31646599999999125
+      },
+      "integratedResolution": {
+        "meanMs": 0.09279267999999846,
+        "medianMs": 0.08055100000001403,
+        "p95Ms": 0.1617729999999824,
+        "maxMs": 0.4238070000000107
+      }
+    },
+    {
+      "size": 181,
+      "trials": 200,
+      "identicalCombatOutcomes": 200,
+      "identicalResolvedStates": 200,
+      "completed": 200,
+      "rolls": 2909,
+      "steps": 3709,
+      "assessments": 3109,
+      "incomeRecalculations": 800,
+      "plainCombat": {
+        "meanMs": 0.7103864900000042,
+        "medianMs": 0.6622760000000198,
+        "p95Ms": 1.1013960000000225,
+        "maxMs": 1.6824699999997392
+      },
+      "integratedCombat": {
+        "meanMs": 9.090208855000025,
+        "medianMs": 8.793603000000076,
+        "p95Ms": 13.777245000000221,
+        "maxMs": 15.711986000000252
+      },
+      "plainResolution": {
+        "meanMs": 0.07292164499999217,
+        "medianMs": 0.06681099999968865,
+        "p95Ms": 0.14957500000036816,
+        "maxMs": 0.30747199999996155
+      },
+      "integratedResolution": {
+        "meanMs": 0.4457321850000085,
+        "medianMs": 0.3984090000003562,
+        "p95Ms": 0.7574190000000272,
+        "maxMs": 1.9394760000000133
+      }
+    },
+    {
+      "size": 480,
+      "trials": 200,
+      "identicalCombatOutcomes": 200,
+      "identicalResolvedStates": 200,
+      "completed": 200,
+      "rolls": 2909,
+      "steps": 3709,
+      "assessments": 3109,
+      "incomeRecalculations": 800,
+      "plainCombat": {
+        "meanMs": 1.7724762799999507,
+        "medianMs": 1.5876379999990604,
+        "p95Ms": 2.7718770000001314,
+        "maxMs": 9.148600999999871
+      },
+      "integratedCombat": {
+        "meanMs": 33.703124280000004,
+        "medianMs": 32.1962309999999,
+        "p95Ms": 46.42091999999957,
+        "maxMs": 55.273121000000174
+      },
+      "plainResolution": {
+        "meanMs": 0.2939150600000221,
+        "medianMs": 0.2672810000003665,
+        "p95Ms": 0.3868320000001404,
+        "maxMs": 2.3908750000009604
+      },
+      "integratedResolution": {
+        "meanMs": 1.562273815000035,
+        "medianMs": 1.3809970000002068,
+        "p95Ms": 2.416733999999451,
+        "maxMs": 9.418460999999297
+      }
+    }
+  ],
+  "scenario": {
+    "report": {
+      "army": 40,
+      "remaining": 26,
+      "mobile": 25,
+      "attackerLoss": 10,
+      "defenderLoss": 14,
+      "immobilized": 4,
+      "captured": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "brokenBonuses": [
+        {
+          "owner": 1,
+          "id": "r1",
+          "bonus": 2
+        },
+        {
+          "owner": 1,
+          "id": "r2",
+          "bonus": 3
+        },
+        {
+          "owner": 1,
+          "id": "r3",
+          "bonus": 2
+        },
+        {
+          "owner": 1,
+          "id": "r4",
+          "bonus": 4
+        }
+      ],
+      "nominalBonusDenied": 11,
+      "originalDemand": 12,
+      "currentOriginalDemand": 12,
+      "originalRecoveryConnected": true,
+      "originalRecoveryShortfall": 11,
+      "frontierDelta": 1,
+      "demandDelta": 10,
+      "removedLaunchSites": [
+        "a"
+      ],
+      "resolutionOptions": {
+        "options": [
+          {
+            "destination": "d",
+            "moved": 0,
+            "sourceRemaining": 26,
+            "connectedShortfall": 11,
+            "sourceShortfall": 0,
+            "destinationShortfall": 0
+          },
+          {
+            "destination": "base",
+            "moved": 11,
+            "sourceRemaining": 15,
+            "connectedShortfall": 0,
+            "sourceShortfall": 0,
+            "destinationShortfall": 0
+          },
+          {
+            "destination": "base",
+            "moved": 25,
+            "sourceRemaining": 1,
+            "connectedShortfall": 9,
+            "sourceShortfall": 9,
+            "destinationShortfall": 0
+          }
+        ],
+        "considered": 1,
+        "truncated": false,
+        "assumption": "one connected end-turn transfer; not engine-validated"
+      },
+      "limitations": "Assigned single-turn full-advance operation; local threat proxy; static engine income, not realized future income; recovery candidates hypothetical until resolved.",
+      "spearhead": "d",
+      "actualIncomeDelta": [
+        {
+          "player": 0,
+          "before": 6,
+          "after": 19,
+          "delta": 13
+        },
+        {
+          "player": 1,
+          "before": 17,
+          "after": 4,
+          "delta": -13
+        }
+      ],
+      "status": "completed"
+    },
+    "resolution": {
+      "kind": "partial-transfer",
+      "destination": "base",
+      "moved": 11,
+      "returnsToOrigin": true,
+      "sourceRemaining": 15,
+      "destinationTroops": 12,
+      "shortfallBefore": 11,
+      "shortfallAfter": 0,
+      "nextPlayer": 1,
+      "nextRound": 1
+    },
+    "rolls": 14,
+    "work": {
+      "steps": 18,
+      "assessments": 15,
+      "incomeRecalculations": 4,
+      "redirects": 0
+    },
+    "finalTerritories": {
+      "home": {
+        "owner": 0,
+        "troops": 1
+      },
+      "base": {
+        "owner": 0,
+        "troops": 12
+      },
+      "a": {
+        "owner": 0,
+        "troops": 1
+      },
+      "b": {
+        "owner": 0,
+        "troops": 1
+      },
+      "c": {
+        "owner": 0,
+        "troops": 1
+      },
+      "d": {
+        "owner": 0,
+        "troops": 15
+      },
+      "x": {
+        "owner": 1,
+        "troops": 12
+      },
+      "y": {
+        "owner": 1,
+        "troops": 10
+      }
+    }
+  }
+}

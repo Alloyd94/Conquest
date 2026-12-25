@@ -1,0 +1,6 @@
+import assert from 'node:assert/strict';
+import {createGame,validateState} from '../js/engine.js';
+import {executionStep} from './operation-execution.mjs';
+export function fixture(army=30,defenders=[6,...Array(15).fill(1)],budget=0){const ids=['home','s',...defenders.map((_,i)=>'e'+i),'extra'];const map={id:'exec',schemaVersion:1,territories:ids.map((id,i)=>({id,region:i<2?'h':i===ids.length-1?'x':'r'})),regions:[{id:'h',bonus:2},{id:'r',bonus:5},{id:'x',bonus:0}],edges:ids.slice(1).map((id,i)=>[ids[i],id])};const state=createGame(map,{factions:[{type:'ai',personality:'Balanced'},{type:'ai',personality:'Architect'}],startingTroops:Math.ceil(ids.length/2),cards:false});Object.assign(state,{phase:budget?'reinforce':'attack',turn:0,round:1,turnStarted:true,reinforcements:budget});for(const p of state.players)p.pool=0;for(const [i,id] of ids.entries())state.territories[id]={owner:i<2?0:1,troops:id==='s'?army:i>=2&&i<ids.length-1?defenders[i-2]:1};return {map,state,a:{player:0,round:1,source:'s',path:ids.slice(2,-1),targetProbability:.8,maxInvestment:budget}};}
+export function run(f,op,rng){let steps=0;while(op.status==='active'&&steps++<1000){executionStep(f.map,f.state,op,rng);validateState(f.map,f.state);}assert.ok(steps<1000);return op;}
+export function seeded(seed){return ()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296;};}

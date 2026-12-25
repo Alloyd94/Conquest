@@ -1,0 +1,21 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {expedition,seeded} from './lifecycle-fixture.mjs';
+import {createOutcomeContext} from './unified-outcomes.mjs';
+import {discoverPositioning,rankPositioning,executePositioning,positioningTurn} from './positioning.mjs';
+import {comparePositioningTemporal} from './positioning-temporal.mjs';
+import {compareContextualTemporal} from './contextual-temporal.mjs';
+import {validateState} from '../js/engine.js';
+function fixture(army=8,reserve=40,enemy=null){const f=expedition({army});f.state.territories.home.troops=reserve;if(enemy!==null)for(const id of ['a','b','c','d','x','y'])f.state.territories[id].troops=enemy;return f;}
+const options={samples:8,initial:8,maximum:8};
+const context=f=>createOutcomeContext(f.map,f.state);
+test('connected reserves generate defense and mobilization alternatives without mutation',()=>{const f=fixture(),b=structuredClone(f.state),r=discoverPositioning(context(f));assert.ok(r.candidates.some(c=>c.action==='defend'&&c.move.amount===4));assert.ok(r.candidates.some(c=>c.action==='mobilize'&&c.move.amount===39));assert.deepEqual(f.state,b);});
+test('isolated reserve cannot be transferred across hostile ownership',()=>{const f=expedition({army:8,isolated:true});f.state.territories.isolated.troops=100;assert.ok(discoverPositioning(context(f)).candidates.every(c=>c.move.from!=='isolated'&&c.move.to!=='isolated'));});
+test('transfer from redundant border preserves source garrison and ends turn legally',()=>{const f=fixture();const total=Object.values(f.state.territories).reduce((n,t)=>n+t.troops,0);executePositioning(f.map,f.state,{from:'home',to:'base',amount:39},seeded(17));assert.equal(f.state.territories.home.troops,1);assert.equal(f.state.territories.base.troops,47);assert.equal(f.state.turn,1);assert.equal(Object.values(f.state.territories).reduce((n,t)=>n+t.troops,0),total);validateState(f.map,f.state);});
+test('invalid moves rejected before mutation',()=>{const f=fixture(),b=structuredClone(f.state);for(const move of [{from:'home',to:'base',amount:40},{from:'home',to:'x',amount:1},{from:'home',to:'home',amount:1}])assert.throws(()=>executePositioning(f.map,f.state,move,seeded(17)));assert.deepEqual(f.state,b);});
+test('equal-horizon hold baseline matches existing temporal forecast',()=>{const f=fixture(),ctx=context(f),r=discoverPositioning(ctx).candidates.find(c=>c.action==='mobilize');const o={samples:8,seed:17,policies:['hold','focal','contextual']};const a=compareContextualTemporal(ctx,r.route,o),b=comparePositioningTemporal(ctx,r.move,r.route,o);for(let i=0;i<a.reports.length;i++){const hold=x=>x.results.find(r=>r.action==='hold');assert.deepEqual(hold(a.reports[i]).rows,hold(b.reports[i]).rows);assert.ok(b.reports[i].results.every(r=>r.rows.every(x=>x.focalTurns===2||x.won||x.lost)));}});
+test('independent mobilization selected and recorded for a future turn',()=>{const f=fixture(),r=positioningTurn(f.map,f.state,{forecast:options,rng:seeded(17)});assert.equal(r.status,'executed');assert.equal(r.intent.action,'mobilize');assert.equal(r.pendingPreparation.source,r.intent.move.to);assert.equal(f.state.turn,1);assert.equal(f.state.territories.base.troops,8+r.intent.move.amount);});
+test('strong surrounding enemies make defense preferable to launching a prepared raid',()=>{const f=fixture(4,80,50),r=rankPositioning(context(f),options);assert.equal(r.preferred.action,'defend');assert.ok(r.policies[0].ranking.some(x=>x.action==='mobilize'));});
+test('strong immediate army still selects attack with no transferable reserve',()=>{const f=fixture(40,1),r=rankPositioning(context(f),options);assert.equal(r.preferred.action,'attack-now');});
+test('bounded shortlist and combined forecast budget',()=>{const f=fixture(),r=rankPositioning(context(f),{...options,maxDefense:1,maxMobilize:1,maxRolls:100000});assert.ok(r.positioning.candidates.length<=2);assert.ok(r.rolls<=100000);});
+test('reproducible ranking and unchanged board',()=>{const f=fixture(),b=structuredClone(f.state),a=rankPositioning(context(f),options),c=rankPositioning(context(f),options);assert.deepEqual(a.preferred,c.preferred);assert.deepEqual(f.state,b);});

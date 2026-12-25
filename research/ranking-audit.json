@@ -1,0 +1,3187 @@
+[
+  {
+    "name": "8",
+    "seed": 17,
+    "status": "conditional-agreement",
+    "preferred": {
+      "label": "Hold",
+      "action": "hold",
+      "score": 0
+    },
+    "policies": [
+      {
+        "policy": "hold",
+        "preferred": {
+          "label": "Hold",
+          "action": "hold",
+          "score": 0
+        },
+        "ranking": [
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "attack-now",
+            "score": -2.2425245098039284,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "attack-now",
+            "score": -2.6783088235294166,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "prepare",
+            "score": -6.762622549019618,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "prepare",
+            "score": -6.852941176470601,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "prepare",
+            "score": -7.262622549019618,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "attack-now",
+            "score": -8.028799019607852,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"x\"]",
+            "action": "attack-now",
+            "score": -19.478063725490205,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"x\"]",
+            "action": "prepare",
+            "score": -26.730024509803915,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      },
+      {
+        "policy": "focal",
+        "preferred": {
+          "label": "Hold",
+          "action": "hold",
+          "score": 0
+        },
+        "ranking": [
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"x\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"x\"]",
+            "action": "attack-now",
+            "score": -5.461887254901967,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "attack-now",
+            "score": -25.32242647058824,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "attack-now",
+            "score": -26.95502450980392,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "attack-now",
+            "score": -36.16997549019608,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      }
+    ],
+    "routes": [
+      "[\"base\",\"x\"]",
+      "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "[\"base\",\"a\"]",
+      "[\"base\",\"a\",\"b\"]"
+    ],
+    "rolls": 5226,
+    "ms": 100.41231100000002
+  },
+  {
+    "name": "8",
+    "seed": 37,
+    "status": "policy-conflict",
+    "preferred": null,
+    "policies": [
+      {
+        "policy": "hold",
+        "preferred": {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+          "action": "attack-now",
+          "score": 1.6328431372548984,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "attack-now",
+            "score": 1.6328431372548984,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "attack-now",
+            "score": 0.17046568627450043,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "attack-now",
+            "score": -6.008210784313739,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "prepare",
+            "score": -10.707475490196092,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "prepare",
+            "score": -10.797794117647076,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "prepare",
+            "score": -11.224632352941196,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"x\"]",
+            "action": "attack-now",
+            "score": -17.11924019607844,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"x\"]",
+            "action": "prepare",
+            "score": -32.56605392156864,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      },
+      {
+        "policy": "focal",
+        "preferred": {
+          "label": "Hold",
+          "action": "hold",
+          "score": 0
+        },
+        "ranking": [
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"x\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"x\"]",
+            "action": "attack-now",
+            "score": -10.31654411764707,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "attack-now",
+            "score": -19.386029411764724,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "attack-now",
+            "score": -24.124387254901976,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "attack-now",
+            "score": -32.35477941176474,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      }
+    ],
+    "routes": [
+      "[\"base\",\"x\"]",
+      "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "[\"base\",\"a\"]",
+      "[\"base\",\"a\",\"b\"]"
+    ],
+    "rolls": 4906,
+    "ms": 54.963115000000016
+  },
+  {
+    "name": "8",
+    "seed": 57,
+    "status": "policy-conflict",
+    "preferred": null,
+    "policies": [
+      {
+        "policy": "hold",
+        "preferred": {
+          "label": "[\"base\",\"a\",\"b\"]",
+          "action": "attack-now",
+          "score": 8.716544117647052,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "attack-now",
+            "score": 8.716544117647052,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "attack-now",
+            "score": 8.195588235294114,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "attack-now",
+            "score": -2.8627450980392233,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "prepare",
+            "score": -6.427328431372558,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "prepare",
+            "score": -6.6703431372549105,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "prepare",
+            "score": -6.8822303921568775,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"x\"]",
+            "action": "attack-now",
+            "score": -10.778799019607849,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"x\"]",
+            "action": "prepare",
+            "score": -27.822426470588244,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      },
+      {
+        "policy": "focal",
+        "preferred": {
+          "label": "Hold",
+          "action": "hold",
+          "score": 0
+        },
+        "ranking": [
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"x\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"x\"]",
+            "action": "attack-now",
+            "score": -9.701593137254903,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "attack-now",
+            "score": -17.524019607843144,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "attack-now",
+            "score": -19.383210784313732,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "attack-now",
+            "score": -36.00343137254902,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      }
+    ],
+    "routes": [
+      "[\"base\",\"x\"]",
+      "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "[\"base\",\"a\"]",
+      "[\"base\",\"a\",\"b\"]"
+    ],
+    "rolls": 4861,
+    "ms": 36.22942499999999
+  },
+  {
+    "name": "12",
+    "seed": 17,
+    "status": "policy-conflict",
+    "preferred": null,
+    "policies": [
+      {
+        "policy": "hold",
+        "preferred": {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+          "action": "attack-now",
+          "score": 12.095098039215678,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+            "action": "attack-now",
+            "score": 12.095098039215678,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "attack-now",
+            "score": 12.08431372549019,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "attack-now",
+            "score": 7.751348039215676,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "prepare",
+            "score": -12.183210784313726,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "prepare",
+            "score": -13.407107843137258,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+            "action": "prepare",
+            "score": -13.584068627450986,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"x\"]",
+            "action": "attack-now",
+            "score": -23.724019607843136,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"x\"]",
+            "action": "prepare",
+            "score": -28.423529411764715,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      },
+      {
+        "policy": "focal",
+        "preferred": {
+          "label": "Hold",
+          "action": "hold",
+          "score": 0
+        },
+        "ranking": [
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"x\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+            "action": "attack-now",
+            "score": -7.335049019607851,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "attack-now",
+            "score": -7.356127450980395,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"x\"]",
+            "action": "attack-now",
+            "score": -18.871568627450955,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "attack-now",
+            "score": -19.50502450980393,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      }
+    ],
+    "routes": [
+      "[\"base\",\"x\"]",
+      "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "[\"base\",\"a\",\"b\"]",
+      "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]"
+    ],
+    "rolls": 7255,
+    "ms": 38.59040900000002
+  },
+  {
+    "name": "12",
+    "seed": 37,
+    "status": "policy-conflict",
+    "preferred": null,
+    "policies": [
+      {
+        "policy": "hold",
+        "preferred": {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+          "action": "attack-now",
+          "score": 11.881985294117642,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "attack-now",
+            "score": 11.881985294117642,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "attack-now",
+            "score": 6.4477941176470495,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "attack-now",
+            "score": -8.673529411764715,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "prepare",
+            "score": -18.25723039215688,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "prepare",
+            "score": -18.43786764705884,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "prepare",
+            "score": -19.12487745098041,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"x\"]",
+            "action": "attack-now",
+            "score": -25.524509803921564,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"x\"]",
+            "action": "prepare",
+            "score": -35.78394607843137,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      },
+      {
+        "policy": "focal",
+        "preferred": {
+          "label": "Hold",
+          "action": "hold",
+          "score": 0
+        },
+        "ranking": [
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"x\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "attack-now",
+            "score": -8.720220588235293,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"x\"]",
+            "action": "attack-now",
+            "score": -19.00857843137254,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "attack-now",
+            "score": -23.111519607843135,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "attack-now",
+            "score": -42.64338235294116,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      }
+    ],
+    "routes": [
+      "[\"base\",\"a\"]",
+      "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "[\"base\",\"a\",\"b\"]",
+      "[\"base\",\"x\"]"
+    ],
+    "rolls": 6539,
+    "ms": 39.887249
+  },
+  {
+    "name": "12",
+    "seed": 57,
+    "status": "conditional-agreement",
+    "preferred": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 20.97401960784313,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "policies": [
+      {
+        "policy": "hold",
+        "preferred": {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+          "action": "attack-now",
+          "score": 20.97401960784313,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "attack-now",
+            "score": 20.97401960784313,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "attack-now",
+            "score": 16.597181372549013,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "attack-now",
+            "score": 16.065196078431363,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "prepare",
+            "score": -12.114828431372548,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "prepare",
+            "score": -12.552941176470593,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "prepare",
+            "score": -13.868504901960787,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"x\"]",
+            "action": "attack-now",
+            "score": -15.984926470588238,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"x\"]",
+            "action": "prepare",
+            "score": -29.5530637254902,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      },
+      {
+        "policy": "focal",
+        "preferred": {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+          "action": "attack-now",
+          "score": 10.241421568627473,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "attack-now",
+            "score": 10.241421568627473,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"x\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "attack-now",
+            "score": -1.97316176470585,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "attack-now",
+            "score": -8.86029411764703,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"x\"]",
+            "action": "attack-now",
+            "score": -23.093504901960742,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      }
+    ],
+    "routes": [
+      "[\"base\",\"x\"]",
+      "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "[\"base\",\"a\",\"b\"]",
+      "[\"base\",\"a\",\"b\",\"c\"]"
+    ],
+    "rolls": 6746,
+    "ms": 36.245879
+  },
+  {
+    "name": "20",
+    "seed": 17,
+    "status": "conditional-agreement",
+    "preferred": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 38.88650846702316,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "policies": [
+      {
+        "policy": "hold",
+        "preferred": {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+          "action": "attack-now",
+          "score": 38.88650846702316,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "attack-now",
+            "score": 38.88650846702316,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "attack-now",
+            "score": 26.028208556149735,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "attack-now",
+            "score": 23.751938502673788,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "attack-now",
+            "score": 1.8435160427807409,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "prepare",
+            "score": -6.929690285204998,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "prepare",
+            "score": -8.971301247771843,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "prepare",
+            "score": -10.5963458110517,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "prepare",
+            "score": -11.798340017825316,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      },
+      {
+        "policy": "focal",
+        "preferred": {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+          "action": "attack-now",
+          "score": 33.98510472370767,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "attack-now",
+            "score": 33.98510472370767,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "attack-now",
+            "score": 13.607820855614982,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "attack-now",
+            "score": 13.600155971479516,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "prepare",
+            "score": 0.7497437611408202,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "prepare",
+            "score": 0.4099710338680893,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "prepare",
+            "score": 0.36800356506238785,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "prepare",
+            "score": -0.22231506238858856,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "attack-now",
+            "score": -25.37963458110515,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      }
+    ],
+    "routes": [
+      "[\"base\",\"a\",\"b\",\"c\"]",
+      "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "[\"base\",\"a\",\"b\"]",
+      "[\"base\",\"a\"]"
+    ],
+    "rolls": 10287,
+    "ms": 40.43099900000004
+  },
+  {
+    "name": "20",
+    "seed": 37,
+    "status": "conditional-agreement",
+    "preferred": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 40.35660650623885,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "policies": [
+      {
+        "policy": "hold",
+        "preferred": {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+          "action": "attack-now",
+          "score": 40.35660650623885,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "attack-now",
+            "score": 40.35660650623885,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "attack-now",
+            "score": 28.332241532976823,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "attack-now",
+            "score": 26.317847593582883,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "attack-now",
+            "score": 1.3901069518716493,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "prepare",
+            "score": -9.862644830659542,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "prepare",
+            "score": -10.125579322638155,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "prepare",
+            "score": -12.004545454545463,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "prepare",
+            "score": -14.3835338680927,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      },
+      {
+        "policy": "focal",
+        "preferred": {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+          "action": "attack-now",
+          "score": 35.476927361853825,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "attack-now",
+            "score": 35.476927361853825,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "attack-now",
+            "score": 24.80049019607843,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "attack-now",
+            "score": 13.268048128342237,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "attack-now",
+            "score": -25.300089126559726,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      }
+    ],
+    "routes": [
+      "[\"base\",\"a\",\"b\"]",
+      "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "[\"base\",\"a\",\"b\",\"c\"]",
+      "[\"base\",\"a\"]"
+    ],
+    "rolls": 10216,
+    "ms": 47.90835100000004
+  },
+  {
+    "name": "20",
+    "seed": 57,
+    "status": "conditional-agreement",
+    "preferred": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 46.464405080213886,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "policies": [
+      {
+        "policy": "hold",
+        "preferred": {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+          "action": "attack-now",
+          "score": 46.464405080213886,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "attack-now",
+            "score": 46.464405080213886,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "attack-now",
+            "score": 33.470053475935835,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "attack-now",
+            "score": 30.70080213903742,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "attack-now",
+            "score": 7.1332887700534675,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "prepare",
+            "score": -8.018460338680933,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "prepare",
+            "score": -8.06014928698753,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "prepare",
+            "score": -11.043070409982187,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "prepare",
+            "score": -11.24397281639929,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      },
+      {
+        "policy": "focal",
+        "preferred": {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+          "action": "attack-now",
+          "score": 47.26467245989304,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "attack-now",
+            "score": 47.26467245989304,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "attack-now",
+            "score": 27.619852941176465,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "attack-now",
+            "score": 17.391354723707657,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "prepare",
+            "score": 0,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\"]",
+            "action": "attack-now",
+            "score": -22.68549465240642,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      }
+    ],
+    "routes": [
+      "[\"base\",\"a\",\"b\"]",
+      "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "[\"base\",\"a\",\"b\",\"c\"]",
+      "[\"base\",\"a\"]"
+    ],
+    "rolls": 10350,
+    "ms": 53.600528
+  },
+  {
+    "name": "40",
+    "seed": 17,
+    "status": "conditional-agreement",
+    "preferred": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 75.95566023284312,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "policies": [
+      {
+        "policy": "hold",
+        "preferred": {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+          "action": "attack-now",
+          "score": 75.95566023284312,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+            "action": "attack-now",
+            "score": 75.95566023284312,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "attack-now",
+            "score": 69.14510569852939,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "attack-now",
+            "score": 43.652297794117636,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+            "action": "prepare",
+            "score": 43.33766084558823,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "prepare",
+            "score": 42.2698069852941,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "prepare",
+            "score": 33.553814338235284,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "attack-now",
+            "score": 32.389545036764694,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "prepare",
+            "score": 26.665877757352924,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          }
+        ]
+      },
+      {
+        "policy": "focal",
+        "preferred": {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+          "action": "attack-now",
+          "score": 60.72480851715686,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+            "action": "attack-now",
+            "score": 60.72480851715686,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "attack-now",
+            "score": 55.47182904411764,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "prepare",
+            "score": 23.262714460784313,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+            "action": "prepare",
+            "score": 20.803469669117646,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "prepare",
+            "score": 19.13815870098039,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "attack-now",
+            "score": 16.623575367647053,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "prepare",
+            "score": 15.129541973039213,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "attack-now",
+            "score": -5.137362132352948,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      }
+    ],
+    "routes": [
+      "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "[\"base\",\"a\",\"b\",\"c\"]",
+      "[\"base\",\"a\",\"b\"]"
+    ],
+    "rolls": 14938,
+    "ms": 59.42289100000005
+  },
+  {
+    "name": "40",
+    "seed": 37,
+    "status": "conditional-agreement",
+    "preferred": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 74.65839460784312,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "policies": [
+      {
+        "policy": "hold",
+        "preferred": {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+          "action": "attack-now",
+          "score": 74.65839460784312,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+            "action": "attack-now",
+            "score": 74.65839460784312,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "attack-now",
+            "score": 68.43260569852939,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "attack-now",
+            "score": 44.00034466911764,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+            "action": "prepare",
+            "score": 40.823008578431356,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "prepare",
+            "score": 38.8461550245098,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "attack-now",
+            "score": 33.212201286764696,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "prepare",
+            "score": 30.01290594362744,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "prepare",
+            "score": 22.92829350490195,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          }
+        ]
+      },
+      {
+        "policy": "focal",
+        "preferred": {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+          "action": "attack-now",
+          "score": 60.159819240196086,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+            "action": "attack-now",
+            "score": 60.159819240196086,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "attack-now",
+            "score": 51.45209865196078,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "prepare",
+            "score": 24.615563725490198,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+            "action": "prepare",
+            "score": 23.958785232843137,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "prepare",
+            "score": 19.695427389705884,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "prepare",
+            "score": 15.745894607843137,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "attack-now",
+            "score": 15.549218749999996,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "attack-now",
+            "score": -5.111580882352941,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      }
+    ],
+    "routes": [
+      "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "[\"base\",\"a\",\"b\",\"c\"]",
+      "[\"base\",\"a\",\"b\"]"
+    ],
+    "rolls": 15137,
+    "ms": 49.60036600000001
+  },
+  {
+    "name": "40",
+    "seed": 57,
+    "status": "conditional-agreement",
+    "preferred": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 75.76581648284312,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "policies": [
+      {
+        "policy": "hold",
+        "preferred": {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+          "action": "attack-now",
+          "score": 75.76581648284312,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+            "action": "attack-now",
+            "score": 75.76581648284312,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "attack-now",
+            "score": 70.9732306985294,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+            "action": "prepare",
+            "score": 50.51009497549019,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "attack-now",
+            "score": 45.17104779411764,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "prepare",
+            "score": 42.56387867647058,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "prepare",
+            "score": 34.57998621323529,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "attack-now",
+            "score": 34.129779411764694,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "prepare",
+            "score": 26.927205882352933,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          }
+        ]
+      },
+      {
+        "policy": "focal",
+        "preferred": {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+          "action": "attack-now",
+          "score": 59.35553768382353,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+            "action": "attack-now",
+            "score": 59.35553768382353,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "attack-now",
+            "score": 54.74063265931372,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+            "action": "prepare",
+            "score": 24.687492340686273,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+            "action": "prepare",
+            "score": 23.653439031862742,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "prepare",
+            "score": 19.71545649509804,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "prepare",
+            "score": 17.091230085784314,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\",\"c\"]",
+            "action": "attack-now",
+            "score": 14.607375919117642,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"a\",\"b\"]",
+            "action": "attack-now",
+            "score": -7.771392463235301,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      }
+    ],
+    "routes": [
+      "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "[\"base\",\"a\",\"b\",\"c\"]",
+      "[\"base\",\"a\",\"b\"]"
+    ],
+    "rolls": 14943,
+    "ms": 45.34420899999998
+  },
+  {
+    "name": "patient",
+    "seed": 17,
+    "status": "conditional-agreement",
+    "preferred": {
+      "label": "[\"home\",\"y\",\"d\",\"c\",\"b\",\"a\"]",
+      "action": "attack-now",
+      "score": 77.52625848416287,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "policies": [
+      {
+        "policy": "hold",
+        "preferred": {
+          "label": "[\"home\",\"y\",\"d\",\"c\",\"b\",\"a\"]",
+          "action": "attack-now",
+          "score": 77.52625848416287,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\",\"b\",\"a\"]",
+            "action": "attack-now",
+            "score": 77.52625848416287,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\",\"b\",\"a\"]",
+            "action": "prepare",
+            "score": 63.95927601809952,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\",\"b\"]",
+            "action": "attack-now",
+            "score": 59.50583993212669,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\",\"b\"]",
+            "action": "prepare",
+            "score": 47.03725961538461,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\"]",
+            "action": "attack-now",
+            "score": 38.728860294117645,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\"]",
+            "action": "prepare",
+            "score": 31.794768099547507,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\"]",
+            "action": "attack-now",
+            "score": 27.86751979638009,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\"]",
+            "action": "prepare",
+            "score": 23.700311085972853,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          }
+        ]
+      },
+      {
+        "policy": "focal",
+        "preferred": {
+          "label": "[\"home\",\"y\",\"d\",\"c\",\"b\",\"a\"]",
+          "action": "attack-now",
+          "score": 69.8275782428356,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\",\"b\",\"a\"]",
+            "action": "attack-now",
+            "score": 69.8275782428356,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\",\"b\"]",
+            "action": "attack-now",
+            "score": 57.741134049773756,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\"]",
+            "action": "attack-now",
+            "score": 36.978181561085975,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\",\"b\",\"a\"]",
+            "action": "prepare",
+            "score": 28.73116987179487,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\",\"b\"]",
+            "action": "prepare",
+            "score": 20.151640271493207,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\"]",
+            "action": "attack-now",
+            "score": 18.96539875565611,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\"]",
+            "action": "prepare",
+            "score": 7.224858597285067,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\"]",
+            "action": "prepare",
+            "score": -1.0563772624434336,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      }
+    ],
+    "routes": [
+      "[\"home\",\"y\",\"d\",\"c\",\"b\",\"a\"]",
+      "[\"home\",\"y\",\"d\",\"c\",\"b\"]",
+      "[\"home\",\"y\",\"d\",\"c\"]",
+      "[\"home\",\"y\",\"d\"]"
+    ],
+    "rolls": 12091,
+    "ms": 82.30561799999998
+  },
+  {
+    "name": "patient",
+    "seed": 37,
+    "status": "conditional-agreement",
+    "preferred": {
+      "label": "[\"home\",\"y\",\"d\",\"c\",\"b\",\"a\"]",
+      "action": "attack-now",
+      "score": 78.99380656108593,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "policies": [
+      {
+        "policy": "hold",
+        "preferred": {
+          "label": "[\"home\",\"y\",\"d\",\"c\",\"b\",\"a\"]",
+          "action": "attack-now",
+          "score": 78.99380656108593,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\",\"b\",\"a\"]",
+            "action": "attack-now",
+            "score": 78.99380656108593,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\",\"b\",\"a\"]",
+            "action": "prepare",
+            "score": 62.758554864253384,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\",\"b\"]",
+            "action": "attack-now",
+            "score": 60.19958993212668,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\",\"b\"]",
+            "action": "prepare",
+            "score": 45.88990384615384,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\"]",
+            "action": "attack-now",
+            "score": 39.36924490950227,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\"]",
+            "action": "prepare",
+            "score": 30.24717194570135,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\"]",
+            "action": "attack-now",
+            "score": 28.42785633484163,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\"]",
+            "action": "prepare",
+            "score": 21.992618778280537,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          }
+        ]
+      },
+      {
+        "policy": "focal",
+        "preferred": {
+          "label": "[\"home\",\"y\",\"d\",\"c\",\"b\",\"a\"]",
+          "action": "attack-now",
+          "score": 74.99230769230769,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\",\"b\",\"a\"]",
+            "action": "attack-now",
+            "score": 74.99230769230769,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\",\"b\"]",
+            "action": "attack-now",
+            "score": 58.43488404977376,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\"]",
+            "action": "attack-now",
+            "score": 37.95510463800905,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\",\"b\",\"a\"]",
+            "action": "prepare",
+            "score": 27.175240384615382,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\"]",
+            "action": "attack-now",
+            "score": 19.441600678733035,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\",\"b\"]",
+            "action": "prepare",
+            "score": 18.604044117647057,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\"]",
+            "action": "prepare",
+            "score": 5.890723981900452,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\"]",
+            "action": "prepare",
+            "score": -2.417194570135745,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      }
+    ],
+    "routes": [
+      "[\"home\",\"y\",\"d\",\"c\",\"b\",\"a\"]",
+      "[\"home\",\"y\",\"d\",\"c\",\"b\"]",
+      "[\"home\",\"y\",\"d\",\"c\"]",
+      "[\"home\",\"y\",\"d\"]"
+    ],
+    "rolls": 12204,
+    "ms": 55.62467400000003
+  },
+  {
+    "name": "patient",
+    "seed": 57,
+    "status": "conditional-agreement",
+    "preferred": {
+      "label": "[\"home\",\"y\",\"d\",\"c\",\"b\",\"a\"]",
+      "action": "attack-now",
+      "score": 78.64693156108595,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "policies": [
+      {
+        "policy": "hold",
+        "preferred": {
+          "label": "[\"home\",\"y\",\"d\",\"c\",\"b\",\"a\"]",
+          "action": "attack-now",
+          "score": 78.64693156108595,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\",\"b\",\"a\"]",
+            "action": "attack-now",
+            "score": 78.64693156108595,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\",\"b\",\"a\"]",
+            "action": "prepare",
+            "score": 64.94653563348416,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\",\"b\"]",
+            "action": "attack-now",
+            "score": 61.02675339366515,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\",\"b\"]",
+            "action": "prepare",
+            "score": 47.70432692307692,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\"]",
+            "action": "attack-now",
+            "score": 40.75674490950227,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\"]",
+            "action": "prepare",
+            "score": 31.68803733031674,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\"]",
+            "action": "attack-now",
+            "score": 29.548529411764708,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\"]",
+            "action": "prepare",
+            "score": 23.300070701357466,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          }
+        ]
+      },
+      {
+        "policy": "focal",
+        "preferred": {
+          "label": "[\"home\",\"y\",\"d\",\"c\",\"b\",\"a\"]",
+          "action": "attack-now",
+          "score": 70.17956259426848,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\",\"b\",\"a\"]",
+            "action": "attack-now",
+            "score": 70.17956259426848,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\",\"b\"]",
+            "action": "attack-now",
+            "score": 59.262047511312225,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\"]",
+            "action": "attack-now",
+            "score": 39.34260463800905,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\",\"b\",\"a\"]",
+            "action": "prepare",
+            "score": 29.004647435897432,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\"]",
+            "action": "attack-now",
+            "score": 20.898812217194575,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\",\"b\"]",
+            "action": "prepare",
+            "score": 20.39178450226244,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\",\"c\"]",
+            "action": "prepare",
+            "score": 7.198175904977373,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"home\",\"y\",\"d\"]",
+            "action": "prepare",
+            "score": -0.6561368778280503,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      }
+    ],
+    "routes": [
+      "[\"home\",\"y\",\"d\",\"c\",\"b\",\"a\"]",
+      "[\"home\",\"y\",\"d\",\"c\",\"b\"]",
+      "[\"home\",\"y\",\"d\",\"c\"]",
+      "[\"home\",\"y\",\"d\"]"
+    ],
+    "rolls": 11788,
+    "ms": 44.87761499999999
+  },
+  {
+    "name": "multi",
+    "seed": 17,
+    "status": "policy-conflict",
+    "preferred": null,
+    "policies": [
+      {
+        "policy": "hold",
+        "preferred": {
+          "label": "[\"base\",\"j\"]",
+          "action": "attack-now",
+          "score": 6.203955469644906,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"j\"]",
+            "action": "attack-now",
+            "score": 6.203955469644906,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"v\"]",
+            "action": "attack-now",
+            "score": -1.4437177835051545,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\"]",
+            "action": "prepare",
+            "score": -19.44417167812141,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\"]",
+            "action": "prepare",
+            "score": -28.466393900343643,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\",\"vr\"]",
+            "action": "attack-now",
+            "score": -114.35161082474225,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\",\"vr\"]",
+            "action": "prepare",
+            "score": -164.22439790950747,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+            "action": "attack-now",
+            "score": -322.5892528159602,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+            "action": "prepare",
+            "score": -323.1466485299733,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      },
+      {
+        "policy": "focal",
+        "preferred": {
+          "label": "[\"base\",\"j\"]",
+          "action": "attack-now",
+          "score": 8.13305579419626,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"j\"]",
+            "action": "attack-now",
+            "score": 8.13305579419626,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\"]",
+            "action": "attack-now",
+            "score": 0.22708524245894068,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"j\"]",
+            "action": "prepare",
+            "score": -5.191561664757536,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\"]",
+            "action": "prepare",
+            "score": -5.3795246277204996,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\",\"vr\"]",
+            "action": "prepare",
+            "score": -23.575642898052692,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+            "action": "prepare",
+            "score": -28.868542621229473,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\",\"vr\"]",
+            "action": "attack-now",
+            "score": -76.60433753340968,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+            "action": "attack-now",
+            "score": -192.82247136311565,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      },
+      {
+        "policy": "third-party",
+        "preferred": {
+          "label": "[\"base\",\"v\"]",
+          "action": "attack-now",
+          "score": 0.08412394998090633,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"v\"]",
+            "action": "attack-now",
+            "score": 0.08412394998090633,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"v\"]",
+            "action": "prepare",
+            "score": -1.1425257731958762,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\"]",
+            "action": "attack-now",
+            "score": -70.25690029591449,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\"]",
+            "action": "prepare",
+            "score": -96.65054648720886,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\",\"vr\"]",
+            "action": "prepare",
+            "score": -113.6922279495991,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\",\"vr\"]",
+            "action": "attack-now",
+            "score": -135.29934230622374,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+            "action": "prepare",
+            "score": -137.43255894425351,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+            "action": "attack-now",
+            "score": -343.53698429744173,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      }
+    ],
+    "routes": [
+      "[\"base\",\"j\"]",
+      "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+      "[\"base\",\"v\"]",
+      "[\"base\",\"v\",\"vr\"]"
+    ],
+    "rolls": 48545,
+    "ms": 172.0777230000001
+  },
+  {
+    "name": "multi",
+    "seed": 37,
+    "status": "policy-conflict",
+    "preferred": null,
+    "policies": [
+      {
+        "policy": "hold",
+        "preferred": {
+          "label": "[\"base\",\"j\"]",
+          "action": "attack-now",
+          "score": 4.018517325315008,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"j\"]",
+            "action": "attack-now",
+            "score": 4.018517325315008,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"v\"]",
+            "action": "attack-now",
+            "score": -2.607764175257733,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\"]",
+            "action": "prepare",
+            "score": -15.131983104238248,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\"]",
+            "action": "prepare",
+            "score": -24.154205326460477,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\",\"vr\"]",
+            "action": "attack-now",
+            "score": -120.28637242268039,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\",\"vr\"]",
+            "action": "prepare",
+            "score": -161.7762585910653,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+            "action": "attack-now",
+            "score": -300.88332712867503,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+            "action": "prepare",
+            "score": -343.48535366552113,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      },
+      {
+        "policy": "focal",
+        "preferred": {
+          "label": "[\"base\",\"j\"]",
+          "action": "attack-now",
+          "score": 6.445983199694538,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"j\"]",
+            "action": "attack-now",
+            "score": 6.445983199694538,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\"]",
+            "action": "attack-now",
+            "score": 1.7842351565482986,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"j\"]",
+            "action": "prepare",
+            "score": -6.858892707140132,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\"]",
+            "action": "prepare",
+            "score": -7.103244558991985,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\",\"vr\"]",
+            "action": "prepare",
+            "score": -26.723429266895753,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+            "action": "prepare",
+            "score": -33.66296248568155,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\",\"vr\"]",
+            "action": "attack-now",
+            "score": -79.92655116456663,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+            "action": "attack-now",
+            "score": -189.9120704467354,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      },
+      {
+        "policy": "third-party",
+        "preferred": {
+          "label": "Hold",
+          "action": "hold",
+          "score": 0
+        },
+        "ranking": [
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"v\"]",
+            "action": "prepare",
+            "score": -1.1667384975181392,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\"]",
+            "action": "attack-now",
+            "score": -1.773430460099279,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\"]",
+            "action": "attack-now",
+            "score": -80.32200291141659,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\"]",
+            "action": "prepare",
+            "score": -104.64023315196638,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\",\"vr\"]",
+            "action": "prepare",
+            "score": -114.57393351470026,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+            "action": "prepare",
+            "score": -128.93005679648724,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\",\"vr\"]",
+            "action": "attack-now",
+            "score": -142.28030760786558,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+            "action": "attack-now",
+            "score": -322.87726231386023,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      }
+    ],
+    "routes": [
+      "[\"base\",\"j\"]",
+      "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+      "[\"base\",\"v\"]",
+      "[\"base\",\"v\",\"vr\"]"
+    ],
+    "rolls": 48857,
+    "ms": 95.88676899999996
+  },
+  {
+    "name": "multi",
+    "seed": 57,
+    "status": "policy-conflict",
+    "preferred": null,
+    "policies": [
+      {
+        "policy": "hold",
+        "preferred": {
+          "label": "[\"base\",\"j\"]",
+          "action": "attack-now",
+          "score": 6.077452033218789,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"j\"]",
+            "action": "attack-now",
+            "score": 6.077452033218789,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\"]",
+            "action": "attack-now",
+            "score": 0.2980133161512022,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"j\"]",
+            "action": "prepare",
+            "score": -14.014790234822446,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\"]",
+            "action": "prepare",
+            "score": -23.03701245704467,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\",\"vr\"]",
+            "action": "attack-now",
+            "score": -113.08053049828175,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\",\"vr\"]",
+            "action": "prepare",
+            "score": -165.732766323024,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+            "action": "attack-now",
+            "score": -321.6133648339061,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+            "action": "prepare",
+            "score": -337.12173348606336,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      },
+      {
+        "policy": "focal",
+        "preferred": {
+          "label": "[\"base\",\"j\"]",
+          "action": "attack-now",
+          "score": 8.004925066819382,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"j\"]",
+            "action": "attack-now",
+            "score": 8.004925066819382,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"v\"]",
+            "action": "attack-now",
+            "score": -1.6398324742268073,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\"]",
+            "action": "prepare",
+            "score": -7.570657216494851,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\"]",
+            "action": "prepare",
+            "score": -7.739823883161513,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\",\"vr\"]",
+            "action": "prepare",
+            "score": -23.811532073310424,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+            "action": "prepare",
+            "score": -29.816315387552507,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\",\"vr\"]",
+            "action": "attack-now",
+            "score": -75.94324217258496,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+            "action": "attack-now",
+            "score": -192.75028565292087,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      },
+      {
+        "policy": "third-party",
+        "preferred": {
+          "label": "[\"base\",\"v\"]",
+          "action": "attack-now",
+          "score": 0.820631204658266,
+          "winRate": 0,
+          "eliminationRate": 0
+        },
+        "ranking": [
+          {
+            "label": "[\"base\",\"v\"]",
+            "action": "attack-now",
+            "score": 0.820631204658266,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\"]",
+            "action": "prepare",
+            "score": 0.04318084192439997,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "Hold",
+            "action": "hold",
+            "score": 0
+          },
+          {
+            "label": "[\"base\",\"j\"]",
+            "action": "attack-now",
+            "score": -73.63530903970981,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\"]",
+            "action": "prepare",
+            "score": -100.51540688239785,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\",\"vr\"]",
+            "action": "prepare",
+            "score": -110.36033075601375,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+            "action": "prepare",
+            "score": -120.70514151393662,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"v\",\"vr\"]",
+            "action": "attack-now",
+            "score": -134.93349346124472,
+            "winRate": 0,
+            "eliminationRate": 0
+          },
+          {
+            "label": "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+            "action": "attack-now",
+            "score": -343.46632779686905,
+            "winRate": 0,
+            "eliminationRate": 0
+          }
+        ]
+      }
+    ],
+    "routes": [
+      "[\"base\",\"j\"]",
+      "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+      "[\"base\",\"v\"]",
+      "[\"base\",\"v\",\"vr\"]"
+    ],
+    "rolls": 48990,
+    "ms": 97.95898800000009
+  }
+]

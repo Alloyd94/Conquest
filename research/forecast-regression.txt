@@ -1,0 +1,1326 @@
+TAP version 13
+# Subtest: hold is a relative baseline, not a forecast of safety
+ok 1 - hold is a relative baseline, not a forecast of safety
+  ---
+  duration_ms: 36.330058
+  type: 'test'
+  ...
+# Subtest: same combat losses and income swing across remote reserve and income changes
+ok 2 - same combat losses and income swing across remote reserve and income changes
+  ---
+  duration_ms: 7.266022
+  type: 'test'
+  ...
+# Subtest: recovery preferred to exposed forward army for same gains
+ok 3 - recovery preferred to exposed forward army for same gains
+  ---
+  duration_ms: 3.107913
+  type: 'test'
+  ...
+# Subtest: economic pressure raises value of identical risky disruption
+ok 4 - economic pressure raises value of identical risky disruption
+  ---
+  duration_ms: 4.09892
+  type: 'test'
+  ...
+# Subtest: remote strength surplus lowers price of losses
+ok 5 - remote strength surplus lowers price of losses
+  ---
+  duration_ms: 3.54999
+  type: 'test'
+  ...
+# Subtest: remote strength changes choice with identical supplied odds
+ok 6 - remote strength changes choice with identical supplied odds
+  ---
+  duration_ms: 16.165206
+  type: 'test'
+  ...
+# Subtest: economic position changes choice with identical supplied odds
+ok 7 - economic position changes choice with identical supplied odds
+  ---
+  duration_ms: 3.75829
+  type: 'test'
+  ...
+# Subtest: highly unfavorable outcome can still be rejected by stronger faction
+ok 8 - highly unfavorable outcome can still be rejected by stronger faction
+  ---
+  duration_ms: 1.859087
+  type: 'test'
+  ...
+# Subtest: incomplete distribution rejected
+ok 9 - incomplete distribution rejected
+  ---
+  duration_ms: 1.810555
+  type: 'test'
+  ...
+# Subtest: duplicate decisions rejected
+ok 10 - duplicate decisions rejected
+  ---
+  duration_ms: 2.140883
+  type: 'test'
+  ...
+# Subtest: guaranteed immediate victory outranks nonterminal choice
+ok 11 - guaranteed immediate victory outranks nonterminal choice
+  ---
+  duration_ms: 2.021362
+  type: 'test'
+  ...
+# Subtest: comparison does not mutate reports or baseline
+ok 12 - comparison does not mutate reports or baseline
+  ---
+  duration_ms: 1.969584
+  type: 'test'
+  ...
+# Subtest: compound expedition discovers three bonuses without mutation
+ok 13 - compound expedition discovers three bonuses without mutation
+  ---
+  duration_ms: 4.455609
+  type: 'test'
+  ...
+# Subtest: region counted once, on first entry
+ok 14 - region counted once, on first entry
+  ---
+  duration_ms: 3.610061
+  type: 'test'
+  ...
+# Subtest: probability propagated across entire operation
+ok 15 - probability propagated across entire operation
+  ---
+  duration_ms: 0.561217
+  type: 'test'
+  ...
+# Subtest: partial success receives economic credit even when final goal fails
+ok 16 - partial success receives economic credit even when final goal fails
+  ---
+  duration_ms: 0.313914
+  type: 'test'
+  ...
+# Subtest: third party transit and owner-specific expected denial
+ok 17 - third party transit and owner-specific expected denial
+  ---
+  duration_ms: 0.36382
+  type: 'test'
+  ...
+# Subtest: illegal repetition and nonadjacent jumps rejected
+ok 18 - illegal repetition and nonadjacent jumps rejected
+  ---
+  duration_ms: 0.337149
+  type: 'test'
+  ...
+# Subtest: single objective alternatives remain visible
+ok 19 - single objective alternatives remain visible
+  ---
+  duration_ms: 1.303749
+  type: 'test'
+  ...
+# Subtest: more troops increase expected denial of fixed route
+ok 20 - more troops increase expected denial of fixed route
+  ---
+  duration_ms: 0.314845
+  type: 'test'
+  ...
+# Subtest: already broken region not credited
+ok 21 - already broken region not credited
+  ---
+  duration_ms: 0.826088
+  type: 'test'
+  ...
+# Subtest: 16 enemy steps, actual destination and cost
+ok 22 - 16 enemy steps, actual destination and cost
+  ---
+  duration_ms: 3.331812
+  type: 'test'
+  ...
+# Subtest: underfunded route remains visible
+ok 23 - underfunded route remains visible
+  ---
+  duration_ms: 3.358792
+  type: 'test'
+  ...
+# Subtest: third-party transit allowed and identified
+ok 24 - third-party transit allowed and identified
+  ---
+  duration_ms: 1.102815
+  type: 'test'
+  ...
+# Subtest: no denial value for already broken region
+ok 25 - no denial value for already broken region
+  ---
+  duration_ms: 0.903905
+  type: 'test'
+  ...
+# Subtest: strong gate raises cost
+ok 26 - strong gate raises cost
+  ---
+  duration_ms: 20.631772
+  type: 'test'
+  ...
+# Subtest: cheaper direct route chosen
+ok 27 - cheaper direct route chosen
+  ---
+  duration_ms: 0.375126
+  type: 'test'
+  ...
+# Subtest: interior army not treated as instantly deployable
+ok 28 - interior army not treated as instantly deployable
+  ---
+  duration_ms: 0.638704
+  type: 'test'
+  ...
+# Subtest: mobile troops conserve committed and expendable counts
+ok 29 - mobile troops conserve committed and expendable counts
+  ---
+  duration_ms: 1.578634
+  type: 'test'
+  ...
+# Subtest: same total troops and income in paired obligations fixture
+ok 30 - same total troops and income in paired obligations fixture
+  ---
+  duration_ms: 0.870575
+  type: 'test'
+  ...
+# Subtest: same observed combat and income effects
+ok 31 - same observed combat and income effects
+  ---
+  duration_ms: 0.203186
+  type: 'test'
+  ...
+# Subtest: remote defensive commitments reduce reserve
+ok 32 - remote defensive commitments reduce reserve
+  ---
+  duration_ms: 0.148524
+  type: 'test'
+  ...
+# Subtest: disconnected reserve does not discount local casualty price
+ok 33 - disconnected reserve does not discount local casualty price
+  ---
+  duration_ms: 0.458573
+  type: 'test'
+  ...
+# Subtest: old model ranks identical circumstances identically
+ok 34 - old model ranks identical circumstances identically
+  ---
+  duration_ms: 1.094844
+  type: 'test'
+  ...
+# Subtest: same odds can justify different decision after accounting for obligations
+ok 35 - same odds can justify different decision after accounting for obligations
+  ---
+  duration_ms: 1.055244
+  type: 'test'
+  ...
+# Subtest: committed faction can still attack at favorable odds
+ok 36 - committed faction can still attack at favorable odds
+  ---
+  duration_ms: 0.460055
+  type: 'test'
+  ...
+# Subtest: surplus does not force poor raid
+ok 37 - surplus does not force poor raid
+  ---
+  duration_ms: 0.620277
+  type: 'test'
+  ...
+# Subtest: missing or enemy source rejected
+ok 38 - missing or enemy source rejected
+  ---
+  duration_ms: 1.190198
+  type: 'test'
+  ...
+# Subtest: incomplete weights rejected
+ok 39 - incomplete weights rejected
+  ---
+  duration_ms: 0.372863
+  type: 'test'
+  ...
+# Subtest: read only assessment
+ok 40 - read only assessment
+  ---
+  duration_ms: 0.4103
+  type: 'test'
+  ...
+# Subtest: mandatory garrisons excluded and deficit not negative reserve
+ok 41 - mandatory garrisons excluded and deficit not negative reserve
+  ---
+  duration_ms: 0.127943
+  type: 'test'
+  ...
+# Subtest: same strength different local obligations
+ok 42 - same strength different local obligations
+  ---
+  duration_ms: 3.177829
+  type: 'test'
+  ...
+# Subtest: threatened outpost is not automatically surplus
+ok 43 - threatened outpost is not automatically surplus
+  ---
+  duration_ms: 0.348797
+  type: 'test'
+  ...
+# Subtest: threat reduction updates obligation
+ok 44 - threat reduction updates obligation
+  ---
+  duration_ms: 0.168765
+  type: 'test'
+  ...
+# Subtest: new threat increases obligation
+ok 45 - new threat increases obligation
+  ---
+  duration_ms: 0.168133
+  type: 'test'
+  ...
+# Subtest: forward position can replace old border
+ok 46 - forward position can replace old border
+  ---
+  duration_ms: 1.175265
+  type: 'test'
+  ...
+# Subtest: alternate exposed route is not hidden
+ok 47 - alternate exposed route is not hidden
+  ---
+  duration_ms: 0.394856
+  type: 'test'
+  ...
+# Subtest: disconnected armies cannot cover source by pooling
+ok 48 - disconnected armies cannot cover source by pooling
+  ---
+  duration_ms: 0.197929
+  type: 'test'
+  ...
+# Subtest: large army does not increase graph work
+ok 49 - large army does not increase graph work
+  ---
+  duration_ms: 0.171599
+  type: 'test'
+  ...
+# Subtest: read-only assessment
+ok 50 - read-only assessment
+  ---
+  duration_ms: 0.604643
+  type: 'test'
+  ...
+# Subtest: invalid source rejected
+ok 51 - invalid source rejected
+  ---
+  duration_ms: 0.623431
+  type: 'test'
+  ...
+# Subtest: small eligible routes retain original exact output
+ok 52 - small eligible routes retain original exact output
+  ---
+  duration_ms: 14.754511
+  type: 'test'
+  ...
+# Subtest: exact cell cap includes combined route cost
+ok 53 - exact cell cap includes combined route cost
+  ---
+  duration_ms: 0.236528
+  type: 'test'
+  ...
+# Subtest: screen is nonbinding except arithmetic impossibility
+ok 54 - screen is nonbinding except arithmetic impossibility
+  ---
+  duration_ms: 0.158649
+  type: 'test'
+  ...
+# Subtest: sample replay is deterministic and independent of global RNG
+ok 55 - sample replay is deterministic and independent of global RNG
+  ---
+  duration_ms: 22.299865
+  type: 'test'
+  ...
+# Subtest: sampled low dice regime agrees with exact tie rule
+ok 56 - sampled low dice regime agrees with exact tie rule
+  ---
+  duration_ms: 3.523171
+  type: 'test'
+  ...
+# Subtest: bulk-sampled overlap agrees with exact near contested odds
+ok 57 - bulk-sampled overlap agrees with exact near contested odds
+  ---
+  duration_ms: 110.848209
+  type: 'test'
+  ...
+# Subtest: garrisons and reserve requirements remain enforced even on sampled path
+ok 58 - garrisons and reserve requirements remain enforced even on sampled path
+  ---
+  duration_ms: 1.242316
+  type: 'test'
+  ...
+# Subtest: large contested battle and long route use bounded sampled work
+ok 59 - large contested battle and long route use bounded sampled work
+  ---
+  duration_ms: 51.523416
+  type: 'test'
+  ...
+# Subtest: sample extrema do not become absolute certainty
+ok 60 - sample extrema do not become absolute certainty
+  ---
+  duration_ms: 0.373625
+  type: 'test'
+  ...
+# Subtest: work budget exhaustion returns unavailable, not zero or biased partial sample
+ok 61 - work budget exhaustion returns unavailable, not zero or biased partial sample
+  ---
+  duration_ms: 0.464611
+  type: 'test'
+  ...
+# Subtest: invalid research inputs rejected
+ok 62 - invalid research inputs rejected
+  ---
+  duration_ms: 0.374024
+  type: 'test'
+  ...
+# Subtest: actual engine outcomes match local casualties income and defensive burden
+ok 63 - actual engine outcomes match local casualties income and defensive burden
+  ---
+  duration_ms: 1.293794
+  type: 'test'
+  ...
+# Subtest: old model ties both targets
+ok 64 - old model ties both targets
+  ---
+  duration_ms: 12.299248
+  type: 'test'
+  ...
+# Subtest: new model prefers reducing leading rival and rejects weaker raid in matched case
+ok 65 - new model prefers reducing leading rival and rejects weaker raid in matched case
+  ---
+  duration_ms: 1.429339
+  type: 'test'
+  ...
+# Subtest: swapping remote armies swaps preference
+ok 66 - swapping remote armies swaps preference
+  ---
+  duration_ms: 4.975033
+  type: 'test'
+  ...
+# Subtest: equally strong rivals yield equal score
+ok 67 - equally strong rivals yield equal score
+  ---
+  duration_ms: 4.443149
+  type: 'test'
+  ...
+# Subtest: high reward can justify attacking weaker rival
+ok 68 - high reward can justify attacking weaker rival
+  ---
+  duration_ms: 3.829663
+  type: 'test'
+  ...
+# Subtest: poor attacks against leader remain worse than hold
+ok 69 - poor attacks against leader remain worse than hold
+  ---
+  duration_ms: 3.621859
+  type: 'test'
+  ...
+# Subtest: hold has zero pressure relief and zero share change
+ok 70 - hold has zero pressure relief and zero share change
+  ---
+  duration_ms: 0.312582
+  type: 'test'
+  ...
+# Subtest: untouched third party gains share after costly exchange
+ok 71 - untouched third party gains share after costly exchange
+  ---
+  duration_ms: 0.451602
+  type: 'test'
+  ...
+# Subtest: leader relief capped by next strongest rival
+ok 72 - leader relief capped by next strongest rival
+  ---
+  duration_ms: 0.575189
+  type: 'test'
+  ...
+# Subtest: zero leader weight treats symmetric damage equally
+ok 73 - zero leader weight treats symmetric damage equally
+  ---
+  duration_ms: 0.321675
+  type: 'test'
+  ...
+# Subtest: two-faction behavior unchanged
+ok 74 - two-faction behavior unchanged
+  ---
+  duration_ms: 5.319743
+  type: 'test'
+  ...
+# Subtest: reject invalid weights and incomplete scenario probabilities
+ok 75 - reject invalid weights and incomplete scenario probabilities
+  ---
+  duration_ms: 0.796873
+  type: 'test'
+  ...
+# Subtest: does not mutate inputs
+ok 76 - does not mutate inputs
+  ---
+  duration_ms: 0.293714
+  type: 'test'
+  ...
+# Subtest: missing rival outcome rejected
+ok 77 - missing rival outcome rejected
+  ---
+  duration_ms: 0.201624
+  type: 'test'
+  ...
+# Subtest: full route executes and preserves mandatory garrisons
+ok 78 - full route executes and preserves mandatory garrisons
+  ---
+  duration_ms: 68.169454
+  type: 'test'
+  ...
+# Subtest: bad rolls lead to explicit risk stop before exhaustion
+ok 79 - bad rolls lead to explicit risk stop before exhaustion
+  ---
+  duration_ms: 1.200653
+  type: 'test'
+  ...
+# Subtest: zero floor permits exhaustion
+ok 80 - zero floor permits exhaustion
+  ---
+  duration_ms: 0.353774
+  type: 'test'
+  ...
+# Subtest: invalidated downstream route stops without spending troops
+ok 81 - invalidated downstream route stops without spending troops
+  ---
+  duration_ms: 0.391021
+  type: 'test'
+  ...
+# Subtest: wrong phase does not attack
+ok 82 - wrong phase does not attack
+  ---
+  duration_ms: 0.259512
+  type: 'test'
+  ...
+# Subtest: unexpected pending advance is not consumed
+ok 83 - unexpected pending advance is not consumed
+  ---
+  duration_ms: 0.249207
+  type: 'test'
+  ...
+# Subtest: already terminal operation cannot repeat actions
+ok 84 - already terminal operation cannot repeat actions
+  ---
+  duration_ms: 0.438202
+  type: 'test'
+  ...
+# Subtest: preparation feeds actual route execution
+ok 85 - preparation feeds actual route execution
+  ---
+  duration_ms: 4.53655
+  type: 'test'
+  ...
+# Subtest: route ending in victory does not attempt illegal advance
+ok 86 - route ending in victory does not attempt illegal advance
+  ---
+  duration_ms: 1.035454
+  type: 'test'
+  ...
+# Subtest: accounts for casualties separately from garrisons
+ok 87 - accounts for casualties separately from garrisons
+  ---
+  duration_ms: 2.446104
+  type: 'test'
+  ...
+# Subtest: partial route yields economic accomplishments
+ok 88 - partial route yields economic accomplishments
+  ---
+  duration_ms: 0.532394
+  type: 'test'
+  ...
+# Subtest: retained original threat requires recovery
+ok 89 - retained original threat requires recovery
+  ---
+  duration_ms: 0.441627
+  type: 'test'
+  ...
+# Subtest: partial return can satisfy both fronts
+ok 90 - partial return can satisfy both fronts
+  ---
+  duration_ms: 0.487707
+  type: 'test'
+  ...
+# Subtest: full return exposes forward position
+ok 91 - full return exposes forward position
+  ---
+  duration_ms: 0.455769
+  type: 'test'
+  ...
+# Subtest: rejects invented friendly troops
+ok 92 - rejects invented friendly troops
+  ---
+  duration_ms: 1.379243
+  type: 'test'
+  ...
+# Subtest: rejects wrong enemy casualty accounting
+ok 93 - rejects wrong enemy casualty accounting
+  ---
+  duration_ms: 0.391241
+  type: 'test'
+  ...
+# Subtest: rejects unrecorded conquest
+ok 94 - rejects unrecorded conquest
+  ---
+  duration_ms: 0.236697
+  type: 'test'
+  ...
+# Subtest: rejects unsettled advance
+ok 95 - rejects unsettled advance
+  ---
+  duration_ms: 0.511192
+  type: 'test'
+  ...
+# Subtest: read only
+ok 96 - read only
+  ---
+  duration_ms: 1.348245
+  type: 'test'
+  ...
+# Subtest: source threat removed when no alternate enemy connection
+ok 97 - source threat removed when no alternate enemy connection
+  ---
+  duration_ms: 0.400805
+  type: 'test'
+  ...
+# Subtest: rejects reversed capture route
+ok 98 - rejects reversed capture route
+  ---
+  duration_ms: 0.240854
+  type: 'test'
+  ...
+# Subtest: rejects enemy ownership changes outside operation
+ok 99 - rejects enemy ownership changes outside operation
+  ---
+  duration_ms: 0.234554
+  type: 'test'
+  ...
+# Subtest: no captures still records inflicted damage
+ok 100 - no captures still records inflicted damage
+  ---
+  duration_ms: 0.263688
+  type: 'test'
+  ...
+# {"army":12,"steps":3,"trials":6000,"exact":0.8751266024720763,"sim":0.8665,"exactArrival":0.7865699089192475,"simArrival":0.7823333333333333,"exactLoss":4.302731109916384,"simLoss":4.3295}
+# {"army":30,"steps":16,"trials":6000,"exact":0.5670012720131228,"sim":0.571,"exactArrival":0.4418632345771296,"simArrival":0.4493333333333333,"exactLoss":12.213198018091783,"simLoss":12.168666666666667}
+# Subtest: one die ties favor defense
+ok 101 - one die ties favor defense
+  ---
+  duration_ms: 1.345973
+  type: 'test'
+  ...
+# Subtest: 3v2 enumerated odds
+ok 102 - 3v2 enumerated odds
+  ---
+  duration_ms: 0.246492
+  type: 'test'
+  ...
+# Subtest: mandatory garrisons prevent impossible conquest
+ok 103 - mandatory garrisons prevent impossible conquest
+  ---
+  duration_ms: 0.416549
+  type: 'test'
+  ...
+# Subtest: arrival reserve stricter than completion
+ok 104 - arrival reserve stricter than completion
+  ---
+  duration_ms: 0.987201
+  type: 'test'
+  ...
+# Subtest: probability conserved and losses bounded
+ok 105 - probability conserved and losses bounded
+  ---
+  duration_ms: 2.995984
+  type: 'test'
+  ...
+# Subtest: more troops never lower success
+ok 106 - more troops never lower success
+  ---
+  duration_ms: 13.405484
+  type: 'test'
+  ...
+# Subtest: minimal threshold
+ok 107 - minimal threshold
+  ---
+  duration_ms: 21.330251
+  type: 'test'
+  ...
+# Subtest: compare with real engine seeded combat on short and long routes
+ok 108 - compare with real engine seeded combat on short and long routes
+  ---
+  duration_ms: 409.187776
+  type: 'test'
+  ...
+# Subtest: create lifecycle is read-only, initial responsibility and income preserved
+ok 109 - create lifecycle is read-only, initial responsibility and income preserved
+  ---
+  duration_ms: 9.389108
+  type: 'test'
+  ...
+# Subtest: actual engine completes four-bonus expedition with conservation
+ok 110 - actual engine completes four-bonus expedition with conservation
+  ---
+  duration_ms: 20.098962
+  type: 'test'
+  ...
+# Subtest: actual Model K income delta, separate from nominal bonus denial
+ok 111 - actual Model K income delta, separate from nominal bonus denial
+  ---
+  duration_ms: 3.752967
+  type: 'test'
+  ...
+# Subtest: pending advance is never misrepresented as settled full advancement
+ok 112 - pending advance is never misrepresented as settled full advancement
+  ---
+  duration_ms: 3.460125
+  type: 'test'
+  ...
+# Subtest: actual responsibility changes when origin becomes interior
+ok 113 - actual responsibility changes when origin becomes interior
+  ---
+  duration_ms: 4.793229
+  type: 'test'
+  ...
+# Subtest: stop after first accomplishment retains actual partial economic return
+ok 114 - stop after first accomplishment retains actual partial economic return
+  ---
+  duration_ms: 7.394286
+  type: 'test'
+  ...
+# Subtest: unsettled battle with no capture still tracks actual damage once settled
+ok 115 - unsettled battle with no capture still tracks actual damage once settled
+  ---
+  duration_ms: 1.700368
+  type: 'test'
+  ...
+# Subtest: full recovery uses one real legal fortification and ends turn
+ok 116 - full recovery uses one real legal fortification and ends turn
+  ---
+  duration_ms: 2.160843
+  type: 'test'
+  ...
+# Subtest: partial recovery from a live expedition can cover both exposed fronts
+ok 117 - partial recovery from a live expedition can cover both exposed fronts
+  ---
+  duration_ms: 2.218771
+  type: 'test'
+  ...
+# Subtest: consolidate forward by skipping movement, no invented fortification
+ok 118 - consolidate forward by skipping movement, no invented fortification
+  ---
+  duration_ms: 3.061583
+  type: 'test'
+  ...
+# Subtest: can legally recover to friendly interior even outside border shortlist
+ok 119 - can legally recover to friendly interior even outside border shortlist
+  ---
+  duration_ms: 2.270459
+  type: 'test'
+  ...
+# Subtest: disconnected or illegal transfer rejected before mutating attack phase
+ok 120 - disconnected or illegal transfer rejected before mutating attack phase
+  ---
+  duration_ms: 1.576651
+  type: 'test'
+  ...
+# Subtest: redirection after completed segment preserves original ledger without free movement
+ok 121 - redirection after completed segment preserves original ledger without free movement
+  ---
+  duration_ms: 4.15857
+  type: 'test'
+  ...
+# Subtest: invalid redirect and premature resolution rejected without game mutation
+ok 122 - invalid redirect and premature resolution rejected without game mutation
+  ---
+  duration_ms: 1.09974
+  type: 'test'
+  ...
+# Subtest: aborted operation can recover after a risk stop
+ok 123 - aborted operation can recover after a risk stop
+  ---
+  duration_ms: 5.251961
+  type: 'test'
+  ...
+# Subtest: exhausted spearhead cannot make extra troops or move when one remains
+ok 124 - exhausted spearhead cannot make extra troops or move when one remains
+  ---
+  duration_ms: 0.809843
+  type: 'test'
+  ...
+# Subtest: winning capture respects engine minimum advance and never fortifies finished game
+ok 125 - winning capture respects engine minimum advance and never fortifies finished game
+  ---
+  duration_ms: 1.688219
+  type: 'test'
+  ...
+# Subtest: card earned exactly once when real fortification ends a capturing turn
+ok 126 - card earned exactly once when real fortification ends a capturing turn
+  ---
+  duration_ms: 2.297259
+  type: 'test'
+  ...
+# Subtest: external battle is not silently incorporated into the original operation
+ok 127 - external battle is not silently incorporated into the original operation
+  ---
+  duration_ms: 0.519915
+  type: 'test'
+  ...
+# Subtest: unrecorded direct troop edit detected before executing another action
+ok 128 - unrecorded direct troop edit detected before executing another action
+  ---
+  duration_ms: 0.560877
+  type: 'test'
+  ...
+# Subtest: initial wrong phase, pending advance and hostile-path mismatch rejected
+ok 129 - initial wrong phase, pending advance and hostile-path mismatch rejected
+  ---
+  duration_ms: 0.746718
+  type: 'test'
+  ...
+# Subtest: lifecycle observation does not change actual combat outcome with same seed
+ok 130 - lifecycle observation does not change actual combat outcome with same seed
+  ---
+  duration_ms: 11.32987
+  type: 'test'
+  ...
+# Subtest: redirection inherits explicitly assigned risk parameters unless overridden
+ok 131 - redirection inherits explicitly assigned risk parameters unless overridden
+  ---
+  duration_ms: 1.463821
+  type: 'test'
+  ...
+# Subtest: legal fortification by second faction advances round and starts next faction
+ok 132 - legal fortification by second faction advances round and starts next faction
+  ---
+  duration_ms: 3.822723
+  type: 'test'
+  ...
+# Subtest: complete weighted outcomes generated for each route and hold
+ok 133 - complete weighted outcomes generated for each route and hold
+  ---
+  duration_ms: 1.188795
+  type: 'test'
+  ...
+# Subtest: deterministic independent seed and no board mutation
+ok 134 - deterministic independent seed and no board mutation
+  ---
+  duration_ms: 16.03842
+  type: 'test'
+  ...
+# Subtest: partial and failed outcomes retained rather than discarded
+ok 135 - partial and failed outcomes retained rather than discarded
+  ---
+  duration_ms: 0.191609
+  type: 'test'
+  ...
+# Subtest: hold is zero baseline
+ok 136 - hold is zero baseline
+  ---
+  duration_ms: 0.157407
+  type: 'test'
+  ...
+# Subtest: budget exhaustion is unknown not zero probability
+ok 137 - budget exhaustion is unknown not zero probability
+  ---
+  duration_ms: 0.64199
+  type: 'test'
+  ...
+# Subtest: invalid route rejected before sampling
+ok 138 - invalid route rejected before sampling
+  ---
+  duration_ms: 0.553837
+  type: 'test'
+  ...
+# Subtest: candidate order preserves per-route results
+ok 139 - candidate order preserves per-route results
+  ---
+  duration_ms: 12.142246
+  type: 'test'
+  ...
+# Subtest: legal outcomes never create troops
+ok 140 - legal outcomes never create troops
+  ---
+  duration_ms: 0.440285
+  type: 'test'
+  ...
+# Subtest: large army supported by bounded direct engine simulation
+ok 141 - large army supported by bounded direct engine simulation
+  ---
+  duration_ms: 2.139611
+  type: 'test'
+  ...
+# Subtest: one hostile launch site is counted once but both fronts exposed
+ok 142 - one hostile launch site is counted once but both fronts exposed
+  ---
+  duration_ms: 2.43654
+  type: 'test'
+  ...
+# Subtest: strong neighbor does not magically cover weak alternative route
+ok 143 - strong neighbor does not magically cover weak alternative route
+  ---
+  duration_ms: 0.352753
+  type: 'test'
+  ...
+# Subtest: forward capture removes multiple exposed positions
+ok 144 - forward capture removes multiple exposed positions
+  ---
+  duration_ms: 1.116566
+  type: 'test'
+  ...
+# Subtest: deeper choke discovered rather than supplied
+ok 145 - deeper choke discovered rather than supplied
+  ---
+  duration_ms: 0.692325
+  type: 'test'
+  ...
+# Subtest: false chokepoint retains old exposure and source shortfall
+ok 146 - false chokepoint retains old exposure and source shortfall
+  ---
+  duration_ms: 0.244579
+  type: 'test'
+  ...
+# Subtest: overextension creates extra exposed fronts
+ok 147 - overextension creates extra exposed fronts
+  ---
+  duration_ms: 0.189656
+  type: 'test'
+  ...
+# Subtest: suppress launch site even without bonus completion
+ok 148 - suppress launch site even without bonus completion
+  ---
+  duration_ms: 0.267354
+  type: 'test'
+  ...
+# Subtest: disconnected outpost not a recovery destination
+ok 149 - disconnected outpost not a recovery destination
+  ---
+  duration_ms: 0.175705
+  type: 'test'
+  ...
+# Subtest: screening consumes casualties and garrisons without mutating board
+ok 150 - screening consumes casualties and garrisons without mutating board
+  ---
+  duration_ms: 0.398472
+  type: 'test'
+  ...
+# Subtest: reject illegal paths and unaffordable projection
+ok 151 - reject illegal paths and unaffordable projection
+  ---
+  duration_ms: 1.288566
+  type: 'test'
+  ...
+# Subtest: explicit work budgets and deterministic output
+ok 152 - explicit work budgets and deterministic output
+  ---
+  duration_ms: 0.588629
+  type: 'test'
+  ...
+# Subtest: neighbor budget counts even rejected neighbors
+ok 153 - neighbor budget counts even rejected neighbors
+  ---
+  duration_ms: 0.174133
+  type: 'test'
+  ...
+# Subtest: army magnitude does not change graph work when same candidates affordable
+ok 154 - army magnitude does not change graph work when same candidates affordable
+  ---
+  duration_ms: 0.174794
+  type: 'test'
+  ...
+# Subtest: interior army can cover an existing connected deficit by transfer
+ok 155 - interior army can cover an existing connected deficit by transfer
+  ---
+  duration_ms: 0.247324
+  type: 'test'
+  ...
+# Subtest: transfer exposes borrowed defensive force if too much is moved
+ok 156 - transfer exposes borrowed defensive force if too much is moved
+  ---
+  duration_ms: 0.140202
+  type: 'test'
+  ...
+# Subtest: disconnected forces cannot transfer and no move is a candidate
+ok 157 - disconnected forces cannot transfer and no move is a candidate
+  ---
+  duration_ms: 0.11313
+  type: 'test'
+  ...
+# Subtest: after capture forward army can transfer back if original border exposed
+ok 158 - after capture forward army can transfer back if original border exposed
+  ---
+  duration_ms: 0.15883
+  type: 'test'
+  ...
+# Subtest: create lifecycle is read-only, initial responsibility and income preserved
+ok 159 - create lifecycle is read-only, initial responsibility and income preserved
+  ---
+  duration_ms: 5.142126
+  type: 'test'
+  ...
+# Subtest: actual engine completes four-bonus expedition with conservation
+ok 160 - actual engine completes four-bonus expedition with conservation
+  ---
+  duration_ms: 11.782824
+  type: 'test'
+  ...
+# Subtest: actual Model K income delta, separate from nominal bonus denial
+ok 161 - actual Model K income delta, separate from nominal bonus denial
+  ---
+  duration_ms: 4.029595
+  type: 'test'
+  ...
+# Subtest: pending advance is never misrepresented as settled full advancement
+ok 162 - pending advance is never misrepresented as settled full advancement
+  ---
+  duration_ms: 3.814681
+  type: 'test'
+  ...
+# Subtest: actual responsibility changes when origin becomes interior
+ok 163 - actual responsibility changes when origin becomes interior
+  ---
+  duration_ms: 2.396479
+  type: 'test'
+  ...
+# Subtest: stop after first accomplishment retains actual partial economic return
+ok 164 - stop after first accomplishment retains actual partial economic return
+  ---
+  duration_ms: 2.223808
+  type: 'test'
+  ...
+# Subtest: unsettled battle with no capture still tracks actual damage once settled
+ok 165 - unsettled battle with no capture still tracks actual damage once settled
+  ---
+  duration_ms: 0.614387
+  type: 'test'
+  ...
+# Subtest: full recovery uses one real legal fortification and ends turn
+ok 166 - full recovery uses one real legal fortification and ends turn
+  ---
+  duration_ms: 1.869974
+  type: 'test'
+  ...
+# Subtest: partial recovery from a live expedition can cover both exposed fronts
+ok 167 - partial recovery from a live expedition can cover both exposed fronts
+  ---
+  duration_ms: 2.268296
+  type: 'test'
+  ...
+# Subtest: consolidate forward by skipping movement, no invented fortification
+ok 168 - consolidate forward by skipping movement, no invented fortification
+  ---
+  duration_ms: 2.816364
+  type: 'test'
+  ...
+# Subtest: can legally recover to friendly interior even outside border shortlist
+ok 169 - can legally recover to friendly interior even outside border shortlist
+  ---
+  duration_ms: 1.966459
+  type: 'test'
+  ...
+# Subtest: disconnected or illegal transfer rejected before mutating attack phase
+ok 170 - disconnected or illegal transfer rejected before mutating attack phase
+  ---
+  duration_ms: 2.769652
+  type: 'test'
+  ...
+# Subtest: redirection after completed segment preserves original ledger without free movement
+ok 171 - redirection after completed segment preserves original ledger without free movement
+  ---
+  duration_ms: 1.765877
+  type: 'test'
+  ...
+# Subtest: invalid redirect and premature resolution rejected without game mutation
+ok 172 - invalid redirect and premature resolution rejected without game mutation
+  ---
+  duration_ms: 0.619375
+  type: 'test'
+  ...
+# Subtest: aborted operation can recover after a risk stop
+ok 173 - aborted operation can recover after a risk stop
+  ---
+  duration_ms: 2.219011
+  type: 'test'
+  ...
+# Subtest: exhausted spearhead cannot make extra troops or move when one remains
+ok 174 - exhausted spearhead cannot make extra troops or move when one remains
+  ---
+  duration_ms: 1.11895
+  type: 'test'
+  ...
+# Subtest: winning capture respects engine minimum advance and never fortifies finished game
+ok 175 - winning capture respects engine minimum advance and never fortifies finished game
+  ---
+  duration_ms: 1.544463
+  type: 'test'
+  ...
+# Subtest: card earned exactly once when real fortification ends a capturing turn
+ok 176 - card earned exactly once when real fortification ends a capturing turn
+  ---
+  duration_ms: 1.910656
+  type: 'test'
+  ...
+# Subtest: external battle is not silently incorporated into the original operation
+ok 177 - external battle is not silently incorporated into the original operation
+  ---
+  duration_ms: 0.527666
+  type: 'test'
+  ...
+# Subtest: unrecorded direct troop edit detected before executing another action
+ok 178 - unrecorded direct troop edit detected before executing another action
+  ---
+  duration_ms: 0.472634
+  type: 'test'
+  ...
+# Subtest: initial wrong phase, pending advance and hostile-path mismatch rejected
+ok 179 - initial wrong phase, pending advance and hostile-path mismatch rejected
+  ---
+  duration_ms: 0.797825
+  type: 'test'
+  ...
+# Subtest: lifecycle observation does not change actual combat outcome with same seed
+ok 180 - lifecycle observation does not change actual combat outcome with same seed
+  ---
+  duration_ms: 9.891177
+  type: 'test'
+  ...
+# Subtest: redirection inherits explicitly assigned risk parameters unless overridden
+ok 181 - redirection inherits explicitly assigned risk parameters unless overridden
+  ---
+  duration_ms: 1.462458
+  type: 'test'
+  ...
+# Subtest: legal fortification by second faction advances round and starts next faction
+ok 182 - legal fortification by second faction advances round and starts next faction
+  ---
+  duration_ms: 4.346013
+  type: 'test'
+  ...
+# Subtest: distant region discovered independently of denial
+ok 183 - distant region discovered independently of denial
+  ---
+  duration_ms: 4.127398
+  type: 'test'
+  ...
+# Subtest: complete region acquisition distinguished from entry
+ok 184 - complete region acquisition distinguished from entry
+  ---
+  duration_ms: 0.792898
+  type: 'test'
+  ...
+# Subtest: structural exposure uses unique external neighbors
+ok 185 - structural exposure uses unique external neighbors
+  ---
+  duration_ms: 0.778215
+  type: 'test'
+  ...
+# Subtest: strong entrance lowers route viability
+ok 186 - strong entrance lowers route viability
+  ---
+  duration_ms: 1.616661
+  type: 'test'
+  ...
+# Subtest: friendly fortification is not same-turn attack
+ok 187 - friendly fortification is not same-turn attack
+  ---
+  duration_ms: 0.534607
+  type: 'test'
+  ...
+# Subtest: held bonus cannot be counted as new income
+ok 188 - held bonus cannot be counted as new income
+  ---
+  duration_ms: 6.486941
+  type: 'test'
+  ...
+# Subtest: no board mutation
+ok 189 - no board mutation
+  ---
+  duration_ms: 3.449349
+  type: 'test'
+  ...
+# Subtest: additional troops improve feasible arrival without changing geometry
+ok 190 - additional troops improve feasible arrival without changing geometry
+  ---
+  duration_ms: 0.958788
+  type: 'test'
+  ...
+# Subtest: friendly concentration improves opportunity
+ok 191 - friendly concentration improves opportunity
+  ---
+  duration_ms: 6.938859
+  type: 'test'
+  ...
+# Subtest: enemy concentration deteriorates opportunity
+ok 192 - enemy concentration deteriorates opportunity
+  ---
+  duration_ms: 1.520997
+  type: 'test'
+  ...
+# Subtest: unchanged route reuses estimate
+ok 193 - unchanged route reuses estimate
+  ---
+  duration_ms: 0.780398
+  type: 'test'
+  ...
+# Subtest: unallocated income explicit
+ok 194 - unallocated income explicit
+  ---
+  duration_ms: 1.632055
+  type: 'test'
+  ...
+# Subtest: income gap persists even when local odds unchanged
+ok 195 - income gap persists even when local odds unchanged
+  ---
+  duration_ms: 0.784054
+  type: 'test'
+  ...
+# Subtest: conditional closure does not fabricate a combat probability
+ok 196 - conditional closure does not fabricate a combat probability
+  ---
+  duration_ms: 0.660627
+  type: 'test'
+  ...
+# Subtest: closure persists and cumulative deployments remain visible
+ok 197 - closure persists and cumulative deployments remain visible
+  ---
+  duration_ms: 0.957375
+  type: 'test'
+  ...
+# Subtest: rejects overspending or unknown territory
+ok 198 - rejects overspending or unknown territory
+  ---
+  duration_ms: 2.104398
+  type: 'test'
+  ...
+# Subtest: rejects impossible route
+ok 199 - rejects impossible route
+  ---
+  duration_ms: 0.621219
+  type: 'test'
+  ...
+# Subtest: no board mutation or RNG consumption
+ok 200 - no board mutation or RNG consumption
+  ---
+  duration_ms: 1.972038
+  type: 'test'
+  ...
+# Subtest: large sampled identical route is unchanged, not false urgency
+ok 201 - large sampled identical route is unchanged, not false urgency
+  ---
+  duration_ms: 1.611153
+  type: 'test'
+  ...
+# Subtest: bounded horizon
+ok 202 - bounded horizon
+  ---
+  duration_ms: 0.512123
+  type: 'test'
+  ...
+# Subtest: budget exhaustion reports unresolved without inventing zero odds
+ok 203 - budget exhaustion reports unresolved without inventing zero odds
+  ---
+  duration_ms: 0.472664
+  type: 'test'
+  ...
+# Subtest: local improvement and strategic deterioration can coexist
+ok 204 - local improvement and strategic deterioration can coexist
+  ---
+  duration_ms: 0.991878
+  type: 'test'
+  ...
+# Subtest: changing economic conditions does not invent local reinforcements
+ok 205 - changing economic conditions does not invent local reinforcements
+  ---
+  duration_ms: 0.485973
+  type: 'test'
+  ...
+# Subtest: large contested estimates retain uncertainty
+ok 206 - large contested estimates retain uncertainty
+  ---
+  duration_ms: 10.608321
+  type: 'test'
+  ...
+# Subtest: hold records ongoing pressure rather than zero risk
+ok 207 - hold records ongoing pressure rather than zero risk
+  ---
+  duration_ms: 2.80792
+  type: 'test'
+  ...
+# Subtest: baseline is frozen independently of live state
+ok 208 - baseline is frozen independently of live state
+  ---
+  duration_ms: 13.084509
+  type: 'test'
+  ...
+# Subtest: real engine raid reports economy and casualties
+ok 209 - real engine raid reports economy and casualties
+  ---
+  duration_ms: 7.34669
+  type: 'test'
+  ...
+# Subtest: partial fortification changes defensive shortfall not income or casualties
+ok 210 - partial fortification changes defensive shortfall not income or casualties
+  ---
+  duration_ms: 9.639076
+  type: 'test'
+  ...
+# Subtest: full return records new frontier shortfall
+ok 211 - full return records new frontier shortfall
+  ---
+  duration_ms: 1.314175
+  type: 'test'
+  ...
+# Subtest: new targets and removed launch sites recorded
+ok 212 - new targets and removed launch sites recorded
+  ---
+  duration_ms: 1.498803
+  type: 'test'
+  ...
+# Subtest: reject incomplete scenario probability mass
+ok 213 - reject incomplete scenario probability mass
+  ---
+  duration_ms: 0.860479
+  type: 'test'
+  ...
+# Subtest: weighted outcomes retain failure or hold branch
+ok 214 - weighted outcomes retain failure or hold branch
+  ---
+  duration_ms: 1.307014
+  type: 'test'
+  ...
+# Subtest: hold rejects changed board
+ok 215 - hold rejects changed board
+  ---
+  duration_ms: 1.879519
+  type: 'test'
+  ...
+# Subtest: reject troop creation
+ok 216 - reject troop creation
+  ---
+  duration_ms: 0.603622
+  type: 'test'
+  ...
+# Subtest: reject enemy turn capture
+ok 217 - reject enemy turn capture
+  ---
+  duration_ms: 0.275406
+  type: 'test'
+  ...
+# Subtest: no automatic ranking or invented probability
+ok 218 - no automatic ranking or invented probability
+  ---
+  duration_ms: 0.249847
+  type: 'test'
+  ...
+# Subtest: reject unresolved advancement
+ok 219 - reject unresolved advancement
+  ---
+  duration_ms: 0.228465
+  type: 'test'
+  ...
+1..219
+# tests 219
+# suites 0
+# pass 219
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1066.784024

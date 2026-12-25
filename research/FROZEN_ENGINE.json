@@ -1,0 +1,15 @@
+{
+  "repository": "Alloyd94/Conquest",
+  "commit": "5367e13e05c98875e03dd7f5ac160e4da0eb5eb3",
+  "files": {
+    "js/engine.js": "d8e908f57e4b65b356b7f5f042f168c1bf44a697",
+    "js/combat.js": "3aeb2e7d72e5f56cf9dd09563f0ba1756196d04a",
+    "js/maps.js": "2c7ee1485bf6ce9e8332a3efda4f5b2ca2d9a3f0",
+    "js/cards.js": "28cd12a445e27b511949da7b52b28f3874ae1372",
+    "js/chronicles.js": "83b204b133b9b265facda7dc6ee5bd33a0093f2b",
+    "js/economy.js": "e6bfd8058c8ed7e654188c2357b7b38132ea9e66",
+    "js/personalities.js": "9353149025c9402246b2a39fa8bc378b89769411",
+    "package.json": "d005b4240c4313592af0c646561771778d1a474f"
+  },
+  "notes": "Exact Git blob hashes verified against fetched source. Minimal engine dependencies only, not complete production checkout; js/ai.js and original regression suites not included."
+}

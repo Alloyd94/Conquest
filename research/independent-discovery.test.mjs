@@ -1,0 +1,15 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {expedition} from './lifecycle-fixture.mjs';import {createOutcomeContext} from './unified-outcomes.mjs';import {discoverIndependent} from './independent-discovery.mjs';import {progressiveForecast} from './progressive-forecast.mjs';import {adjacency} from '../js/combat.js';
+const f=expedition(),ctx=createOutcomeContext(f.map,f.state),r=discoverIndependent(ctx);
+test('discovers compound expedition without supplied route',()=>assert.ok(r.shortlist.some(a=>a.path.join()==='a,b,c,d')));
+test('every discovered route legal and simple',()=>{const g=adjacency(f.map);for(const a of [...r.shortlist,...r.preparation]){assert.equal(f.state.territories[a.source].owner,0);assert.equal(new Set(a.path).size,a.path.length);for(const [i,j] of a.path.entries()){assert.notEqual(f.state.territories[j].owner,0);assert.ok(g[i?a.path[i-1]:a.source].includes(j));}}});
+test('no mutation or nondeterminism',()=>{assert.deepEqual(discoverIndependent(ctx),r);assert.deepEqual(ctx.before,f.state);});
+test('no bonus routes retained',()=>assert.ok(r.shortlist.some(a=>a.path[0]==='x'&&a.metrics.denied===0)));
+test('weak army is not filtered by estimated margin',()=>{const z=expedition({army:2});const a=discoverIndependent(createOutcomeContext(z.map,z.state));assert.ok(a.shortlist.some(x=>x.metrics.margin<0));});
+test('one troop source available for preparation only',()=>{const z=expedition({army:1});const a=discoverIndependent(createOutcomeContext(z.map,z.state));assert.equal(a.shortlist.length,0);assert.ok(a.preparation.length);});
+test('strict search and shortlist budget',()=>{const a=discoverIndependent(ctx,{maxExpanded:2,maxCandidates:1});assert.ok(a.expanded<=2);assert.ok(a.shortlist.length<=1);assert.ok(a.truncated);});
+test('can pass independently discovered routes directly to forecast',()=>{const a=progressiveForecast(ctx,r.shortlist,{initial:8,maximum:8});assert.ok(a.complete);assert.ok(a.ranking.some(x=>x.label==='Hold'));});
+test('invalid configuration rejected',()=>assert.throws(()=>discoverIndependent(ctx,{maxCandidates:13}),/budget/));
+test('identifies enemy articulation points without requiring a regional bonus',()=>{const a=r.shortlist.find(a=>a.path.includes('d'));assert.ok(a.metrics.cut>0);});
+test('retains opportunities against both rivals',async()=>{const {multiplayer}=await import('./multifaction-fixture.mjs');const z=multiplayer({bonus:4});const a=discoverIndependent(z.ctx);assert.ok(a.shortlist.some(x=>x.path[0]==='v'));assert.ok(a.shortlist.some(x=>x.path[0]==='j'));});
+test('dense graph respects bounded expansions',()=>{const z=expedition({size:42});for(const i of ['a','b','c','d','x','y'])for(const j of ['a','b','c','d','x','y'])if(i<j&&!z.map.edges.some(e=>e.includes(i)&&e.includes(j)))z.map.edges.push([i,j]);const a=discoverIndependent(createOutcomeContext(z.map,z.state),{maxExpanded:40,beamWidth:4});assert.ok(a.expanded<=40);assert.ok(a.truncated);});

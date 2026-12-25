@@ -1,0 +1,908 @@
+[
+  {
+    "name": "reserve",
+    "army": 8,
+    "reserve": 40,
+    "enemy": null,
+    "seed": 17,
+    "status": "executed",
+    "action": "mobilize",
+    "move": {
+      "from": "home",
+      "to": "base",
+      "amount": 39,
+      "relief": 4
+    },
+    "path": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "y"
+    ],
+    "score": 74.34150787075393,
+    "prior": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 3.695049710024854,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": [],
+    "rolls": 4611,
+    "ms": 119.80931400000001,
+    "top": [
+      {
+        "action": "mobilize",
+        "score": 74.34150787075393,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 39,
+          "relief": 4
+        }
+      },
+      {
+        "action": "mobilize",
+        "score": 71.98586371168184,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 39,
+          "relief": 4
+        }
+      },
+      {
+        "action": "defend",
+        "score": 20.345070422535212,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 39,
+          "relief": 4
+        }
+      },
+      {
+        "action": "mobilize",
+        "score": 11.674530516431918,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 4,
+          "relief": 4
+        }
+      }
+    ]
+  },
+  {
+    "name": "reserve",
+    "army": 8,
+    "reserve": 40,
+    "enemy": null,
+    "seed": 37,
+    "status": "executed",
+    "action": "mobilize",
+    "move": {
+      "from": "home",
+      "to": "base",
+      "amount": 39,
+      "relief": 4
+    },
+    "path": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "y"
+    ],
+    "score": 79.10647265948633,
+    "prior": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 13.032197597348794,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": [],
+    "rolls": 4523,
+    "ms": 84.53973500000001,
+    "top": [
+      {
+        "action": "mobilize",
+        "score": 79.10647265948633,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 39,
+          "relief": 4
+        }
+      },
+      {
+        "action": "mobilize",
+        "score": 76.85294117647058,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 39,
+          "relief": 4
+        }
+      },
+      {
+        "action": "defend",
+        "score": 20.345070422535212,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 39,
+          "relief": 4
+        }
+      },
+      {
+        "action": "attack-now",
+        "score": 13.032197597348794,
+        "move": null
+      }
+    ]
+  },
+  {
+    "name": "reserve",
+    "army": 8,
+    "reserve": 40,
+    "enemy": null,
+    "seed": 57,
+    "status": "executed",
+    "action": "mobilize",
+    "move": {
+      "from": "home",
+      "to": "base",
+      "amount": 39,
+      "relief": 4
+    },
+    "path": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "y"
+    ],
+    "score": 74.62148577740955,
+    "prior": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 13.017871444352384,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": [],
+    "rolls": 4287,
+    "ms": 73.27537800000002,
+    "top": [
+      {
+        "action": "mobilize",
+        "score": 74.62148577740955,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 39,
+          "relief": 4
+        }
+      },
+      {
+        "action": "mobilize",
+        "score": 69.69625103562551,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 39,
+          "relief": 4
+        }
+      },
+      {
+        "action": "defend",
+        "score": 20.345070422535212,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 39,
+          "relief": 4
+        }
+      },
+      {
+        "action": "attack-now",
+        "score": 13.017871444352384,
+        "move": null
+      }
+    ]
+  },
+  {
+    "name": "interior",
+    "army": 4,
+    "reserve": 80,
+    "enemy": null,
+    "seed": 17,
+    "status": "executed",
+    "action": "mobilize",
+    "move": {
+      "from": "home",
+      "to": "base",
+      "amount": 79,
+      "relief": 8
+    },
+    "path": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "y"
+    ],
+    "score": 89.6832875206157,
+    "prior": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "prepare",
+      "score": 4.669607843137255,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": [],
+    "rolls": 3254,
+    "ms": 56.12534699999998,
+    "top": [
+      {
+        "action": "mobilize",
+        "score": 89.6832875206157,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 79,
+          "relief": 8
+        }
+      },
+      {
+        "action": "mobilize",
+        "score": 84.04301126992853,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 79,
+          "relief": 8
+        }
+      },
+      {
+        "action": "defend",
+        "score": 26.060747663551403,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 79,
+          "relief": 8
+        }
+      },
+      {
+        "action": "mobilize",
+        "score": 21.9756230529595,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 8,
+          "relief": 8
+        }
+      }
+    ]
+  },
+  {
+    "name": "interior",
+    "army": 4,
+    "reserve": 80,
+    "enemy": null,
+    "seed": 37,
+    "status": "executed",
+    "action": "mobilize",
+    "move": {
+      "from": "home",
+      "to": "base",
+      "amount": 79,
+      "relief": 8
+    },
+    "path": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "y"
+    ],
+    "score": 89.68328752061572,
+    "prior": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "prepare",
+      "score": 5.257188015393075,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": [],
+    "rolls": 3518,
+    "ms": 69.96195599999999,
+    "top": [
+      {
+        "action": "mobilize",
+        "score": 89.68328752061572,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 79,
+          "relief": 8
+        }
+      },
+      {
+        "action": "mobilize",
+        "score": 84.83681968114348,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 79,
+          "relief": 8
+        }
+      },
+      {
+        "action": "defend",
+        "score": 26.060747663551403,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 79,
+          "relief": 8
+        }
+      },
+      {
+        "action": "defend",
+        "score": 16.037383177570096,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 8,
+          "relief": 8
+        }
+      }
+    ]
+  },
+  {
+    "name": "interior",
+    "army": 4,
+    "reserve": 80,
+    "enemy": null,
+    "seed": 57,
+    "status": "executed",
+    "action": "mobilize",
+    "move": {
+      "from": "home",
+      "to": "base",
+      "amount": 79,
+      "relief": 8
+    },
+    "path": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "y"
+    ],
+    "score": 88.4131940626718,
+    "prior": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 1.9330699102070739,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": [],
+    "rolls": 3204,
+    "ms": 64.83134000000007,
+    "top": [
+      {
+        "action": "mobilize",
+        "score": 88.4131940626718,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 79,
+          "relief": 8
+        }
+      },
+      {
+        "action": "mobilize",
+        "score": 81.55574491478835,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 79,
+          "relief": 8
+        }
+      },
+      {
+        "action": "defend",
+        "score": 26.060747663551403,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 79,
+          "relief": 8
+        }
+      },
+      {
+        "action": "defend",
+        "score": 16.037383177570096,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 8,
+          "relief": 8
+        }
+      }
+    ]
+  },
+  {
+    "name": "heavy-front",
+    "army": 4,
+    "reserve": 80,
+    "enemy": 50,
+    "seed": 17,
+    "status": "executed",
+    "action": "defend",
+    "move": {
+      "from": "home",
+      "to": "base",
+      "amount": 79,
+      "relief": 46
+    },
+    "path": null,
+    "score": 162.52702702702703,
+    "prior": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "prepare",
+      "score": 5.646979332273425,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": [],
+    "rolls": 7001,
+    "ms": 62.71354300000007,
+    "top": [
+      {
+        "action": "defend",
+        "score": 162.52702702702703,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 79,
+          "relief": 46
+        }
+      },
+      {
+        "action": "defend",
+        "score": 131.16216216216213,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 46,
+          "relief": 46
+        }
+      },
+      {
+        "action": "prepare",
+        "score": 5.646979332273425,
+        "move": null
+      },
+      {
+        "action": "prepare",
+        "score": 5.646979332273425,
+        "move": null
+      }
+    ]
+  },
+  {
+    "name": "heavy-front",
+    "army": 4,
+    "reserve": 80,
+    "enemy": 50,
+    "seed": 37,
+    "status": "executed",
+    "action": "defend",
+    "move": {
+      "from": "home",
+      "to": "base",
+      "amount": 79,
+      "relief": 46
+    },
+    "path": null,
+    "score": 162.52702702702703,
+    "prior": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "prepare",
+      "score": 4.093720190778988,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": [],
+    "rolls": 7407,
+    "ms": 72.50348300000007,
+    "top": [
+      {
+        "action": "defend",
+        "score": 162.52702702702703,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 79,
+          "relief": 46
+        }
+      },
+      {
+        "action": "defend",
+        "score": 134.0338014485073,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 46,
+          "relief": 46
+        }
+      },
+      {
+        "action": "mobilize",
+        "score": 123.26850600600598,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 46,
+          "relief": 46
+        }
+      },
+      {
+        "action": "prepare",
+        "score": 4.093720190778988,
+        "move": null
+      }
+    ]
+  },
+  {
+    "name": "heavy-front",
+    "army": 4,
+    "reserve": 80,
+    "enemy": 50,
+    "seed": 57,
+    "status": "executed",
+    "action": "defend",
+    "move": {
+      "from": "home",
+      "to": "base",
+      "amount": 79,
+      "relief": 46
+    },
+    "path": null,
+    "score": 162.52702702702703,
+    "prior": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 0.1035771065182658,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": [],
+    "rolls": 6728,
+    "ms": 68.01621899999998,
+    "top": [
+      {
+        "action": "defend",
+        "score": 162.52702702702703,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 79,
+          "relief": 46
+        }
+      },
+      {
+        "action": "defend",
+        "score": 131.16216216216213,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 46,
+          "relief": 46
+        }
+      },
+      {
+        "action": "attack-now",
+        "score": 0.1035771065182658,
+        "move": null
+      },
+      {
+        "action": "attack-now",
+        "score": 0.1035771065182658,
+        "move": null
+      }
+    ]
+  },
+  {
+    "name": "ready",
+    "army": 40,
+    "reserve": 1,
+    "enemy": null,
+    "seed": 17,
+    "status": "executed",
+    "action": "attack-now",
+    "move": null,
+    "path": null,
+    "score": 69.84241727941175,
+    "prior": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 69.84241727941175,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rolls": 6746,
+    "ms": 95.78982000000008,
+    "top": [
+      {
+        "action": "attack-now",
+        "score": 69.84241727941175,
+        "move": null
+      },
+      {
+        "action": "attack-now",
+        "score": 65.97559742647057,
+        "move": null
+      },
+      {
+        "action": "prepare",
+        "score": 46.77996323529411,
+        "move": null
+      },
+      {
+        "action": "prepare",
+        "score": 44.328722426470584,
+        "move": null
+      }
+    ]
+  },
+  {
+    "name": "ready",
+    "army": 40,
+    "reserve": 1,
+    "enemy": null,
+    "seed": 37,
+    "status": "executed",
+    "action": "attack-now",
+    "move": null,
+    "path": null,
+    "score": 69.96796874999998,
+    "prior": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 69.96796874999998,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rolls": 6429,
+    "ms": 129.98994400000004,
+    "top": [
+      {
+        "action": "attack-now",
+        "score": 69.96796874999998,
+        "move": null
+      },
+      {
+        "action": "attack-now",
+        "score": 63.3822150735294,
+        "move": null
+      },
+      {
+        "action": "prepare",
+        "score": 52.12020526960784,
+        "move": null
+      },
+      {
+        "action": "prepare",
+        "score": 48.793566176470584,
+        "move": null
+      }
+    ]
+  },
+  {
+    "name": "ready",
+    "army": 40,
+    "reserve": 1,
+    "enemy": null,
+    "seed": 57,
+    "status": "executed",
+    "action": "attack-now",
+    "move": null,
+    "path": null,
+    "score": 75.85194546568627,
+    "prior": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 75.85194546568627,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "y"
+    ],
+    "rolls": 6446,
+    "ms": 92.14949400000012,
+    "top": [
+      {
+        "action": "attack-now",
+        "score": 75.85194546568627,
+        "move": null
+      },
+      {
+        "action": "attack-now",
+        "score": 64.70306372549018,
+        "move": null
+      },
+      {
+        "action": "prepare",
+        "score": 47.17025122549019,
+        "move": null
+      },
+      {
+        "action": "attack-now",
+        "score": 45.99370404411764,
+        "move": null
+      }
+    ]
+  },
+  {
+    "name": "weak",
+    "army": 8,
+    "reserve": 1,
+    "enemy": null,
+    "seed": 17,
+    "status": "executed",
+    "action": "attack-now",
+    "move": null,
+    "path": null,
+    "score": 17.96862745098039,
+    "prior": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 17.96862745098039,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": [
+      "a"
+    ],
+    "rolls": 2297,
+    "ms": 54.48280599999998,
+    "top": [
+      {
+        "action": "attack-now",
+        "score": 17.96862745098039,
+        "move": null
+      },
+      {
+        "action": "attack-now",
+        "score": 17.96862745098039,
+        "move": null
+      },
+      {
+        "action": "attack-now",
+        "score": 17.645588235294117,
+        "move": null
+      },
+      {
+        "action": "hold",
+        "score": 0,
+        "move": null
+      }
+    ]
+  },
+  {
+    "name": "weak",
+    "army": 8,
+    "reserve": 1,
+    "enemy": null,
+    "seed": 37,
+    "status": "executed",
+    "action": "attack-now",
+    "move": null,
+    "path": null,
+    "score": 23.459558823529413,
+    "prior": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 23.459558823529413,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": [
+      "a"
+    ],
+    "rolls": 2548,
+    "ms": 60.96013600000015,
+    "top": [
+      {
+        "action": "attack-now",
+        "score": 23.459558823529413,
+        "move": null
+      },
+      {
+        "action": "attack-now",
+        "score": 16.843137254901965,
+        "move": null
+      },
+      {
+        "action": "attack-now",
+        "score": 15.990441176470593,
+        "move": null
+      },
+      {
+        "action": "hold",
+        "score": 0,
+        "move": null
+      }
+    ]
+  },
+  {
+    "name": "weak",
+    "army": 8,
+    "reserve": 1,
+    "enemy": null,
+    "seed": 57,
+    "status": "executed",
+    "action": "attack-now",
+    "move": null,
+    "path": null,
+    "score": 35.99828431372549,
+    "prior": {
+      "label": "[\"base\",\"a\"]",
+      "action": "attack-now",
+      "score": 35.99828431372549,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": [],
+    "rolls": 2247,
+    "ms": 61.397245999999996,
+    "top": [
+      {
+        "action": "attack-now",
+        "score": 35.99828431372549,
+        "move": null
+      },
+      {
+        "action": "attack-now",
+        "score": 35.765686274509804,
+        "move": null
+      },
+      {
+        "action": "attack-now",
+        "score": 34.53137254901961,
+        "move": null
+      },
+      {
+        "action": "hold",
+        "score": 0,
+        "move": null
+      }
+    ]
+  }
+]
