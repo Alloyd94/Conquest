@@ -12,6 +12,17 @@ export function validateLoadedState(map,s){
  if(s.pendingAdvance!=null){const {from,to}=s.pendingAdvance;check(s.phase==='attack'&&from!==to&&s.territories[from]?.owner===s.turn&&s.territories[to]?.owner===s.turn&&s.territories[from].troops>1&&map.edges.some(([a,b])=>a===from&&b===to||a===to&&b===from),'pending advance');}
  check(Array.isArray(s.events),'event log');
  const ids=new Set(map.territories.map(t=>t.id));
+ check(s.aiMode===undefined||['legacy','awareness-iv'].includes(s.aiMode),'AI strategy');
+ if(s.awarenessIV!==undefined){
+  const a=s.awarenessIV,validRoute=r=>r&&ids.has(r.source)&&Array.isArray(r.path)&&r.path.length<=30&&r.path.every(id=>ids.has(id));
+  check(s.aiMode==='awareness-iv'&&a&&a.memory&&typeof a.memory==='object'&&!Array.isArray(a.memory),'Awareness IV memory');
+  for(const [id,r] of Object.entries(a.memory))check(s.players[Number(id)]&&r.actor===Number(id)&&validRoute(r)&&integer(r.createdRound)&&integer(r.age),'Awareness IV commitment');
+  if(a.turn!==null){const t=a.turn;check(t&&t.actor===s.turn&&t.round===s.round&&[null,'fight','continue','finish'].includes(t.stage)&&Array.isArray(t.captures)&&t.captures.every(id=>ids.has(id))&&integer(t.rolls)&&integer(t.forecastRolls),'Awareness IV turn');
+   check(!t.selected||validRoute(t.selected),'Awareness IV selected route');
+   check(!t.path||Array.isArray(t.path)&&t.path.length<=30&&t.path.every(id=>ids.has(id)),'Awareness IV remaining path');
+  }
+ }
+
  for(const e of s.events){
   check(e&&typeof e.type==='string'&&Number.isInteger(e.player)&&s.players[e.player],'event');
   if(e.type==='battle'){check(Number.isInteger(e.defender)&&s.players[e.defender]&&ids.has(e.from)&&ids.has(e.to)&&integer(e.attackerLoss)&&integer(e.defenderLoss)&&integer(e.rolls),'battle event');

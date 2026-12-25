@@ -46,7 +46,7 @@ export async function fastForward({state,step,shouldContinue,checkpoint,yieldCon
  while(state.phase!=='finished'&&canSkipToEnd(state)&&shouldContinue()&&actions<maxActions){
   const start=now();
   for(let i=0;i<64&&actions<maxActions&&state.phase!=='finished'&&canSkipToEnd(state)&&shouldContinue();i++){
-   if(!step())throw Error('AI simulation did not advance');
+   if(!await step())throw Error('AI simulation did not advance');
    actions++;
    if(now()-start>=32)break;
   }
