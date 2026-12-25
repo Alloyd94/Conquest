@@ -1,0 +1,134 @@
+{
+  "node": "v22.16.0",
+  "notes": "Synthetic degree-four maps; cached topology; single-source discovery and transfer; not whole turn. All routes affordable under proxy in both army configurations.",
+  "results": [
+    {
+      "size": 42,
+      "army": 40,
+      "iterations": 300,
+      "meanMs": 0.5766147966666659,
+      "p95Ms": 1.0478260000000006,
+      "maxMs": 4.793477999999993,
+      "count": 48,
+      "work": {
+        "neighborChecks": 74,
+        "projectedCount": 48,
+        "edgeVisits": 2580,
+        "depthReached": 4,
+        "truncated": true
+      }
+    },
+    {
+      "size": 42,
+      "army": 4000,
+      "iterations": 300,
+      "meanMs": 0.653017543333332,
+      "p95Ms": 1.1974700000000098,
+      "maxMs": 5.05625299999997,
+      "count": 48,
+      "work": {
+        "neighborChecks": 74,
+        "projectedCount": 48,
+        "edgeVisits": 2580,
+        "depthReached": 4,
+        "truncated": true
+      }
+    },
+    {
+      "size": 120,
+      "army": 40,
+      "iterations": 300,
+      "meanMs": 1.1216624433333358,
+      "p95Ms": 1.6423790000000054,
+      "maxMs": 4.717664000000013,
+      "count": 47,
+      "work": {
+        "neighborChecks": 80,
+        "projectedCount": 47,
+        "edgeVisits": 5116,
+        "depthReached": 4,
+        "truncated": true
+      }
+    },
+    {
+      "size": 120,
+      "army": 4000,
+      "iterations": 300,
+      "meanMs": 1.1966514533333212,
+      "p95Ms": 1.7410679999998138,
+      "maxMs": 3.7621970000000147,
+      "count": 47,
+      "work": {
+        "neighborChecks": 80,
+        "projectedCount": 47,
+        "edgeVisits": 5116,
+        "depthReached": 4,
+        "truncated": true
+      }
+    },
+    {
+      "size": 240,
+      "army": 40,
+      "iterations": 300,
+      "meanMs": 2.1756751666666645,
+      "p95Ms": 2.8904260000001614,
+      "maxMs": 6.355006000000003,
+      "count": 48,
+      "work": {
+        "neighborChecks": 77,
+        "projectedCount": 48,
+        "edgeVisits": 8444,
+        "depthReached": 4,
+        "truncated": true
+      }
+    },
+    {
+      "size": 240,
+      "army": 4000,
+      "iterations": 300,
+      "meanMs": 2.134086256666668,
+      "p95Ms": 2.6680719999999383,
+      "maxMs": 4.217436000000362,
+      "count": 48,
+      "work": {
+        "neighborChecks": 77,
+        "projectedCount": 48,
+        "edgeVisits": 8444,
+        "depthReached": 4,
+        "truncated": true
+      }
+    },
+    {
+      "size": 480,
+      "army": 40,
+      "iterations": 300,
+      "meanMs": 4.2910518966666755,
+      "p95Ms": 5.3282420000005,
+      "maxMs": 12.170658999999887,
+      "count": 48,
+      "work": {
+        "neighborChecks": 78,
+        "projectedCount": 48,
+        "edgeVisits": 14992,
+        "depthReached": 4,
+        "truncated": true
+      }
+    },
+    {
+      "size": 480,
+      "army": 4000,
+      "iterations": 300,
+      "meanMs": 4.5077010466666705,
+      "p95Ms": 5.551046999999926,
+      "maxMs": 7.5060960000000705,
+      "count": 48,
+      "work": {
+        "neighborChecks": 78,
+        "projectedCount": 48,
+        "edgeVisits": 14992,
+        "depthReached": 4,
+        "truncated": true
+      }
+    }
+  ]
+}

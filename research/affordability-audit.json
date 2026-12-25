@@ -1,0 +1,578 @@
+[
+  {
+    "name": "free",
+    "p": 0.05,
+    "own": {
+      "id": 0,
+      "territories": 2,
+      "troops": 191,
+      "income": 6,
+      "regions": [
+        "home"
+      ]
+    },
+    "rival": {
+      "id": 1,
+      "territories": 7,
+      "troops": 186,
+      "income": 17,
+      "regions": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ]
+    },
+    "globalReserve": 178,
+    "localReserve": 178,
+    "sourceExpendable": 28,
+    "casualtyWeight": 0.7310439560439561,
+    "score": -59.95331424966436,
+    "oldScore": -90.75067717259901,
+    "choice": "Hold"
+  },
+  {
+    "name": "free",
+    "p": 0.5,
+    "own": {
+      "id": 0,
+      "territories": 2,
+      "troops": 191,
+      "income": 6,
+      "regions": [
+        "home"
+      ]
+    },
+    "rival": {
+      "id": 1,
+      "territories": 7,
+      "troops": 186,
+      "income": 17,
+      "regions": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ]
+    },
+    "globalReserve": 178,
+    "localReserve": 178,
+    "sourceExpendable": 28,
+    "casualtyWeight": 0.7310439560439561,
+    "score": -7.9280516259758365,
+    "oldScore": -25.376175342015063,
+    "choice": "Hold"
+  },
+  {
+    "name": "free",
+    "p": 0.6,
+    "own": {
+      "id": 0,
+      "territories": 2,
+      "troops": 191,
+      "income": 6,
+      "regions": [
+        "home"
+      ]
+    },
+    "rival": {
+      "id": 1,
+      "territories": 7,
+      "troops": 186,
+      "income": 17,
+      "regions": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ]
+    },
+    "globalReserve": 178,
+    "localReserve": 178,
+    "sourceExpendable": 28,
+    "casualtyWeight": 0.7310439560439561,
+    "score": 3.6331178459549456,
+    "oldScore": -10.848508268551964,
+    "choice": "Risky raid"
+  },
+  {
+    "name": "free",
+    "p": 0.7,
+    "own": {
+      "id": 0,
+      "territories": 2,
+      "troops": 191,
+      "income": 6,
+      "regions": [
+        "home"
+      ]
+    },
+    "rival": {
+      "id": 1,
+      "territories": 7,
+      "troops": 186,
+      "income": 17,
+      "regions": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ]
+    },
+    "globalReserve": 178,
+    "localReserve": 178,
+    "sourceExpendable": 28,
+    "casualtyWeight": 0.7310439560439561,
+    "score": 15.194287317885724,
+    "oldScore": 3.6791588049111326,
+    "choice": "Risky raid"
+  },
+  {
+    "name": "free",
+    "p": 0.8,
+    "own": {
+      "id": 0,
+      "territories": 2,
+      "troops": 191,
+      "income": 6,
+      "regions": [
+        "home"
+      ]
+    },
+    "rival": {
+      "id": 1,
+      "territories": 7,
+      "troops": 186,
+      "income": 17,
+      "regions": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ]
+    },
+    "globalReserve": 178,
+    "localReserve": 178,
+    "sourceExpendable": 28,
+    "casualtyWeight": 0.7310439560439561,
+    "score": 26.75545678981652,
+    "oldScore": 18.20682587837424,
+    "choice": "Risky raid"
+  },
+  {
+    "name": "free",
+    "p": 0.95,
+    "own": {
+      "id": 0,
+      "territories": 2,
+      "troops": 191,
+      "income": 6,
+      "regions": [
+        "home"
+      ]
+    },
+    "rival": {
+      "id": 1,
+      "territories": 7,
+      "troops": 186,
+      "income": 17,
+      "regions": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ]
+    },
+    "globalReserve": 178,
+    "localReserve": 178,
+    "sourceExpendable": 28,
+    "casualtyWeight": 0.7310439560439561,
+    "score": 44.09721099771268,
+    "oldScore": 39.99832648856888,
+    "choice": "Risky raid"
+  },
+  {
+    "name": "committed",
+    "p": 0.05,
+    "own": {
+      "id": 0,
+      "territories": 2,
+      "troops": 191,
+      "income": 6,
+      "regions": [
+        "home"
+      ]
+    },
+    "rival": {
+      "id": 1,
+      "territories": 7,
+      "troops": 186,
+      "income": 17,
+      "regions": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ]
+    },
+    "globalReserve": 29,
+    "localReserve": 29,
+    "sourceExpendable": 28,
+    "casualtyWeight": 0.925813953488372,
+    "score": -82.4314538058728,
+    "oldScore": -90.75067717259901,
+    "choice": "Hold"
+  },
+  {
+    "name": "committed",
+    "p": 0.5,
+    "own": {
+      "id": 0,
+      "territories": 2,
+      "troops": 191,
+      "income": 6,
+      "regions": [
+        "home"
+      ]
+    },
+    "rival": {
+      "id": 1,
+      "territories": 7,
+      "troops": 186,
+      "income": 17,
+      "regions": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ]
+    },
+    "globalReserve": 29,
+    "localReserve": 29,
+    "sourceExpendable": 28,
+    "casualtyWeight": 0.925813953488372,
+    "score": -20.681246117138038,
+    "oldScore": -25.376175342015063,
+    "choice": "Hold"
+  },
+  {
+    "name": "committed",
+    "p": 0.6,
+    "own": {
+      "id": 0,
+      "territories": 2,
+      "troops": 191,
+      "income": 6,
+      "regions": [
+        "home"
+      ]
+    },
+    "rival": {
+      "id": 1,
+      "territories": 7,
+      "troops": 186,
+      "income": 17,
+      "regions": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ]
+    },
+    "globalReserve": 29,
+    "localReserve": 29,
+    "sourceExpendable": 28,
+    "casualtyWeight": 0.925813953488372,
+    "score": -6.958977741863649,
+    "oldScore": -10.848508268551964,
+    "choice": "Hold"
+  },
+  {
+    "name": "committed",
+    "p": 0.7,
+    "own": {
+      "id": 0,
+      "territories": 2,
+      "troops": 191,
+      "income": 6,
+      "regions": [
+        "home"
+      ]
+    },
+    "rival": {
+      "id": 1,
+      "territories": 7,
+      "troops": 186,
+      "income": 17,
+      "regions": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ]
+    },
+    "globalReserve": 29,
+    "localReserve": 29,
+    "sourceExpendable": 28,
+    "casualtyWeight": 0.925813953488372,
+    "score": 6.7632906334107386,
+    "oldScore": 3.6791588049111326,
+    "choice": "Risky raid"
+  },
+  {
+    "name": "committed",
+    "p": 0.8,
+    "own": {
+      "id": 0,
+      "territories": 2,
+      "troops": 191,
+      "income": 6,
+      "regions": [
+        "home"
+      ]
+    },
+    "rival": {
+      "id": 1,
+      "territories": 7,
+      "troops": 186,
+      "income": 17,
+      "regions": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ]
+    },
+    "globalReserve": 29,
+    "localReserve": 29,
+    "sourceExpendable": 28,
+    "casualtyWeight": 0.925813953488372,
+    "score": 20.485559008685147,
+    "oldScore": 18.20682587837424,
+    "choice": "Risky raid"
+  },
+  {
+    "name": "committed",
+    "p": 0.95,
+    "own": {
+      "id": 0,
+      "territories": 2,
+      "troops": 191,
+      "income": 6,
+      "regions": [
+        "home"
+      ]
+    },
+    "rival": {
+      "id": 1,
+      "territories": 7,
+      "troops": 186,
+      "income": 17,
+      "regions": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ]
+    },
+    "globalReserve": 29,
+    "localReserve": 29,
+    "sourceExpendable": 28,
+    "casualtyWeight": 0.925813953488372,
+    "score": 41.068961571596724,
+    "oldScore": 39.99832648856888,
+    "choice": "Risky raid"
+  },
+  {
+    "name": "isolated",
+    "p": 0.05,
+    "own": {
+      "id": 0,
+      "territories": 3,
+      "troops": 192,
+      "income": 7,
+      "regions": [
+        "home"
+      ]
+    },
+    "rival": {
+      "id": 1,
+      "territories": 7,
+      "troops": 186,
+      "income": 17,
+      "regions": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ]
+    },
+    "globalReserve": 169,
+    "localReserve": 28,
+    "sourceExpendable": 28,
+    "casualtyWeight": 0.9280373831775701,
+    "score": -82.94307243889781,
+    "oldScore": -90.80285928414028,
+    "choice": "Hold"
+  },
+  {
+    "name": "isolated",
+    "p": 0.5,
+    "own": {
+      "id": 0,
+      "territories": 3,
+      "troops": 192,
+      "income": 7,
+      "regions": [
+        "home"
+      ]
+    },
+    "rival": {
+      "id": 1,
+      "territories": 7,
+      "troops": 186,
+      "income": 17,
+      "regions": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ]
+    },
+    "globalReserve": 169,
+    "localReserve": 28,
+    "sourceExpendable": 28,
+    "casualtyWeight": 0.9280373831775701,
+    "score": -23.231948950075267,
+    "oldScore": -27.66753404847891,
+    "choice": "Hold"
+  },
+  {
+    "name": "isolated",
+    "p": 0.6,
+    "own": {
+      "id": 0,
+      "territories": 3,
+      "troops": 192,
+      "income": 7,
+      "regions": [
+        "home"
+      ]
+    },
+    "rival": {
+      "id": 1,
+      "territories": 7,
+      "troops": 186,
+      "income": 17,
+      "regions": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ]
+    },
+    "globalReserve": 169,
+    "localReserve": 28,
+    "sourceExpendable": 28,
+    "casualtyWeight": 0.9280373831775701,
+    "score": -9.962810397003594,
+    "oldScore": -13.637461773887498,
+    "choice": "Hold"
+  },
+  {
+    "name": "isolated",
+    "p": 0.7,
+    "own": {
+      "id": 0,
+      "territories": 3,
+      "troops": 192,
+      "income": 7,
+      "regions": [
+        "home"
+      ]
+    },
+    "rival": {
+      "id": 1,
+      "territories": 7,
+      "troops": 186,
+      "income": 17,
+      "regions": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ]
+    },
+    "globalReserve": 169,
+    "localReserve": 28,
+    "sourceExpendable": 28,
+    "casualtyWeight": 0.9280373831775701,
+    "score": 3.3063281560680853,
+    "oldScore": 0.3926105007039222,
+    "choice": "Risky raid"
+  },
+  {
+    "name": "isolated",
+    "p": 0.8,
+    "own": {
+      "id": 0,
+      "territories": 3,
+      "troops": 192,
+      "income": 7,
+      "regions": [
+        "home"
+      ]
+    },
+    "rival": {
+      "id": 1,
+      "territories": 7,
+      "troops": 186,
+      "income": 17,
+      "regions": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ]
+    },
+    "globalReserve": 169,
+    "localReserve": 28,
+    "sourceExpendable": 28,
+    "casualtyWeight": 0.9280373831775701,
+    "score": 16.575466709139775,
+    "oldScore": 14.422682775295353,
+    "choice": "Risky raid"
+  },
+  {
+    "name": "isolated",
+    "p": 0.95,
+    "own": {
+      "id": 0,
+      "territories": 3,
+      "troops": 192,
+      "income": 7,
+      "regions": [
+        "home"
+      ]
+    },
+    "rival": {
+      "id": 1,
+      "territories": 7,
+      "troops": 186,
+      "income": 17,
+      "regions": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ]
+    },
+    "globalReserve": 169,
+    "localReserve": 28,
+    "sourceExpendable": 28,
+    "casualtyWeight": 0.9280373831775701,
+    "score": 36.47917453874728,
+    "oldScore": 35.46779118718246,
+    "choice": "Risky raid"
+  }
+]

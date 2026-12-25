@@ -1,0 +1,16 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {trial,certain,risky} from './comparative-fixture.mjs';import {judgmentContext,valueOutcome,compareDecisions} from './comparative-judgment.mjs';
+const compare=(f,p)=>compareDecisions(f.ctx,[certain('Hold',f.hold),risky(f,p)]);
+const score=(r,label)=>r.ranking.find(x=>x.label===label).score;
+test('hold is a relative baseline, not a forecast of safety',()=>{const f=trial();assert.equal(valueOutcome(judgmentContext(f.ctx),f.hold).value,0);assert.equal(f.hold.remainingPressure.opponentIncome[0].income,17);});
+test('same combat losses and income swing across remote reserve and income changes',()=>{const a=trial(),b=trial({reserve:150,bonus:20});assert.deepEqual(a.recover.factions.map(x=>[x.troopsLost,x.incomeDelta]),b.recover.factions.map(x=>[x.troopsLost,x.incomeDelta]));});
+test('recovery preferred to exposed forward army for same gains',()=>{const f=trial();const r=compareDecisions(f.ctx,[certain('Hold',f.hold),certain('Stay',f.raid),certain('Recover',f.recover)]);assert.equal(r.ranking[0].label,'Recover');});
+test('economic pressure raises value of identical risky disruption',()=>{assert.ok(score(compare(trial(),.75),'Risky raid')>score(compare(trial({bonus:20}),.75),'Risky raid'));});
+test('remote strength surplus lowers price of losses',()=>{assert.ok(judgmentContext(trial({reserve:150}).ctx).weights.casualty<judgmentContext(trial().ctx).weights.casualty);});
+test('remote strength changes choice with identical supplied odds',()=>{assert.equal(compare(trial(),.55).ranking[0].label,'Hold');assert.equal(compare(trial({reserve:150}),.55).ranking[0].label,'Risky raid');});
+test('economic position changes choice with identical supplied odds',()=>{assert.equal(compare(trial(),.75).ranking[0].label,'Risky raid');assert.equal(compare(trial({bonus:20}),.75).ranking[0].label,'Hold');});
+test('highly unfavorable outcome can still be rejected by stronger faction',()=>{assert.equal(compare(trial({reserve:150,bonus:20}),.05).ranking[0].label,'Hold');});
+test('incomplete distribution rejected',()=>{const f=trial();assert.throws(()=>compareDecisions(f.ctx,[{label:'x',rows:[{weight:.5,outcome:f.hold}]}]),/complete/);});
+test('duplicate decisions rejected',()=>{const f=trial();assert.throws(()=>compareDecisions(f.ctx,[certain('x',f.hold),certain('x',f.hold)]),/unique/);});
+test('guaranteed immediate victory outranks nonterminal choice',()=>{const f=trial(),o=structuredClone(f.recover);o.terminalVictory=true;assert.equal(compareDecisions(f.ctx,[certain('Recover',f.recover),certain('Victory',o)]).ranking[0].label,'Victory');});
+test('comparison does not mutate reports or baseline',()=>{const f=trial(),before=JSON.stringify(f);compareDecisions(f.ctx,[certain('Hold',f.hold),risky(f,.6)]);assert.equal(JSON.stringify(f),before);});

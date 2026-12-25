@@ -1,3 +1,4 @@
+import {awarenessEnabled,awarenessStep} from './awareness-iv.js';
 import {owned,income,claim,deployInitial,startTurn,deploy,beginAttack,beginFortify,endTurn,validateState} from './engine.js';
 import {adjacency,attack,advanceTroops,fortify,connected} from './combat.js';
 import {bestSet,exchange} from './cards.js';
@@ -121,7 +122,7 @@ function maybeExchange(c){
  return false;
 }
 // One bounded, synchronous action; the interface controls pacing between actions.
-export function aiStep(map,s,rng=Math.random){
+export function aiStep(map,s,rng=Math.random,decision){
  if(s.phase==='finished'||s.players[s.turn].type!=='ai')return false;
  const c=context(map,s),player=s.players[s.turn];
  if(s.phase==='draft'){claim(s,draftChoice(c,rng));return true;}
@@ -137,7 +138,8 @@ export function aiStep(map,s,rng=Math.random){
  if(c.objective)player.goal=c.objective.id;
  else if(!player.goal||c.held[player.goal]===c.p)chooseGoal(c);
  if(!s.aiTurn.commitmentChecked){s.aiTurn.commitmentChecked=true;const p=commitment(c);player.commitment=p?{region:p.region,i:p.i,j:p.j}:null;}
- if(!s.aiTurn.cardChecked){s.aiTurn.cardChecked=true;if(maybeExchange(c))return true;}
+ if(!s.aiTurn.cardChecked){s.aiTurn.cardChecked=true;if(maybeExchange(c)||awarenessEnabled(s))return true;}
+ if(awarenessEnabled(s))return awarenessStep(map,s,rng,decision);
  if(s.reinforcements>0){
  const plan=reinforcementPlan(map,s,c);
  if(!plan)throw Error('No legal reinforcement investment');
@@ -153,6 +155,7 @@ export function aiStep(map,s,rng=Math.random){
  return true;
  }beginAttack(s);return true;
  }
+ if(awarenessEnabled(s)&&['attack','fortify'].includes(s.phase))return awarenessStep(map,s,rng,decision);
  if(s.phase==='attack'){
  if(s.pendingAdvance){
  const m=chooseAdvance(map,s,c),inherited=inheritPurpose(s,m.a,m.b);

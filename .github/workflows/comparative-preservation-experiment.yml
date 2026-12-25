@@ -1,0 +1,27 @@
+name: Alpha 34B comparative preservation isolation
+on:
+  push:
+    branches: [dev]
+    paths: ['tools/comparative-preservation-experiment.mjs','tools/comparative-preservation-audit.mjs','.github/workflows/comparative-preservation-experiment.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    strategy:
+      fail-fast: false
+      matrix:
+        policy: [baseline, A1, B, A1B]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - if: matrix.policy == 'A1' || matrix.policy == 'A1B'
+        run: node tools/military-utility-experiment.mjs route
+      - if: matrix.policy == 'B' || matrix.policy == 'A1B'
+        run: node tools/comparative-preservation-experiment.mjs
+      - run: node tools/military-utility-audit.mjs
+      - run: node tools/comparative-preservation-audit.mjs
+      - run: node --test tests/movement-planner.test.js tests/reinforcement-planner.test.js tests/attack-planner.test.js

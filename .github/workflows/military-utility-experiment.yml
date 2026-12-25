@@ -1,0 +1,25 @@
+name: Alpha 34A military utility isolation
+on:
+  push:
+    branches: [dev]
+    paths: ['tools/military-utility-experiment.mjs','tools/military-utility-audit.mjs','.github/workflows/military-utility-experiment.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    strategy:
+      fail-fast: false
+      matrix:
+        policy: [baseline, route, route-strong]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Isolated intervention
+        if: matrix.policy != 'baseline'
+        run: node tools/military-utility-experiment.mjs ${{ matrix.policy }}
+      - run: node tools/military-utility-audit.mjs
+      - run: node --test tests/movement-planner.test.js tests/reinforcement-planner.test.js tests/attack-planner.test.js

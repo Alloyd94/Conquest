@@ -1,0 +1,6 @@
+import {performance} from 'node:perf_hooks';import {compileTopology,assessResponsibility} from './force-responsibility.mjs';
+const results=[];for(const size of [42,120,240,480])for(const army of [40,4000]){
+ const ids=Array.from({length:size},(_,i)=>String(i)),edges=[];for(let i=0;i<size;i++)for(const k of [1,3])edges.push([ids[i],ids[(i+k)%size]]);
+ const g=compileTopology({territories:ids.map(id=>({id,region:'r'})),regions:[{id:'r',bonus:1}],edges});const s={territories:Object.fromEntries(ids.map((id,i)=>[id,{owner:i%3===0?1:0,troops:i===1?army:10}]))};
+ for(let i=0;i<500;i++)assessResponsibility(g,s,0,'1');const times=[];const start=process.memoryUsage().heapUsed;let work;for(let i=0;i<3000;i++){const t=performance.now();work=assessResponsibility(g,s,0,'1').edgeVisits;times.push(performance.now()-t);}const heapDelta=process.memoryUsage().heapUsed-start;times.sort((a,b)=>a-b);results.push({size,army,iterations:times.length,meanMs:times.reduce((a,b)=>a+b,0)/times.length,p95Ms:times[Math.floor(times.length*.95)],maxMs:times.at(-1),edgeVisits:work,heapDeltaBytes:heapDelta});}
+console.log(JSON.stringify({node:process.version,notes:'Synthetic graphs; cached topology; heap delta includes GC noise; not whole AI turn or browser benchmark.',results},null,2));

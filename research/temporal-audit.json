@@ -1,0 +1,1514 @@
+[
+  {
+    "scenario": "contested",
+    "seed": 17,
+    "ms": 51.62411,
+    "rolls": 4311,
+    "complete": true,
+    "reports": [
+      {
+        "policy": "hold",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 639,
+            "meanValue": 35.50061274509804,
+            "meanCaptures": 3.625,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 28.75,
+            "meanIncome": 17.4375,
+            "meanDeployments": 17.4375,
+            "relativeValue": 43.800612745098036
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 1187,
+            "meanValue": -17.150417780748658,
+            "meanCaptures": 2.1041666666666665,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 5.729166666666667,
+            "meanIncome": 12.395833333333334,
+            "meanDeployments": 6,
+            "relativeValue": -8.85041778074866
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 0,
+            "meanValue": -8.299999999999997,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 27,
+            "meanIncome": 6,
+            "meanDeployments": 6,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "attack-now"
+      },
+      {
+        "policy": "focal",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 717,
+            "meanValue": -8.72843137254902,
+            "meanCaptures": 3.625,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 24.416666666666668,
+            "meanIncome": 14.625,
+            "meanDeployments": 14.625,
+            "relativeValue": 36.6501893939394
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 900,
+            "meanValue": -44.96136920677362,
+            "meanCaptures": 0.10416666666666667,
+            "closureRate": 0.9166666666666666,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 3.9375,
+            "meanIncome": 3.5416666666666665,
+            "meanDeployments": 3.25,
+            "relativeValue": 0.4172515597147992
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 868,
+            "meanValue": -45.37862076648842,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 4.625,
+            "meanIncome": 3.25,
+            "meanDeployments": 3.25,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "attack-now"
+      }
+    ]
+  },
+  {
+    "scenario": "patient",
+    "seed": 17,
+    "ms": 26.226134999999985,
+    "rolls": 970,
+    "complete": true,
+    "reports": [
+      {
+        "policy": "hold",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 141,
+            "meanValue": -4.4194876508295575,
+            "meanCaptures": 0.14583333333333334,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 87.77083333333333,
+            "meanIncome": 6.4375,
+            "meanDeployments": 6.4375,
+            "relativeValue": 2.5997431184012116
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 254,
+            "meanValue": 4.9268123114630455,
+            "meanCaptures": 0.8958333333333334,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 85.9375,
+            "meanIncome": 8.6875,
+            "meanDeployments": 6,
+            "relativeValue": 11.946043080693816
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 0,
+            "meanValue": -7.019230769230769,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 90,
+            "meanIncome": 6,
+            "meanDeployments": 6,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "prepare"
+      },
+      {
+        "policy": "focal",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 213,
+            "meanValue": -13.748859351432882,
+            "meanCaptures": 0.14583333333333334,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 83.58333333333333,
+            "meanIncome": 3.4375,
+            "meanDeployments": 3.4375,
+            "relativeValue": -0.8131127450980387
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 181,
+            "meanValue": -12.935746606334844,
+            "meanCaptures": 0,
+            "closureRate": 1,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 83,
+            "meanIncome": 3,
+            "meanDeployments": 3,
+            "relativeValue": 0
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 181,
+            "meanValue": -12.935746606334844,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 83,
+            "meanIncome": 3,
+            "meanDeployments": 3,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "hold"
+      }
+    ]
+  },
+  {
+    "scenario": "small",
+    "seed": 17,
+    "ms": 30.386206000000016,
+    "rolls": 2107,
+    "complete": true,
+    "reports": [
+      {
+        "policy": "hold",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 348,
+            "meanValue": -18.97254901960784,
+            "meanCaptures": 1.25,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 12.791666666666666,
+            "meanIncome": 9.541666666666666,
+            "meanDeployments": 9.541666666666666,
+            "relativeValue": 3.7274509803921774
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 689,
+            "meanValue": -28.44822303921568,
+            "meanCaptures": 0.2708333333333333,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 2.3333333333333335,
+            "meanIncome": 6.8125,
+            "meanDeployments": 6,
+            "relativeValue": -5.748223039215663
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 0,
+            "meanValue": -22.700000000000017,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 15,
+            "meanIncome": 6,
+            "meanDeployments": 6,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "attack-now"
+      },
+      {
+        "policy": "focal",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 416,
+            "meanValue": -83.61470588235294,
+            "meanCaptures": 1.25,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 9.145833333333334,
+            "meanIncome": 6.895833333333333,
+            "meanDeployments": 6.895833333333333,
+            "relativeValue": -17.575980392156893
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 327,
+            "meanValue": -66.03872549019604,
+            "meanCaptures": 0,
+            "closureRate": 1,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 4,
+            "meanIncome": 3,
+            "meanDeployments": 3,
+            "relativeValue": 0
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 327,
+            "meanValue": -66.03872549019604,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 4,
+            "meanIncome": 3,
+            "meanDeployments": 3,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "hold"
+      }
+    ]
+  },
+  {
+    "scenario": "multiplayer",
+    "seed": 17,
+    "ms": 74.43240499999999,
+    "rolls": 16354,
+    "complete": true,
+    "reports": [
+      {
+        "policy": "hold",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 890,
+            "meanValue": 3.0316992411225656,
+            "meanCaptures": 1,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 92.89583333333333,
+            "meanIncome": 9,
+            "meanDeployments": 9,
+            "relativeValue": 7.527575529782359
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 1294,
+            "meanValue": -20.39064397193584,
+            "meanCaptures": 1,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 79.97916666666667,
+            "meanIncome": 9,
+            "meanDeployments": 4,
+            "relativeValue": -15.894767683276047
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 0,
+            "meanValue": -4.495876288659793,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 104,
+            "meanIncome": 4,
+            "meanDeployments": 4,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "attack-now"
+      },
+      {
+        "policy": "focal",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 2795,
+            "meanValue": -23.088943537609765,
+            "meanCaptures": 1,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 46.25,
+            "meanIncome": 5.270833333333333,
+            "meanDeployments": 5.270833333333333,
+            "relativeValue": 10.868596076746854
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 2687,
+            "meanValue": -38.5990871993127,
+            "meanCaptures": 0.3958333333333333,
+            "closureRate": 0.6041666666666666,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 43.25,
+            "meanIncome": 5.375,
+            "meanDeployments": 3.3958333333333335,
+            "relativeValue": -4.641547584956079
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 2664,
+            "meanValue": -33.95753961435662,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 43.333333333333336,
+            "meanIncome": 3.3958333333333335,
+            "meanDeployments": 3.3958333333333335,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "attack-now"
+      },
+      {
+        "policy": "third-party",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 2302,
+            "meanValue": -49.92086089633449,
+            "meanCaptures": 1,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 92.89583333333333,
+            "meanIncome": 9,
+            "meanDeployments": 9,
+            "relativeValue": -66.28141979285988
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 2310,
+            "meanValue": -78.36794613879347,
+            "meanCaptures": 1,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 87.72916666666667,
+            "meanIncome": 9,
+            "meanDeployments": 4,
+            "relativeValue": -94.72850503531888
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 1412,
+            "meanValue": 16.360558896525397,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 104,
+            "meanIncome": 4,
+            "meanDeployments": 4,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "hold"
+      }
+    ]
+  },
+  {
+    "scenario": "contested",
+    "seed": 1701,
+    "ms": 18.236992999999984,
+    "rolls": 4520,
+    "complete": true,
+    "reports": [
+      {
+        "policy": "hold",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 684,
+            "meanValue": 25.286681149732615,
+            "meanCaptures": 3.4375,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 25.895833333333332,
+            "meanIncome": 16.708333333333332,
+            "meanDeployments": 16.708333333333332,
+            "relativeValue": 33.58668114973261
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 1202,
+            "meanValue": -19.162951203208554,
+            "meanCaptures": 2.0208333333333335,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 5.25,
+            "meanIncome": 12.1875,
+            "meanDeployments": 6,
+            "relativeValue": -10.862951203208556
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 0,
+            "meanValue": -8.299999999999997,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 27,
+            "meanIncome": 6,
+            "meanDeployments": 6,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "attack-now"
+      },
+      {
+        "policy": "focal",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 761,
+            "meanValue": -20.90574309269162,
+            "meanCaptures": 3.4375,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 21.958333333333332,
+            "meanIncome": 13.916666666666666,
+            "meanDeployments": 13.916666666666666,
+            "relativeValue": 17.7633745543672
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 962,
+            "meanValue": -37.662004233511574,
+            "meanCaptures": 0.1875,
+            "closureRate": 0.875,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 3.9583333333333335,
+            "meanIncome": 3.9375,
+            "meanDeployments": 3.375,
+            "relativeValue": 1.0071134135472448
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 911,
+            "meanValue": -38.66911764705882,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 4.895833333333333,
+            "meanIncome": 3.375,
+            "meanDeployments": 3.375,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "attack-now"
+      }
+    ]
+  },
+  {
+    "scenario": "patient",
+    "seed": 1701,
+    "ms": 12.141630999999961,
+    "rolls": 1031,
+    "complete": true,
+    "reports": [
+      {
+        "policy": "hold",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 144,
+            "meanValue": -5.221266968325787,
+            "meanCaptures": 0.10416666666666667,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 87.54166666666667,
+            "meanIncome": 6.3125,
+            "meanDeployments": 6.3125,
+            "relativeValue": 1.7979638009049825
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 276,
+            "meanValue": 0.6163414404223233,
+            "meanCaptures": 0.6666666666666666,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 84.625,
+            "meanIncome": 8,
+            "meanDeployments": 6,
+            "relativeValue": 7.635572209653093
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 0,
+            "meanValue": -7.019230769230769,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 90,
+            "meanIncome": 6,
+            "meanDeployments": 6,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "prepare"
+      },
+      {
+        "policy": "focal",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 217,
+            "meanValue": -13.490356334841628,
+            "meanCaptures": 0.10416666666666667,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 83.41666666666667,
+            "meanIncome": 3.3125,
+            "meanDeployments": 3.3125,
+            "relativeValue": -0.9563254147812952
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 197,
+            "meanValue": -12.534030920060333,
+            "meanCaptures": 0,
+            "closureRate": 1,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 83,
+            "meanIncome": 3,
+            "meanDeployments": 3,
+            "relativeValue": 0
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 197,
+            "meanValue": -12.534030920060333,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 83,
+            "meanIncome": 3,
+            "meanDeployments": 3,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "hold"
+      }
+    ]
+  },
+  {
+    "scenario": "small",
+    "seed": 1701,
+    "ms": 13.379500000000007,
+    "rolls": 2149,
+    "complete": true,
+    "reports": [
+      {
+        "policy": "hold",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 322,
+            "meanValue": -27.7234681372549,
+            "meanCaptures": 0.8125,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 11.229166666666666,
+            "meanIncome": 8.416666666666666,
+            "meanDeployments": 8.416666666666666,
+            "relativeValue": -5.023468137254884
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 662,
+            "meanValue": -32.441789215686285,
+            "meanCaptures": 0.08333333333333333,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 2.0833333333333335,
+            "meanIncome": 6.25,
+            "meanDeployments": 6,
+            "relativeValue": -9.741789215686268
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 0,
+            "meanValue": -22.700000000000017,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 15,
+            "meanIncome": 6,
+            "meanDeployments": 6,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "hold"
+      },
+      {
+        "policy": "focal",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 393,
+            "meanValue": -92.99172794117645,
+            "meanCaptures": 0.8125,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 7.4375,
+            "meanIncome": 5.625,
+            "meanDeployments": 5.625,
+            "relativeValue": -34.86746323529412
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 386,
+            "meanValue": -58.12426470588233,
+            "meanCaptures": 0,
+            "closureRate": 1,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 4,
+            "meanIncome": 3,
+            "meanDeployments": 3,
+            "relativeValue": 0
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 386,
+            "meanValue": -58.12426470588233,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 4,
+            "meanIncome": 3,
+            "meanDeployments": 3,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "hold"
+      }
+    ]
+  },
+  {
+    "scenario": "multiplayer",
+    "seed": 1701,
+    "ms": 47.49926700000003,
+    "rolls": 16528,
+    "complete": true,
+    "reports": [
+      {
+        "policy": "hold",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 934,
+            "meanValue": 0.6826442583046965,
+            "meanCaptures": 1,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 91.10416666666667,
+            "meanIncome": 9,
+            "meanDeployments": 9,
+            "relativeValue": 5.1785205469644895
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 1352,
+            "meanValue": -25.91575672966781,
+            "meanCaptures": 1,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 77.54166666666667,
+            "meanIncome": 9,
+            "meanDeployments": 4,
+            "relativeValue": -21.419880441008015
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 0,
+            "meanValue": -4.495876288659793,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 104,
+            "meanIncome": 4,
+            "meanDeployments": 4,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "attack-now"
+      },
+      {
+        "policy": "focal",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 2842,
+            "meanValue": -22.074212008400142,
+            "meanCaptures": 1,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 46.666666666666664,
+            "meanIncome": 5.729166666666667,
+            "meanDeployments": 5.729166666666667,
+            "relativeValue": 8.759582856051932
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 2683,
+            "meanValue": -34.32301808896524,
+            "meanCaptures": 0.5,
+            "closureRate": 0.5,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 45.458333333333336,
+            "meanIncome": 6,
+            "meanDeployments": 3.5,
+            "relativeValue": -3.489223224513168
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 2647,
+            "meanValue": -30.833794864452074,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 45.708333333333336,
+            "meanIncome": 3.5,
+            "meanDeployments": 3.5,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "attack-now"
+      },
+      {
+        "policy": "third-party",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 2333,
+            "meanValue": -51.41489726517753,
+            "meanCaptures": 1,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 91.10416666666667,
+            "meanIncome": 9,
+            "meanDeployments": 9,
+            "relativeValue": -67.3913126431844
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 2338,
+            "meanValue": -78.38609917907598,
+            "meanCaptures": 1,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 85.95833333333333,
+            "meanIncome": 9,
+            "meanDeployments": 4,
+            "relativeValue": -94.36251455708286
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 1399,
+            "meanValue": 15.976415378006877,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 104,
+            "meanIncome": 4,
+            "meanDeployments": 4,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "hold"
+      }
+    ]
+  },
+  {
+    "scenario": "contested",
+    "seed": 9001,
+    "ms": 17.746512999999993,
+    "rolls": 4320,
+    "complete": true,
+    "reports": [
+      {
+        "policy": "hold",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 628,
+            "meanValue": 45.57238747771836,
+            "meanCaptures": 3.9375,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 31.270833333333332,
+            "meanIncome": 18.6875,
+            "meanDeployments": 18.6875,
+            "relativeValue": 53.872387477718355
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 1198,
+            "meanValue": -21.81517379679144,
+            "meanCaptures": 1.8333333333333333,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 4.604166666666667,
+            "meanIncome": 11.416666666666666,
+            "meanDeployments": 6,
+            "relativeValue": -13.515173796791444
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 0,
+            "meanValue": -8.299999999999997,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 27,
+            "meanIncome": 6,
+            "meanDeployments": 6,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "attack-now"
+      },
+      {
+        "policy": "focal",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 725,
+            "meanValue": 6.935355392156861,
+            "meanCaptures": 3.9375,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 26.770833333333332,
+            "meanIncome": 15.666666666666666,
+            "meanDeployments": 15.666666666666666,
+            "relativeValue": 52.093148395721926
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 898,
+            "meanValue": -44.82997994652407,
+            "meanCaptures": 0.0625,
+            "closureRate": 0.9375,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 3.9375,
+            "meanIncome": 3.375,
+            "meanDeployments": 3.1875,
+            "relativeValue": 0.3278130570409985
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 871,
+            "meanValue": -45.15779300356507,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 4.5,
+            "meanIncome": 3.1875,
+            "meanDeployments": 3.1875,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "attack-now"
+      }
+    ]
+  },
+  {
+    "scenario": "patient",
+    "seed": 9001,
+    "ms": 17.851833,
+    "rolls": 1045,
+    "complete": true,
+    "reports": [
+      {
+        "policy": "hold",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 154,
+            "meanValue": -3.7064291101055766,
+            "meanCaptures": 0.16666666666666666,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 87.91666666666667,
+            "meanIncome": 6.5,
+            "meanDeployments": 6.5,
+            "relativeValue": 3.3128016591251925
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 255,
+            "meanValue": 1.8291030354449467,
+            "meanCaptures": 0.75,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 85.4375,
+            "meanIncome": 8.25,
+            "meanDeployments": 6,
+            "relativeValue": 8.848333804675717
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 0,
+            "meanValue": -7.019230769230769,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 90,
+            "meanIncome": 6,
+            "meanDeployments": 6,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "prepare"
+      },
+      {
+        "policy": "focal",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 238,
+            "meanValue": -13.189437217194572,
+            "meanCaptures": 0.16666666666666666,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 83.66666666666667,
+            "meanIncome": 3.5,
+            "meanDeployments": 3.5,
+            "relativeValue": -0.5922935520361996
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 199,
+            "meanValue": -12.597143665158372,
+            "meanCaptures": 0,
+            "closureRate": 1,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 83,
+            "meanIncome": 3,
+            "meanDeployments": 3,
+            "relativeValue": 0
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 199,
+            "meanValue": -12.597143665158372,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 83,
+            "meanIncome": 3,
+            "meanDeployments": 3,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "hold"
+      }
+    ]
+  },
+  {
+    "scenario": "small",
+    "seed": 9001,
+    "ms": 19.855156000000022,
+    "rolls": 2202,
+    "complete": true,
+    "reports": [
+      {
+        "policy": "hold",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 366,
+            "meanValue": -12.755024509803924,
+            "meanCaptures": 1.4583333333333333,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 13.645833333333334,
+            "meanIncome": 10.166666666666666,
+            "meanDeployments": 10.166666666666666,
+            "relativeValue": 9.944975490196093
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 663,
+            "meanValue": -32.46458333333333,
+            "meanCaptures": 0.125,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 2.125,
+            "meanIncome": 6.375,
+            "meanDeployments": 6,
+            "relativeValue": -9.764583333333313
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 0,
+            "meanValue": -22.700000000000017,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 15,
+            "meanIncome": 6,
+            "meanDeployments": 6,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "attack-now"
+      },
+      {
+        "policy": "focal",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 439,
+            "meanValue": -78.27708333333331,
+            "meanCaptures": 1.4583333333333333,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 10,
+            "meanIncome": 7.541666666666667,
+            "meanDeployments": 7.541666666666667,
+            "relativeValue": -17.0031862745098
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 367,
+            "meanValue": -61.27389705882351,
+            "meanCaptures": 0,
+            "closureRate": 1,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 4,
+            "meanIncome": 3,
+            "meanDeployments": 3,
+            "relativeValue": 0
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 367,
+            "meanValue": -61.27389705882351,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 4,
+            "meanIncome": 3,
+            "meanDeployments": 3,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "hold"
+      }
+    ]
+  },
+  {
+    "scenario": "multiplayer",
+    "seed": 9001,
+    "ms": 43.383407999999974,
+    "rolls": 16650,
+    "complete": true,
+    "reports": [
+      {
+        "policy": "hold",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 863,
+            "meanValue": 3.683551689576174,
+            "meanCaptures": 1,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 93.83333333333333,
+            "meanIncome": 9,
+            "meanDeployments": 9,
+            "relativeValue": 8.179427978235967
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 1339,
+            "meanValue": -23.986004796678117,
+            "meanCaptures": 1,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 78.10416666666667,
+            "meanIncome": 9,
+            "meanDeployments": 4,
+            "relativeValue": -19.490128508018323
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 0,
+            "meanValue": -4.495876288659793,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 104,
+            "meanIncome": 4,
+            "meanDeployments": 4,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "attack-now"
+      },
+      {
+        "policy": "focal",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 2813,
+            "meanValue": -21.893806557846506,
+            "meanCaptures": 1,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 48.541666666666664,
+            "meanIncome": 6.395833333333333,
+            "meanDeployments": 6.395833333333333,
+            "relativeValue": 8.470523100420017
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 2753,
+            "meanValue": -37.19597794959909,
+            "meanCaptures": 0.5416666666666666,
+            "closureRate": 0.4583333333333333,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 44.458333333333336,
+            "meanIncome": 6.25,
+            "meanDeployments": 3.5416666666666665,
+            "relativeValue": -6.8316482913325665
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 2721,
+            "meanValue": -30.364329658266524,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 44.583333333333336,
+            "meanIncome": 3.5416666666666665,
+            "meanDeployments": 3.5416666666666665,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "attack-now"
+      },
+      {
+        "policy": "third-party",
+        "results": [
+          {
+            "action": "attack-now",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 2323,
+            "meanValue": -44.75823549064528,
+            "meanCaptures": 1,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 93.83333333333333,
+            "meanIncome": 9,
+            "meanDeployments": 9,
+            "relativeValue": -62.04895642420772
+          },
+          {
+            "action": "prepare",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 2378,
+            "meanValue": -79.50701758781976,
+            "meanCaptures": 1,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 86.72916666666667,
+            "meanIncome": 9,
+            "meanDeployments": 4,
+            "relativeValue": -96.79773852138219
+          },
+          {
+            "action": "hold",
+            "status": "sampled",
+            "samples": 48,
+            "rolls": 1460,
+            "meanValue": 17.29072093356243,
+            "meanCaptures": 0,
+            "closureRate": 0,
+            "winRate": 0,
+            "eliminationRate": 0,
+            "meanTroops": 104,
+            "meanIncome": 4,
+            "meanDeployments": 4,
+            "relativeValue": 0
+          }
+        ],
+        "terminal": false,
+        "preferred": "hold"
+      }
+    ]
+  }
+]

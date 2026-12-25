@@ -1,0 +1,21 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {expedition} from './lifecycle-fixture.mjs';import {createOutcomeContext} from './unified-outcomes.mjs';import {assessUrgency} from './strategic-urgency.mjs';
+function fixture(army=20){const f=expedition({army});return {ctx:createOutcomeContext(f.map,f.state),route:f.a};}
+const run=(allocations,opts={})=>{const {ctx,route}=fixture();return assessUrgency(ctx,route,[{label:'test',cycles:[{allocations,...opts}]}]);};
+const step=r=>r.rows[0].steps[0];
+test('friendly concentration improves opportunity',()=>assert.equal(step(run({base:6})).trend,'improving'));
+test('enemy concentration deteriorates opportunity',()=>assert.equal(step(run({a:17})).trend,'deteriorating'));
+test('unchanged route reuses estimate',()=>{const r=run({home:6,x:17});assert.equal(step(r).trend,'unchanged');assert.equal(r.uniqueEstimates,1);});
+test('unallocated income explicit',()=>assert.deepEqual(step(run({base:2,a:5})).unallocated,[{id:0,troops:4},{id:1,troops:12}]));
+test('income gap persists even when local odds unchanged',()=>{const g=step(run({})).relativeGrowth[0];assert.equal(g.troopGapAfter-g.troopGapNow,-11);});
+test('conditional closure does not fabricate a combat probability',()=>{const s=step(run({},{routeClosed:true}));assert.equal(s.trend,'route-closed');assert.equal(s.estimate,null);assert.equal(s.arrivalDelta,null);});
+test('closure persists and cumulative deployments remain visible',()=>{const {ctx,route}=fixture();const r=assessUrgency(ctx,route,[{label:'x',cycles:[{allocations:{base:6},routeClosed:true},{allocations:{base:6}}]}]);assert.equal(r.rows[0].steps[1].trend,'route-closed');assert.equal(r.rows[0].steps[1].army,32);});
+test('rejects overspending or unknown territory',()=>{assert.throws(()=>run({base:7}),/exceeds/);assert.throws(()=>run({bogus:1}),/allocation/);});
+test('rejects impossible route',()=>{const {ctx,route}=fixture();assert.throws(()=>assessUrgency(ctx,{...route,path:['d']},[{label:'x',cycles:[{allocations:{}}]}]),/route/);});
+test('no board mutation or RNG consumption',()=>{const {ctx,route}=fixture();const before=JSON.stringify(ctx.before);const sc=[{label:'x',cycles:[{allocations:{base:6,a:17}}]}];assert.deepEqual(assessUrgency(ctx,route,sc),assessUrgency(ctx,route,sc));assert.equal(JSON.stringify(ctx.before),before);});
+test('large sampled identical route is unchanged, not false urgency',()=>{const {ctx,route}=fixture(4000);const r=assessUrgency(ctx,route,[{label:'x',cycles:[{allocations:{}}]}],{samples:32});assert.equal(step(r).trend,'unchanged');});
+test('bounded horizon',()=>{const {ctx,route}=fixture();assert.throws(()=>assessUrgency(ctx,route,[{label:'x',cycles:Array.from({length:4},()=>({allocations:{}}))}]),/horizon/);});
+test('budget exhaustion reports unresolved without inventing zero odds',()=>{const {ctx,route}=fixture();const r=assessUrgency(ctx,route,[{label:'x',cycles:[{allocations:{base:6}},{allocations:{base:6}}]}],{maxEstimates:1});assert.equal(r.uniqueEstimates,1);assert.equal(r.budgetSkipped,2);assert.equal(step(r).trend,'unresolved');assert.equal(step(r).arrivalDelta,null);});
+test('local improvement and strategic deterioration can coexist',()=>{const s=step(run({base:6,x:17}));assert.equal(s.trend,'improving');assert.equal(s.relativeGrowth[0].incomeGap,-11);});
+test('changing economic conditions does not invent local reinforcements',()=>{const f=expedition({army:20});f.map.regions.find(r=>r.id==='home').bonus=20;const ctx=createOutcomeContext(f.map,f.state);const r=assessUrgency(ctx,f.a,[{label:'x',cycles:[{allocations:{}}]}]);assert.equal(step(r).trend,'unchanged');assert.equal(step(r).relativeGrowth[0].incomeGap,7);});
+test('large contested estimates retain uncertainty',()=>{const f=expedition({army:4000});f.state.territories.a.troops=4600;const ctx=createOutcomeContext(f.map,f.state);const r=assessUrgency(ctx,f.a,[{label:'x',cycles:[{allocations:{base:1,a:1}}]}],{samples:32});assert.equal(step(r).trend,'uncertain');assert.ok(step(r).deltaInterval[0]<=0&&step(r).deltaInterval[1]>=0);});

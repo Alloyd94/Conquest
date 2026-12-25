@@ -1,0 +1,841 @@
+{
+  "overlap": [
+    {
+      "army": 30,
+      "defenders": [
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "exact": {
+        "arrival": 0.4418632345771296,
+        "completion": 0.5670012720131228,
+        "expectedLoss": 12.213198018091783
+      },
+      "sample": {
+        "method": "sampled-bulk",
+        "samples": 2048,
+        "completion": 0.59375,
+        "arrivalReserve": 3,
+        "arrival": 0.47802734375,
+        "meanArrival": 4.743421052631579,
+        "expectedLoss": 12.01806640625,
+        "expectedCaptures": 14.75927734375,
+        "failed": 0.40625,
+        "reach": [
+          1,
+          0.99951171875,
+          0.99951171875,
+          0.9990234375,
+          0.9990234375,
+          0.998046875,
+          0.99560546875,
+          0.990234375,
+          0.9853515625,
+          0.9736328125,
+          0.94970703125,
+          0.91455078125,
+          0.8671875,
+          0.79541015625,
+          0.69873046875,
+          0.59375
+        ],
+        "distribution": null,
+        "completionInterval": [
+          0.5723229854815283,
+          0.6148259769050227
+        ],
+        "arrivalInterval": [
+          0.45645487531243295,
+          0.4996820866282193
+        ],
+        "screen": {
+          "expectedUnrestrictedLoss": 12.640640786648014,
+          "expectedMargin": -1.6406407866480137,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "work": {
+          "transitions": 40973,
+          "draws": 40973,
+          "bulkRolls": 42881
+        },
+        "elapsedMs": 17.427251000000012
+      },
+      "error": 0.036164109172870385
+    },
+    {
+      "army": 65,
+      "defenders": [
+        75
+      ],
+      "exact": {
+        "arrival": 0.4461932242832403,
+        "completion": 0.4775888306330994,
+        "expectedLoss": 58.95540188524643
+      },
+      "sample": {
+        "method": "sampled-bulk",
+        "samples": 2048,
+        "completion": 0.46435546875,
+        "arrivalReserve": 3,
+        "arrival": 0.4375,
+        "meanArrival": 10.518401682439537,
+        "expectedLoss": 59.11572265625,
+        "expectedCaptures": 0.46435546875,
+        "failed": 0.53564453125,
+        "reach": [
+          0.46435546875
+        ],
+        "distribution": null,
+        "completionInterval": [
+          0.4428426771499306,
+          0.4860017277760163
+        ],
+        "arrivalInterval": [
+          0.41615191156936515,
+          0.4590821135062676
+        ],
+        "screen": {
+          "expectedUnrestrictedLoss": 63.784736673982025,
+          "expectedMargin": -2.7847366739820245,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "work": {
+          "transitions": 27351,
+          "draws": 173620,
+          "bulkRolls": 110279
+        },
+        "elapsedMs": 59.215348000000006
+      },
+      "error": -0.00869322428324032
+    },
+    {
+      "army": 100,
+      "defenders": [
+        115
+      ],
+      "exact": {
+        "arrival": 0.47850351351063286,
+        "completion": 0.5032907322354127,
+        "expectedLoss": 92.2945273614367
+      },
+      "sample": {
+        "method": "sampled-bulk",
+        "samples": 2048,
+        "completion": 0.49951171875,
+        "arrivalReserve": 3,
+        "arrival": 0.46875,
+        "meanArrival": 12.824046920821115,
+        "expectedLoss": 92.59423828125,
+        "expectedCaptures": 0.49951171875,
+        "failed": 0.50048828125,
+        "reach": [
+          0.49951171875
+        ],
+        "distribution": null,
+        "completionInterval": [
+          0.4778781764639957,
+          0.5211470893569077
+        ],
+        "arrivalInterval": [
+          0.44721625642445156,
+          0.4904007561133649
+        ],
+        "screen": {
+          "expectedUnrestrictedLoss": 97.92131157566239,
+          "expectedMargin": -1.9213115756623864,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "work": {
+          "transitions": 30179,
+          "draws": 233047,
+          "bulkRolls": 182927
+        },
+        "elapsedMs": 34.69338800000003
+      },
+      "error": -0.00975351351063286
+    },
+    {
+      "army": 125,
+      "defenders": [
+        60,
+        60
+      ],
+      "exact": {
+        "arrival": 0.877459173765102,
+        "completion": 0.8887977547829431,
+        "expectedLoss": 101.18183336570824
+      },
+      "sample": {
+        "method": "sampled-bulk",
+        "samples": 2048,
+        "completion": 0.8876953125,
+        "arrivalReserve": 3,
+        "arrival": 0.87646484375,
+        "meanArrival": 25.397689768976896,
+        "expectedLoss": 100.45458984375,
+        "expectedCaptures": 1.8876953125,
+        "failed": 0.1123046875,
+        "reach": [
+          1,
+          0.8876953125
+        ],
+        "distribution": null,
+        "completionInterval": [
+          0.8732884268661287,
+          0.9006505113365875
+        ],
+        "arrivalInterval": [
+          0.8615049276254796,
+          0.8900151244580143
+        ],
+        "screen": {
+          "expectedUnrestrictedLoss": 101.96704217170377,
+          "expectedMargin": 18.032957828296233,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "work": {
+          "transitions": 50354,
+          "draws": 298799,
+          "bulkRolls": 187769
+        },
+        "elapsedMs": 11.05926199999999
+      },
+      "error": -0.000994330015101963
+    },
+    {
+      "army": 200,
+      "defenders": [
+        230
+      ],
+      "exact": {
+        "arrival": 0.5190580214323485,
+        "completion": 0.5367408856376509,
+        "expectedLoss": 188.703985846565
+      },
+      "sample": {
+        "method": "sampled-bulk",
+        "samples": 2048,
+        "completion": 0.53759765625,
+        "arrivalReserve": 3,
+        "arrival": 0.5244140625,
+        "meanArrival": 18.747502270663034,
+        "expectedLoss": 188.92138671875,
+        "expectedCaptures": 0.53759765625,
+        "failed": 0.46240234375,
+        "reach": [
+          0.53759765625
+        ],
+        "distribution": null,
+        "completionInterval": [
+          0.5159539352829795,
+          0.5591005965074601
+        ],
+        "arrivalInterval": [
+          0.5027596450766086,
+          0.5459770638782223
+        ],
+        "screen": {
+          "expectedUnrestrictedLoss": 196.06396441799342,
+          "expectedMargin": -0.06396441799341801,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "work": {
+          "transitions": 31810,
+          "draws": 357323,
+          "bulkRolls": 398138
+        },
+        "elapsedMs": 15.550085000000024
+      },
+      "error": 0.005356041067651529
+    },
+    {
+      "army": 256,
+      "defenders": [
+        300
+      ],
+      "exact": {
+        "arrival": 0.4570754734909765,
+        "completion": 0.4726118745283093,
+        "expectedLoss": 245.43759425910753
+      },
+      "sample": {
+        "method": "sampled-bulk",
+        "samples": 2048,
+        "completion": 0.4736328125,
+        "arrivalReserve": 3,
+        "arrival": 0.45751953125,
+        "meanArrival": 19.65154639175258,
+        "expectedLoss": 245.6923828125,
+        "expectedCaptures": 0.4736328125,
+        "failed": 0.5263671875,
+        "reach": [
+          0.4736328125
+        ],
+        "distribution": null,
+        "completionInterval": [
+          0.4520777567654653,
+          0.49528659756331733
+        ],
+        "arrivalInterval": [
+          0.4360426738621378,
+          0.4791554525564564
+        ],
+        "screen": {
+          "expectedUnrestrictedLoss": 255.80297049593406,
+          "expectedMargin": -3.802970495934062,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "work": {
+          "transitions": 32482,
+          "draws": 413238,
+          "bulkRolls": 524327
+        },
+        "elapsedMs": 16.076729999999998
+      },
+      "error": 0.0004440577590235084
+    }
+  ],
+  "engine": [
+    {
+      "army": 500,
+      "defenders": [
+        575
+      ],
+      "sample": {
+        "method": "sampled-bulk",
+        "samples": 1024,
+        "completion": 0.603515625,
+        "arrivalReserve": 3,
+        "arrival": 0.591796875,
+        "meanArrival": 30.78640776699029,
+        "expectedLoss": 480.419921875,
+        "expectedCaptures": 0.603515625,
+        "failed": 0.396484375,
+        "reach": [
+          0.603515625
+        ],
+        "distribution": null,
+        "completionInterval": [
+          0.573221345023246,
+          0.6330361455465943
+        ],
+        "arrivalInterval": [
+          0.5614042529130345,
+          0.6215033330639934
+        ],
+        "screen": {
+          "expectedUnrestrictedLoss": 490.4919229449866,
+          "expectedMargin": 5.508077055013416,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "work": {
+          "transitions": 16990,
+          "draws": 279629,
+          "bulkRolls": 524031
+        },
+        "elapsedMs": 15.463664999999992
+      },
+      "actual": {
+        "trials": 600,
+        "completion": 0.5683333333333334,
+        "arrival": 0.555,
+        "arrivalInterval": [
+          0.5150104352377518,
+          0.5942897776507412
+        ],
+        "expectedLoss": 482.42,
+        "rolls": 313395,
+        "elapsedMs": 547.246576
+      },
+      "error": 0.03679687499999995
+    },
+    {
+      "army": 1000,
+      "defenders": [
+        1150
+      ],
+      "sample": {
+        "method": "sampled-bulk",
+        "samples": 1024,
+        "completion": 0.6435546875,
+        "arrivalReserve": 3,
+        "arrival": 0.634765625,
+        "meanArrival": 46.40212443095599,
+        "expectedLoss": 969.1376953125,
+        "expectedCaptures": 0.6435546875,
+        "failed": 0.3564453125,
+        "reach": [
+          0.6435546875
+        ],
+        "distribution": null,
+        "completionInterval": [
+          0.6137330390907766,
+          0.6723032921711715
+        ],
+        "arrivalInterval": [
+          0.6048217270420088,
+          0.6637021757753302
+        ],
+        "screen": {
+          "expectedUnrestrictedLoss": 981.2051871566418,
+          "expectedMargin": 14.794812843358159,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "work": {
+          "transitions": 18095,
+          "draws": 369674,
+          "bulkRolls": 1067096
+        },
+        "elapsedMs": 14.424264999999991
+      },
+      "actual": {
+        "trials": 600,
+        "completion": 0.625,
+        "arrival": 0.6233333333333333,
+        "arrivalInterval": [
+          0.5838929047691064,
+          0.6612045423141808
+        ],
+        "expectedLoss": 970.5383333333333,
+        "rolls": 632151,
+        "elapsedMs": 718.756803
+      },
+      "error": 0.011432291666666705
+    },
+    {
+      "army": 4000,
+      "defenders": [
+        4600
+      ],
+      "sample": {
+        "method": "sampled-bulk",
+        "samples": 1024,
+        "completion": 0.775390625,
+        "arrivalReserve": 3,
+        "arrival": 0.7744140625,
+        "meanArrival": 117.51133501259446,
+        "expectedLoss": 3907.8828125,
+        "expectedCaptures": 0.775390625,
+        "failed": 0.224609375,
+        "reach": [
+          0.775390625
+        ],
+        "distribution": null,
+        "completionInterval": [
+          0.7488277609552468,
+          0.7998949969758372
+        ],
+        "arrivalInterval": [
+          0.7478157301904185,
+          0.7989612023579313
+        ],
+        "screen": {
+          "expectedUnrestrictedLoss": 3925.4847724265737,
+          "expectedMargin": 70.51522757342627,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "work": {
+          "transitions": 19649,
+          "draws": 581933,
+          "bulkRolls": 4338574
+        },
+        "elapsedMs": 23.330617000000075
+      },
+      "actual": {
+        "trials": 600,
+        "completion": 0.755,
+        "arrival": 0.755,
+        "arrivalInterval": [
+          0.7190355577019203,
+          0.7877199747810926
+        ],
+        "expectedLoss": 3917.8816666666667,
+        "rolls": 2550409,
+        "elapsedMs": 3008.440259
+      },
+      "error": 0.019414062499999996
+    },
+    {
+      "army": 4000,
+      "defenders": [
+        4700
+      ],
+      "sample": {
+        "method": "sampled-bulk",
+        "samples": 1024,
+        "completion": 0.451171875,
+        "arrivalReserve": 3,
+        "arrival": 0.4482421875,
+        "meanArrival": 75.33766233766234,
+        "expectedLoss": 3965.009765625,
+        "expectedCaptures": 0.451171875,
+        "failed": 0.548828125,
+        "reach": [
+          0.451171875
+        ],
+        "distribution": null,
+        "completionInterval": [
+          0.42093276706543925,
+          0.4817759637978436
+        ],
+        "arrivalInterval": [
+          0.4180320682713692,
+          0.4788391864437106
+        ],
+        "screen": {
+          "expectedUnrestrictedLoss": 4010.8262096807744,
+          "expectedMargin": -14.826209680774355,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "work": {
+          "transitions": 21075,
+          "draws": 606769,
+          "bulkRolls": 4397739
+        },
+        "elapsedMs": 33.18916100000024
+      },
+      "actual": {
+        "trials": 600,
+        "completion": 0.415,
+        "arrival": 0.41333333333333333,
+        "arrivalInterval": [
+          0.3746043320514558,
+          0.4531650294575855
+        ],
+        "expectedLoss": 3970,
+        "rolls": 2584308,
+        "elapsedMs": 3485.63822
+      },
+      "error": 0.03490885416666667
+    },
+    {
+      "army": 4000,
+      "defenders": [
+        1500,
+        1500,
+        1600
+      ],
+      "sample": {
+        "method": "sampled-bulk",
+        "samples": 1024,
+        "completion": 0.7607421875,
+        "arrivalReserve": 3,
+        "arrival": 0.7568359375,
+        "meanArrival": 109.32477535301669,
+        "expectedLoss": 3913.83203125,
+        "expectedCaptures": 2.7607421875,
+        "failed": 0.2392578125,
+        "reach": [
+          1,
+          1,
+          0.7607421875
+        ],
+        "distribution": null,
+        "completionInterval": [
+          0.733667733002676,
+          0.7858676441873931
+        ],
+        "arrivalInterval": [
+          0.7296322636036705,
+          0.7821198120554611
+        ],
+        "screen": {
+          "expectedUnrestrictedLoss": 3925.042089893236,
+          "expectedMargin": 68.95791010676385,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "work": {
+          "transitions": 51310,
+          "draws": 1154717,
+          "bulkRolls": 4324040
+        },
+        "elapsedMs": 64.06400399999984
+      },
+      "actual": {
+        "trials": 600,
+        "completion": 0.755,
+        "arrival": 0.755,
+        "arrivalInterval": [
+          0.7190355577019203,
+          0.7877199747810926
+        ],
+        "expectedLoss": 3911.4866666666667,
+        "rolls": 2548504,
+        "elapsedMs": 2989.031252999999
+      },
+      "error": 0.0018359374999999956
+    },
+    {
+      "army": 4000,
+      "defenders": [
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300
+      ],
+      "sample": {
+        "method": "sampled-bulk",
+        "samples": 1024,
+        "completion": 0.94140625,
+        "arrivalReserve": 3,
+        "arrival": 0.9404296875,
+        "meanArrival": 156.86410788381744,
+        "expectedLoss": 3837.3271484375,
+        "expectedCaptures": 14.94140625,
+        "failed": 0.05859375,
+        "reach": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0.94140625
+        ],
+        "distribution": null,
+        "completionInterval": [
+          0.9253038995713032,
+          0.9542091734246188
+        ],
+        "arrivalInterval": [
+          0.9242204779378209,
+          0.9533467696753668
+        ],
+        "screen": {
+          "expectedUnrestrictedLoss": 3837.0445574390133,
+          "expectedMargin": 144.95544256098674,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "work": {
+          "transitions": 219604,
+          "draws": 2917309,
+          "bulkRolls": 4132004
+        },
+        "elapsedMs": 99.2205529999992
+      },
+      "actual": {
+        "trials": 600,
+        "completion": 0.93,
+        "arrival": 0.9283333333333333,
+        "arrivalInterval": [
+          0.9048557485506733,
+          0.9463610609142566
+        ],
+        "expectedLoss": 3840.74,
+        "rolls": 2505701,
+        "elapsedMs": 2850.9033930000005
+      },
+      "error": 0.012096354166666656
+    }
+  ],
+  "scaling": [
+    {
+      "army": 100,
+      "defenders": [
+        117
+      ],
+      "meanMs": 4.0477783999998795,
+      "meanTransitions": 15192.8,
+      "meanDraws": 117612.2,
+      "meanBulkRolls": 92166.2,
+      "methods": [
+        "sampled-bulk",
+        "sampled-bulk",
+        "sampled-bulk",
+        "sampled-bulk",
+        "sampled-bulk"
+      ]
+    },
+    {
+      "army": 1000,
+      "defenders": [
+        1170
+      ],
+      "meanMs": 15.314707200000338,
+      "meanTransitions": 18599.6,
+      "meanDraws": 376729.2,
+      "meanBulkRolls": 1077426.8,
+      "methods": [
+        "sampled-bulk",
+        "sampled-bulk",
+        "sampled-bulk",
+        "sampled-bulk",
+        "sampled-bulk"
+      ]
+    },
+    {
+      "army": 4000,
+      "defenders": [
+        4680
+      ],
+      "meanMs": 29.397467600000528,
+      "meanTransitions": 20820.2,
+      "meanDraws": 602697.2,
+      "meanBulkRolls": 4389099.6,
+      "methods": [
+        "sampled-bulk",
+        "sampled-bulk",
+        "sampled-bulk",
+        "sampled-bulk",
+        "sampled-bulk"
+      ]
+    },
+    {
+      "army": 10000,
+      "defenders": [
+        11700
+      ],
+      "meanMs": 34.234772000000156,
+      "meanTransitions": 22159.8,
+      "meanDraws": 781391.2,
+      "meanBulkRolls": 11031181.6,
+      "methods": [
+        "sampled-bulk",
+        "sampled-bulk",
+        "sampled-bulk",
+        "sampled-bulk",
+        "sampled-bulk"
+      ]
+    },
+    {
+      "army": 100000,
+      "defenders": [
+        117000
+      ],
+      "meanMs": 60.576654000000055,
+      "meanTransitions": 25488.6,
+      "meanDraws": 1324878.6,
+      "meanBulkRolls": 110868987.4,
+      "methods": [
+        "sampled-bulk",
+        "sampled-bulk",
+        "sampled-bulk",
+        "sampled-bulk",
+        "sampled-bulk"
+      ]
+    },
+    {
+      "army": 1000000,
+      "defenders": [
+        1000000
+      ],
+      "meanMs": 86.43447959999976,
+      "meanTransitions": 24974.4,
+      "meanDraws": 1698650,
+      "meanBulkRolls": 948954914.4,
+      "methods": [
+        "sampled-bulk",
+        "sampled-bulk",
+        "sampled-bulk",
+        "sampled-bulk",
+        "sampled-bulk"
+      ]
+    }
+  ],
+  "seedSensitivity": {
+    "exact": 0.4418632345771296,
+    "samplesPerSeed": 2048,
+    "seeds": [
+      732,
+      733,
+      734,
+      735,
+      736,
+      737,
+      738,
+      739,
+      740,
+      741,
+      742,
+      743,
+      744,
+      745,
+      746,
+      747,
+      748,
+      749,
+      750,
+      751
+    ],
+    "estimates": [
+      0.47802734375,
+      0.45751953125,
+      0.44873046875,
+      0.43115234375,
+      0.4521484375,
+      0.42724609375,
+      0.4384765625,
+      0.42919921875,
+      0.44873046875,
+      0.45361328125,
+      0.4423828125,
+      0.44091796875,
+      0.41650390625,
+      0.4482421875,
+      0.44970703125,
+      0.4482421875,
+      0.4501953125,
+      0.4443359375,
+      0.43603515625,
+      0.44140625
+    ],
+    "mean": 0.444140625
+  }
+}

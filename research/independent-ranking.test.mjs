@@ -1,0 +1,10 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {expedition} from './lifecycle-fixture.mjs';import {multiplayer} from './multifaction-fixture.mjs';import {createOutcomeContext} from './unified-outcomes.mjs';import {rankIndependent} from './independent-ranking.mjs';
+const f=expedition({army:20}),ctx=createOutcomeContext(f.map,f.state),opts={policies:['hold','focal'],seed:17},r=rankIndependent(ctx,opts);
+test('independently finds immediate expedition preferred across policies',()=>{assert.equal(r.status,'conditional-agreement');assert.equal(r.preferred.action,'attack-now');assert.deepEqual(JSON.parse(r.preferred.label),['base','a','b','c','d']);});
+test('same seed and unchanged board',()=>{assert.deepEqual(rankIndependent(ctx,opts),r);assert.deepEqual(ctx.before,f.state);});
+test('common hold benchmark validated for every route',()=>{assert.ok(r.policies.every(p=>p.valid&&p.ranking.filter(x=>x.action==='hold').length===1));});
+test('conflicting policies do not imply hold or force a choice',()=>{const {ctx}=multiplayer({bonus:4});const x=rankIndependent(ctx,{seed:17});assert.equal(x.status,'policy-conflict');assert.equal(x.preferred,null);assert.ok(x.policies.every(p=>p.preferred));});
+test('budget exhaustion is unresolved and bounded',()=>{const x=rankIndependent(ctx,{...opts,maxRolls:12});assert.equal(x.status,'unresolved');assert.equal(x.preferred,null);assert.ok(x.rolls<=12);});
+test('shortlist cap is explicit',()=>{const x=rankIndependent(ctx,{...opts,maxRoutes:2});assert.equal(x.selectedRoutes.length,2);assert.ok(x.omitted>0);});
+test('one troop source is considered for preparation, not immediate action',()=>{const g=expedition({army:1});const x=rankIndependent(createOutcomeContext(g.map,g.state),opts);assert.ok(x.selectedRoutes.length);assert.ok(x.policies.every(p=>p.ranking.every(z=>z.action!=='attack-now')));});
+test('invalid limits rejected',()=>assert.throws(()=>rankIndependent(ctx,{maxRoutes:1}),/budget/));

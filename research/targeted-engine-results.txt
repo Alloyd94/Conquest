@@ -1,0 +1,196 @@
+TAP version 13
+# Subtest: capture projection is read-only and conserves surviving troops
+ok 1 - capture projection is read-only and conserves surviving troops
+  ---
+  duration_ms: 1.949358
+  type: 'test'
+  ...
+# Subtest: defensive army can remove a threat and improve security
+ok 2 - defensive army can remove a threat and improve security
+  ---
+  duration_ms: 7.160634
+  type: 'test'
+  ...
+# Subtest: projected danger remains evidence but cannot veto a high-value attack
+ok 3 - projected danger remains evidence but cannot veto a high-value attack
+  ---
+  duration_ms: 2.230959
+  type: 'test'
+  ...
+# Subtest: independent threat can make abandoning the source unsafe
+ok 4 - independent threat can make abandoning the source unsafe
+  ---
+  duration_ms: 0.246599
+  type: 'test'
+  ...
+# Subtest: recorded funded purpose affects ranking without bypassing eligibility
+ok 5 - recorded funded purpose affects ranking without bypassing eligibility
+  ---
+  duration_ms: 2.210688
+  type: 'test'
+  ...
+# Subtest: live attack decisions produce legal rolls and serializable diagnostic evidence
+ok 6 - live attack decisions produce legal rolls and serializable diagnostic evidence
+  ---
+  duration_ms: 12.919602
+  type: 'test'
+  ...
+# Subtest: overwhelming surplus can attack despite projected independent exposure
+ok 7 - overwhelming surplus can attack despite projected independent exposure
+  ---
+  duration_ms: 0.542051
+  type: 'test'
+  ...
+# Subtest: income once, no premature attack, ties defend
+ok 8 - income once, no premature attack, ties defend
+  ---
+  duration_ms: 2.648163
+  type: 'test'
+  ...
+# Subtest: capture, required advance, card once, fortification ends turn
+ok 9 - capture, required advance, card once, fortification ends turn
+  ---
+  duration_ms: 1.534757
+  type: 'test'
+  ...
+# Subtest: elimination skips faction, round advances across original first slot
+ok 10 - elimination skips faction, round advances across original first slot
+  ---
+  duration_ms: 0.875019
+  type: 'test'
+  ...
+# Subtest: blitz terminates and victory works for any faction
+ok 11 - blitz terminates and victory works for any faction
+  ---
+  duration_ms: 0.499588
+  type: 'test'
+  ...
+# Subtest: return from fortify preserves turn, capture flag, cards and troops without awarding income
+ok 12 - return from fortify preserves turn, capture flag, cards and troops without awarding income
+  ---
+  duration_ms: 1.08279
+  type: 'test'
+  ...
+# Subtest: return to attack after skipping fortify is rejected
+ok 13 - return to attack after skipping fortify is rejected
+  ---
+  duration_ms: 0.29381
+  type: 'test'
+  ...
+# Subtest: six-realms map and draft with 2–12 factions
+ok 14 - six-realms map and draft with 2–12 factions
+  ---
+  duration_ms: 17.380137
+  type: 'test'
+  ...
+# Subtest: crown-isles map and draft with 2–12 factions
+ok 15 - crown-isles map and draft with 2–12 factions
+  ---
+  duration_ms: 15.552442
+  type: 'test'
+  ...
+# Subtest: card values, cap and exchange limit
+ok 16 - card values, cap and exchange limit
+  ---
+  duration_ms: 1.258473
+  type: 'test'
+  ...
+# Subtest: purpose inheritance preserves original expenditure without duplicate records
+ok 17 - purpose inheritance preserves original expenditure without duplicate records
+  ---
+  duration_ms: 2.17175
+  type: 'test'
+  ...
+# Subtest: completed local capture purpose is not inherited
+ok 18 - completed local capture purpose is not inherited
+  ---
+  duration_ms: 0.392908
+  type: 'test'
+  ...
+# Subtest: advance is deterministic, read-only, bounded and protects an economic gateway
+ok 19 - advance is deterministic, read-only, bounded and protects an economic gateway
+  ---
+  duration_ms: 8.208303
+  type: 'test'
+  ...
+# Subtest: live advance conserves troops and inherits regional purpose for every personality
+ok 20 - live advance conserves troops and inherits regional purpose for every personality
+  ---
+  duration_ms: 8.77794
+  type: 'test'
+  ...
+# Subtest: fortification transfers available interior troops to a useful frontier
+ok 21 - fortification transfers available interior troops to a useful frontier
+  ---
+  duration_ms: 0.716342
+  type: 'test'
+  ...
+# Subtest: fortification can decline when no surplus is available
+ok 22 - fortification can decline when no surplus is available
+  ---
+  duration_ms: 1.041589
+  type: 'test'
+  ...
+# Subtest: comparison is deterministic and read-only, with an affordable incremental regional investment
+ok 23 - comparison is deterministic and read-only, with an affordable incremental regional investment
+  ---
+  duration_ms: 7.818288
+  type: 'test'
+  ...
+# Subtest: already funded regional operation does not demand additional marginal investment
+ok 24 - already funded regional operation does not demand additional marginal investment
+  ---
+  duration_ms: 1.185383
+  type: 'test'
+  ...
+# Subtest: productive fortress directs reinforcement to its defended gateway
+ok 25 - productive fortress directs reinforcement to its defended gateway
+  ---
+  duration_ms: 3.53534
+  type: 'test'
+  ...
+# Subtest: live reinforcement uses the planner and conserves budget for every personality
+ok 26 - live reinforcement uses the planner and conserves budget for every personality
+  ---
+  duration_ms: 31.116622
+  type: 'test'
+  ...
+# Subtest: setup and human turns cannot enter reinforcement planner
+ok 27 - setup and human turns cannot enter reinforcement planner
+  ---
+  duration_ms: 0.251266
+  type: 'test'
+  ...
+# Subtest: funded regional prospects suppress duplicate economic investment without banning independent local attacks
+ok 28 - funded regional prospects suppress duplicate economic investment without banning independent local attacks
+  ---
+  duration_ms: 0.162693
+  type: 'test'
+  ...
+# Subtest: ledger preserves purpose and totals across deployment actions and save roundtrip
+ok 29 - ledger preserves purpose and totals across deployment actions and save roundtrip
+  ---
+  duration_ms: 3.208381
+  type: 'test'
+  ...
+# Subtest: larger budget does not purchase a fully funded South America objective twice
+ok 30 - larger budget does not purchase a fully funded South America objective twice
+  ---
+  duration_ms: 16.042135
+  type: 'test'
+  ...
+# Subtest: defensive purpose is an asset record, not a permanent prohibition on attacking
+ok 31 - defensive purpose is an asset record, not a permanent prohibition on attacking
+  ---
+  duration_ms: 0.774619
+  type: 'test'
+  ...
+1..31
+# tests 31
+# suites 0
+# pass 31
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 250.156135

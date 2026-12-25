@@ -1,0 +1,202 @@
+{
+  "now": 0.7153267586296176,
+  "uniqueEstimates": 10,
+  "budgetSkipped": 0,
+  "ms": 6.530930000000005,
+  "rows": [
+    {
+      "label": "Friendly preparation",
+      "steps": [
+        {
+          "cycle": 1,
+          "army": 26,
+          "defenders": [
+            6,
+            3,
+            2,
+            3
+          ],
+          "arrival": 0.9381461091733508,
+          "trend": "improving",
+          "gap": -26
+        },
+        {
+          "cycle": 2,
+          "army": 32,
+          "defenders": [
+            6,
+            3,
+            2,
+            3
+          ],
+          "arrival": 0.9909641390873195,
+          "trend": "improving",
+          "gap": -37
+        },
+        {
+          "cycle": 3,
+          "army": 38,
+          "defenders": [
+            6,
+            3,
+            2,
+            3
+          ],
+          "arrival": 0.9990030676867533,
+          "trend": "improving",
+          "gap": -48
+        }
+      ]
+    },
+    {
+      "label": "Mutual concentration",
+      "steps": [
+        {
+          "cycle": 1,
+          "army": 26,
+          "defenders": [
+            23,
+            3,
+            2,
+            3
+          ],
+          "arrival": 0.2270010065178457,
+          "trend": "deteriorating",
+          "gap": -26
+        },
+        {
+          "cycle": 2,
+          "army": 32,
+          "defenders": [
+            40,
+            3,
+            2,
+            3
+          ],
+          "arrival": 0.05724698314514881,
+          "trend": "deteriorating",
+          "gap": -37
+        },
+        {
+          "cycle": 3,
+          "army": 38,
+          "defenders": [
+            57,
+            3,
+            2,
+            3
+          ],
+          "arrival": 0.013434414253023046,
+          "trend": "deteriorating",
+          "gap": -48
+        }
+      ]
+    },
+    {
+      "label": "Enemy concentration",
+      "steps": [
+        {
+          "cycle": 1,
+          "army": 20,
+          "defenders": [
+            23,
+            3,
+            2,
+            3
+          ],
+          "arrival": 0.04507873039548645,
+          "trend": "deteriorating",
+          "gap": -26
+        },
+        {
+          "cycle": 2,
+          "army": 20,
+          "defenders": [
+            40,
+            3,
+            2,
+            3
+          ],
+          "arrival": 0.0004798760960583122,
+          "trend": "deteriorating",
+          "gap": -37
+        },
+        {
+          "cycle": 3,
+          "army": 20,
+          "defenders": [
+            57,
+            3,
+            2,
+            3
+          ],
+          "arrival": 0.0000020065688623750326,
+          "trend": "deteriorating",
+          "gap": -48
+        }
+      ]
+    },
+    {
+      "label": "Both reinforce elsewhere",
+      "steps": [
+        {
+          "cycle": 1,
+          "army": 20,
+          "defenders": [
+            6,
+            3,
+            2,
+            3
+          ],
+          "arrival": 0.7153267586296176,
+          "trend": "unchanged",
+          "gap": -26
+        },
+        {
+          "cycle": 2,
+          "army": 20,
+          "defenders": [
+            6,
+            3,
+            2,
+            3
+          ],
+          "arrival": 0.7153267586296176,
+          "trend": "unchanged",
+          "gap": -37
+        },
+        {
+          "cycle": 3,
+          "army": 20,
+          "defenders": [
+            6,
+            3,
+            2,
+            3
+          ],
+          "arrival": 0.7153267586296176,
+          "trend": "unchanged",
+          "gap": -48
+        }
+      ]
+    },
+    {
+      "label": "Conditional loss of launch opportunity",
+      "steps": [
+        {
+          "cycle": 1,
+          "army": 20,
+          "defenders": [
+            6,
+            3,
+            2,
+            3
+          ],
+          "arrival": null,
+          "trend": "route-closed",
+          "gap": -26
+        }
+      ]
+    }
+  ]
+}

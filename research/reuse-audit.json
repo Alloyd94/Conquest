@@ -1,0 +1,121 @@
+{
+  "node": "v22.16.0",
+  "notes": "Paired exact deep equality of each step result, report, operation and state, plus resolution; timing excludes assertions and fixture setup; includes initialization, excludes resolution in combat timing. Coverage call counts derived from call sites, excluding resolution. Synthetic fixtures only.",
+  "results": [
+    {
+      "size": 42,
+      "trials": 10,
+      "reports": 164,
+      "baselineCoverageCalls": 492,
+      "optimizedCoverageCalls": 174,
+      "combat": [
+        {
+          "mean": 5.625113900000014,
+          "p95": 11.188843000000077,
+          "median": 4.503470999999905,
+          "max": 11.188843000000077
+        },
+        {
+          "mean": 3.855561000000043,
+          "p95": 7.703080000000114,
+          "median": 3.75492399999996,
+          "max": 7.703080000000114
+        }
+      ],
+      "includingResolution": [
+        {
+          "mean": 5.824620900000011,
+          "p95": 11.660846000000078,
+          "median": 4.567857999999887,
+          "max": 11.660846000000078
+        },
+        {
+          "mean": 4.032095500000045,
+          "p95": 7.870002000000113,
+          "median": 4.068275999999997,
+          "max": 7.870002000000113
+        }
+      ]
+    },
+    {
+      "size": 181,
+      "trials": 10,
+      "reports": 164,
+      "baselineCoverageCalls": 492,
+      "optimizedCoverageCalls": 174,
+      "combat": [
+        {
+          "mean": 23.17704520000002,
+          "p95": 51.83162400000003,
+          "median": 19.334139000000164,
+          "max": 51.83162400000003
+        },
+        {
+          "mean": 14.152294400000011,
+          "p95": 20.22286100000008,
+          "median": 15.148550999999998,
+          "max": 20.22286100000008
+        }
+      ],
+      "includingResolution": [
+        {
+          "mean": 23.942232500000024,
+          "p95": 52.45679800000005,
+          "median": 19.948737000000165,
+          "max": 52.45679800000005
+        },
+        {
+          "mean": 14.743570900000009,
+          "p95": 21.3985560000001,
+          "median": 15.612540999999965,
+          "max": 21.3985560000001
+        }
+      ]
+    },
+    {
+      "size": 480,
+      "trials": 10,
+      "reports": 164,
+      "baselineCoverageCalls": 492,
+      "optimizedCoverageCalls": 174,
+      "combat": [
+        {
+          "mean": 58.603043400000026,
+          "p95": 75.55546299999992,
+          "median": 57.94038099999898,
+          "max": 75.55546299999992
+        },
+        {
+          "mean": 44.19836430000005,
+          "p95": 58.203606000000036,
+          "median": 50.2139530000004,
+          "max": 58.203606000000036
+        }
+      ],
+      "includingResolution": [
+        {
+          "mean": 60.949760500000004,
+          "p95": 78.410484,
+          "median": 60.45441699999856,
+          "max": 78.410484
+        },
+        {
+          "mean": 46.34109220000005,
+          "p95": 60.861250999999584,
+          "median": 52.37943200000018,
+          "max": 60.861250999999584
+        }
+      ]
+    }
+  ],
+  "edge": {
+    "trials": 12,
+    "reports": 88,
+    "statuses": {
+      "risk-stop": 3,
+      "completed": 4,
+      "victory": 3,
+      "exhausted": 2
+    }
+  }
+}

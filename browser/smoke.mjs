@@ -7,7 +7,7 @@ import {resolve,extname,sep} from 'node:path';
 import {fileURLToPath} from 'node:url';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
-const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json'};
+const mime={'.html':'text/html','.js':'text/javascript','.mjs':'text/javascript','.css':'text/css','.json':'application/json'};
 let servedRelease=null,breakAsset=false;
 const prior='25af64026724df0c2047ef6d64def46db6961e5f';
 const server=createServer(async(req,res)=>{
@@ -266,7 +266,7 @@ try{
  await run('offline-campaign',{serviceWorkers:'allow',viewport:{width:1280,height:800}},async page=>{
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await page.getByText('Offline ready · You can play without a connection.',{exact:true}).waitFor();
-  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-010a331');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
+  await page.evaluate(async()=>{const c=await caches.open('conquest-shell-ivtest01');await c.delete(new URL('maps/six-realms.json',location.href));const r=await fetch('maps/six-realms.json');if(!r.ok||!await c.match(new URL('maps/six-realms.json',location.href)))throw Error('Cache repair failed');});
   await page.context().setOffline(true);
   try{
    await page.goto(url+'index.html?v=offline-test');
@@ -318,6 +318,24 @@ try{
    const downloaded=await downloadPromise;assert.ok((await readFile(await downloaded.path(),'utf8')).includes('CHRONICLES JSON'));
    await button(page,'Return to menu').click();await page.reload();await button(page,'Campaign history').click();
    await page.getByRole('button',{name:/The World.*R\d+/}).click();await visible(page.locator('#report'));
+  }finally{await page.context().setOffline(false);}
+ });
+ await run('awareness-iv-offline-worker',{serviceWorkers:'allow',viewport:{width:1280,height:800}},async page=>{
+  await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
+  await page.getByText('Offline ready · You can play without a connection.',{exact:true}).waitFor();
+  await page.context().setOffline(true);
+  try{
+   await page.locator('#open-new').click();await page.locator('[data-map="world-classic"]').click();await page.locator('#configure').click();
+   await page.locator('#count').selectOption('2');await page.locator('#humans').selectOption('0');await page.locator('#troops').fill('30');
+   await page.locator('#allocation').selectOption('random');await page.locator('#deployment').selectOption('random');
+   await page.locator('#first-mode').selectOption('ordered');await page.locator('#ai-mode').selectOption('awareness-iv');
+   await button(page,'Watch campaign').click();await visible(page.locator('#game'));
+   assert.equal((await save(page)).state.aiMode,'awareness-iv');assert.equal((await save(page)).state.cards,true);
+   await button(page,'Resume').click();
+   let played;for(let i=0;i<300;i++){played=await save(page);if(played.state.events.some(e=>e.type==='turn-end'&&e.awarenessIV))break;await page.waitForTimeout(100);}
+   assert.ok(played.state.events.some(e=>e.type==='turn-end'&&e.awarenessIV),'Awareness IV turn completes offline');
+   assert.ok(played.state.events.some(e=>e.type==='deploy'&&e.awarenessIV),'Worker-derived deployment persisted');
+   assert.ok(played.state.events.filter(e=>e.type==='battle').every(e=>e.rolls===1),'Visible combat remains single roll');
   }finally{await page.context().setOffline(false);}
  });
  // Exercise actual previous release on the same origin, then a failed and successful update.

@@ -1,0 +1,914 @@
+[
+  {
+    "army": 12,
+    "seed": 17,
+    "ms": 195.99932199999998,
+    "rolls": 3134,
+    "reports": [
+      {
+        "label": "Short",
+        "status": "sampled",
+        "rolls": 739,
+        "samples": 128,
+        "full": 116,
+        "partial": 0,
+        "failed": 12,
+        "recoveries": 101,
+        "completionInterval": [
+          0.8432700274269236,
+          0.9455561956008522
+        ]
+      },
+      {
+        "label": "Medium",
+        "status": "sampled",
+        "rolls": 1067,
+        "samples": 128,
+        "full": 78,
+        "partial": 38,
+        "failed": 12,
+        "recoveries": 64,
+        "completionInterval": [
+          0.52284648182013,
+          0.6895298089950402
+        ]
+      },
+      {
+        "label": "Long",
+        "status": "sampled",
+        "rolls": 1328,
+        "samples": 128,
+        "full": 24,
+        "partial": 92,
+        "failed": 12,
+        "recoveries": 0,
+        "completionInterval": [
+          0.12936141696376985,
+          0.263849180707172
+        ]
+      }
+    ],
+    "ranking": [
+      {
+        "label": "Hold",
+        "score": 0,
+        "expected": 0,
+        "downside": 0
+      },
+      {
+        "label": "Short",
+        "score": -21.777050781249947,
+        "expected": -12.95955882352938,
+        "downside": 13.565372242647031
+      },
+      {
+        "label": "Medium",
+        "score": -21.952460937499996,
+        "expected": -12.167601102941175,
+        "downside": 15.05363051470588
+      },
+      {
+        "label": "Long",
+        "score": -28.576379825367617,
+        "expected": -17.07805606617645,
+        "downside": 17.689728860294107
+      }
+    ]
+  },
+  {
+    "army": 12,
+    "seed": 1701,
+    "ms": 48.53447300000005,
+    "rolls": 3154,
+    "reports": [
+      {
+        "label": "Short",
+        "status": "sampled",
+        "rolls": 757,
+        "samples": 128,
+        "full": 113,
+        "partial": 0,
+        "failed": 15,
+        "recoveries": 102,
+        "completionInterval": [
+          0.8156338413466546,
+          0.9276831765064417
+        ]
+      },
+      {
+        "label": "Medium",
+        "status": "sampled",
+        "rolls": 1066,
+        "samples": 128,
+        "full": 81,
+        "partial": 32,
+        "failed": 15,
+        "recoveries": 72,
+        "completionInterval": [
+          0.546570042498605,
+          0.7113154534912448
+        ]
+      },
+      {
+        "label": "Long",
+        "status": "sampled",
+        "rolls": 1331,
+        "samples": 128,
+        "full": 19,
+        "partial": 94,
+        "failed": 15,
+        "recoveries": 0,
+        "completionInterval": [
+          0.09713463115350121,
+          0.22022729122630832
+        ]
+      }
+    ],
+    "ranking": [
+      {
+        "label": "Hold",
+        "score": 0,
+        "expected": 0,
+        "downside": 0
+      },
+      {
+        "label": "Medium",
+        "score": -21.71583409926471,
+        "expected": -12.249402573529418,
+        "downside": 14.563740808823527
+      },
+      {
+        "label": "Short",
+        "score": -23.872845818014653,
+        "expected": -14.29124540441173,
+        "downside": 14.740923713235263
+      },
+      {
+        "label": "Long",
+        "score": -28.71593749999999,
+        "expected": -17.336397058823522,
+        "downside": 17.506985294117644
+      }
+    ]
+  },
+  {
+    "army": 12,
+    "seed": 9001,
+    "ms": 27.401990000000012,
+    "rolls": 3118,
+    "reports": [
+      {
+        "label": "Short",
+        "status": "sampled",
+        "rolls": 717,
+        "samples": 128,
+        "full": 120,
+        "partial": 0,
+        "failed": 8,
+        "recoveries": 103,
+        "completionInterval": [
+          0.8815120889557433,
+          0.9679930743049383
+        ]
+      },
+      {
+        "label": "Medium",
+        "status": "sampled",
+        "rolls": 1063,
+        "samples": 128,
+        "full": 87,
+        "partial": 33,
+        "failed": 8,
+        "recoveries": 75,
+        "completionInterval": [
+          0.5946341124452196,
+          0.754269793893989
+        ]
+      },
+      {
+        "label": "Long",
+        "status": "sampled",
+        "rolls": 1338,
+        "samples": 128,
+        "full": 25,
+        "partial": 95,
+        "failed": 8,
+        "recoveries": 0,
+        "completionInterval": [
+          0.13593961282837935,
+          0.27244071990078894
+        ]
+      }
+    ],
+    "ranking": [
+      {
+        "label": "Hold",
+        "score": 0,
+        "expected": 0,
+        "downside": 0
+      },
+      {
+        "label": "Medium",
+        "score": -18.03279756433823,
+        "expected": -9.786833639705883,
+        "downside": 12.686098345588233
+      },
+      {
+        "label": "Short",
+        "score": -19.435012637867622,
+        "expected": -11.54756433823528,
+        "downside": 12.13453584558822
+      },
+      {
+        "label": "Long",
+        "score": -25.03490693933822,
+        "expected": -14.880583639705874,
+        "downside": 15.62203584558823
+      }
+    ]
+  },
+  {
+    "army": 20,
+    "seed": 17,
+    "ms": 49.150522000000024,
+    "rolls": 3758,
+    "reports": [
+      {
+        "label": "Short",
+        "status": "sampled",
+        "rolls": 755,
+        "samples": 128,
+        "full": 127,
+        "partial": 0,
+        "failed": 1,
+        "recoveries": 127,
+        "completionInterval": [
+          0.957073740561141,
+          0.9986195681071258
+        ]
+      },
+      {
+        "label": "Medium",
+        "status": "sampled",
+        "rolls": 1175,
+        "samples": 128,
+        "full": 127,
+        "partial": 0,
+        "failed": 1,
+        "recoveries": 125,
+        "completionInterval": [
+          0.957073740561141,
+          0.9986195681071258
+        ]
+      },
+      {
+        "label": "Long",
+        "status": "sampled",
+        "rolls": 1828,
+        "samples": 128,
+        "full": 100,
+        "partial": 27,
+        "failed": 1,
+        "recoveries": 15,
+        "completionInterval": [
+          0.702015703045537,
+          0.8440947590506156
+        ]
+      }
+    ],
+    "ranking": [
+      {
+        "label": "Medium",
+        "score": 14.059138820946766,
+        "expected": 14.731960227272726,
+        "downside": 1.1474473596256687
+      },
+      {
+        "label": "Short",
+        "score": 6.952303358197614,
+        "expected": 7.78273938836898,
+        "downside": 1.416247493315508
+      },
+      {
+        "label": "Long",
+        "score": 3.968628349842005,
+        "expected": 5.8292697192513385,
+        "downside": 3.1731868315508014
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "expected": 0,
+        "downside": 0
+      }
+    ]
+  },
+  {
+    "army": 20,
+    "seed": 1701,
+    "ms": 33.111107000000004,
+    "rolls": 3743,
+    "reports": [
+      {
+        "label": "Short",
+        "status": "sampled",
+        "rolls": 779,
+        "samples": 128,
+        "full": 127,
+        "partial": 0,
+        "failed": 1,
+        "recoveries": 126,
+        "completionInterval": [
+          0.957073740561141,
+          0.9986195681071258
+        ]
+      },
+      {
+        "label": "Medium",
+        "status": "sampled",
+        "rolls": 1185,
+        "samples": 128,
+        "full": 122,
+        "partial": 5,
+        "failed": 1,
+        "recoveries": 120,
+        "completionInterval": [
+          0.9015024775490588,
+          0.9783421558280758
+        ]
+      },
+      {
+        "label": "Long",
+        "status": "sampled",
+        "rolls": 1779,
+        "samples": 128,
+        "full": 101,
+        "partial": 26,
+        "failed": 1,
+        "recoveries": 12,
+        "completionInterval": [
+          0.7104932846593607,
+          0.8507869124950181
+        ]
+      }
+    ],
+    "ranking": [
+      {
+        "label": "Medium",
+        "score": 12.53805081543205,
+        "expected": 13.925570270721913,
+        "downside": 2.366312249331551
+      },
+      {
+        "label": "Short",
+        "score": 5.808026118892803,
+        "expected": 6.907284007352939,
+        "downside": 1.87470337566845
+      },
+      {
+        "label": "Long",
+        "score": 3.899459875957101,
+        "expected": 6.108691928475938,
+        "downside": 3.767682570187165
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "expected": 0,
+        "downside": 0
+      }
+    ]
+  },
+  {
+    "army": 20,
+    "seed": 9001,
+    "ms": 33.264944000000014,
+    "rolls": 3652,
+    "reports": [
+      {
+        "label": "Short",
+        "status": "sampled",
+        "rolls": 736,
+        "samples": 128,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "recoveries": 127,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "status": "sampled",
+        "rolls": 1155,
+        "samples": 128,
+        "full": 123,
+        "partial": 5,
+        "failed": 0,
+        "recoveries": 123,
+        "completionInterval": [
+          0.911812979233165,
+          0.9832013892021959
+        ]
+      },
+      {
+        "label": "Long",
+        "status": "sampled",
+        "rolls": 1761,
+        "samples": 128,
+        "full": 100,
+        "partial": 28,
+        "failed": 0,
+        "recoveries": 19,
+        "completionInterval": [
+          0.702015703045537,
+          0.8440947590506156
+        ]
+      }
+    ],
+    "ranking": [
+      {
+        "label": "Medium",
+        "score": 14.227767123313676,
+        "expected": 15.339152322860954,
+        "downside": 1.8953856116310166
+      },
+      {
+        "label": "Short",
+        "score": 7.582043640997204,
+        "expected": 8.328734959893048,
+        "downside": 1.2734270554812837
+      },
+      {
+        "label": "Long",
+        "score": 6.0124532465362215,
+        "expected": 8.020822192513371,
+        "downside": 3.4251253342245978
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "expected": 0,
+        "downside": 0
+      }
+    ]
+  },
+  {
+    "army": 40,
+    "seed": 17,
+    "ms": 34.72212400000001,
+    "rolls": 3826,
+    "reports": [
+      {
+        "label": "Short",
+        "status": "sampled",
+        "rolls": 754,
+        "samples": 128,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "recoveries": 128,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "status": "sampled",
+        "rolls": 1176,
+        "samples": 128,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "recoveries": 128,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Long",
+        "status": "sampled",
+        "rolls": 1896,
+        "samples": 128,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "recoveries": 128,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      }
+    ],
+    "ranking": [
+      {
+        "label": "Long",
+        "score": 48.911705824908104,
+        "expected": 48.911705824908104,
+        "downside": 0
+      },
+      {
+        "label": "Medium",
+        "score": 24.023641429227947,
+        "expected": 24.023641429227947,
+        "downside": 0
+      },
+      {
+        "label": "Short",
+        "score": 11.778162339154411,
+        "expected": 11.778162339154411,
+        "downside": 0
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "expected": 0,
+        "downside": 0
+      }
+    ]
+  },
+  {
+    "army": 40,
+    "seed": 1701,
+    "ms": 51.64323699999994,
+    "rolls": 3863,
+    "reports": [
+      {
+        "label": "Short",
+        "status": "sampled",
+        "rolls": 779,
+        "samples": 128,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "recoveries": 128,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "status": "sampled",
+        "rolls": 1202,
+        "samples": 128,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "recoveries": 128,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Long",
+        "status": "sampled",
+        "rolls": 1882,
+        "samples": 128,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "recoveries": 126,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      }
+    ],
+    "ranking": [
+      {
+        "label": "Long",
+        "score": 48.305188845466205,
+        "expected": 48.33660816865813,
+        "downside": 0.06323385799632354
+      },
+      {
+        "label": "Medium",
+        "score": 23.798201976102952,
+        "expected": 23.798201976102952,
+        "downside": 0
+      },
+      {
+        "label": "Short",
+        "score": 11.48746409696691,
+        "expected": 11.48746409696691,
+        "downside": 0
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "expected": 0,
+        "downside": 0
+      }
+    ]
+  },
+  {
+    "army": 40,
+    "seed": 9001,
+    "ms": 26.800652000000014,
+    "rolls": 3745,
+    "reports": [
+      {
+        "label": "Short",
+        "status": "sampled",
+        "rolls": 736,
+        "samples": 128,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "recoveries": 128,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "status": "sampled",
+        "rolls": 1163,
+        "samples": 128,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "recoveries": 128,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Long",
+        "status": "sampled",
+        "rolls": 1846,
+        "samples": 128,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "recoveries": 128,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      }
+    ],
+    "ranking": [
+      {
+        "label": "Long",
+        "score": 49.51038746553307,
+        "expected": 49.51038746553307,
+        "downside": 0
+      },
+      {
+        "label": "Medium",
+        "score": 24.225350413602953,
+        "expected": 24.225350413602953,
+        "downside": 0
+      },
+      {
+        "label": "Short",
+        "score": 11.968006089154413,
+        "expected": 11.968006089154413,
+        "downside": 0
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "expected": 0,
+        "downside": 0
+      }
+    ]
+  },
+  {
+    "army": 300,
+    "seed": 17,
+    "ms": 23.310471000000007,
+    "rolls": 3826,
+    "reports": [
+      {
+        "label": "Short",
+        "status": "sampled",
+        "rolls": 754,
+        "samples": 128,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "recoveries": 128,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "status": "sampled",
+        "rolls": 1176,
+        "samples": 128,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "recoveries": 128,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Long",
+        "status": "sampled",
+        "rolls": 1896,
+        "samples": 128,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "recoveries": 128,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      }
+    ],
+    "ranking": [
+      {
+        "label": "Long",
+        "score": 53.29512867647061,
+        "expected": 53.29512867647061,
+        "downside": 0
+      },
+      {
+        "label": "Medium",
+        "score": 25.835191993464065,
+        "expected": 25.835191993464065,
+        "downside": 0
+      },
+      {
+        "label": "Short",
+        "score": 12.961294934640524,
+        "expected": 12.961294934640524,
+        "downside": 0
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "expected": 0,
+        "downside": 0
+      }
+    ]
+  },
+  {
+    "army": 300,
+    "seed": 1701,
+    "ms": 24.992185999999947,
+    "rolls": 3863,
+    "reports": [
+      {
+        "label": "Short",
+        "status": "sampled",
+        "rolls": 779,
+        "samples": 128,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "recoveries": 128,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "status": "sampled",
+        "rolls": 1202,
+        "samples": 128,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "recoveries": 128,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Long",
+        "status": "sampled",
+        "rolls": 1882,
+        "samples": 128,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "recoveries": 128,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      }
+    ],
+    "ranking": [
+      {
+        "label": "Long",
+        "score": 53.327073120915024,
+        "expected": 53.327073120915024,
+        "downside": 0
+      },
+      {
+        "label": "Medium",
+        "score": 25.683455882352945,
+        "expected": 25.683455882352945,
+        "downside": 0
+      },
+      {
+        "label": "Short",
+        "score": 12.765635212418292,
+        "expected": 12.765635212418292,
+        "downside": 0
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "expected": 0,
+        "downside": 0
+      }
+    ]
+  },
+  {
+    "army": 300,
+    "seed": 9001,
+    "ms": 25.114396000000056,
+    "rolls": 3745,
+    "reports": [
+      {
+        "label": "Short",
+        "status": "sampled",
+        "rolls": 736,
+        "samples": 128,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "recoveries": 128,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "status": "sampled",
+        "rolls": 1163,
+        "samples": 128,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "recoveries": 128,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Long",
+        "status": "sampled",
+        "rolls": 1846,
+        "samples": 128,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "recoveries": 128,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      }
+    ],
+    "ranking": [
+      {
+        "label": "Long",
+        "score": 53.71040645424836,
+        "expected": 53.71040645424836,
+        "downside": 0
+      },
+      {
+        "label": "Medium",
+        "score": 25.970955882352946,
+        "expected": 25.970955882352946,
+        "downside": 0
+      },
+      {
+        "label": "Short",
+        "score": 13.089072712418293,
+        "expected": 13.089072712418293,
+        "downside": 0
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "expected": 0,
+        "downside": 0
+      }
+    ]
+  }
+]

@@ -5,8 +5,9 @@ import {checkpoint} from './chronicles.js';
 import {PERSONALITIES} from './personalities.js';
 export {PERSONALITIES} from './personalities.js';
 export const PALETTE = [['Amber','#ae8036'],['Azure','#457ca7'],['Jade','#448368'],['Crimson','#b64f55'],['Violet','#8b69b5'],['Ivory','#ddd4bf'],['Onyx','#444750'],['Coral','#eb8569'],['Teal','#2aa6a6'],['Rose','#cc76a0'],['Indigo','#5256a8'],['Olive','#899744']];
-export function createGame(map, {factions, startingTroops, first=0, cards=true}={}) {
+export function createGame(map, {factions, startingTroops, first=0, cards=true, aiMode=undefined}={}) {
   validateMap(map);
+  if(aiMode!==undefined&&!["legacy","awareness-iv"].includes(aiMode))throw Error("Invalid AI mode");
   if (!Array.isArray(factions) || factions.length<2 || factions.length>map.territories.length) throw Error('Invalid faction count');
   if (!Number.isInteger(first)||first<0||first>=factions.length) throw Error('Invalid first faction');
   if (!Number.isInteger(startingTroops)||startingTroops<Math.ceil(map.territories.length/factions.length)) throw Error('Insufficient starting troops');
@@ -14,7 +15,7 @@ export function createGame(map, {factions, startingTroops, first=0, cards=true}=
     if (!['human','ai'].includes(f.type)||f.type==='ai'&&!PERSONALITIES.includes(f.personality)) throw Error('Invalid faction');
     return {id,name:f.name??PALETTE[id]?.[0]??'Faction '+(id+1),color:f.color??PALETTE[id]?.[1]??'#777777',type:f.type,personality:f.type==='ai'?f.personality:null,hand:[],pool:startingTroops};
   });
-  return {schemaVersion:1,mapId:map.id,players,territories:Object.fromEntries(map.territories.map(t=>[t.id,{owner:null,troops:0}])),first,turn:first,round:0,phase:'draft',cards,reinforcements:0,exchanged:false,captured:false,winner:null,pendingAdvance:null,turnStarted:false,events:[]};
+  return {schemaVersion:1,mapId:map.id,...(aiMode==="awareness-iv"?{aiMode}:{}),players,territories:Object.fromEntries(map.territories.map(t=>[t.id,{owner:null,troops:0}])),first,turn:first,round:0,phase:'draft',cards,reinforcements:0,exchanged:false,captured:false,winner:null,pendingAdvance:null,turnStarted:false,events:[]};
 }
 export function claim(state,id) {
   if(state.phase!=='draft'||!state.territories[id]||state.territories[id].owner!==null) throw Error('Illegal claim');

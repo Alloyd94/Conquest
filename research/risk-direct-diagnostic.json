@@ -1,0 +1,56 @@
+[
+  {
+    "policy": "hold",
+    "action": "attack-now",
+    "samples": 32,
+    "min": 0.003962324726293746,
+    "mean": 0.11242201923267235,
+    "max": 0.2304270226599352,
+    "aboveMeanHold": 1
+  },
+  {
+    "policy": "hold",
+    "action": "prepare",
+    "samples": 32,
+    "min": 0.002932437958016782,
+    "mean": 0.0739247123300942,
+    "max": 0.18835037343207675,
+    "aboveMeanHold": 0
+  },
+  {
+    "policy": "hold",
+    "action": "hold",
+    "samples": 32,
+    "min": 0.19647446200344015,
+    "mean": 0.19647446200344018,
+    "max": 0.19647446200344015,
+    "aboveMeanHold": 0
+  },
+  {
+    "policy": "contextual",
+    "action": "attack-now",
+    "samples": 32,
+    "min": 0.003962324726293746,
+    "mean": 0.10413932218998205,
+    "max": 0.2304270226599352,
+    "aboveMeanHold": 1
+  },
+  {
+    "policy": "contextual",
+    "action": "prepare",
+    "samples": 32,
+    "min": 0.002932437958016782,
+    "mean": 0.0739247123300942,
+    "max": 0.18835037343207675,
+    "aboveMeanHold": 0
+  },
+  {
+    "policy": "contextual",
+    "action": "hold",
+    "samples": 32,
+    "min": 0.19647446200344015,
+    "mean": 0.19647446200344018,
+    "max": 0.19647446200344015,
+    "aboveMeanHold": 0
+  }
+]

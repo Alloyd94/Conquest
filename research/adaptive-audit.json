@@ -1,0 +1,2522 @@
+{
+  "rows": [
+    {
+      "army": 8,
+      "seed": 17,
+      "fixed": {
+        "captures": 1,
+        "loss": 6
+      },
+      "adaptive": {
+        "captures": 1,
+        "loss": 4,
+        "reason": "resolve-preferred",
+        "rolls": 5,
+        "forecastRolls": 81,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "stop",
+            "reason": "resolve-preferred",
+            "path": [
+              "b"
+            ],
+            "score": -6.6159970238095225,
+            "options": [
+              {
+                "path": [
+                  "b"
+                ],
+                "score": -6.6159970238095225,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b",
+                  "c",
+                  "d"
+                ],
+                "score": -7.079687499999999,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 81
+          }
+        ]
+      }
+    },
+    {
+      "army": 8,
+      "seed": 37,
+      "fixed": {
+        "captures": 1,
+        "loss": 6
+      },
+      "adaptive": {
+        "captures": 1,
+        "loss": 2,
+        "reason": "resolve-preferred",
+        "rolls": 4,
+        "forecastRolls": 162,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "stop",
+            "reason": "resolve-preferred",
+            "path": [
+              "b"
+            ],
+            "score": -2.4924999999999997,
+            "options": [
+              {
+                "path": [
+                  "b"
+                ],
+                "score": -2.4924999999999997,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b",
+                  "c",
+                  "d"
+                ],
+                "score": -5.727358630952379,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 162
+          }
+        ]
+      }
+    },
+    {
+      "army": 8,
+      "seed": 57,
+      "fixed": {
+        "captures": 1,
+        "loss": 6
+      },
+      "adaptive": {
+        "captures": 1,
+        "loss": 4,
+        "reason": "resolve-preferred",
+        "rolls": 5,
+        "forecastRolls": 81,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "stop",
+            "reason": "resolve-preferred",
+            "path": [
+              "b"
+            ],
+            "score": -6.6159970238095225,
+            "options": [
+              {
+                "path": [
+                  "b"
+                ],
+                "score": -6.6159970238095225,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b",
+                  "c",
+                  "d"
+                ],
+                "score": -7.079687499999999,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 81
+          }
+        ]
+      }
+    },
+    {
+      "army": 8,
+      "seed": 77,
+      "fixed": {
+        "captures": 1,
+        "loss": 6
+      },
+      "adaptive": {
+        "captures": 1,
+        "loss": 5,
+        "reason": "resolve-preferred",
+        "rolls": 6,
+        "forecastRolls": 70,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "stop",
+            "reason": "resolve-preferred",
+            "path": [
+              "b",
+              "c",
+              "d"
+            ],
+            "score": -3.937447916666666,
+            "options": [
+              {
+                "path": [
+                  "b",
+                  "c",
+                  "d"
+                ],
+                "score": -3.937447916666666,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b"
+                ],
+                "score": -3.937447916666666,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 70
+          }
+        ]
+      }
+    },
+    {
+      "army": 8,
+      "seed": 97,
+      "fixed": {
+        "captures": 1,
+        "loss": 6
+      },
+      "adaptive": {
+        "captures": 1,
+        "loss": 3,
+        "reason": "resolve-preferred",
+        "rolls": 5,
+        "forecastRolls": 124,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "stop",
+            "reason": "resolve-preferred",
+            "path": [
+              "b"
+            ],
+            "score": -6.476540178571428,
+            "options": [
+              {
+                "path": [
+                  "b"
+                ],
+                "score": -6.476540178571428,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b",
+                  "c",
+                  "d"
+                ],
+                "score": -7.256004464285714,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 124
+          }
+        ]
+      }
+    },
+    {
+      "army": 8,
+      "seed": 117,
+      "fixed": {
+        "captures": 2,
+        "loss": 5
+      },
+      "adaptive": {
+        "captures": 1,
+        "loss": 1,
+        "reason": "resolve-preferred",
+        "rolls": 4,
+        "forecastRolls": 183,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "stop",
+            "reason": "resolve-preferred",
+            "path": [
+              "b"
+            ],
+            "score": -5.46127232142857,
+            "options": [
+              {
+                "path": [
+                  "b"
+                ],
+                "score": -5.46127232142857,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b",
+                  "c",
+                  "d"
+                ],
+                "score": -10.346138392857144,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 183
+          }
+        ]
+      }
+    },
+    {
+      "army": 12,
+      "seed": 17,
+      "fixed": {
+        "captures": 3,
+        "loss": 8
+      },
+      "adaptive": {
+        "captures": 1,
+        "loss": 4,
+        "reason": "resolve-preferred",
+        "rolls": 5,
+        "forecastRolls": 193,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "stop",
+            "reason": "resolve-preferred",
+            "path": [
+              "b"
+            ],
+            "score": -4.804955357142859,
+            "options": [
+              {
+                "path": [
+                  "b"
+                ],
+                "score": -4.804955357142859,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b",
+                  "c",
+                  "d"
+                ],
+                "score": -14.881919642857143,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 193
+          }
+        ]
+      }
+    },
+    {
+      "army": 12,
+      "seed": 37,
+      "fixed": {
+        "captures": 1,
+        "loss": 10
+      },
+      "adaptive": {
+        "captures": 1,
+        "loss": 2,
+        "reason": "resolve-preferred",
+        "rolls": 4,
+        "forecastRolls": 234,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "stop",
+            "reason": "resolve-preferred",
+            "path": [
+              "b"
+            ],
+            "score": -3.1105133928571456,
+            "options": [
+              {
+                "path": [
+                  "b"
+                ],
+                "score": -3.1105133928571456,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b",
+                  "c",
+                  "d"
+                ],
+                "score": -20.345825892857142,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 234
+          }
+        ]
+      }
+    },
+    {
+      "army": 12,
+      "seed": 57,
+      "fixed": {
+        "captures": 3,
+        "loss": 8
+      },
+      "adaptive": {
+        "captures": 1,
+        "loss": 4,
+        "reason": "resolve-preferred",
+        "rolls": 5,
+        "forecastRolls": 193,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "stop",
+            "reason": "resolve-preferred",
+            "path": [
+              "b"
+            ],
+            "score": -4.804955357142859,
+            "options": [
+              {
+                "path": [
+                  "b"
+                ],
+                "score": -4.804955357142859,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b",
+                  "c",
+                  "d"
+                ],
+                "score": -14.881919642857143,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 193
+          }
+        ]
+      }
+    },
+    {
+      "army": 12,
+      "seed": 77,
+      "fixed": {
+        "captures": 3,
+        "loss": 8
+      },
+      "adaptive": {
+        "captures": 1,
+        "loss": 6,
+        "reason": "resolve-preferred",
+        "rolls": 7,
+        "forecastRolls": 162,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "stop",
+            "reason": "resolve-preferred",
+            "path": [
+              "b"
+            ],
+            "score": -2.4924999999999997,
+            "options": [
+              {
+                "path": [
+                  "b"
+                ],
+                "score": -2.4924999999999997,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b",
+                  "c",
+                  "d"
+                ],
+                "score": -5.727358630952379,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 162
+          }
+        ]
+      }
+    },
+    {
+      "army": 12,
+      "seed": 97,
+      "fixed": {
+        "captures": 3,
+        "loss": 8
+      },
+      "adaptive": {
+        "captures": 1,
+        "loss": 3,
+        "reason": "resolve-preferred",
+        "rolls": 5,
+        "forecastRolls": 219,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "stop",
+            "reason": "resolve-preferred",
+            "path": [
+              "b"
+            ],
+            "score": -2.545044642857145,
+            "options": [
+              {
+                "path": [
+                  "b"
+                ],
+                "score": -2.545044642857145,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b",
+                  "c",
+                  "d"
+                ],
+                "score": -15.138749999999996,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 219
+          }
+        ]
+      }
+    },
+    {
+      "army": 12,
+      "seed": 117,
+      "fixed": {
+        "captures": 4,
+        "loss": 5
+      },
+      "adaptive": {
+        "captures": 1,
+        "loss": 1,
+        "reason": "resolve-preferred",
+        "rolls": 4,
+        "forecastRolls": 251,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "stop",
+            "reason": "resolve-preferred",
+            "path": [
+              "b"
+            ],
+            "score": -2.9072098214285744,
+            "options": [
+              {
+                "path": [
+                  "b"
+                ],
+                "score": -2.9072098214285744,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b",
+                  "c",
+                  "d"
+                ],
+                "score": -23.990066964285706,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 251
+          }
+        ]
+      }
+    },
+    {
+      "army": 20,
+      "seed": 17,
+      "fixed": {
+        "captures": 4,
+        "loss": 10
+      },
+      "adaptive": {
+        "captures": 2,
+        "loss": 5,
+        "reason": "resolve-preferred",
+        "rolls": 8,
+        "forecastRolls": 324,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 0.5895381485060189,
+            "options": [
+              {
+                "path": [],
+                "score": 0.5895381485060189,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b",
+                  "c",
+                  "d"
+                ],
+                "score": -27.858173405678603,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 273
+          },
+          {
+            "from": "b",
+            "remaining": [],
+            "action": "stop",
+            "reason": "resolve-preferred",
+            "path": [
+              "c"
+            ],
+            "score": -15.0425,
+            "options": [
+              {
+                "path": [
+                  "c"
+                ],
+                "score": -15.0425,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 51
+          }
+        ]
+      }
+    },
+    {
+      "army": 20,
+      "seed": 37,
+      "fixed": {
+        "captures": 3,
+        "loss": 16
+      },
+      "adaptive": {
+        "captures": 2,
+        "loss": 13,
+        "reason": "resolve-preferred",
+        "rolls": 14,
+        "forecastRolls": 320,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 4.7310901219992125,
+            "options": [
+              {
+                "path": [],
+                "score": 4.7310901219992125,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b",
+                  "c",
+                  "d"
+                ],
+                "score": -17.050828659976386,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 276
+          },
+          {
+            "from": "b",
+            "remaining": [],
+            "action": "stop",
+            "reason": "resolve-preferred",
+            "path": [
+              "c"
+            ],
+            "score": -14.159062500000001,
+            "options": [
+              {
+                "path": [
+                  "c"
+                ],
+                "score": -14.159062500000001,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 44
+          }
+        ]
+      }
+    },
+    {
+      "army": 20,
+      "seed": 57,
+      "fixed": {
+        "captures": 4,
+        "loss": 10
+      },
+      "adaptive": {
+        "captures": 2,
+        "loss": 6,
+        "reason": "resolve-preferred",
+        "rolls": 8,
+        "forecastRolls": 324,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 0.5895381485060189,
+            "options": [
+              {
+                "path": [],
+                "score": 0.5895381485060189,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b",
+                  "c",
+                  "d"
+                ],
+                "score": -27.858173405678603,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 273
+          },
+          {
+            "from": "b",
+            "remaining": [],
+            "action": "stop",
+            "reason": "resolve-preferred",
+            "path": [
+              "c"
+            ],
+            "score": -15.042500000000002,
+            "options": [
+              {
+                "path": [
+                  "c"
+                ],
+                "score": -15.042500000000002,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 51
+          }
+        ]
+      }
+    },
+    {
+      "army": 20,
+      "seed": 77,
+      "fixed": {
+        "captures": 4,
+        "loss": 9
+      },
+      "adaptive": {
+        "captures": 1,
+        "loss": 6,
+        "reason": "resolve-preferred",
+        "rolls": 7,
+        "forecastRolls": 269,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "stop",
+            "reason": "resolve-preferred",
+            "path": [
+              "b"
+            ],
+            "score": -2.9789062500000036,
+            "options": [
+              {
+                "path": [
+                  "b"
+                ],
+                "score": -2.9789062500000036,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b",
+                  "c",
+                  "d"
+                ],
+                "score": -31.08310267857143,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 269
+          }
+        ]
+      }
+    },
+    {
+      "army": 20,
+      "seed": 97,
+      "fixed": {
+        "captures": 4,
+        "loss": 13
+      },
+      "adaptive": {
+        "captures": 2,
+        "loss": 8,
+        "reason": "resolve-preferred",
+        "rolls": 10,
+        "forecastRolls": 329,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 3.048190743582589,
+            "options": [
+              {
+                "path": [],
+                "score": 3.048190743582589,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b",
+                  "c",
+                  "d"
+                ],
+                "score": -22.729931117466514,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 277
+          },
+          {
+            "from": "b",
+            "remaining": [],
+            "action": "stop",
+            "reason": "resolve-preferred",
+            "path": [
+              "c"
+            ],
+            "score": -15.317500000000003,
+            "options": [
+              {
+                "path": [
+                  "c"
+                ],
+                "score": -15.317500000000003,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 52
+          }
+        ]
+      }
+    },
+    {
+      "army": 20,
+      "seed": 117,
+      "fixed": {
+        "captures": 4,
+        "loss": 5
+      },
+      "adaptive": {
+        "captures": 2,
+        "loss": 3,
+        "reason": "resolve-preferred",
+        "rolls": 7,
+        "forecastRolls": 329,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 5.884152171898173,
+            "options": [
+              {
+                "path": [],
+                "score": 5.884152171898173,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b",
+                  "c",
+                  "d"
+                ],
+                "score": -11.750089543170203,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 278
+          },
+          {
+            "from": "b",
+            "remaining": [],
+            "action": "stop",
+            "reason": "resolve-preferred",
+            "path": [
+              "c"
+            ],
+            "score": -5.620931926278244,
+            "options": [
+              {
+                "path": [
+                  "c"
+                ],
+                "score": -5.620931926278244,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 51
+          }
+        ]
+      }
+    },
+    {
+      "army": 40,
+      "seed": 17,
+      "fixed": {
+        "captures": 4,
+        "loss": 10
+      },
+      "adaptive": {
+        "captures": 5,
+        "loss": 20,
+        "reason": "no-legal-continuation",
+        "rolls": 24,
+        "forecastRolls": 763,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [
+              "c",
+              "d"
+            ],
+            "score": 27.404446778711492,
+            "options": [
+              {
+                "path": [
+                  "c",
+                  "d"
+                ],
+                "score": 27.404446778711492,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b"
+                ],
+                "score": 8.572706582633051,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 278
+          },
+          {
+            "from": "b",
+            "remaining": [
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [
+              "d"
+            ],
+            "score": 8.948259534857398,
+            "options": [
+              {
+                "path": [
+                  "d"
+                ],
+                "score": 8.948259534857398,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "c"
+                ],
+                "score": 2.650274303983703,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 173
+          },
+          {
+            "from": "c",
+            "remaining": [
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 5.441946773030468,
+            "options": [
+              {
+                "path": [],
+                "score": 5.441946773030468,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 90
+          },
+          {
+            "from": "d",
+            "remaining": [],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 0.3278017832647448,
+            "options": [
+              {
+                "path": [],
+                "score": 0.3278017832647448,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 222
+          },
+          {
+            "from": "y",
+            "remaining": [],
+            "action": "stop",
+            "reason": "no-legal-continuation",
+            "score": 29.700000000000003,
+            "rolls": 0,
+            "options": []
+          }
+        ]
+      }
+    },
+    {
+      "army": 40,
+      "seed": 37,
+      "fixed": {
+        "captures": 4,
+        "loss": 15
+      },
+      "adaptive": {
+        "captures": 3,
+        "loss": 14,
+        "reason": "resolve-preferred",
+        "rolls": 16,
+        "forecastRolls": 541,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [
+              "c",
+              "d"
+            ],
+            "score": 27.68002021563342,
+            "options": [
+              {
+                "path": [
+                  "c",
+                  "d"
+                ],
+                "score": 27.68002021563342,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b"
+                ],
+                "score": 8.60678908355795,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 278
+          },
+          {
+            "from": "b",
+            "remaining": [
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 2.5169545118343195,
+            "options": [
+              {
+                "path": [],
+                "score": 2.5169545118343195,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "c",
+                  "d"
+                ],
+                "score": 2.179550665680474,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 173
+          },
+          {
+            "from": "c",
+            "remaining": [],
+            "action": "stop",
+            "reason": "resolve-preferred",
+            "path": [
+              "d"
+            ],
+            "score": -2.5432545775663207,
+            "options": [
+              {
+                "path": [
+                  "d"
+                ],
+                "score": -2.5432545775663207,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 90
+          }
+        ]
+      }
+    },
+    {
+      "army": 40,
+      "seed": 57,
+      "fixed": {
+        "captures": 4,
+        "loss": 10
+      },
+      "adaptive": {
+        "captures": 5,
+        "loss": 14,
+        "reason": "no-legal-continuation",
+        "rolls": 22,
+        "forecastRolls": 763,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [
+              "c",
+              "d"
+            ],
+            "score": 27.404446778711492,
+            "options": [
+              {
+                "path": [
+                  "c",
+                  "d"
+                ],
+                "score": 27.404446778711492,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b"
+                ],
+                "score": 8.572706582633051,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 278
+          },
+          {
+            "from": "b",
+            "remaining": [
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [
+              "d"
+            ],
+            "score": 8.668735231568995,
+            "options": [
+              {
+                "path": [
+                  "d"
+                ],
+                "score": 8.668735231568995,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "c"
+                ],
+                "score": 2.636716534735349,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 173
+          },
+          {
+            "from": "c",
+            "remaining": [
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 5.2631865906084645,
+            "options": [
+              {
+                "path": [],
+                "score": 5.2631865906084645,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 90
+          },
+          {
+            "from": "d",
+            "remaining": [],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 0.3278017832647448,
+            "options": [
+              {
+                "path": [],
+                "score": 0.3278017832647448,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 222
+          },
+          {
+            "from": "y",
+            "remaining": [],
+            "action": "stop",
+            "reason": "no-legal-continuation",
+            "score": 25.92857142857143,
+            "rolls": 0,
+            "options": []
+          }
+        ]
+      }
+    },
+    {
+      "army": 40,
+      "seed": 77,
+      "fixed": {
+        "captures": 4,
+        "loss": 9
+      },
+      "adaptive": {
+        "captures": 5,
+        "loss": 23,
+        "reason": "no-legal-continuation",
+        "rolls": 27,
+        "forecastRolls": 763,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [
+              "c",
+              "d"
+            ],
+            "score": 26.814285714285724,
+            "options": [
+              {
+                "path": [
+                  "c",
+                  "d"
+                ],
+                "score": 26.814285714285724,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b"
+                ],
+                "score": 8.535841836734694,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 278
+          },
+          {
+            "from": "b",
+            "remaining": [
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [
+              "d"
+            ],
+            "score": 8.668735231568995,
+            "options": [
+              {
+                "path": [
+                  "d"
+                ],
+                "score": 8.668735231568995,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "c"
+                ],
+                "score": 2.636716534735349,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 173
+          },
+          {
+            "from": "c",
+            "remaining": [
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 5.2631865906084645,
+            "options": [
+              {
+                "path": [],
+                "score": 5.2631865906084645,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 90
+          },
+          {
+            "from": "d",
+            "remaining": [],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 0.49822916666666484,
+            "options": [
+              {
+                "path": [],
+                "score": 0.49822916666666484,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 222
+          },
+          {
+            "from": "y",
+            "remaining": [],
+            "action": "stop",
+            "reason": "no-legal-continuation",
+            "score": 33,
+            "rolls": 0,
+            "options": []
+          }
+        ]
+      }
+    },
+    {
+      "army": 40,
+      "seed": 97,
+      "fixed": {
+        "captures": 4,
+        "loss": 13
+      },
+      "adaptive": {
+        "captures": 4,
+        "loss": 13,
+        "reason": "resolve-preferred",
+        "rolls": 16,
+        "forecastRolls": 763,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [
+              "c",
+              "d"
+            ],
+            "score": 27.543681318681312,
+            "options": [
+              {
+                "path": [
+                  "c",
+                  "d"
+                ],
+                "score": 27.543681318681312,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b"
+                ],
+                "score": 8.590075549450548,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 278
+          },
+          {
+            "from": "b",
+            "remaining": [
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [
+              "d"
+            ],
+            "score": 8.025897146177684,
+            "options": [
+              {
+                "path": [
+                  "d"
+                ],
+                "score": 8.025897146177684,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "c"
+                ],
+                "score": 2.6076935369318175,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 173
+          },
+          {
+            "from": "c",
+            "remaining": [
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 4.5914699758930535,
+            "options": [
+              {
+                "path": [],
+                "score": 4.5914699758930535,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 90
+          },
+          {
+            "from": "d",
+            "remaining": [],
+            "action": "stop",
+            "reason": "resolve-preferred",
+            "path": [
+              "y"
+            ],
+            "score": -1.838930844907407,
+            "options": [
+              {
+                "path": [
+                  "y"
+                ],
+                "score": -1.838930844907407,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 222
+          }
+        ]
+      }
+    },
+    {
+      "army": 40,
+      "seed": 117,
+      "fixed": {
+        "captures": 4,
+        "loss": 5
+      },
+      "adaptive": {
+        "captures": 5,
+        "loss": 10,
+        "reason": "no-legal-continuation",
+        "rolls": 20,
+        "forecastRolls": 763,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [
+              "c",
+              "d"
+            ],
+            "score": 27.813624338624333,
+            "options": [
+              {
+                "path": [
+                  "c",
+                  "d"
+                ],
+                "score": 27.813624338624333,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b"
+                ],
+                "score": 8.622883597883597,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 278
+          },
+          {
+            "from": "b",
+            "remaining": [
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [
+              "d"
+            ],
+            "score": 9.231887755102036,
+            "options": [
+              {
+                "path": [
+                  "d"
+                ],
+                "score": 9.231887755102036,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "c"
+                ],
+                "score": 2.675682397959184,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 173
+          },
+          {
+            "from": "c",
+            "remaining": [
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 5.441946773030468,
+            "options": [
+              {
+                "path": [],
+                "score": 5.441946773030468,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 90
+          },
+          {
+            "from": "d",
+            "remaining": [],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 1.061988118489582,
+            "options": [
+              {
+                "path": [],
+                "score": 1.061988118489582,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 222
+          },
+          {
+            "from": "y",
+            "remaining": [],
+            "action": "stop",
+            "reason": "no-legal-continuation",
+            "score": 24.419999999999998,
+            "rolls": 0,
+            "options": []
+          }
+        ]
+      }
+    },
+    {
+      "army": 300,
+      "seed": 17,
+      "fixed": {
+        "captures": 4,
+        "loss": 10
+      },
+      "adaptive": {
+        "captures": 5,
+        "loss": 20,
+        "reason": "no-legal-continuation",
+        "rolls": 24,
+        "forecastRolls": 763,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [
+              "c",
+              "d"
+            ],
+            "score": 29.44689366100138,
+            "options": [
+              {
+                "path": [
+                  "c",
+                  "d"
+                ],
+                "score": 29.44689366100138,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b"
+                ],
+                "score": 9.32778192466697,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 278
+          },
+          {
+            "from": "b",
+            "remaining": [
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [
+              "d"
+            ],
+            "score": 10.218811074918564,
+            "options": [
+              {
+                "path": [
+                  "d"
+                ],
+                "score": 10.218811074918564,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "c"
+                ],
+                "score": 3.157084690553745,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 173
+          },
+          {
+            "from": "c",
+            "remaining": [
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 6.490016501650163,
+            "options": [
+              {
+                "path": [],
+                "score": 6.490016501650163,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 90
+          },
+          {
+            "from": "d",
+            "remaining": [],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 3.8203179442508692,
+            "options": [
+              {
+                "path": [],
+                "score": 3.8203179442508692,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 222
+          },
+          {
+            "from": "y",
+            "remaining": [],
+            "action": "stop",
+            "reason": "no-legal-continuation",
+            "score": 17.22,
+            "rolls": 0,
+            "options": []
+          }
+        ]
+      }
+    },
+    {
+      "army": 300,
+      "seed": 37,
+      "fixed": {
+        "captures": 4,
+        "loss": 15
+      },
+      "adaptive": {
+        "captures": 5,
+        "loss": 23,
+        "reason": "no-legal-continuation",
+        "rolls": 27,
+        "forecastRolls": 763,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [
+              "c",
+              "d"
+            ],
+            "score": 29.448955956184392,
+            "options": [
+              {
+                "path": [
+                  "c",
+                  "d"
+                ],
+                "score": 29.448955956184392,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b"
+                ],
+                "score": 9.328728320401641,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 278
+          },
+          {
+            "from": "b",
+            "remaining": [
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [
+              "d"
+            ],
+            "score": 10.213795986622072,
+            "options": [
+              {
+                "path": [
+                  "d"
+                ],
+                "score": 10.213795986622072,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "c"
+                ],
+                "score": 3.1547658862876258,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 173
+          },
+          {
+            "from": "c",
+            "remaining": [
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 6.48550170068027,
+            "options": [
+              {
+                "path": [],
+                "score": 6.48550170068027,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 90
+          },
+          {
+            "from": "d",
+            "remaining": [],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 3.814804964539006,
+            "options": [
+              {
+                "path": [],
+                "score": 3.814804964539006,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 222
+          },
+          {
+            "from": "y",
+            "remaining": [],
+            "action": "stop",
+            "reason": "no-legal-continuation",
+            "score": 17.227941176470587,
+            "rolls": 0,
+            "options": []
+          }
+        ]
+      }
+    },
+    {
+      "army": 300,
+      "seed": 57,
+      "fixed": {
+        "captures": 4,
+        "loss": 10
+      },
+      "adaptive": {
+        "captures": 5,
+        "loss": 14,
+        "reason": "no-legal-continuation",
+        "rolls": 22,
+        "forecastRolls": 763,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [
+              "c",
+              "d"
+            ],
+            "score": 29.44689366100138,
+            "options": [
+              {
+                "path": [
+                  "c",
+                  "d"
+                ],
+                "score": 29.44689366100138,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b"
+                ],
+                "score": 9.32778192466697,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 278
+          },
+          {
+            "from": "b",
+            "remaining": [
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [
+              "d"
+            ],
+            "score": 10.218198529411765,
+            "options": [
+              {
+                "path": [
+                  "d"
+                ],
+                "score": 10.218198529411765,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "c"
+                ],
+                "score": 3.1568014705882343,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 173
+          },
+          {
+            "from": "c",
+            "remaining": [
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 6.489528145695364,
+            "options": [
+              {
+                "path": [],
+                "score": 6.489528145695364,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 90
+          },
+          {
+            "from": "d",
+            "remaining": [],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 3.8203179442508692,
+            "options": [
+              {
+                "path": [],
+                "score": 3.8203179442508692,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 222
+          },
+          {
+            "from": "y",
+            "remaining": [],
+            "action": "stop",
+            "reason": "no-legal-continuation",
+            "score": 17.204626334519574,
+            "rolls": 0,
+            "options": []
+          }
+        ]
+      }
+    },
+    {
+      "army": 300,
+      "seed": 77,
+      "fixed": {
+        "captures": 4,
+        "loss": 9
+      },
+      "adaptive": {
+        "captures": 5,
+        "loss": 23,
+        "reason": "no-legal-continuation",
+        "rolls": 27,
+        "forecastRolls": 763,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [
+              "c",
+              "d"
+            ],
+            "score": 29.444804669440597,
+            "options": [
+              {
+                "path": [
+                  "c",
+                  "d"
+                ],
+                "score": 29.444804669440597,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b"
+                ],
+                "score": 9.32682327785483,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 278
+          },
+          {
+            "from": "b",
+            "remaining": [
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [
+              "d"
+            ],
+            "score": 10.218198529411765,
+            "options": [
+              {
+                "path": [
+                  "d"
+                ],
+                "score": 10.218198529411765,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "c"
+                ],
+                "score": 3.1568014705882343,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 173
+          },
+          {
+            "from": "c",
+            "remaining": [
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 6.489528145695364,
+            "options": [
+              {
+                "path": [],
+                "score": 6.489528145695364,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 90
+          },
+          {
+            "from": "d",
+            "remaining": [],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 3.821397569444443,
+            "options": [
+              {
+                "path": [],
+                "score": 3.821397569444443,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 222
+          },
+          {
+            "from": "y",
+            "remaining": [],
+            "action": "stop",
+            "reason": "no-legal-continuation",
+            "score": 17.227941176470587,
+            "rolls": 0,
+            "options": []
+          }
+        ]
+      }
+    },
+    {
+      "army": 300,
+      "seed": 97,
+      "fixed": {
+        "captures": 4,
+        "loss": 13
+      },
+      "adaptive": {
+        "captures": 5,
+        "loss": 26,
+        "reason": "no-legal-continuation",
+        "rolls": 28,
+        "forecastRolls": 763,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [
+              "c",
+              "d"
+            ],
+            "score": 29.44792811355312,
+            "options": [
+              {
+                "path": [
+                  "c",
+                  "d"
+                ],
+                "score": 29.44792811355312,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b"
+                ],
+                "score": 9.328256639194137,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 278
+          },
+          {
+            "from": "b",
+            "remaining": [
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [
+              "d"
+            ],
+            "score": 10.21696134868421,
+            "options": [
+              {
+                "path": [
+                  "d"
+                ],
+                "score": 10.21696134868421,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "c"
+                ],
+                "score": 3.156229440789473,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 173
+          },
+          {
+            "from": "c",
+            "remaining": [
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 6.488043478260869,
+            "options": [
+              {
+                "path": [],
+                "score": 6.488043478260869,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 90
+          },
+          {
+            "from": "d",
+            "remaining": [],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 3.8170334507042245,
+            "options": [
+              {
+                "path": [],
+                "score": 3.8170334507042245,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 222
+          },
+          {
+            "from": "y",
+            "remaining": [],
+            "action": "stop",
+            "reason": "no-legal-continuation",
+            "score": 17.2360594795539,
+            "rolls": 0,
+            "options": []
+          }
+        ]
+      }
+    },
+    {
+      "army": 300,
+      "seed": 117,
+      "fixed": {
+        "captures": 4,
+        "loss": 5
+      },
+      "adaptive": {
+        "captures": 5,
+        "loss": 10,
+        "reason": "no-legal-continuation",
+        "rolls": 20,
+        "forecastRolls": 763,
+        "checks": [
+          {
+            "from": "a",
+            "remaining": [
+              "b",
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [
+              "c",
+              "d"
+            ],
+            "score": 29.449977252047322,
+            "options": [
+              {
+                "path": [
+                  "c",
+                  "d"
+                ],
+                "score": 29.449977252047322,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "b"
+                ],
+                "score": 9.329196997270245,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 278
+          },
+          {
+            "from": "b",
+            "remaining": [
+              "c",
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [
+              "d"
+            ],
+            "score": 10.220024271844661,
+            "options": [
+              {
+                "path": [
+                  "d"
+                ],
+                "score": 10.220024271844661,
+                "victoryRate": 0
+              },
+              {
+                "path": [
+                  "c"
+                ],
+                "score": 3.157645631067962,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 173
+          },
+          {
+            "from": "c",
+            "remaining": [
+              "d"
+            ],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 6.490016501650163,
+            "options": [
+              {
+                "path": [],
+                "score": 6.490016501650163,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 90
+          },
+          {
+            "from": "d",
+            "remaining": [],
+            "action": "continue",
+            "reason": "positive-marginal-value",
+            "path": [],
+            "score": 3.8256421232876714,
+            "options": [
+              {
+                "path": [],
+                "score": 3.8256421232876714,
+                "victoryRate": 0
+              }
+            ],
+            "rolls": 222
+          },
+          {
+            "from": "y",
+            "remaining": [],
+            "action": "stop",
+            "reason": "no-legal-continuation",
+            "score": 17.194736842105264,
+            "rolls": 0,
+            "options": []
+          }
+        ]
+      }
+    }
+  ],
+  "independent": [
+    {
+      "army": 8,
+      "status": "executed",
+      "intent": {
+        "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+        "action": "attack-now",
+        "score": 17.57512254901958,
+        "winRate": 0,
+        "eliminationRate": 0
+      },
+      "captured": [
+        "a"
+      ],
+      "loss": 3,
+      "reason": "resolve-preferred"
+    },
+    {
+      "army": 12,
+      "status": "executed",
+      "intent": {
+        "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+        "action": "attack-now",
+        "score": 31.748406862745096,
+        "winRate": 0,
+        "eliminationRate": 0
+      },
+      "captured": [
+        "a"
+      ],
+      "loss": 3,
+      "reason": "resolve-preferred"
+    },
+    {
+      "army": 20,
+      "status": "executed",
+      "intent": {
+        "label": "[\"base\",\"a\",\"b\",\"c\"]",
+        "action": "attack-now",
+        "score": 55.0157531194296,
+        "winRate": 0,
+        "eliminationRate": 0
+      },
+      "captured": [
+        "a",
+        "b"
+      ],
+      "loss": 4,
+      "reason": "resolve-preferred"
+    },
+    {
+      "army": 40,
+      "status": "executed",
+      "intent": {
+        "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+        "action": "attack-now",
+        "score": 72.27954963235291,
+        "winRate": 0,
+        "eliminationRate": 0
+      },
+      "captured": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "y"
+      ],
+      "loss": 25,
+      "reason": "no-legal-continuation"
+    },
+    {
+      "army": 300,
+      "status": "executed",
+      "intent": {
+        "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+        "action": "attack-now",
+        "score": 78.1214596949891,
+        "winRate": 0,
+        "eliminationRate": 0
+      },
+      "captured": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "y"
+      ],
+      "loss": 25,
+      "reason": "no-legal-continuation"
+    }
+  ]
+}

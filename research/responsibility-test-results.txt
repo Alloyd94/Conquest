@@ -1,0 +1,70 @@
+TAP version 13
+# Subtest: same strength different local obligations
+ok 1 - same strength different local obligations
+  ---
+  duration_ms: 4.355055
+  type: 'test'
+  ...
+# Subtest: threatened outpost is not automatically surplus
+ok 2 - threatened outpost is not automatically surplus
+  ---
+  duration_ms: 0.738702
+  type: 'test'
+  ...
+# Subtest: threat reduction updates obligation
+ok 3 - threat reduction updates obligation
+  ---
+  duration_ms: 0.226021
+  type: 'test'
+  ...
+# Subtest: new threat increases obligation
+ok 4 - new threat increases obligation
+  ---
+  duration_ms: 0.495866
+  type: 'test'
+  ...
+# Subtest: forward position can replace old border
+ok 5 - forward position can replace old border
+  ---
+  duration_ms: 1.642733
+  type: 'test'
+  ...
+# Subtest: alternate exposed route is not hidden
+ok 6 - alternate exposed route is not hidden
+  ---
+  duration_ms: 0.427544
+  type: 'test'
+  ...
+# Subtest: disconnected armies cannot cover source by pooling
+ok 7 - disconnected armies cannot cover source by pooling
+  ---
+  duration_ms: 0.293752
+  type: 'test'
+  ...
+# Subtest: large army does not increase graph work
+ok 8 - large army does not increase graph work
+  ---
+  duration_ms: 0.20572
+  type: 'test'
+  ...
+# Subtest: read-only assessment
+ok 9 - read-only assessment
+  ---
+  duration_ms: 0.687735
+  type: 'test'
+  ...
+# Subtest: invalid source rejected
+ok 10 - invalid source rejected
+  ---
+  duration_ms: 0.667865
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 117.191421

@@ -1,0 +1,1532 @@
+[
+  {
+    "name": "baseline",
+    "army": 8,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 17.57512254901958,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 2,
+    "loss": 5,
+    "reason": "exhausted",
+    "rolls": 4252
+  },
+  {
+    "name": "baseline",
+    "army": 8,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 16.780147058823523,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 6,
+    "reason": "exhausted",
+    "rolls": 3957
+  },
+  {
+    "name": "baseline",
+    "army": 8,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 29.949999999999985,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 0,
+    "loss": 7,
+    "reason": "exhausted",
+    "rolls": 3644
+  },
+  {
+    "name": "baseline",
+    "army": 12,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 31.748406862745096,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 2,
+    "loss": 9,
+    "reason": "exhausted",
+    "rolls": 5857
+  },
+  {
+    "name": "baseline",
+    "army": 12,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 34.50747549019607,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 3,
+    "loss": 8,
+    "reason": "exhausted",
+    "rolls": 5497
+  },
+  {
+    "name": "baseline",
+    "army": 12,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 41.901470588235284,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 10,
+    "reason": "exhausted",
+    "rolls": 5324
+  },
+  {
+    "name": "baseline",
+    "army": 20,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\"]",
+      "action": "attack-now",
+      "score": 55.0157531194296,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 3,
+    "loss": 10,
+    "reason": "completed",
+    "rolls": 9510
+  },
+  {
+    "name": "baseline",
+    "army": 20,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\"]",
+      "action": "attack-now",
+      "score": 55.62967914438502,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 3,
+    "loss": 6,
+    "reason": "completed",
+    "rolls": 9671
+  },
+  {
+    "name": "baseline",
+    "army": 20,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\"]",
+      "action": "attack-now",
+      "score": 64.80741978609626,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 3,
+    "loss": 10,
+    "reason": "completed",
+    "rolls": 9389
+  },
+  {
+    "name": "baseline",
+    "army": 40,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 72.27954963235291,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 25,
+    "reason": "completed",
+    "rolls": 11235
+  },
+  {
+    "name": "baseline",
+    "army": 40,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 65.66687346813724,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 19,
+    "reason": "completed",
+    "rolls": 11385
+  },
+  {
+    "name": "baseline",
+    "army": 40,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 71.01363357843135,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 23,
+    "reason": "completed",
+    "rolls": 10546
+  },
+  {
+    "name": "baseline",
+    "army": 300,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 78.1214596949891,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 25,
+    "reason": "completed",
+    "rolls": 11401
+  },
+  {
+    "name": "baseline",
+    "army": 300,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 77.20571895424835,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 19,
+    "reason": "completed",
+    "rolls": 11795
+  },
+  {
+    "name": "baseline",
+    "army": 300,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 77.97238562091503,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 23,
+    "reason": "completed",
+    "rolls": 10735
+  },
+  {
+    "name": "baseline",
+    "army": "multi",
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"j\"]",
+      "action": "attack-now",
+      "score": 6.203955469644906,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 12,
+    "reason": "completed",
+    "rolls": 35307
+  },
+  {
+    "name": "baseline",
+    "army": "multi",
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"j\"]",
+      "action": "attack-now",
+      "score": 4.018517325315008,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 8,
+    "reason": "completed",
+    "rolls": 32344
+  },
+  {
+    "name": "baseline",
+    "army": "multi",
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"j\"]",
+      "action": "attack-now",
+      "score": 6.077452033218789,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 26,
+    "reason": "completed",
+    "rolls": 33346
+  },
+  {
+    "name": "geometry",
+    "army": 8,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 25.350122549019584,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 2,
+    "loss": 5,
+    "reason": "exhausted",
+    "rolls": 4252
+  },
+  {
+    "name": "geometry",
+    "army": 8,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 25.105147058823515,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 6,
+    "reason": "exhausted",
+    "rolls": 3957
+  },
+  {
+    "name": "geometry",
+    "army": 8,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 40.98333333333332,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 0,
+    "loss": 7,
+    "reason": "exhausted",
+    "rolls": 3644
+  },
+  {
+    "name": "geometry",
+    "army": 12,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 46.12340686274509,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 2,
+    "loss": 9,
+    "reason": "exhausted",
+    "rolls": 5857
+  },
+  {
+    "name": "geometry",
+    "army": 12,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 49.39914215686273,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 3,
+    "loss": 8,
+    "reason": "exhausted",
+    "rolls": 5497
+  },
+  {
+    "name": "geometry",
+    "army": 12,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 60.15980392156862,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 10,
+    "reason": "exhausted",
+    "rolls": 5324
+  },
+  {
+    "name": "geometry",
+    "army": 20,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 63.48595142602496,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 4,
+    "loss": 11,
+    "reason": "completed",
+    "rolls": 9510
+  },
+  {
+    "name": "geometry",
+    "army": 20,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 68.36108511586453,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 4,
+    "loss": 9,
+    "reason": "completed",
+    "rolls": 9671
+  },
+  {
+    "name": "geometry",
+    "army": 20,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 78.74076426024955,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 4,
+    "loss": 14,
+    "reason": "completed",
+    "rolls": 9389
+  },
+  {
+    "name": "geometry",
+    "army": 40,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 70.57954963235295,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 25,
+    "reason": "completed",
+    "rolls": 11235
+  },
+  {
+    "name": "geometry",
+    "army": 40,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 64.10385263480391,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 19,
+    "reason": "completed",
+    "rolls": 11385
+  },
+  {
+    "name": "geometry",
+    "army": 40,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 69.52561274509803,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 23,
+    "reason": "completed",
+    "rolls": 10546
+  },
+  {
+    "name": "geometry",
+    "army": 300,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 76.52145969498909,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 25,
+    "reason": "completed",
+    "rolls": 11401
+  },
+  {
+    "name": "geometry",
+    "army": 300,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 75.60571895424835,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 19,
+    "reason": "completed",
+    "rolls": 11795
+  },
+  {
+    "name": "geometry",
+    "army": 300,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 76.37238562091503,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 23,
+    "reason": "completed",
+    "rolls": 10735
+  },
+  {
+    "name": "geometry",
+    "army": "multi",
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"j\"]",
+      "action": "attack-now",
+      "score": 7.374896191294386,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 12,
+    "reason": "completed",
+    "rolls": 35307
+  },
+  {
+    "name": "geometry",
+    "army": "multi",
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"j\"]",
+      "action": "attack-now",
+      "score": 6.609045675830469,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 8,
+    "reason": "completed",
+    "rolls": 32344
+  },
+  {
+    "name": "geometry",
+    "army": "multi",
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"j\"]",
+      "action": "attack-now",
+      "score": 8.320235538373426,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 26,
+    "reason": "completed",
+    "rolls": 33346
+  },
+  {
+    "name": "downside",
+    "army": 8,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 14.215514705882324,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 2,
+    "loss": 5,
+    "reason": "exhausted",
+    "rolls": 4252
+  },
+  {
+    "name": "downside",
+    "army": 8,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 14.050465686274505,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 6,
+    "reason": "exhausted",
+    "rolls": 3957
+  },
+  {
+    "name": "downside",
+    "army": 8,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 28.06022058823528,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 0,
+    "loss": 7,
+    "reason": "exhausted",
+    "rolls": 3644
+  },
+  {
+    "name": "downside",
+    "army": 12,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 31.169301470588234,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 2,
+    "loss": 9,
+    "reason": "exhausted",
+    "rolls": 5857
+  },
+  {
+    "name": "downside",
+    "army": 12,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 34.44829044117646,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 3,
+    "loss": 8,
+    "reason": "exhausted",
+    "rolls": 5497
+  },
+  {
+    "name": "downside",
+    "army": 12,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 41.73729779411764,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 10,
+    "reason": "exhausted",
+    "rolls": 5324
+  },
+  {
+    "name": "downside",
+    "army": 20,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\"]",
+      "action": "attack-now",
+      "score": 54.782448853508356,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 3,
+    "loss": 10,
+    "reason": "completed",
+    "rolls": 9510
+  },
+  {
+    "name": "downside",
+    "army": 20,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\"]",
+      "action": "attack-now",
+      "score": 55.48442087992221,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 3,
+    "loss": 6,
+    "reason": "completed",
+    "rolls": 9671
+  },
+  {
+    "name": "downside",
+    "army": 20,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\"]",
+      "action": "attack-now",
+      "score": 64.80741978609626,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 3,
+    "loss": 10,
+    "reason": "completed",
+    "rolls": 9389
+  },
+  {
+    "name": "downside",
+    "army": 40,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 72.27954963235291,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 25,
+    "reason": "completed",
+    "rolls": 11235
+  },
+  {
+    "name": "downside",
+    "army": 40,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 65.66687346813724,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 19,
+    "reason": "completed",
+    "rolls": 11385
+  },
+  {
+    "name": "downside",
+    "army": 40,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 71.01363357843135,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 23,
+    "reason": "completed",
+    "rolls": 10546
+  },
+  {
+    "name": "downside",
+    "army": 300,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 78.1214596949891,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 25,
+    "reason": "completed",
+    "rolls": 11401
+  },
+  {
+    "name": "downside",
+    "army": 300,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 77.20571895424835,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 19,
+    "reason": "completed",
+    "rolls": 11795
+  },
+  {
+    "name": "downside",
+    "army": 300,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 77.97238562091503,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 23,
+    "reason": "completed",
+    "rolls": 10735
+  },
+  {
+    "name": "downside",
+    "army": "multi",
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"j\"]",
+      "action": "attack-now",
+      "score": 5.643480074608435,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 12,
+    "reason": "completed",
+    "rolls": 35307
+  },
+  {
+    "name": "downside",
+    "army": "multi",
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"j\"]",
+      "action": "attack-now",
+      "score": 2.8846695641215288,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 8,
+    "reason": "completed",
+    "rolls": 32344
+  },
+  {
+    "name": "downside",
+    "army": "multi",
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"j\"]",
+      "action": "attack-now",
+      "score": 5.314400517641209,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 26,
+    "reason": "completed",
+    "rolls": 33346
+  },
+  {
+    "name": "combined",
+    "army": 8,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 21.99051470588233,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 2,
+    "loss": 5,
+    "reason": "exhausted",
+    "rolls": 4252
+  },
+  {
+    "name": "combined",
+    "army": 8,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 22.375465686274495,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 6,
+    "reason": "exhausted",
+    "rolls": 3957
+  },
+  {
+    "name": "combined",
+    "army": 8,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 39.09355392156861,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 0,
+    "loss": 7,
+    "reason": "exhausted",
+    "rolls": 3644
+  },
+  {
+    "name": "combined",
+    "army": 12,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 45.814736519607834,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 2,
+    "loss": 9,
+    "reason": "exhausted",
+    "rolls": 5857
+  },
+  {
+    "name": "combined",
+    "army": 12,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 49.39914215686273,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 3,
+    "loss": 8,
+    "reason": "exhausted",
+    "rolls": 5497
+  },
+  {
+    "name": "combined",
+    "army": 12,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 60.15980392156862,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 10,
+    "reason": "exhausted",
+    "rolls": 5324
+  },
+  {
+    "name": "combined",
+    "army": 20,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 63.48595142602496,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 4,
+    "loss": 11,
+    "reason": "completed",
+    "rolls": 9510
+  },
+  {
+    "name": "combined",
+    "army": 20,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 68.36108511586453,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 4,
+    "loss": 9,
+    "reason": "completed",
+    "rolls": 9671
+  },
+  {
+    "name": "combined",
+    "army": 20,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 78.74076426024955,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 4,
+    "loss": 14,
+    "reason": "completed",
+    "rolls": 9389
+  },
+  {
+    "name": "combined",
+    "army": 40,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 70.57954963235295,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 25,
+    "reason": "completed",
+    "rolls": 11235
+  },
+  {
+    "name": "combined",
+    "army": 40,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 64.10385263480391,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 19,
+    "reason": "completed",
+    "rolls": 11385
+  },
+  {
+    "name": "combined",
+    "army": 40,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 69.52561274509803,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 23,
+    "reason": "completed",
+    "rolls": 10546
+  },
+  {
+    "name": "combined",
+    "army": 300,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 76.52145969498909,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 25,
+    "reason": "completed",
+    "rolls": 11401
+  },
+  {
+    "name": "combined",
+    "army": 300,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 75.60571895424835,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 19,
+    "reason": "completed",
+    "rolls": 11795
+  },
+  {
+    "name": "combined",
+    "army": 300,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 76.37238562091503,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 23,
+    "reason": "completed",
+    "rolls": 10735
+  },
+  {
+    "name": "combined",
+    "army": "multi",
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"j\"]",
+      "action": "attack-now",
+      "score": 7.109031722730009,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 12,
+    "reason": "completed",
+    "rolls": 35307
+  },
+  {
+    "name": "combined",
+    "army": "multi",
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"j\"]",
+      "action": "attack-now",
+      "score": 6.232808227224328,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 8,
+    "reason": "completed",
+    "rolls": 32344
+  },
+  {
+    "name": "combined",
+    "army": "multi",
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"j\"]",
+      "action": "attack-now",
+      "score": 8.053755861458495,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 26,
+    "reason": "completed",
+    "rolls": 33346
+  },
+  {
+    "name": "incomeHalf",
+    "army": 8,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 18.183897058823536,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 2,
+    "loss": 5,
+    "reason": "exhausted",
+    "rolls": 4252
+  },
+  {
+    "name": "incomeHalf",
+    "army": 8,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 18.1595343137255,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 6,
+    "reason": "exhausted",
+    "rolls": 3957
+  },
+  {
+    "name": "incomeHalf",
+    "army": 8,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 33.19943627450981,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 0,
+    "loss": 7,
+    "reason": "exhausted",
+    "rolls": 3644
+  },
+  {
+    "name": "incomeHalf",
+    "army": 12,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 36.188553921568634,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 2,
+    "loss": 9,
+    "reason": "exhausted",
+    "rolls": 5857
+  },
+  {
+    "name": "incomeHalf",
+    "army": 12,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 39.33002450980393,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 3,
+    "loss": 8,
+    "reason": "exhausted",
+    "rolls": 5497
+  },
+  {
+    "name": "incomeHalf",
+    "army": 12,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 48.45343137254901,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 10,
+    "reason": "exhausted",
+    "rolls": 5324
+  },
+  {
+    "name": "incomeHalf",
+    "army": 20,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\"]",
+      "action": "attack-now",
+      "score": 47.03870320855614,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 3,
+    "loss": 10,
+    "reason": "completed",
+    "rolls": 9510
+  },
+  {
+    "name": "incomeHalf",
+    "army": 20,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 49.676082178739264,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 4,
+    "loss": 9,
+    "reason": "completed",
+    "rolls": 9671
+  },
+  {
+    "name": "incomeHalf",
+    "army": 20,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 60.89468582887701,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 4,
+    "loss": 14,
+    "reason": "completed",
+    "rolls": 9389
+  },
+  {
+    "name": "incomeHalf",
+    "army": 40,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 44.87464767156862,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 25,
+    "reason": "completed",
+    "rolls": 11235
+  },
+  {
+    "name": "incomeHalf",
+    "army": 40,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 38.72569082222733,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 19,
+    "reason": "completed",
+    "rolls": 11385
+  },
+  {
+    "name": "incomeHalf",
+    "army": 40,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 43.820710784313725,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 23,
+    "reason": "completed",
+    "rolls": 10546
+  },
+  {
+    "name": "incomeHalf",
+    "army": 300,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 49.99793028322439,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 25,
+    "reason": "completed",
+    "rolls": 11401
+  },
+  {
+    "name": "incomeHalf",
+    "army": 300,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 49.08218954248365,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 19,
+    "reason": "completed",
+    "rolls": 11795
+  },
+  {
+    "name": "incomeHalf",
+    "army": 300,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 49.84885620915031,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 5,
+    "loss": 23,
+    "reason": "completed",
+    "rolls": 10735
+  },
+  {
+    "name": "incomeHalf",
+    "army": "multi",
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"j\"]",
+      "action": "attack-now",
+      "score": 1.1731067934980508,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 12,
+    "reason": "completed",
+    "rolls": 35307
+  },
+  {
+    "name": "incomeHalf",
+    "army": "multi",
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"j\"]",
+      "action": "attack-now",
+      "score": 0.5527578971005909,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 8,
+    "reason": "completed",
+    "rolls": 32344
+  },
+  {
+    "name": "incomeHalf",
+    "army": "multi",
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"j\"]",
+      "action": "attack-now",
+      "score": 2.508790994843886,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "captures": 1,
+    "loss": 26,
+    "reason": "completed",
+    "rolls": 33346
+  }
+]
