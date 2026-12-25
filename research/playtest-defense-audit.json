@@ -1,0 +1,3039 @@
+[
+  {
+    "id": "jade-round1",
+    "seed": 2142,
+    "actual": "hold",
+    "baseline": {
+      "label": "Hold",
+      "action": "hold",
+      "score": 0
+    },
+    "rankStatus": "conditional-agreement",
+    "items": [
+      {
+        "action": "hold",
+        "label": "Hold",
+        "scoreByScale": {
+          "0": 0,
+          "1": 0,
+          "0.75": 0,
+          "0.5": 0,
+          "0.25": 0
+        },
+        "liveFinalist": true,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"south-africa\",\"congo\"]",
+        "liveFinalist": true,
+        "discovered": false,
+        "targeted": false,
+        "completion": 0,
+        "parts": {
+          "ownTroops": -0.21495098039215688,
+          "rivalTroops": 0.03375000000000128,
+          "income": 0,
+          "shortfall": -18.977941176470587,
+          "demand": -1.4000000000000001,
+          "territory": 0.15
+        },
+        "other": -0.031200980392155603,
+        "defense": -20.377941176470586,
+        "scoreByScale": {
+          "0": -0.031200980392155603,
+          "1": -20.409142156862742,
+          "0.75": -15.314656862745094,
+          "0.5": -10.220171568627448,
+          "0.25": -5.125686274509802
+        },
+        "meanCaptures": 1,
+        "terminal": false
+      },
+      {
+        "action": "attack-now",
+        "label": "[\"western-us\",\"alberta\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": true,
+        "completion": 0.9999999999985727,
+        "parts": {
+          "ownTroops": -0.5373774509803921,
+          "rivalTroops": 0.03375000000000128,
+          "income": 0,
+          "shortfall": -0.3272058823529412,
+          "demand": -0.6000000000000001,
+          "territory": 0.15
+        },
+        "other": -0.35362745098039083,
+        "defense": -0.9272058823529412,
+        "scoreByScale": {
+          "0": -0.35362745098039083,
+          "1": -1.280833333333332,
+          "0.75": -1.0490318627450967,
+          "0.5": -0.8172303921568614,
+          "0.25": -0.5854289215686261
+        },
+        "meanCaptures": 1,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"western-us\",\"alberta\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": true,
+        "completion": 0.9999999999985727,
+        "parts": {
+          "ownTroops": -0.3224264705882353,
+          "rivalTroops": 0.03375000000000128,
+          "income": 0,
+          "shortfall": -24.86764705882353,
+          "demand": -2.8000000000000003,
+          "territory": 0.15
+        },
+        "other": -0.13867647058823404,
+        "defense": -27.66764705882353,
+        "scoreByScale": {
+          "0": -0.13867647058823404,
+          "1": -27.806323529411763,
+          "0.75": -20.88941176470588,
+          "0.5": -13.972499999999998,
+          "0.25": -7.055588235294117
+        },
+        "meanCaptures": 1,
+        "terminal": false
+      },
+      {
+        "action": "attack-now",
+        "label": "[\"western-us\",\"eastern-us\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": true,
+        "completion": 0.9999999999985727,
+        "parts": {
+          "ownTroops": -0.5373774509803921,
+          "rivalTroops": 0.03375000000000128,
+          "income": 0,
+          "shortfall": -4.2536764705882355,
+          "demand": -1.2000000000000002,
+          "territory": 0.15
+        },
+        "other": -0.35362745098039083,
+        "defense": -5.453676470588236,
+        "scoreByScale": {
+          "0": -0.35362745098039083,
+          "1": -5.807303921568627,
+          "0.75": -4.443884803921568,
+          "0.5": -3.0804656862745086,
+          "0.25": -1.7170465686274499
+        },
+        "meanCaptures": 1,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"western-us\",\"eastern-us\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": true,
+        "completion": 0.9999999999985727,
+        "parts": {
+          "ownTroops": -4.191544117647059,
+          "rivalTroops": 0.16031250000000127,
+          "income": 0,
+          "shortfall": -54.643382352941174,
+          "demand": -4.2,
+          "territory": 0.15
+        },
+        "other": -3.881231617647057,
+        "defense": -58.84338235294118,
+        "scoreByScale": {
+          "0": -3.881231617647057,
+          "1": -62.72461397058824,
+          "0.75": -48.01376838235294,
+          "0.5": -33.30292279411765,
+          "0.25": -18.59207720588235
+        },
+        "meanCaptures": 1,
+        "terminal": false
+      }
+    ],
+    "winners": [
+      {
+        "scale": 1,
+        "top": {
+          "action": "hold",
+          "label": "Hold",
+          "scoreByScale": {
+            "0": 0,
+            "1": 0,
+            "0.75": 0,
+            "0.5": 0,
+            "0.25": 0
+          },
+          "liveFinalist": true,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0.75,
+        "top": {
+          "action": "hold",
+          "label": "Hold",
+          "scoreByScale": {
+            "0": 0,
+            "1": 0,
+            "0.75": 0,
+            "0.5": 0,
+            "0.25": 0
+          },
+          "liveFinalist": true,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0.5,
+        "top": {
+          "action": "hold",
+          "label": "Hold",
+          "scoreByScale": {
+            "0": 0,
+            "1": 0,
+            "0.75": 0,
+            "0.5": 0,
+            "0.25": 0
+          },
+          "liveFinalist": true,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0.25,
+        "top": {
+          "action": "hold",
+          "label": "Hold",
+          "scoreByScale": {
+            "0": 0,
+            "1": 0,
+            "0.75": 0,
+            "0.5": 0,
+            "0.25": 0
+          },
+          "liveFinalist": true,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0,
+        "top": {
+          "action": "hold",
+          "label": "Hold",
+          "scoreByScale": {
+            "0": 0,
+            "1": 0,
+            "0.75": 0,
+            "0.5": 0,
+            "0.25": 0
+          },
+          "liveFinalist": true,
+          "terminal": false
+        }
+      }
+    ],
+    "warning": "Fixed candidate/outcome rescoring only. Forecasted rival/recovery policies stay unchanged. Excludes terminal comparisons, not a policy selection or full reranking."
+  },
+  {
+    "id": "crimson-round6",
+    "seed": 3794,
+    "actual": "attack-now",
+    "baseline": {
+      "label": "[\"ontario\",\"alberta\"]",
+      "action": "attack-now",
+      "score": 16.323911016949157,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "rankStatus": "conditional-agreement",
+    "items": [
+      {
+        "action": "hold",
+        "label": "Hold",
+        "scoreByScale": {
+          "0": 0,
+          "1": 0,
+          "0.75": 0,
+          "0.5": 0,
+          "0.25": 0
+        },
+        "liveFinalist": true,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"northern-europe\",\"ukraine\"]",
+        "liveFinalist": true,
+        "discovered": false,
+        "targeted": false,
+        "completion": 0,
+        "parts": {
+          "ownTroops": -0.24533898305084745,
+          "rivalTroops": 0.044249999999997486,
+          "income": 0,
+          "shortfall": -21.38135593220339,
+          "demand": -1.4000000000000001,
+          "territory": 0.15
+        },
+        "other": -0.05108898305084997,
+        "defense": -22.78135593220339,
+        "scoreByScale": {
+          "0": -0.05108898305084997,
+          "1": -22.83244491525424,
+          "0.75": -17.137105932203394,
+          "0.5": -11.441766949152544,
+          "0.25": -5.746427966101697
+        },
+        "meanCaptures": 1,
+        "terminal": false
+      },
+      {
+        "action": "attack-now",
+        "label": "[\"ontario\",\"alberta\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": false,
+        "completion": 0.9999999972980618,
+        "parts": {
+          "ownTroops": -0.4906779661016949,
+          "rivalTroops": 0.044249999999997486,
+          "income": 0,
+          "shortfall": 16.220338983050848,
+          "demand": 0.4,
+          "territory": 0.15
+        },
+        "other": -0.2964279661016974,
+        "defense": 16.620338983050846,
+        "scoreByScale": {
+          "0": -0.2964279661016974,
+          "1": 16.32391101694915,
+          "0.75": 12.168826271186438,
+          "0.5": 8.013741525423725,
+          "0.25": 3.8586567796610143
+        },
+        "meanCaptures": 1,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"ontario\",\"alberta\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": false,
+        "completion": 0.9999999972980618,
+        "parts": {
+          "ownTroops": -3.3120762711864407,
+          "rivalTroops": 0.26549999999999746,
+          "income": 0,
+          "shortfall": -18.80084745762712,
+          "demand": -1.4000000000000001,
+          "territory": 0.15
+        },
+        "other": -2.896576271186443,
+        "defense": -20.20084745762712,
+        "scoreByScale": {
+          "0": -2.896576271186443,
+          "1": -23.097423728813563,
+          "0.75": -18.047211864406783,
+          "0.5": -12.997000000000003,
+          "0.25": -7.9467881355932235
+        },
+        "meanCaptures": 1,
+        "terminal": false
+      },
+      {
+        "action": "attack-now",
+        "label": "[\"ontario\",\"eastern-us\",\"central-america\",\"venezuela\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": true,
+        "completion": 0.997082531328364,
+        "parts": {
+          "ownTroops": -3.066737288135593,
+          "rivalTroops": 0.35400000000000503,
+          "income": 0.22799999999999987,
+          "shortfall": -46.08050847457627,
+          "demand": -3,
+          "territory": 0.44999999999999996
+        },
+        "other": -2.034737288135588,
+        "defense": -49.08050847457627,
+        "scoreByScale": {
+          "0": -2.034737288135588,
+          "1": -51.11524576271186,
+          "0.75": -38.84511864406779,
+          "0.5": -26.574991525423723,
+          "0.25": -14.304864406779656
+        },
+        "meanCaptures": 3,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"ontario\",\"eastern-us\",\"central-america\",\"venezuela\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": true,
+        "completion": 0.997082531328364,
+        "parts": {
+          "ownTroops": -4.2934322033898304,
+          "rivalTroops": 0.26549999999999746,
+          "income": 0.22799999999999987,
+          "shortfall": -90.6864406779661,
+          "demand": -5.800000000000001,
+          "territory": 0.44999999999999996
+        },
+        "other": -3.349932203389833,
+        "defense": -96.4864406779661,
+        "scoreByScale": {
+          "0": -3.349932203389833,
+          "1": -99.83637288135593,
+          "0.75": -75.7147627118644,
+          "0.5": -51.593152542372884,
+          "0.25": -27.47154237288136
+        },
+        "meanCaptures": 3,
+        "terminal": false
+      },
+      {
+        "action": "attack-now",
+        "label": "[\"ontario\",\"eastern-us\",\"central-america\",\"venezuela\",\"brazil\",\"argentina\",\"peru\"]",
+        "liveFinalist": false,
+        "discovered": true,
+        "targeted": true,
+        "completion": 0.9664977597800934,
+        "parts": {
+          "ownTroops": -2.576059322033898,
+          "rivalTroops": 0.48674999999999746,
+          "income": 4.788,
+          "shortfall": -63.775423728813564,
+          "demand": -4,
+          "territory": 0.8999999999999999
+        },
+        "other": 3.5986906779660996,
+        "defense": -67.77542372881356,
+        "scoreByScale": {
+          "0": 3.5986906779660996,
+          "1": -64.17673305084746,
+          "0.75": -47.232877118644076,
+          "0.5": -30.28902118644068,
+          "0.25": -13.34516525423729
+        },
+        "meanCaptures": 6,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"ontario\",\"eastern-us\",\"central-america\",\"venezuela\",\"brazil\",\"argentina\",\"peru\"]",
+        "liveFinalist": false,
+        "discovered": true,
+        "targeted": true,
+        "completion": 0.9664977597800934,
+        "parts": {
+          "ownTroops": -5.27478813559322,
+          "rivalTroops": 0.3982500000000025,
+          "income": 4.788,
+          "shortfall": -113.17372881355932,
+          "demand": -6.800000000000001,
+          "territory": 0.8999999999999999
+        },
+        "other": 0.8114618644067826,
+        "defense": -119.97372881355932,
+        "scoreByScale": {
+          "0": 0.8114618644067826,
+          "1": -119.16226694915254,
+          "0.75": -89.16883474576271,
+          "0.5": -59.17540254237288,
+          "0.25": -29.181970338983046
+        },
+        "meanCaptures": 6,
+        "terminal": false
+      },
+      {
+        "action": "defend",
+        "label": "[\"defend\",\"ontario\",\"greenland\",5]",
+        "liveFinalist": true,
+        "move": {
+          "from": "ontario",
+          "to": "greenland",
+          "amount": 5,
+          "relief": 5
+        },
+        "parts": {
+          "ownTroops": 0,
+          "rivalTroops": 0,
+          "income": 0,
+          "shortfall": -11.796610169491526,
+          "demand": -1.2000000000000002,
+          "territory": 0
+        },
+        "other": 0,
+        "defense": -12.996610169491525,
+        "scoreByScale": {
+          "0": 0,
+          "1": -12.996610169491525,
+          "0.75": -9.747457627118644,
+          "0.5": -6.498305084745763,
+          "0.25": -3.2491525423728813
+        },
+        "meanCaptures": 0,
+        "terminal": false
+      },
+      {
+        "action": "defend",
+        "label": "[\"defend\",\"great-britain\",\"northern-europe\",4]",
+        "liveFinalist": true,
+        "move": {
+          "from": "great-britain",
+          "to": "northern-europe",
+          "amount": 4,
+          "relief": 0
+        },
+        "parts": {
+          "ownTroops": 0,
+          "rivalTroops": 0,
+          "income": 0,
+          "shortfall": 0,
+          "demand": 0,
+          "territory": 0
+        },
+        "other": 0,
+        "defense": 0,
+        "scoreByScale": {
+          "0": 0,
+          "1": 0,
+          "0.75": 0,
+          "0.5": 0,
+          "0.25": 0
+        },
+        "meanCaptures": 0,
+        "terminal": false
+      },
+      {
+        "action": "mobilize",
+        "label": "[\"mobilize\",\"ontario\",\"northwest-territory\",7,\"[\\\"northwest-territory\\\",\\\"alaska\\\"]\"]",
+        "liveFinalist": true,
+        "move": {
+          "from": "ontario",
+          "to": "northwest-territory",
+          "amount": 7,
+          "relief": 0
+        },
+        "parts": {
+          "ownTroops": -0.24533898305084745,
+          "rivalTroops": 0.044249999999997486,
+          "income": 0,
+          "shortfall": 11.059322033898306,
+          "demand": 0,
+          "territory": 0.15
+        },
+        "other": -0.05108898305084997,
+        "defense": 11.059322033898306,
+        "scoreByScale": {
+          "0": -0.05108898305084997,
+          "1": 11.008233050847457,
+          "0.75": 8.24340254237288,
+          "0.5": 5.4785720338983035,
+          "0.25": 2.7137415254237265
+        },
+        "meanCaptures": 1,
+        "terminal": false
+      },
+      {
+        "action": "mobilize",
+        "label": "[\"mobilize\",\"western-europe\",\"northern-europe\",6,\"[\\\"northern-europe\\\",\\\"southern-europe\\\",\\\"north-africa\\\"]\"]",
+        "liveFinalist": true,
+        "move": {
+          "from": "western-europe",
+          "to": "northern-europe",
+          "amount": 6,
+          "relief": 0
+        },
+        "parts": {
+          "ownTroops": -6.501483050847457,
+          "rivalTroops": 0.45356250000001086,
+          "income": 0,
+          "shortfall": -8.478813559322035,
+          "demand": 0.8250000000000001,
+          "territory": 0.20625
+        },
+        "other": -5.8416705508474465,
+        "defense": -7.653813559322034,
+        "scoreByScale": {
+          "0": -5.8416705508474465,
+          "1": -13.495484110169482,
+          "0.75": -11.582030720338972,
+          "0.5": -9.668577330508464,
+          "0.25": -7.755123940677955
+        },
+        "meanCaptures": 1.375,
+        "terminal": false
+      }
+    ],
+    "winners": [
+      {
+        "scale": 1,
+        "top": {
+          "action": "attack-now",
+          "label": "[\"ontario\",\"alberta\"]",
+          "liveFinalist": true,
+          "discovered": true,
+          "targeted": false,
+          "completion": 0.9999999972980618,
+          "parts": {
+            "ownTroops": -0.4906779661016949,
+            "rivalTroops": 0.044249999999997486,
+            "income": 0,
+            "shortfall": 16.220338983050848,
+            "demand": 0.4,
+            "territory": 0.15
+          },
+          "other": -0.2964279661016974,
+          "defense": 16.620338983050846,
+          "scoreByScale": {
+            "0": -0.2964279661016974,
+            "1": 16.32391101694915,
+            "0.75": 12.168826271186438,
+            "0.5": 8.013741525423725,
+            "0.25": 3.8586567796610143
+          },
+          "meanCaptures": 1,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0.75,
+        "top": {
+          "action": "attack-now",
+          "label": "[\"ontario\",\"alberta\"]",
+          "liveFinalist": true,
+          "discovered": true,
+          "targeted": false,
+          "completion": 0.9999999972980618,
+          "parts": {
+            "ownTroops": -0.4906779661016949,
+            "rivalTroops": 0.044249999999997486,
+            "income": 0,
+            "shortfall": 16.220338983050848,
+            "demand": 0.4,
+            "territory": 0.15
+          },
+          "other": -0.2964279661016974,
+          "defense": 16.620338983050846,
+          "scoreByScale": {
+            "0": -0.2964279661016974,
+            "1": 16.32391101694915,
+            "0.75": 12.168826271186438,
+            "0.5": 8.013741525423725,
+            "0.25": 3.8586567796610143
+          },
+          "meanCaptures": 1,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0.5,
+        "top": {
+          "action": "attack-now",
+          "label": "[\"ontario\",\"alberta\"]",
+          "liveFinalist": true,
+          "discovered": true,
+          "targeted": false,
+          "completion": 0.9999999972980618,
+          "parts": {
+            "ownTroops": -0.4906779661016949,
+            "rivalTroops": 0.044249999999997486,
+            "income": 0,
+            "shortfall": 16.220338983050848,
+            "demand": 0.4,
+            "territory": 0.15
+          },
+          "other": -0.2964279661016974,
+          "defense": 16.620338983050846,
+          "scoreByScale": {
+            "0": -0.2964279661016974,
+            "1": 16.32391101694915,
+            "0.75": 12.168826271186438,
+            "0.5": 8.013741525423725,
+            "0.25": 3.8586567796610143
+          },
+          "meanCaptures": 1,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0.25,
+        "top": {
+          "action": "attack-now",
+          "label": "[\"ontario\",\"alberta\"]",
+          "liveFinalist": true,
+          "discovered": true,
+          "targeted": false,
+          "completion": 0.9999999972980618,
+          "parts": {
+            "ownTroops": -0.4906779661016949,
+            "rivalTroops": 0.044249999999997486,
+            "income": 0,
+            "shortfall": 16.220338983050848,
+            "demand": 0.4,
+            "territory": 0.15
+          },
+          "other": -0.2964279661016974,
+          "defense": 16.620338983050846,
+          "scoreByScale": {
+            "0": -0.2964279661016974,
+            "1": 16.32391101694915,
+            "0.75": 12.168826271186438,
+            "0.5": 8.013741525423725,
+            "0.25": 3.8586567796610143
+          },
+          "meanCaptures": 1,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0,
+        "top": {
+          "action": "attack-now",
+          "label": "[\"ontario\",\"eastern-us\",\"central-america\",\"venezuela\",\"brazil\",\"argentina\",\"peru\"]",
+          "liveFinalist": false,
+          "discovered": true,
+          "targeted": true,
+          "completion": 0.9664977597800934,
+          "parts": {
+            "ownTroops": -2.576059322033898,
+            "rivalTroops": 0.48674999999999746,
+            "income": 4.788,
+            "shortfall": -63.775423728813564,
+            "demand": -4,
+            "territory": 0.8999999999999999
+          },
+          "other": 3.5986906779660996,
+          "defense": -67.77542372881356,
+          "scoreByScale": {
+            "0": 3.5986906779660996,
+            "1": -64.17673305084746,
+            "0.75": -47.232877118644076,
+            "0.5": -30.28902118644068,
+            "0.25": -13.34516525423729
+          },
+          "meanCaptures": 6,
+          "terminal": false
+        }
+      }
+    ],
+    "warning": "Fixed candidate/outcome rescoring only. Forecasted rival/recovery policies stay unchanged. Excludes terminal comparisons, not a policy selection or full reranking."
+  },
+  {
+    "id": "jade-round24",
+    "seed": 5155,
+    "actual": "hold",
+    "baseline": {
+      "label": "Hold",
+      "action": "hold",
+      "score": 0
+    },
+    "rankStatus": "conditional-agreement",
+    "items": [
+      {
+        "action": "hold",
+        "label": "Hold",
+        "scoreByScale": {
+          "0": 0,
+          "1": 0,
+          "0.75": 0,
+          "0.5": 0,
+          "0.25": 0
+        },
+        "liveFinalist": true,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"middle-east\",\"east-africa\",\"madagascar\",\"south-africa\",\"congo\",\"north-africa\",\"brazil\"]",
+        "liveFinalist": true,
+        "discovered": false,
+        "targeted": false,
+        "completion": 0,
+        "parts": {
+          "ownTroops": -1.625,
+          "rivalTroops": 0.07167187499999407,
+          "income": 4.1908125,
+          "shortfall": -35.25,
+          "demand": -2.025,
+          "territory": 0.20625
+        },
+        "other": 2.8437343749999937,
+        "defense": -37.275,
+        "scoreByScale": {
+          "0": 2.8437343749999937,
+          "1": -34.431265625,
+          "0.75": -25.112515625000004,
+          "0.5": -15.793765625000006,
+          "0.25": -6.475015625000006
+        },
+        "meanCaptures": 1.375,
+        "terminal": false
+      },
+      {
+        "action": "attack-now",
+        "label": "[\"southern-europe\",\"north-africa\",\"brazil\",\"argentina\",\"peru\",\"venezuela\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": false,
+        "completion": 0.002930747364613449,
+        "parts": {
+          "ownTroops": -6,
+          "rivalTroops": 0.25410937499999603,
+          "income": 0,
+          "shortfall": -18,
+          "demand": 0,
+          "territory": 0
+        },
+        "other": -5.745890625000004,
+        "defense": -18,
+        "scoreByScale": {
+          "0": -5.745890625000004,
+          "1": -23.745890625000005,
+          "0.75": -19.245890625000005,
+          "0.5": -14.745890625000005,
+          "0.25": -10.245890625000005
+        },
+        "meanCaptures": 0,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"southern-europe\",\"north-africa\",\"brazil\",\"argentina\",\"peru\",\"venezuela\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": false,
+        "completion": 0.002930747364613449,
+        "parts": {
+          "ownTroops": -7.375,
+          "rivalTroops": 0.5147343749999861,
+          "income": 4.068499999999999,
+          "shortfall": -45,
+          "demand": -1.5,
+          "territory": 0.24375
+        },
+        "other": -2.5480156250000143,
+        "defense": -46.5,
+        "scoreByScale": {
+          "0": -2.5480156250000143,
+          "1": -49.04801562500001,
+          "0.75": -37.42301562500001,
+          "0.5": -25.798015625000016,
+          "0.25": -14.173015625000014
+        },
+        "meanCaptures": 1.625,
+        "terminal": false
+      },
+      {
+        "action": "attack-now",
+        "label": "[\"southern-europe\",\"north-africa\",\"brazil\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": false,
+        "completion": 0.09319902296073283,
+        "parts": {
+          "ownTroops": -6,
+          "rivalTroops": 0.25410937499999603,
+          "income": 0,
+          "shortfall": -18,
+          "demand": 0,
+          "territory": 0
+        },
+        "other": -5.745890625000004,
+        "defense": -18,
+        "scoreByScale": {
+          "0": -5.745890625000004,
+          "1": -23.745890625000005,
+          "0.75": -19.245890625000005,
+          "0.5": -14.745890625000005,
+          "0.25": -10.245890625000005
+        },
+        "meanCaptures": 0,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"southern-europe\",\"north-africa\",\"brazil\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": false,
+        "completion": 0.09319902296073283,
+        "parts": {
+          "ownTroops": -6.75,
+          "rivalTroops": 0.48215624999998613,
+          "income": 3.99125,
+          "shortfall": -41.25,
+          "demand": -1.4000000000000001,
+          "territory": 0.15
+        },
+        "other": -2.1265937500000143,
+        "defense": -42.65,
+        "scoreByScale": {
+          "0": -2.1265937500000143,
+          "1": -44.77659375000001,
+          "0.75": -34.11409375000001,
+          "0.5": -23.451593750000015,
+          "0.25": -12.789093750000013
+        },
+        "meanCaptures": 1,
+        "terminal": false
+      },
+      {
+        "action": "attack-now",
+        "label": "[\"southern-europe\",\"egypt\"]",
+        "liveFinalist": false,
+        "discovered": true,
+        "targeted": true,
+        "completion": 0.9967051261853217,
+        "parts": {
+          "ownTroops": -0.5,
+          "rivalTroops": 0.20849999999998814,
+          "income": 4.789499999999999,
+          "shortfall": -34.5,
+          "demand": -2.2,
+          "territory": 0.15
+        },
+        "other": 4.647999999999988,
+        "defense": -36.7,
+        "scoreByScale": {
+          "0": 4.647999999999988,
+          "1": -32.052000000000014,
+          "0.75": -22.877000000000013,
+          "0.5": -13.702000000000012,
+          "0.25": -4.527000000000013
+        },
+        "meanCaptures": 1,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"southern-europe\",\"egypt\"]",
+        "liveFinalist": false,
+        "discovered": true,
+        "targeted": true,
+        "completion": 0.9967051261853217,
+        "parts": {
+          "ownTroops": -0.375,
+          "rivalTroops": 0.05212499999998222,
+          "income": 4.789499999999999,
+          "shortfall": -34.125,
+          "demand": -2.2,
+          "territory": 0.15
+        },
+        "other": 4.616624999999982,
+        "defense": -36.325,
+        "scoreByScale": {
+          "0": 4.616624999999982,
+          "1": -31.70837500000002,
+          "0.75": -22.62712500000002,
+          "0.5": -13.54587500000002,
+          "0.25": -4.4646250000000185
+        },
+        "meanCaptures": 1,
+        "terminal": false
+      },
+      {
+        "action": "attack-now",
+        "label": "[\"southern-europe\",\"egypt\",\"east-africa\",\"madagascar\"]",
+        "liveFinalist": false,
+        "discovered": false,
+        "targeted": true,
+        "completion": 0.8333807023734705,
+        "parts": {
+          "ownTroops": -1.375,
+          "rivalTroops": 0.351843749999996,
+          "income": 6.186437499999999,
+          "shortfall": -72.75,
+          "demand": -4.375,
+          "territory": 0.43124999999999997
+        },
+        "other": 5.594531249999996,
+        "defense": -77.125,
+        "scoreByScale": {
+          "0": 5.594531249999996,
+          "1": -71.53046875000001,
+          "0.75": -52.249218750000004,
+          "0.5": -32.967968750000004,
+          "0.25": -13.686718750000004
+        },
+        "meanCaptures": 2.875,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"southern-europe\",\"egypt\",\"east-africa\",\"madagascar\"]",
+        "liveFinalist": false,
+        "discovered": false,
+        "targeted": true,
+        "completion": 0.8333807023734705,
+        "parts": {
+          "ownTroops": -1,
+          "rivalTroops": 0.15637499999997628,
+          "income": 6.385999999999999,
+          "shortfall": -72,
+          "demand": -4.4,
+          "territory": 0.44999999999999996
+        },
+        "other": 5.992374999999976,
+        "defense": -76.4,
+        "scoreByScale": {
+          "0": 5.992374999999976,
+          "1": -70.40762500000002,
+          "0.75": -51.30762500000003,
+          "0.5": -32.20762500000003,
+          "0.25": -13.107625000000025
+        },
+        "meanCaptures": 3,
+        "terminal": false
+      },
+      {
+        "action": "defend",
+        "label": "[\"defend\",\"afghanistan\",\"india\",4]",
+        "liveFinalist": true,
+        "move": {
+          "from": "afghanistan",
+          "to": "india",
+          "amount": 4,
+          "relief": 0
+        },
+        "parts": {
+          "ownTroops": 0,
+          "rivalTroops": 0,
+          "income": 0,
+          "shortfall": 0,
+          "demand": 0,
+          "territory": 0
+        },
+        "other": 0,
+        "defense": 0,
+        "scoreByScale": {
+          "0": 0,
+          "1": 0,
+          "0.75": 0,
+          "0.5": 0,
+          "0.25": 0
+        },
+        "meanCaptures": 0,
+        "terminal": false
+      },
+      {
+        "action": "defend",
+        "label": "[\"defend\",\"afghanistan\",\"ural\",4]",
+        "liveFinalist": true,
+        "move": {
+          "from": "afghanistan",
+          "to": "ural",
+          "amount": 4,
+          "relief": 0
+        },
+        "parts": {
+          "ownTroops": 0,
+          "rivalTroops": 0,
+          "income": 0,
+          "shortfall": 0,
+          "demand": 0,
+          "territory": 0
+        },
+        "other": 0,
+        "defense": 0,
+        "scoreByScale": {
+          "0": 0,
+          "1": 0,
+          "0.75": 0,
+          "0.5": 0,
+          "0.25": 0
+        },
+        "meanCaptures": 0,
+        "terminal": false
+      },
+      {
+        "action": "mobilize",
+        "label": "[\"mobilize\",\"afghanistan\",\"southern-europe\",6,\"[\\\"southern-europe\\\",\\\"egypt\\\",\\\"north-africa\\\",\\\"brazil\\\",\\\"argentina\\\",\\\"peru\\\",\\\"venezuela\\\"]\"]",
+        "liveFinalist": true,
+        "move": {
+          "from": "afghanistan",
+          "to": "southern-europe",
+          "amount": 6,
+          "relief": 0
+        },
+        "parts": {
+          "ownTroops": -8.375,
+          "rivalTroops": 0.7232343749999841,
+          "income": 10.467375,
+          "shortfall": -80.25,
+          "demand": -3.35,
+          "territory": 0.65625
+        },
+        "other": 3.471859374999985,
+        "defense": -83.6,
+        "scoreByScale": {
+          "0": 3.471859374999985,
+          "1": -80.12814062500001,
+          "0.75": -59.22814062500001,
+          "0.5": -38.32814062500001,
+          "0.25": -17.42814062500001
+        },
+        "meanCaptures": 4.375,
+        "terminal": false
+      },
+      {
+        "action": "mobilize",
+        "label": "[\"mobilize\",\"india\",\"southern-europe\",6,\"[\\\"southern-europe\\\",\\\"egypt\\\",\\\"north-africa\\\",\\\"brazil\\\",\\\"argentina\\\",\\\"peru\\\",\\\"venezuela\\\"]\"]",
+        "liveFinalist": true,
+        "move": {
+          "from": "india",
+          "to": "southern-europe",
+          "amount": 6,
+          "relief": 0
+        },
+        "parts": {
+          "ownTroops": -8.375,
+          "rivalTroops": 0.7232343749999841,
+          "income": 10.467375,
+          "shortfall": -80.25,
+          "demand": -3.35,
+          "territory": 0.65625
+        },
+        "other": 3.471859374999985,
+        "defense": -83.6,
+        "scoreByScale": {
+          "0": 3.471859374999985,
+          "1": -80.12814062500001,
+          "0.75": -59.22814062500001,
+          "0.5": -38.32814062500001,
+          "0.25": -17.42814062500001
+        },
+        "meanCaptures": 4.375,
+        "terminal": false
+      }
+    ],
+    "winners": [
+      {
+        "scale": 1,
+        "top": {
+          "action": "hold",
+          "label": "Hold",
+          "scoreByScale": {
+            "0": 0,
+            "1": 0,
+            "0.75": 0,
+            "0.5": 0,
+            "0.25": 0
+          },
+          "liveFinalist": true,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0.75,
+        "top": {
+          "action": "hold",
+          "label": "Hold",
+          "scoreByScale": {
+            "0": 0,
+            "1": 0,
+            "0.75": 0,
+            "0.5": 0,
+            "0.25": 0
+          },
+          "liveFinalist": true,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0.5,
+        "top": {
+          "action": "hold",
+          "label": "Hold",
+          "scoreByScale": {
+            "0": 0,
+            "1": 0,
+            "0.75": 0,
+            "0.5": 0,
+            "0.25": 0
+          },
+          "liveFinalist": true,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0.25,
+        "top": {
+          "action": "hold",
+          "label": "Hold",
+          "scoreByScale": {
+            "0": 0,
+            "1": 0,
+            "0.75": 0,
+            "0.5": 0,
+            "0.25": 0
+          },
+          "liveFinalist": true,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0,
+        "top": {
+          "action": "prepare",
+          "label": "[\"southern-europe\",\"egypt\",\"east-africa\",\"madagascar\"]",
+          "liveFinalist": false,
+          "discovered": false,
+          "targeted": true,
+          "completion": 0.8333807023734705,
+          "parts": {
+            "ownTroops": -1,
+            "rivalTroops": 0.15637499999997628,
+            "income": 6.385999999999999,
+            "shortfall": -72,
+            "demand": -4.4,
+            "territory": 0.44999999999999996
+          },
+          "other": 5.992374999999976,
+          "defense": -76.4,
+          "scoreByScale": {
+            "0": 5.992374999999976,
+            "1": -70.40762500000002,
+            "0.75": -51.30762500000003,
+            "0.5": -32.20762500000003,
+            "0.25": -13.107625000000025
+          },
+          "meanCaptures": 3,
+          "terminal": false
+        }
+      }
+    ],
+    "warning": "Fixed candidate/outcome rescoring only. Forecasted rival/recovery policies stay unchanged. Excludes terminal comparisons, not a policy selection or full reranking."
+  },
+  {
+    "id": "crimson-round26",
+    "seed": 6414,
+    "actual": "defend",
+    "baseline": {
+      "action": "defend",
+      "move": {
+        "from": "western-europe",
+        "to": "great-britain",
+        "amount": 11,
+        "relief": 11
+      },
+      "label": "[\"defend\",\"western-europe\",\"great-britain\",11]",
+      "priority": 11,
+      "score": 54.4,
+      "closureRate": 0
+    },
+    "rankStatus": "conditional-agreement",
+    "items": [
+      {
+        "action": "hold",
+        "label": "Hold",
+        "scoreByScale": {
+          "0": 0,
+          "1": 0,
+          "0.75": 0,
+          "0.5": 0,
+          "0.25": 0
+        },
+        "liveFinalist": true,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"great-britain\",\"iceland\",\"greenland\"]",
+        "liveFinalist": true,
+        "discovered": false,
+        "targeted": false,
+        "completion": 0,
+        "parts": {
+          "ownTroops": -3,
+          "rivalTroops": 0.1176562500000084,
+          "income": 0,
+          "shortfall": 3.75,
+          "demand": 0.8500000000000001,
+          "territory": 0
+        },
+        "other": -2.8823437499999915,
+        "defense": 4.6,
+        "scoreByScale": {
+          "0": -2.8823437499999915,
+          "1": 1.717656250000008,
+          "0.75": 0.5676562500000082,
+          "0.5": -0.5823437499999917,
+          "0.25": -1.7323437499999916
+        },
+        "meanCaptures": 0,
+        "terminal": false
+      },
+      {
+        "action": "attack-now",
+        "label": "[\"western-europe\",\"southern-europe\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": false,
+        "completion": 0.9999982595005018,
+        "parts": {
+          "ownTroops": -0.25,
+          "rivalTroops": 0.05536764705883612,
+          "income": 0,
+          "shortfall": -3.75,
+          "demand": -0.2,
+          "territory": 0.15
+        },
+        "other": -0.04463235294116388,
+        "defense": -3.95,
+        "scoreByScale": {
+          "0": -0.04463235294116388,
+          "1": -3.994632352941164,
+          "0.75": -3.007132352941164,
+          "0.5": -2.019632352941164,
+          "0.25": -1.032132352941164
+        },
+        "meanCaptures": 1,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"western-europe\",\"southern-europe\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": false,
+        "completion": 0.9999982595005018,
+        "parts": {
+          "ownTroops": -4.75,
+          "rivalTroops": 0.20762867647057776,
+          "income": 0,
+          "shortfall": -66.75,
+          "demand": -3.5,
+          "territory": 0.13125
+        },
+        "other": -4.411121323529422,
+        "defense": -70.25,
+        "scoreByScale": {
+          "0": -4.411121323529422,
+          "1": -74.66112132352943,
+          "0.75": -57.09862132352942,
+          "0.5": -39.53612132352942,
+          "0.25": -21.97362132352942
+        },
+        "meanCaptures": 0.875,
+        "terminal": false
+      },
+      {
+        "action": "attack-now",
+        "label": "[\"western-europe\",\"north-africa\",\"brazil\",\"venezuela\",\"central-america\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": false,
+        "completion": 0.2899846096089156,
+        "parts": {
+          "ownTroops": -9.5,
+          "rivalTroops": 1.0173805147058803,
+          "income": 11.939558823529406,
+          "shortfall": -37.125,
+          "demand": -0.5750000000000001,
+          "territory": 0.46875
+        },
+        "other": 3.925689338235287,
+        "defense": -37.7,
+        "scoreByScale": {
+          "0": 3.925689338235287,
+          "1": -33.774310661764716,
+          "0.75": -24.349310661764715,
+          "0.5": -14.924310661764714,
+          "0.25": -5.499310661764714
+        },
+        "meanCaptures": 3.125,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"western-europe\",\"north-africa\",\"brazil\",\"venezuela\",\"central-america\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": false,
+        "completion": 0.2899846096089156,
+        "parts": {
+          "ownTroops": -14.75,
+          "rivalTroops": 0.9274080882353004,
+          "income": 5.3064705882352925,
+          "shortfall": -17.25,
+          "demand": 1.8,
+          "territory": 0.1875
+        },
+        "other": -8.328621323529408,
+        "defense": -15.45,
+        "scoreByScale": {
+          "0": -8.328621323529408,
+          "1": -23.778621323529407,
+          "0.75": -19.916121323529406,
+          "0.5": -16.053621323529406,
+          "0.25": -12.191121323529408
+        },
+        "meanCaptures": 1.25,
+        "terminal": false
+      },
+      {
+        "action": "attack-now",
+        "label": "[\"western-europe\",\"north-africa\"]",
+        "liveFinalist": false,
+        "discovered": false,
+        "targeted": true,
+        "completion": 0.9960301805339227,
+        "parts": {
+          "ownTroops": -2,
+          "rivalTroops": 0.38757352941175843,
+          "income": 7.075294117647058,
+          "shortfall": 0,
+          "demand": 0.4,
+          "territory": 0.15
+        },
+        "other": 5.612867647058817,
+        "defense": 0.4,
+        "scoreByScale": {
+          "0": 5.612867647058817,
+          "1": 6.012867647058817,
+          "0.75": 5.912867647058817,
+          "0.5": 5.812867647058817,
+          "0.25": 5.7128676470588164
+        },
+        "meanCaptures": 1,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"western-europe\",\"north-africa\"]",
+        "liveFinalist": false,
+        "discovered": false,
+        "targeted": true,
+        "completion": 0.9960301805339227,
+        "parts": {
+          "ownTroops": -13.75,
+          "rivalTroops": 0.8512775735294035,
+          "income": 3.5376470588235267,
+          "shortfall": -7.125,
+          "demand": 2.275,
+          "territory": 0.075
+        },
+        "other": -9.28607536764707,
+        "defense": -4.85,
+        "scoreByScale": {
+          "0": -9.28607536764707,
+          "1": -14.13607536764707,
+          "0.75": -12.92357536764707,
+          "0.5": -11.71107536764707,
+          "0.25": -10.49857536764707
+        },
+        "meanCaptures": 0.5,
+        "terminal": false
+      },
+      {
+        "action": "defend",
+        "label": "[\"defend\",\"western-europe\",\"great-britain\",11]",
+        "liveFinalist": true,
+        "move": {
+          "from": "western-europe",
+          "to": "great-britain",
+          "amount": 11,
+          "relief": 11
+        },
+        "parts": {
+          "ownTroops": 0,
+          "rivalTroops": 0,
+          "income": 0,
+          "shortfall": 51,
+          "demand": 3.4000000000000004,
+          "territory": 0
+        },
+        "other": 0,
+        "defense": 54.4,
+        "scoreByScale": {
+          "0": 0,
+          "1": 54.4,
+          "0.75": 40.8,
+          "0.5": 27.2,
+          "0.25": 13.6
+        },
+        "meanCaptures": 0,
+        "terminal": false
+      },
+      {
+        "action": "defend",
+        "label": "[\"defend\",\"western-europe\",\"scandinavia\",5]",
+        "liveFinalist": true,
+        "move": {
+          "from": "western-europe",
+          "to": "scandinavia",
+          "amount": 5,
+          "relief": 5
+        },
+        "parts": {
+          "ownTroops": 0,
+          "rivalTroops": 0,
+          "income": 0,
+          "shortfall": 0,
+          "demand": 0,
+          "territory": 0
+        },
+        "other": 0,
+        "defense": 0,
+        "scoreByScale": {
+          "0": 0,
+          "1": 0,
+          "0.75": 0,
+          "0.5": 0,
+          "0.25": 0
+        },
+        "meanCaptures": 0,
+        "terminal": false
+      },
+      {
+        "action": "mobilize",
+        "label": "[\"mobilize\",\"western-europe\",\"great-britain\",11,\"[\\\"great-britain\\\",\\\"iceland\\\",\\\"greenland\\\",\\\"northwest-territory\\\",\\\"alaska\\\"]\"]",
+        "liveFinalist": true,
+        "move": {
+          "from": "western-europe",
+          "to": "great-britain",
+          "amount": 11,
+          "relief": 11
+        },
+        "parts": {
+          "ownTroops": -10.125,
+          "rivalTroops": 0.705937499999998,
+          "income": 7.738602941176466,
+          "shortfall": 20.625,
+          "demand": 3.6750000000000003,
+          "territory": 0.35625
+        },
+        "other": -1.3242095588235367,
+        "defense": 24.3,
+        "scoreByScale": {
+          "0": -1.3242095588235367,
+          "1": 22.975790441176464,
+          "0.75": 16.900790441176465,
+          "0.5": 10.825790441176464,
+          "0.25": 4.750790441176464
+        },
+        "meanCaptures": 2.375,
+        "terminal": false
+      },
+      {
+        "action": "mobilize",
+        "label": "[\"mobilize\",\"western-europe\",\"scandinavia\",11,\"[\\\"scandinavia\\\",\\\"iceland\\\",\\\"greenland\\\"]\"]",
+        "liveFinalist": true,
+        "move": {
+          "from": "western-europe",
+          "to": "scandinavia",
+          "amount": 11,
+          "relief": 5
+        },
+        "parts": {
+          "ownTroops": -18.75,
+          "rivalTroops": 1.121194852941164,
+          "income": 2.6532352941176462,
+          "shortfall": -3.375,
+          "demand": 3.0250000000000004,
+          "territory": 0.075
+        },
+        "other": -14.900569852941189,
+        "defense": -0.34999999999999964,
+        "scoreByScale": {
+          "0": -14.900569852941189,
+          "1": -15.250569852941188,
+          "0.75": -15.163069852941188,
+          "0.5": -15.07556985294119,
+          "0.25": -14.988069852941189
+        },
+        "meanCaptures": 0.5,
+        "terminal": false
+      }
+    ],
+    "winners": [
+      {
+        "scale": 1,
+        "top": {
+          "action": "defend",
+          "label": "[\"defend\",\"western-europe\",\"great-britain\",11]",
+          "liveFinalist": true,
+          "move": {
+            "from": "western-europe",
+            "to": "great-britain",
+            "amount": 11,
+            "relief": 11
+          },
+          "parts": {
+            "ownTroops": 0,
+            "rivalTroops": 0,
+            "income": 0,
+            "shortfall": 51,
+            "demand": 3.4000000000000004,
+            "territory": 0
+          },
+          "other": 0,
+          "defense": 54.4,
+          "scoreByScale": {
+            "0": 0,
+            "1": 54.4,
+            "0.75": 40.8,
+            "0.5": 27.2,
+            "0.25": 13.6
+          },
+          "meanCaptures": 0,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0.75,
+        "top": {
+          "action": "defend",
+          "label": "[\"defend\",\"western-europe\",\"great-britain\",11]",
+          "liveFinalist": true,
+          "move": {
+            "from": "western-europe",
+            "to": "great-britain",
+            "amount": 11,
+            "relief": 11
+          },
+          "parts": {
+            "ownTroops": 0,
+            "rivalTroops": 0,
+            "income": 0,
+            "shortfall": 51,
+            "demand": 3.4000000000000004,
+            "territory": 0
+          },
+          "other": 0,
+          "defense": 54.4,
+          "scoreByScale": {
+            "0": 0,
+            "1": 54.4,
+            "0.75": 40.8,
+            "0.5": 27.2,
+            "0.25": 13.6
+          },
+          "meanCaptures": 0,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0.5,
+        "top": {
+          "action": "defend",
+          "label": "[\"defend\",\"western-europe\",\"great-britain\",11]",
+          "liveFinalist": true,
+          "move": {
+            "from": "western-europe",
+            "to": "great-britain",
+            "amount": 11,
+            "relief": 11
+          },
+          "parts": {
+            "ownTroops": 0,
+            "rivalTroops": 0,
+            "income": 0,
+            "shortfall": 51,
+            "demand": 3.4000000000000004,
+            "territory": 0
+          },
+          "other": 0,
+          "defense": 54.4,
+          "scoreByScale": {
+            "0": 0,
+            "1": 54.4,
+            "0.75": 40.8,
+            "0.5": 27.2,
+            "0.25": 13.6
+          },
+          "meanCaptures": 0,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0.25,
+        "top": {
+          "action": "defend",
+          "label": "[\"defend\",\"western-europe\",\"great-britain\",11]",
+          "liveFinalist": true,
+          "move": {
+            "from": "western-europe",
+            "to": "great-britain",
+            "amount": 11,
+            "relief": 11
+          },
+          "parts": {
+            "ownTroops": 0,
+            "rivalTroops": 0,
+            "income": 0,
+            "shortfall": 51,
+            "demand": 3.4000000000000004,
+            "territory": 0
+          },
+          "other": 0,
+          "defense": 54.4,
+          "scoreByScale": {
+            "0": 0,
+            "1": 54.4,
+            "0.75": 40.8,
+            "0.5": 27.2,
+            "0.25": 13.6
+          },
+          "meanCaptures": 0,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0,
+        "top": {
+          "action": "attack-now",
+          "label": "[\"western-europe\",\"north-africa\"]",
+          "liveFinalist": false,
+          "discovered": false,
+          "targeted": true,
+          "completion": 0.9960301805339227,
+          "parts": {
+            "ownTroops": -2,
+            "rivalTroops": 0.38757352941175843,
+            "income": 7.075294117647058,
+            "shortfall": 0,
+            "demand": 0.4,
+            "territory": 0.15
+          },
+          "other": 5.612867647058817,
+          "defense": 0.4,
+          "scoreByScale": {
+            "0": 5.612867647058817,
+            "1": 6.012867647058817,
+            "0.75": 5.912867647058817,
+            "0.5": 5.812867647058817,
+            "0.25": 5.7128676470588164
+          },
+          "meanCaptures": 1,
+          "terminal": false
+        }
+      }
+    ],
+    "warning": "Fixed candidate/outcome rescoring only. Forecasted rival/recovery policies stay unchanged. Excludes terminal comparisons, not a policy selection or full reranking."
+  },
+  {
+    "id": "jade-round36",
+    "seed": 6727,
+    "actual": "hold",
+    "baseline": {
+      "label": "Hold",
+      "action": "hold",
+      "score": 0
+    },
+    "rankStatus": "conditional-agreement",
+    "items": [
+      {
+        "action": "hold",
+        "label": "Hold",
+        "scoreByScale": {
+          "0": 0,
+          "1": 0,
+          "0.75": 0,
+          "0.5": 0,
+          "0.25": 0
+        },
+        "liveFinalist": true,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"india\",\"china\",\"mongolia\",\"kamchatka\",\"alaska\"]",
+        "liveFinalist": true,
+        "discovered": false,
+        "targeted": false,
+        "completion": 0,
+        "parts": {
+          "ownTroops": -1.9077323717948718,
+          "rivalTroops": 1.046499999999983,
+          "income": 1.6309999999999985,
+          "shortfall": -69.38942307692308,
+          "demand": -4.9,
+          "territory": 0.13125
+        },
+        "other": 0.9010176282051098,
+        "defense": -74.28942307692309,
+        "scoreByScale": {
+          "0": 0.9010176282051098,
+          "1": -73.38840544871798,
+          "0.75": -54.81604967948721,
+          "0.5": -36.24369391025643,
+          "0.25": -17.67133814102566
+        },
+        "meanCaptures": 0.875,
+        "terminal": false
+      },
+      {
+        "action": "attack-now",
+        "label": "[\"middle-east\",\"east-africa\",\"south-africa\",\"madagascar\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": false,
+        "completion": 0.9999999983083907,
+        "parts": {
+          "ownTroops": -20.08729967948718,
+          "rivalTroops": 17.267249999999997,
+          "income": 7.455999999999999,
+          "shortfall": -34.69471153846154,
+          "demand": -1.975,
+          "territory": 0.3
+        },
+        "other": 4.935950320512815,
+        "defense": -36.66971153846154,
+        "scoreByScale": {
+          "0": 4.935950320512815,
+          "1": -31.733761217948725,
+          "0.75": -22.56633333333334,
+          "0.5": -13.398905448717956,
+          "0.25": -4.231477564102571
+        },
+        "meanCaptures": 3,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"middle-east\",\"east-africa\",\"south-africa\",\"madagascar\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": false,
+        "completion": 0.9999999983083907,
+        "parts": {
+          "ownTroops": -1.9077323717948718,
+          "rivalTroops": 1.7939999999999832,
+          "income": 7.455999999999999,
+          "shortfall": -57.82451923076923,
+          "demand": -4.4,
+          "territory": 0.44999999999999996
+        },
+        "other": 7.79226762820511,
+        "defense": -62.22451923076923,
+        "scoreByScale": {
+          "0": 7.79226762820511,
+          "1": -54.43225160256412,
+          "0.75": -38.876121794871814,
+          "0.5": -23.319991987179506,
+          "0.25": -7.763862179487198
+        },
+        "meanCaptures": 3,
+        "terminal": false
+      },
+      {
+        "action": "attack-now",
+        "label": "[\"middle-east\",\"east-africa\",\"north-africa\",\"brazil\",\"venezuela\",\"central-america\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": false,
+        "completion": 0.6186912658067726,
+        "parts": {
+          "ownTroops": -16.72071314102564,
+          "rivalTroops": 19.43499999999999,
+          "income": 18.174,
+          "shortfall": -54.42307692307693,
+          "demand": -3.875,
+          "territory": 0.54375
+        },
+        "other": 21.43203685897435,
+        "defense": -58.29807692307693,
+        "scoreByScale": {
+          "0": 21.43203685897435,
+          "1": -36.86604006410258,
+          "0.75": -22.291520833333344,
+          "0.5": -7.717001602564114,
+          "0.25": 6.857517628205118
+        },
+        "meanCaptures": 4.5,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"middle-east\",\"east-africa\",\"north-africa\",\"brazil\",\"venezuela\",\"central-america\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": false,
+        "completion": 0.6186912658067726,
+        "parts": {
+          "ownTroops": -15.374078525641027,
+          "rivalTroops": 13.903499999999987,
+          "income": 20.037999999999997,
+          "shortfall": -147.9627403846154,
+          "demand": -9.05,
+          "territory": 0.7125
+        },
+        "other": 19.279921474358957,
+        "defense": -157.0127403846154,
+        "scoreByScale": {
+          "0": 19.279921474358957,
+          "1": -137.73281891025644,
+          "0.75": -98.47963381410258,
+          "0.5": -59.22644871794874,
+          "0.25": -19.973263621794892
+        },
+        "meanCaptures": 4.75,
+        "terminal": false
+      },
+      {
+        "action": "attack-now",
+        "label": "[\"middle-east\",\"east-africa\"]",
+        "liveFinalist": false,
+        "discovered": false,
+        "targeted": true,
+        "completion": 0.9999999999985727,
+        "parts": {
+          "ownTroops": -18.965104166666666,
+          "rivalTroops": 16.071249999999992,
+          "income": 0,
+          "shortfall": -17.6875,
+          "demand": -0.275,
+          "territory": 0
+        },
+        "other": -2.8938541666666744,
+        "defense": -17.9625,
+        "scoreByScale": {
+          "0": -2.8938541666666744,
+          "1": -20.856354166666673,
+          "0.75": -16.365729166666675,
+          "0.5": -11.875104166666674,
+          "0.25": -7.384479166666674
+        },
+        "meanCaptures": 1,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"middle-east\",\"east-africa\"]",
+        "liveFinalist": false,
+        "discovered": false,
+        "targeted": true,
+        "completion": 0.9999999999985727,
+        "parts": {
+          "ownTroops": -0.11221955128205129,
+          "rivalTroops": 0.5979999999999873,
+          "income": 7.455999999999999,
+          "shortfall": -35.71514423076923,
+          "demand": -4.2,
+          "territory": 0.15
+        },
+        "other": 8.091780448717934,
+        "defense": -39.915144230769236,
+        "scoreByScale": {
+          "0": 8.091780448717934,
+          "1": -31.823363782051302,
+          "0.75": -21.84457772435899,
+          "0.5": -11.865791666666684,
+          "0.25": -1.8870056089743752
+        },
+        "meanCaptures": 1,
+        "terminal": false
+      },
+      {
+        "action": "attack-now",
+        "label": "[\"middle-east\",\"east-africa\",\"madagascar\",\"south-africa\",\"congo\"]",
+        "liveFinalist": false,
+        "discovered": false,
+        "targeted": true,
+        "completion": 0.9999999740991061,
+        "parts": {
+          "ownTroops": -2.2443910256410255,
+          "rivalTroops": 5.381999999999981,
+          "income": 9.319999999999997,
+          "shortfall": -77.55288461538461,
+          "demand": -6.4,
+          "territory": 0.6
+        },
+        "other": 13.057608974358951,
+        "defense": -83.95288461538462,
+        "scoreByScale": {
+          "0": 13.057608974358951,
+          "1": -70.89527564102566,
+          "0.75": -49.907054487179515,
+          "0.5": -28.91883333333336,
+          "0.25": -7.930612179487204
+        },
+        "meanCaptures": 4,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"middle-east\",\"east-africa\",\"madagascar\",\"south-africa\",\"congo\"]",
+        "liveFinalist": false,
+        "discovered": false,
+        "targeted": true,
+        "completion": 0.9999999740991061,
+        "parts": {
+          "ownTroops": -2.356610576923077,
+          "rivalTroops": 2.3919999999999915,
+          "income": 9.319999999999997,
+          "shortfall": -77.89302884615385,
+          "demand": -6.4,
+          "territory": 0.6
+        },
+        "other": 9.95538942307691,
+        "defense": -84.29302884615386,
+        "scoreByScale": {
+          "0": 9.95538942307691,
+          "1": -74.33763942307695,
+          "0.75": -53.26438221153849,
+          "0.5": -32.19112500000002,
+          "0.25": -11.117867788461554
+        },
+        "meanCaptures": 4,
+        "terminal": false
+      },
+      {
+        "action": "mobilize",
+        "label": "[\"mobilize\",\"afghanistan\",\"middle-east\",21,\"[\\\"middle-east\\\",\\\"east-africa\\\",\\\"north-africa\\\",\\\"brazil\\\",\\\"peru\\\",\\\"venezuela\\\",\\\"central-america\\\"]\"]",
+        "liveFinalist": true,
+        "move": {
+          "from": "afghanistan",
+          "to": "middle-east",
+          "amount": 21,
+          "relief": 0
+        },
+        "parts": {
+          "ownTroops": -33.66586538461539,
+          "rivalTroops": 26.1625,
+          "income": 20.037999999999997,
+          "shortfall": -150.34375,
+          "demand": -9.200000000000001,
+          "territory": 0.8624999999999999
+        },
+        "other": 13.397134615384612,
+        "defense": -159.54375,
+        "scoreByScale": {
+          "0": 13.397134615384612,
+          "1": -146.1466153846154,
+          "0.75": -106.26067788461538,
+          "0.5": -66.37474038461538,
+          "0.25": -26.488802884615385
+        },
+        "meanCaptures": 5.75,
+        "terminal": false
+      },
+      {
+        "action": "mobilize",
+        "label": "[\"mobilize\",\"ural\",\"middle-east\",2,\"[\\\"middle-east\\\",\\\"east-africa\\\",\\\"north-africa\\\",\\\"brazil\\\",\\\"peru\\\",\\\"venezuela\\\",\\\"central-america\\\"]\"]",
+        "liveFinalist": true,
+        "move": {
+          "from": "ural",
+          "to": "middle-east",
+          "amount": 2,
+          "relief": 0
+        },
+        "parts": {
+          "ownTroops": -15.598517628205128,
+          "rivalTroops": 14.875250000000005,
+          "income": 21.202999999999996,
+          "shortfall": -150.34375,
+          "demand": -9,
+          "territory": 0.88125
+        },
+        "other": 21.360982371794876,
+        "defense": -159.34375,
+        "scoreByScale": {
+          "0": 21.360982371794876,
+          "1": -137.98276762820512,
+          "0.75": -98.14683012820512,
+          "0.5": -58.310892628205124,
+          "0.25": -18.474955128205124
+        },
+        "meanCaptures": 5.875,
+        "terminal": false
+      }
+    ],
+    "winners": [
+      {
+        "scale": 1,
+        "top": {
+          "action": "hold",
+          "label": "Hold",
+          "scoreByScale": {
+            "0": 0,
+            "1": 0,
+            "0.75": 0,
+            "0.5": 0,
+            "0.25": 0
+          },
+          "liveFinalist": true,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0.75,
+        "top": {
+          "action": "hold",
+          "label": "Hold",
+          "scoreByScale": {
+            "0": 0,
+            "1": 0,
+            "0.75": 0,
+            "0.5": 0,
+            "0.25": 0
+          },
+          "liveFinalist": true,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0.5,
+        "top": {
+          "action": "hold",
+          "label": "Hold",
+          "scoreByScale": {
+            "0": 0,
+            "1": 0,
+            "0.75": 0,
+            "0.5": 0,
+            "0.25": 0
+          },
+          "liveFinalist": true,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0.25,
+        "top": {
+          "action": "attack-now",
+          "label": "[\"middle-east\",\"east-africa\",\"north-africa\",\"brazil\",\"venezuela\",\"central-america\"]",
+          "liveFinalist": true,
+          "discovered": true,
+          "targeted": false,
+          "completion": 0.6186912658067726,
+          "parts": {
+            "ownTroops": -16.72071314102564,
+            "rivalTroops": 19.43499999999999,
+            "income": 18.174,
+            "shortfall": -54.42307692307693,
+            "demand": -3.875,
+            "territory": 0.54375
+          },
+          "other": 21.43203685897435,
+          "defense": -58.29807692307693,
+          "scoreByScale": {
+            "0": 21.43203685897435,
+            "1": -36.86604006410258,
+            "0.75": -22.291520833333344,
+            "0.5": -7.717001602564114,
+            "0.25": 6.857517628205118
+          },
+          "meanCaptures": 4.5,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0,
+        "top": {
+          "action": "attack-now",
+          "label": "[\"middle-east\",\"east-africa\",\"north-africa\",\"brazil\",\"venezuela\",\"central-america\"]",
+          "liveFinalist": true,
+          "discovered": true,
+          "targeted": false,
+          "completion": 0.6186912658067726,
+          "parts": {
+            "ownTroops": -16.72071314102564,
+            "rivalTroops": 19.43499999999999,
+            "income": 18.174,
+            "shortfall": -54.42307692307693,
+            "demand": -3.875,
+            "territory": 0.54375
+          },
+          "other": 21.43203685897435,
+          "defense": -58.29807692307693,
+          "scoreByScale": {
+            "0": 21.43203685897435,
+            "1": -36.86604006410258,
+            "0.75": -22.291520833333344,
+            "0.5": -7.717001602564114,
+            "0.25": 6.857517628205118
+          },
+          "meanCaptures": 4.5,
+          "terminal": false
+        }
+      }
+    ],
+    "warning": "Fixed candidate/outcome rescoring only. Forecasted rival/recovery policies stay unchanged. Excludes terminal comparisons, not a policy selection or full reranking."
+  },
+  {
+    "id": "control-heavy-front",
+    "seed": 17,
+    "actual": null,
+    "baseline": {
+      "action": "defend",
+      "move": {
+        "from": "home",
+        "to": "base",
+        "amount": 79,
+        "relief": 46
+      },
+      "label": "[\"defend\",\"home\",\"base\",79]",
+      "priority": 46,
+      "score": 162.52702702702703,
+      "closureRate": 0
+    },
+    "rankStatus": "conditional-agreement",
+    "items": [
+      {
+        "action": "hold",
+        "label": "Hold",
+        "scoreByScale": {
+          "0": 0,
+          "1": 0,
+          "0.75": 0,
+          "0.5": 0,
+          "0.25": 0
+        },
+        "liveFinalist": true,
+        "terminal": false
+      },
+      {
+        "action": "attack-now",
+        "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": false,
+        "completion": 0,
+        "parts": {
+          "ownTroops": -2.8364864864864865,
+          "rivalTroops": 2.113970588235294,
+          "income": 0,
+          "shortfall": 0.3564189189189189,
+          "demand": 0.625,
+          "territory": 0
+        },
+        "other": -0.7225158982511926,
+        "defense": 0.9814189189189189,
+        "scoreByScale": {
+          "0": -0.7225158982511926,
+          "1": 0.2589030206677263,
+          "0.75": 0.013548290937996588,
+          "0.5": -0.23180643879173313,
+          "0.25": -0.47716116852146284
+        },
+        "meanCaptures": 0,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": false,
+        "completion": 0,
+        "parts": {
+          "ownTroops": -8.50945945945946,
+          "rivalTroops": 8.117647058823529,
+          "income": 0,
+          "shortfall": 4.989864864864865,
+          "demand": 2.15,
+          "territory": 0
+        },
+        "other": -0.39181240063593137,
+        "defense": 7.139864864864865,
+        "scoreByScale": {
+          "0": -0.39181240063593137,
+          "1": 6.748052464228934,
+          "0.75": 4.963086248012718,
+          "0.5": 3.1781200317965013,
+          "0.25": 1.393153815580285
+        },
+        "meanCaptures": 0,
+        "terminal": false
+      },
+      {
+        "action": "attack-now",
+        "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": false,
+        "completion": 0,
+        "parts": {
+          "ownTroops": -2.8364864864864865,
+          "rivalTroops": 2.113970588235294,
+          "income": 0,
+          "shortfall": 0.3564189189189189,
+          "demand": 0.625,
+          "territory": 0
+        },
+        "other": -0.7225158982511926,
+        "defense": 0.9814189189189189,
+        "scoreByScale": {
+          "0": -0.7225158982511926,
+          "1": 0.2589030206677263,
+          "0.75": 0.013548290937996588,
+          "0.5": -0.23180643879173313,
+          "0.25": -0.47716116852146284
+        },
+        "meanCaptures": 0,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": false,
+        "completion": 0,
+        "parts": {
+          "ownTroops": -8.50945945945946,
+          "rivalTroops": 8.117647058823529,
+          "income": 0,
+          "shortfall": 4.989864864864865,
+          "demand": 2.15,
+          "territory": 0
+        },
+        "other": -0.39181240063593137,
+        "defense": 7.139864864864865,
+        "scoreByScale": {
+          "0": -0.39181240063593137,
+          "1": 6.748052464228934,
+          "0.75": 4.963086248012718,
+          "0.5": 3.1781200317965013,
+          "0.25": 1.393153815580285
+        },
+        "meanCaptures": 0,
+        "terminal": false
+      },
+      {
+        "action": "attack-now",
+        "label": "[\"base\",\"a\",\"b\",\"c\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": false,
+        "completion": 4.935053545698432e-57,
+        "parts": {
+          "ownTroops": -2.8364864864864865,
+          "rivalTroops": 2.113970588235294,
+          "income": 0,
+          "shortfall": 0.3564189189189189,
+          "demand": 0.625,
+          "territory": 0
+        },
+        "other": -0.7225158982511926,
+        "defense": 0.9814189189189189,
+        "scoreByScale": {
+          "0": -0.7225158982511926,
+          "1": 0.2589030206677263,
+          "0.75": 0.013548290937996588,
+          "0.5": -0.23180643879173313,
+          "0.25": -0.47716116852146284
+        },
+        "meanCaptures": 0,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"base\",\"a\",\"b\",\"c\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": false,
+        "completion": 4.935053545698432e-57,
+        "parts": {
+          "ownTroops": -8.50945945945946,
+          "rivalTroops": 8.117647058823529,
+          "income": 0,
+          "shortfall": 4.989864864864865,
+          "demand": 2.15,
+          "territory": 0
+        },
+        "other": -0.39181240063593137,
+        "defense": 7.139864864864865,
+        "scoreByScale": {
+          "0": -0.39181240063593137,
+          "1": 6.748052464228934,
+          "0.75": 4.963086248012718,
+          "0.5": 3.1781200317965013,
+          "0.25": 1.393153815580285
+        },
+        "meanCaptures": 0,
+        "terminal": false
+      },
+      {
+        "action": "attack-now",
+        "label": "[\"base\",\"a\"]",
+        "liveFinalist": false,
+        "discovered": true,
+        "targeted": true,
+        "completion": 5.5949498330233835e-11,
+        "parts": {
+          "ownTroops": -2.8364864864864865,
+          "rivalTroops": 2.113970588235294,
+          "income": 0,
+          "shortfall": 0.3564189189189189,
+          "demand": 0.625,
+          "territory": 0
+        },
+        "other": -0.7225158982511926,
+        "defense": 0.9814189189189189,
+        "scoreByScale": {
+          "0": -0.7225158982511926,
+          "1": 0.2589030206677263,
+          "0.75": 0.013548290937996588,
+          "0.5": -0.23180643879173313,
+          "0.25": -0.47716116852146284
+        },
+        "meanCaptures": 0,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"base\",\"a\"]",
+        "liveFinalist": false,
+        "discovered": true,
+        "targeted": true,
+        "completion": 5.5949498330233835e-11,
+        "parts": {
+          "ownTroops": -8.50945945945946,
+          "rivalTroops": 8.117647058823529,
+          "income": 0,
+          "shortfall": 4.989864864864865,
+          "demand": 2.15,
+          "territory": 0
+        },
+        "other": -0.39181240063593137,
+        "defense": 7.139864864864865,
+        "scoreByScale": {
+          "0": -0.39181240063593137,
+          "1": 6.748052464228934,
+          "0.75": 4.963086248012718,
+          "0.5": 3.1781200317965013,
+          "0.25": 1.393153815580285
+        },
+        "meanCaptures": 0,
+        "terminal": false
+      },
+      {
+        "action": "defend",
+        "label": "[\"defend\",\"home\",\"base\",46]",
+        "liveFinalist": true,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 46,
+          "relief": 46
+        },
+        "parts": {
+          "ownTroops": 0,
+          "rivalTroops": 0,
+          "income": 0,
+          "shortfall": 131.16216216216216,
+          "demand": 0,
+          "territory": 0
+        },
+        "other": 0,
+        "defense": 131.16216216216216,
+        "scoreByScale": {
+          "0": 0,
+          "1": 131.16216216216216,
+          "0.75": 98.37162162162161,
+          "0.5": 65.58108108108108,
+          "0.25": 32.79054054054054
+        },
+        "meanCaptures": 0,
+        "terminal": false
+      },
+      {
+        "action": "defend",
+        "label": "[\"defend\",\"home\",\"base\",79]",
+        "liveFinalist": true,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 79,
+          "relief": 46
+        },
+        "parts": {
+          "ownTroops": 0,
+          "rivalTroops": 0,
+          "income": 0,
+          "shortfall": 162.52702702702703,
+          "demand": 0,
+          "territory": 0
+        },
+        "other": 0,
+        "defense": 162.52702702702703,
+        "scoreByScale": {
+          "0": 0,
+          "1": 162.52702702702703,
+          "0.75": 121.89527027027027,
+          "0.5": 81.26351351351352,
+          "0.25": 40.63175675675676
+        },
+        "meanCaptures": 0,
+        "terminal": false
+      },
+      {
+        "action": "mobilize",
+        "label": "[\"mobilize\",\"home\",\"base\",79,\"[\\\"base\\\",\\\"a\\\",\\\"b\\\",\\\"c\\\",\\\"d\\\",\\\"y\\\"]\"]",
+        "liveFinalist": true,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 79,
+          "relief": 46
+        },
+        "parts": {
+          "ownTroops": -81.9035472972973,
+          "rivalTroops": 70.01470588235293,
+          "income": 16.208823529411763,
+          "shortfall": -66.29391891891892,
+          "demand": -3.0500000000000003,
+          "territory": 0.20625
+        },
+        "other": 4.526232114467397,
+        "defense": -69.34391891891892,
+        "scoreByScale": {
+          "0": 4.526232114467397,
+          "1": -64.81768680445153,
+          "0.75": -47.48170707472179,
+          "0.5": -30.14572734499206,
+          "0.25": -12.809747615262332
+        },
+        "meanCaptures": 1.375,
+        "terminal": false
+      },
+      {
+        "action": "mobilize",
+        "label": "[\"mobilize\",\"home\",\"base\",79,\"[\\\"base\\\",\\\"a\\\",\\\"b\\\",\\\"c\\\",\\\"d\\\"]\"]",
+        "liveFinalist": true,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 79,
+          "relief": 46
+        },
+        "parts": {
+          "ownTroops": -81.9035472972973,
+          "rivalTroops": 70.01470588235293,
+          "income": 16.208823529411763,
+          "shortfall": -66.29391891891892,
+          "demand": -3.0500000000000003,
+          "territory": 0.20625
+        },
+        "other": 4.526232114467397,
+        "defense": -69.34391891891892,
+        "scoreByScale": {
+          "0": 4.526232114467397,
+          "1": -64.81768680445153,
+          "0.75": -47.48170707472179,
+          "0.5": -30.14572734499206,
+          "0.25": -12.809747615262332
+        },
+        "meanCaptures": 1.375,
+        "terminal": false
+      }
+    ],
+    "winners": [
+      {
+        "scale": 1,
+        "top": {
+          "action": "defend",
+          "label": "[\"defend\",\"home\",\"base\",79]",
+          "liveFinalist": true,
+          "move": {
+            "from": "home",
+            "to": "base",
+            "amount": 79,
+            "relief": 46
+          },
+          "parts": {
+            "ownTroops": 0,
+            "rivalTroops": 0,
+            "income": 0,
+            "shortfall": 162.52702702702703,
+            "demand": 0,
+            "territory": 0
+          },
+          "other": 0,
+          "defense": 162.52702702702703,
+          "scoreByScale": {
+            "0": 0,
+            "1": 162.52702702702703,
+            "0.75": 121.89527027027027,
+            "0.5": 81.26351351351352,
+            "0.25": 40.63175675675676
+          },
+          "meanCaptures": 0,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0.75,
+        "top": {
+          "action": "defend",
+          "label": "[\"defend\",\"home\",\"base\",79]",
+          "liveFinalist": true,
+          "move": {
+            "from": "home",
+            "to": "base",
+            "amount": 79,
+            "relief": 46
+          },
+          "parts": {
+            "ownTroops": 0,
+            "rivalTroops": 0,
+            "income": 0,
+            "shortfall": 162.52702702702703,
+            "demand": 0,
+            "territory": 0
+          },
+          "other": 0,
+          "defense": 162.52702702702703,
+          "scoreByScale": {
+            "0": 0,
+            "1": 162.52702702702703,
+            "0.75": 121.89527027027027,
+            "0.5": 81.26351351351352,
+            "0.25": 40.63175675675676
+          },
+          "meanCaptures": 0,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0.5,
+        "top": {
+          "action": "defend",
+          "label": "[\"defend\",\"home\",\"base\",79]",
+          "liveFinalist": true,
+          "move": {
+            "from": "home",
+            "to": "base",
+            "amount": 79,
+            "relief": 46
+          },
+          "parts": {
+            "ownTroops": 0,
+            "rivalTroops": 0,
+            "income": 0,
+            "shortfall": 162.52702702702703,
+            "demand": 0,
+            "territory": 0
+          },
+          "other": 0,
+          "defense": 162.52702702702703,
+          "scoreByScale": {
+            "0": 0,
+            "1": 162.52702702702703,
+            "0.75": 121.89527027027027,
+            "0.5": 81.26351351351352,
+            "0.25": 40.63175675675676
+          },
+          "meanCaptures": 0,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0.25,
+        "top": {
+          "action": "defend",
+          "label": "[\"defend\",\"home\",\"base\",79]",
+          "liveFinalist": true,
+          "move": {
+            "from": "home",
+            "to": "base",
+            "amount": 79,
+            "relief": 46
+          },
+          "parts": {
+            "ownTroops": 0,
+            "rivalTroops": 0,
+            "income": 0,
+            "shortfall": 162.52702702702703,
+            "demand": 0,
+            "territory": 0
+          },
+          "other": 0,
+          "defense": 162.52702702702703,
+          "scoreByScale": {
+            "0": 0,
+            "1": 162.52702702702703,
+            "0.75": 121.89527027027027,
+            "0.5": 81.26351351351352,
+            "0.25": 40.63175675675676
+          },
+          "meanCaptures": 0,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0,
+        "top": {
+          "action": "mobilize",
+          "label": "[\"mobilize\",\"home\",\"base\",79,\"[\\\"base\\\",\\\"a\\\",\\\"b\\\",\\\"c\\\",\\\"d\\\",\\\"y\\\"]\"]",
+          "liveFinalist": true,
+          "move": {
+            "from": "home",
+            "to": "base",
+            "amount": 79,
+            "relief": 46
+          },
+          "parts": {
+            "ownTroops": -81.9035472972973,
+            "rivalTroops": 70.01470588235293,
+            "income": 16.208823529411763,
+            "shortfall": -66.29391891891892,
+            "demand": -3.0500000000000003,
+            "territory": 0.20625
+          },
+          "other": 4.526232114467397,
+          "defense": -69.34391891891892,
+          "scoreByScale": {
+            "0": 4.526232114467397,
+            "1": -64.81768680445153,
+            "0.75": -47.48170707472179,
+            "0.5": -30.14572734499206,
+            "0.25": -12.809747615262332
+          },
+          "meanCaptures": 1.375,
+          "terminal": false
+        }
+      }
+    ],
+    "warning": "Fixed candidate/outcome rescoring only. Forecasted rival/recovery policies stay unchanged. Excludes terminal comparisons, not a policy selection or full reranking."
+  },
+  {
+    "id": "control-economically-inferior-deadlock",
+    "seed": 17,
+    "actual": null,
+    "baseline": {
+      "label": "Hold",
+      "action": "hold",
+      "score": 0
+    },
+    "rankStatus": "conditional-agreement",
+    "items": [
+      {
+        "action": "hold",
+        "label": "Hold",
+        "scoreByScale": {
+          "0": 0,
+          "1": 0,
+          "0.75": 0,
+          "0.5": 0,
+          "0.25": 0
+        },
+        "liveFinalist": true,
+        "terminal": false
+      },
+      {
+        "action": "attack-now",
+        "label": "[\"base\",\"j\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": false,
+        "completion": 0.8079031789315634,
+        "parts": {
+          "ownTroops": -75.96717233009709,
+          "rivalTroops": 10.29902777777778,
+          "income": 8.797500000000001,
+          "shortfall": -251.89623786407765,
+          "demand": -1.6500000000000001,
+          "territory": 0.11249999999999999
+        },
+        "other": -56.75814455231931,
+        "defense": -253.54623786407765,
+        "scoreByScale": {
+          "0": -56.75814455231931,
+          "1": -310.30438241639695,
+          "0.75": -246.91782295037757,
+          "0.5": -183.53126348435813,
+          "0.25": -120.14470401833873
+        },
+        "meanCaptures": 0.875,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"base\",\"j\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": false,
+        "completion": 0.8079031789315634,
+        "parts": {
+          "ownTroops": -93.99538834951456,
+          "rivalTroops": 10.307083333333338,
+          "income": 5.175,
+          "shortfall": -283.6165048543689,
+          "demand": -0.1,
+          "territory": 0.075
+        },
+        "other": -78.43830501618122,
+        "defense": -283.7165048543689,
+        "scoreByScale": {
+          "0": -78.43830501618122,
+          "1": -362.15480987055014,
+          "0.75": -291.2256836569579,
+          "0.5": -220.29655744336566,
+          "0.25": -149.36743122977344
+        },
+        "meanCaptures": 0.5,
+        "terminal": false
+      },
+      {
+        "action": "attack-now",
+        "label": "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": false,
+        "completion": 0.000010242758613790873,
+        "parts": {
+          "ownTroops": -92.37906553398058,
+          "rivalTroops": 20.32819444444445,
+          "income": 9.2925,
+          "shortfall": -223.53458737864077,
+          "demand": 3.7750000000000004,
+          "territory": 0.2625
+        },
+        "other": -62.495871089536124,
+        "defense": -219.75958737864076,
+        "scoreByScale": {
+          "0": -62.495871089536124,
+          "1": -282.25545846817687,
+          "0.75": -227.31556162351671,
+          "0.5": -172.3756647788565,
+          "0.25": -117.43576793419632
+        },
+        "meanCaptures": 2.625,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"base\",\"j\",\"jr\",\"vr\",\"v\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": false,
+        "completion": 0.000010242758613790873,
+        "parts": {
+          "ownTroops": -100.95800970873786,
+          "rivalTroops": 13.642083333333336,
+          "income": 6.075,
+          "shortfall": -435.87378640776694,
+          "demand": -8.8,
+          "territory": 0.22499999999999998
+        },
+        "other": -81.01592637540453,
+        "defense": -444.67378640776695,
+        "scoreByScale": {
+          "0": -81.01592637540453,
+          "1": -525.6897127831714,
+          "0.75": -414.52126618122975,
+          "0.5": -303.352819579288,
+          "0.25": -192.18437297734627
+        },
+        "meanCaptures": 1.5,
+        "terminal": false
+      },
+      {
+        "action": "attack-now",
+        "label": "[\"base\",\"v\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": true,
+        "completion": 0.8079031789315634,
+        "parts": {
+          "ownTroops": -74.47518203883494,
+          "rivalTroops": 9.956666666666669,
+          "income": 9.05625,
+          "shortfall": -209.7269417475728,
+          "demand": 0.925,
+          "territory": 0.13125
+        },
+        "other": -55.33101537216828,
+        "defense": -208.80194174757278,
+        "scoreByScale": {
+          "0": -55.33101537216828,
+          "1": -264.13295711974104,
+          "0.75": -211.93247168284788,
+          "0.5": -159.73198624595466,
+          "0.25": -107.53150080906147
+        },
+        "meanCaptures": 0.875,
+        "terminal": false
+      },
+      {
+        "action": "prepare",
+        "label": "[\"base\",\"v\"]",
+        "liveFinalist": true,
+        "discovered": true,
+        "targeted": true,
+        "completion": 0.8079031789315634,
+        "parts": {
+          "ownTroops": -93.99538834951456,
+          "rivalTroops": 10.307083333333338,
+          "income": 5.175,
+          "shortfall": -283.6165048543689,
+          "demand": -0.1,
+          "territory": 0.075
+        },
+        "other": -78.43830501618122,
+        "defense": -283.7165048543689,
+        "scoreByScale": {
+          "0": -78.43830501618122,
+          "1": -362.15480987055014,
+          "0.75": -291.2256836569579,
+          "0.5": -220.29655744336566,
+          "0.25": -149.36743122977344
+        },
+        "meanCaptures": 0.5,
+        "terminal": false
+      },
+      {
+        "action": "mobilize",
+        "label": "[\"mobilize\",\"home\",\"base\",1,\"[\\\"base\\\",\\\"j\\\",\\\"jr\\\",\\\"vr\\\",\\\"v\\\"]\"]",
+        "liveFinalist": true,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 1,
+          "relief": 0
+        },
+        "parts": {
+          "ownTroops": -101.82833737864077,
+          "rivalTroops": 13.472916666666668,
+          "income": 7.36875,
+          "shortfall": -438.1128640776699,
+          "demand": -8.975,
+          "territory": 0.24375
+        },
+        "other": -80.7429207119741,
+        "defense": -447.0878640776699,
+        "scoreByScale": {
+          "0": -80.7429207119741,
+          "1": -527.830784789644,
+          "0.75": -416.0588187702265,
+          "0.5": -304.28685275080903,
+          "0.25": -192.51488673139158
+        },
+        "meanCaptures": 1.625,
+        "terminal": false
+      },
+      {
+        "action": "mobilize",
+        "label": "[\"mobilize\",\"home\",\"base\",1,\"[\\\"base\\\",\\\"v\\\",\\\"vr\\\",\\\"jr\\\",\\\"j\\\"]\"]",
+        "liveFinalist": true,
+        "move": {
+          "from": "home",
+          "to": "base",
+          "amount": 1,
+          "relief": 0
+        },
+        "parts": {
+          "ownTroops": -101.82833737864077,
+          "rivalTroops": 13.472916666666668,
+          "income": 7.36875,
+          "shortfall": -438.1128640776699,
+          "demand": -8.975,
+          "territory": 0.24375
+        },
+        "other": -80.7429207119741,
+        "defense": -447.0878640776699,
+        "scoreByScale": {
+          "0": -80.7429207119741,
+          "1": -527.830784789644,
+          "0.75": -416.0588187702265,
+          "0.5": -304.28685275080903,
+          "0.25": -192.51488673139158
+        },
+        "meanCaptures": 1.625,
+        "terminal": false
+      }
+    ],
+    "winners": [
+      {
+        "scale": 1,
+        "top": {
+          "action": "hold",
+          "label": "Hold",
+          "scoreByScale": {
+            "0": 0,
+            "1": 0,
+            "0.75": 0,
+            "0.5": 0,
+            "0.25": 0
+          },
+          "liveFinalist": true,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0.75,
+        "top": {
+          "action": "hold",
+          "label": "Hold",
+          "scoreByScale": {
+            "0": 0,
+            "1": 0,
+            "0.75": 0,
+            "0.5": 0,
+            "0.25": 0
+          },
+          "liveFinalist": true,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0.5,
+        "top": {
+          "action": "hold",
+          "label": "Hold",
+          "scoreByScale": {
+            "0": 0,
+            "1": 0,
+            "0.75": 0,
+            "0.5": 0,
+            "0.25": 0
+          },
+          "liveFinalist": true,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0.25,
+        "top": {
+          "action": "hold",
+          "label": "Hold",
+          "scoreByScale": {
+            "0": 0,
+            "1": 0,
+            "0.75": 0,
+            "0.5": 0,
+            "0.25": 0
+          },
+          "liveFinalist": true,
+          "terminal": false
+        }
+      },
+      {
+        "scale": 0,
+        "top": {
+          "action": "hold",
+          "label": "Hold",
+          "scoreByScale": {
+            "0": 0,
+            "1": 0,
+            "0.75": 0,
+            "0.5": 0,
+            "0.25": 0
+          },
+          "liveFinalist": true,
+          "terminal": false
+        }
+      }
+    ],
+    "warning": "Fixed candidate/outcome rescoring only. Forecasted rival/recovery policies stay unchanged. Excludes terminal comparisons, not a policy selection or full reranking."
+  }
+]

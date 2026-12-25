@@ -1,0 +1,949 @@
+{
+  "source": "Awareness IV World playtest, 42 rounds, five factions (first browser playtest)",
+  "description": "Reconstructed attack-phase board states after actual deployments. Replay of battle, advance, fortification and deployment verified against 41 round-end checkpoints. Actual card hands excluded, as in the live forecast. The R36 prior commitment is not exported, so the route-only audit cannot reproduce its exact ranking.",
+  "cases": [
+    {
+      "id": "jade-round1",
+      "round": 1,
+      "actor": 2,
+      "actual": "hold",
+      "seed": 2142,
+      "routes": [
+        [
+          "western-us",
+          "alberta"
+        ],
+        [
+          "western-us",
+          "eastern-us"
+        ]
+      ],
+      "board": {
+        "alaska": [
+          0,
+          1
+        ],
+        "northwest-territory": [
+          3,
+          1
+        ],
+        "alberta": [
+          0,
+          1
+        ],
+        "ontario": [
+          3,
+          11
+        ],
+        "quebec": [
+          1,
+          4
+        ],
+        "western-us": [
+          2,
+          27
+        ],
+        "eastern-us": [
+          0,
+          1
+        ],
+        "central-america": [
+          0,
+          14
+        ],
+        "greenland": [
+          3,
+          8
+        ],
+        "venezuela": [
+          0,
+          1
+        ],
+        "peru": [
+          0,
+          1
+        ],
+        "brazil": [
+          0,
+          15
+        ],
+        "argentina": [
+          1,
+          4
+        ],
+        "iceland": [
+          4,
+          5
+        ],
+        "great-britain": [
+          3,
+          3
+        ],
+        "scandinavia": [
+          3,
+          2
+        ],
+        "northern-europe": [
+          3,
+          1
+        ],
+        "western-europe": [
+          3,
+          6
+        ],
+        "southern-europe": [
+          2,
+          1
+        ],
+        "ukraine": [
+          2,
+          1
+        ],
+        "north-africa": [
+          1,
+          7
+        ],
+        "egypt": [
+          1,
+          10
+        ],
+        "east-africa": [
+          1,
+          2
+        ],
+        "congo": [
+          0,
+          1
+        ],
+        "south-africa": [
+          2,
+          1
+        ],
+        "madagascar": [
+          1,
+          1
+        ],
+        "ural": [
+          2,
+          1
+        ],
+        "siberia": [
+          1,
+          4
+        ],
+        "yakutsk": [
+          1,
+          2
+        ],
+        "irkutsk": [
+          4,
+          5
+        ],
+        "kamchatka": [
+          3,
+          3
+        ],
+        "afghanistan": [
+          2,
+          1
+        ],
+        "mongolia": [
+          4,
+          5
+        ],
+        "china": [
+          1,
+          4
+        ],
+        "middle-east": [
+          2,
+          1
+        ],
+        "india": [
+          2,
+          1
+        ],
+        "siam": [
+          4,
+          4
+        ],
+        "japan": [
+          4,
+          2
+        ],
+        "indonesia": [
+          4,
+          11
+        ],
+        "new-guinea": [
+          2,
+          4
+        ],
+        "western-australia": [
+          4,
+          2
+        ],
+        "eastern-australia": [
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "id": "crimson-round6",
+      "round": 6,
+      "actor": 3,
+      "actual": "attack-now",
+      "seed": 3794,
+      "routes": [
+        [
+          "ontario",
+          "eastern-us",
+          "central-america",
+          "venezuela"
+        ],
+        [
+          "ontario",
+          "eastern-us",
+          "central-america",
+          "venezuela",
+          "brazil",
+          "argentina",
+          "peru"
+        ]
+      ],
+      "board": {
+        "alaska": [
+          0,
+          1
+        ],
+        "northwest-territory": [
+          3,
+          1
+        ],
+        "alberta": [
+          0,
+          1
+        ],
+        "ontario": [
+          3,
+          20
+        ],
+        "quebec": [
+          1,
+          13
+        ],
+        "western-us": [
+          2,
+          9
+        ],
+        "eastern-us": [
+          0,
+          1
+        ],
+        "central-america": [
+          0,
+          4
+        ],
+        "greenland": [
+          3,
+          8
+        ],
+        "venezuela": [
+          0,
+          1
+        ],
+        "peru": [
+          0,
+          1
+        ],
+        "brazil": [
+          0,
+          1
+        ],
+        "argentina": [
+          0,
+          1
+        ],
+        "iceland": [
+          4,
+          10
+        ],
+        "great-britain": [
+          3,
+          5
+        ],
+        "scandinavia": [
+          3,
+          5
+        ],
+        "northern-europe": [
+          3,
+          1
+        ],
+        "western-europe": [
+          3,
+          7
+        ],
+        "southern-europe": [
+          2,
+          7
+        ],
+        "ukraine": [
+          2,
+          1
+        ],
+        "north-africa": [
+          0,
+          6
+        ],
+        "egypt": [
+          1,
+          4
+        ],
+        "east-africa": [
+          1,
+          2
+        ],
+        "congo": [
+          0,
+          1
+        ],
+        "south-africa": [
+          2,
+          1
+        ],
+        "madagascar": [
+          1,
+          1
+        ],
+        "ural": [
+          2,
+          1
+        ],
+        "siberia": [
+          1,
+          4
+        ],
+        "yakutsk": [
+          1,
+          5
+        ],
+        "irkutsk": [
+          4,
+          10
+        ],
+        "kamchatka": [
+          3,
+          6
+        ],
+        "afghanistan": [
+          2,
+          4
+        ],
+        "mongolia": [
+          4,
+          5
+        ],
+        "china": [
+          1,
+          4
+        ],
+        "middle-east": [
+          2,
+          1
+        ],
+        "india": [
+          2,
+          4
+        ],
+        "siam": [
+          4,
+          9
+        ],
+        "japan": [
+          4,
+          7
+        ],
+        "indonesia": [
+          4,
+          1
+        ],
+        "new-guinea": [
+          4,
+          12
+        ],
+        "western-australia": [
+          4,
+          2
+        ],
+        "eastern-australia": [
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "id": "jade-round24",
+      "round": 24,
+      "actor": 2,
+      "actual": "hold",
+      "seed": 5155,
+      "routes": [
+        [
+          "southern-europe",
+          "egypt"
+        ],
+        [
+          "southern-europe",
+          "egypt",
+          "east-africa",
+          "madagascar"
+        ]
+      ],
+      "board": {
+        "alaska": [
+          0,
+          1
+        ],
+        "northwest-territory": [
+          0,
+          2
+        ],
+        "alberta": [
+          3,
+          5
+        ],
+        "ontario": [
+          0,
+          11
+        ],
+        "quebec": [
+          1,
+          13
+        ],
+        "western-us": [
+          0,
+          1
+        ],
+        "eastern-us": [
+          0,
+          1
+        ],
+        "central-america": [
+          0,
+          10
+        ],
+        "greenland": [
+          3,
+          14
+        ],
+        "venezuela": [
+          0,
+          1
+        ],
+        "peru": [
+          0,
+          1
+        ],
+        "brazil": [
+          0,
+          1
+        ],
+        "argentina": [
+          0,
+          1
+        ],
+        "iceland": [
+          3,
+          1
+        ],
+        "great-britain": [
+          3,
+          1
+        ],
+        "scandinavia": [
+          3,
+          7
+        ],
+        "northern-europe": [
+          3,
+          7
+        ],
+        "western-europe": [
+          3,
+          13
+        ],
+        "southern-europe": [
+          2,
+          7
+        ],
+        "ukraine": [
+          2,
+          7
+        ],
+        "north-africa": [
+          0,
+          11
+        ],
+        "egypt": [
+          0,
+          1
+        ],
+        "east-africa": [
+          0,
+          1
+        ],
+        "congo": [
+          0,
+          1
+        ],
+        "south-africa": [
+          0,
+          1
+        ],
+        "madagascar": [
+          0,
+          1
+        ],
+        "ural": [
+          2,
+          16
+        ],
+        "siberia": [
+          1,
+          10
+        ],
+        "yakutsk": [
+          1,
+          16
+        ],
+        "irkutsk": [
+          4,
+          15
+        ],
+        "kamchatka": [
+          0,
+          25
+        ],
+        "afghanistan": [
+          2,
+          16
+        ],
+        "mongolia": [
+          4,
+          19
+        ],
+        "china": [
+          1,
+          20
+        ],
+        "middle-east": [
+          2,
+          1
+        ],
+        "india": [
+          2,
+          20
+        ],
+        "siam": [
+          4,
+          24
+        ],
+        "japan": [
+          4,
+          16
+        ],
+        "indonesia": [
+          4,
+          1
+        ],
+        "new-guinea": [
+          4,
+          12
+        ],
+        "western-australia": [
+          4,
+          2
+        ],
+        "eastern-australia": [
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "id": "crimson-round26",
+      "round": 26,
+      "actor": 3,
+      "actual": "defend",
+      "seed": 6414,
+      "routes": [
+        [
+          "western-europe",
+          "north-africa"
+        ]
+      ],
+      "board": {
+        "alaska": [
+          0,
+          1
+        ],
+        "northwest-territory": [
+          0,
+          2
+        ],
+        "alberta": [
+          0,
+          1
+        ],
+        "ontario": [
+          0,
+          1
+        ],
+        "quebec": [
+          0,
+          1
+        ],
+        "western-us": [
+          0,
+          1
+        ],
+        "eastern-us": [
+          0,
+          1
+        ],
+        "central-america": [
+          0,
+          10
+        ],
+        "greenland": [
+          0,
+          1
+        ],
+        "venezuela": [
+          0,
+          1
+        ],
+        "peru": [
+          0,
+          1
+        ],
+        "brazil": [
+          0,
+          1
+        ],
+        "argentina": [
+          0,
+          1
+        ],
+        "iceland": [
+          0,
+          12
+        ],
+        "great-britain": [
+          3,
+          1
+        ],
+        "scandinavia": [
+          3,
+          7
+        ],
+        "northern-europe": [
+          3,
+          10
+        ],
+        "western-europe": [
+          3,
+          14
+        ],
+        "southern-europe": [
+          2,
+          1
+        ],
+        "ukraine": [
+          2,
+          7
+        ],
+        "north-africa": [
+          0,
+          3
+        ],
+        "egypt": [
+          0,
+          1
+        ],
+        "east-africa": [
+          0,
+          1
+        ],
+        "congo": [
+          0,
+          1
+        ],
+        "south-africa": [
+          0,
+          1
+        ],
+        "madagascar": [
+          0,
+          1
+        ],
+        "ural": [
+          2,
+          16
+        ],
+        "siberia": [
+          1,
+          13
+        ],
+        "yakutsk": [
+          1,
+          19
+        ],
+        "irkutsk": [
+          4,
+          20
+        ],
+        "kamchatka": [
+          0,
+          25
+        ],
+        "afghanistan": [
+          2,
+          19
+        ],
+        "mongolia": [
+          4,
+          19
+        ],
+        "china": [
+          1,
+          20
+        ],
+        "middle-east": [
+          2,
+          1
+        ],
+        "india": [
+          2,
+          23
+        ],
+        "siam": [
+          4,
+          24
+        ],
+        "japan": [
+          4,
+          21
+        ],
+        "indonesia": [
+          4,
+          1
+        ],
+        "new-guinea": [
+          4,
+          12
+        ],
+        "western-australia": [
+          4,
+          2
+        ],
+        "eastern-australia": [
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "id": "jade-round36",
+      "round": 36,
+      "actor": 2,
+      "actual": "hold",
+      "seed": 6727,
+      "routes": [
+        [
+          "middle-east",
+          "east-africa"
+        ],
+        [
+          "middle-east",
+          "east-africa",
+          "madagascar",
+          "south-africa",
+          "congo"
+        ]
+      ],
+      "board": {
+        "alaska": [
+          0,
+          1
+        ],
+        "northwest-territory": [
+          0,
+          2
+        ],
+        "alberta": [
+          0,
+          1
+        ],
+        "ontario": [
+          0,
+          1
+        ],
+        "quebec": [
+          0,
+          1
+        ],
+        "western-us": [
+          0,
+          1
+        ],
+        "eastern-us": [
+          0,
+          1
+        ],
+        "central-america": [
+          0,
+          10
+        ],
+        "greenland": [
+          0,
+          1
+        ],
+        "venezuela": [
+          0,
+          1
+        ],
+        "peru": [
+          0,
+          1
+        ],
+        "brazil": [
+          0,
+          1
+        ],
+        "argentina": [
+          0,
+          1
+        ],
+        "iceland": [
+          0,
+          17
+        ],
+        "great-britain": [
+          0,
+          1
+        ],
+        "scandinavia": [
+          0,
+          1
+        ],
+        "northern-europe": [
+          0,
+          1
+        ],
+        "western-europe": [
+          0,
+          1
+        ],
+        "southern-europe": [
+          0,
+          1
+        ],
+        "ukraine": [
+          2,
+          1
+        ],
+        "north-africa": [
+          0,
+          11
+        ],
+        "egypt": [
+          0,
+          21
+        ],
+        "east-africa": [
+          0,
+          1
+        ],
+        "congo": [
+          0,
+          1
+        ],
+        "south-africa": [
+          0,
+          1
+        ],
+        "madagascar": [
+          0,
+          1
+        ],
+        "ural": [
+          2,
+          28
+        ],
+        "siberia": [
+          1,
+          26
+        ],
+        "yakutsk": [
+          1,
+          32
+        ],
+        "irkutsk": [
+          4,
+          29
+        ],
+        "kamchatka": [
+          0,
+          32
+        ],
+        "afghanistan": [
+          2,
+          22
+        ],
+        "mongolia": [
+          0,
+          1
+        ],
+        "china": [
+          0,
+          1
+        ],
+        "middle-east": [
+          2,
+          27
+        ],
+        "india": [
+          2,
+          1
+        ],
+        "siam": [
+          0,
+          1
+        ],
+        "japan": [
+          4,
+          31
+        ],
+        "indonesia": [
+          0,
+          11
+        ],
+        "new-guinea": [
+          4,
+          11
+        ],
+        "western-australia": [
+          4,
+          6
+        ],
+        "eastern-australia": [
+          4,
+          1
+        ]
+      }
+    }
+  ]
+}
