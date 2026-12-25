@@ -1,0 +1,6446 @@
+[
+  {
+    "size": 8,
+    "army": 12,
+    "seed": 17,
+    "fullMs": 85.53299000000001,
+    "progressiveMs": 34.18807799999999,
+    "fullRolls": 6978,
+    "progressiveRolls": 3396,
+    "fullSamples": 768,
+    "progressiveSamples": 400,
+    "fullWinner": "Hold",
+    "progressiveWinner": "Hold",
+    "fullScore": 0,
+    "progressiveWinnerFullScore": 0,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": -15.377148428094568,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 341,
+        "full": 0,
+        "partial": 29,
+        "failed": 3,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -31.65204503676472,
+        "se": 3.851907760545967,
+        "refinementBand": [
+          -39.35586055785665,
+          -23.948229515672786
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0,
+          0.10717919825506533
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": -6.063991462707243,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 332,
+        "full": 3,
+        "partial": 26,
+        "failed": 3,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -31.83366268382354,
+        "se": 3.699318443735466,
+        "refinementBand": [
+          -39.232299571294476,
+          -24.43502579635261
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.032401551298367096,
+          0.24218154728387353
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": -2.0197290484134793,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1247,
+        "full": 58,
+        "partial": 0,
+        "failed": 70,
+        "status": "refined",
+        "samples": 128,
+        "score": -18.694033777573537,
+        "se": 1.7013142009850308,
+        "refinementBand": [
+          -22.0966621795436,
+          -15.291405375603475
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.36950795637281497,
+          0.5394736332778264
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": -0.21060600498647375,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 422,
+        "full": 26,
+        "partial": 16,
+        "failed": 6,
+        "status": "screened-sampled",
+        "samples": 48,
+        "score": -28.42465073529411,
+        "se": 3.9863293417651815,
+        "refinementBand": [
+          -36.39730941882448,
+          -20.45199205176375
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.40291074545650174,
+          0.6742475770713221
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 3.096201318615141,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 739,
+        "full": 116,
+        "partial": 0,
+        "failed": 12,
+        "status": "refined",
+        "samples": 128,
+        "score": -21.777050781250004,
+        "se": 1.9016097969184602,
+        "refinementBand": [
+          -25.580270375086926,
+          -17.973831187413083
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8432700274269236,
+          0.9455561956008522
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": -2.757184139105629,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 315,
+        "full": 9,
+        "partial": 20,
+        "failed": 3,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -29.342931985294125,
+        "se": 4.264410521720072,
+        "refinementBand": [
+          -37.87175302873427,
+          -20.814110941853983
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.15564580497743027,
+          0.45374509425916076
+        ]
+      }
+    ]
+  },
+  {
+    "size": 8,
+    "army": 12,
+    "seed": 1701,
+    "fullMs": 59.01375999999999,
+    "progressiveMs": 20.986745999999982,
+    "fullRolls": 6990,
+    "progressiveRolls": 3483,
+    "fullSamples": 768,
+    "progressiveSamples": 384,
+    "fullWinner": "Hold",
+    "progressiveWinner": "Hold",
+    "fullScore": 0,
+    "progressiveWinnerFullScore": 0,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": -15.377148428094568,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 345,
+        "full": 0,
+        "partial": 27,
+        "failed": 5,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -29.532982536764713,
+        "se": 4.496511037983299,
+        "refinementBand": [
+          -38.52600461273131,
+          -20.539960460798113
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0,
+          0.10717919825506533
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": -6.063991462707243,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 327,
+        "full": 6,
+        "partial": 21,
+        "failed": 5,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -29.601153492647068,
+        "se": 4.38844996134615,
+        "refinementBand": [
+          -38.378053415339366,
+          -20.82425356995477
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.08889544689566137,
+          0.3530915520137545
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": -2.0197290484134793,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1251,
+        "full": 64,
+        "partial": 0,
+        "failed": 64,
+        "status": "refined",
+        "samples": 128,
+        "score": -18.530363051470584,
+        "se": 1.7507575262703665,
+        "refinementBand": [
+          -22.031878104011316,
+          -15.028847998929852
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.4146522462605095,
+          0.5853477537394906
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": -0.21060600498647375,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1066,
+        "full": 81,
+        "partial": 32,
+        "failed": 15,
+        "status": "refined",
+        "samples": 128,
+        "score": -21.71583409926473,
+        "se": 2.5611126194281884,
+        "refinementBand": [
+          -26.838059338121106,
+          -16.593608860408352
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.546570042498605,
+          0.7113154534912448
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 3.096201318615141,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 191,
+        "full": 27,
+        "partial": 0,
+        "failed": 5,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -25.80243566176471,
+        "se": 4.075448343636171,
+        "refinementBand": [
+          -33.953332349037055,
+          -17.651538974492368
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.6824585040247012,
+          0.9313557971749414
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": -2.757184139105629,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 303,
+        "full": 14,
+        "partial": 13,
+        "failed": 5,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -26.069154411764707,
+        "se": 5.042774364941211,
+        "refinementBand": [
+          -36.15470314164713,
+          -15.983605681882285
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.2816533111504073,
+          0.6067440886314757
+        ]
+      }
+    ]
+  },
+  {
+    "size": 8,
+    "army": 12,
+    "seed": 9001,
+    "fullMs": 49.985299,
+    "progressiveMs": 40.38001700000001,
+    "fullRolls": 6983,
+    "progressiveRolls": 4420,
+    "fullSamples": 768,
+    "progressiveSamples": 496,
+    "fullWinner": "Hold",
+    "progressiveWinner": "Hold",
+    "fullScore": 0,
+    "progressiveWinnerFullScore": 0,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": -15.377148428094568,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 540,
+        "full": 1,
+        "partial": 46,
+        "failed": 1,
+        "status": "screened-sampled",
+        "samples": 48,
+        "score": -20.419221813725496,
+        "se": 2.944882105507828,
+        "refinementBand": [
+          -26.308986024741152,
+          -14.52945760270984
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.003687110977510795,
+          0.10899217995251484
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": -6.063991462707243,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 516,
+        "full": 7,
+        "partial": 40,
+        "failed": 1,
+        "status": "screened-sampled",
+        "samples": 48,
+        "score": -20.855814950980403,
+        "se": 2.718264451412927,
+        "refinementBand": [
+          -26.29234385380626,
+          -15.419286048154548
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.0724824932660385,
+          0.2716717652474588
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": -2.0197290484134793,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1231,
+        "full": 75,
+        "partial": 0,
+        "failed": 53,
+        "status": "refined",
+        "samples": 128,
+        "score": -14.012921645220585,
+        "se": 1.746252513787095,
+        "refinementBand": [
+          -17.505426672794776,
+          -10.520416617646395
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.4993185914156373,
+          0.6675484942248537
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": -0.21060600498647375,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1063,
+        "full": 87,
+        "partial": 33,
+        "failed": 8,
+        "status": "refined",
+        "samples": 128,
+        "score": -18.032797564338253,
+        "se": 2.3812146450883525,
+        "refinementBand": [
+          -22.795226854514958,
+          -13.270368274161548
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.5946341124452196,
+          0.754269793893989
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 3.096201318615141,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 441,
+        "full": 75,
+        "partial": 0,
+        "failed": 5,
+        "status": "screened-sampled",
+        "samples": 80,
+        "score": -18.58700367647059,
+        "se": 2.3269457603251675,
+        "refinementBand": [
+          -23.240895197120928,
+          -13.933112155820256
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8618985123272584,
+          0.9730106243291574
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": -2.757184139105629,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 629,
+        "full": 33,
+        "partial": 28,
+        "failed": 3,
+        "status": "screened-sampled",
+        "samples": 64,
+        "score": -20.145551470588238,
+        "se": 2.987968540129367,
+        "refinementBand": [
+          -26.121488550846973,
+          -14.169614390329503
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.3958160147858043,
+          0.6336644833456706
+        ]
+      }
+    ]
+  },
+  {
+    "size": 8,
+    "army": 20,
+    "seed": 17,
+    "fullMs": 39.353155999999956,
+    "progressiveMs": 21.073816999999963,
+    "fullRolls": 8969,
+    "progressiveRolls": 4254,
+    "fullSamples": 768,
+    "progressiveSamples": 384,
+    "fullWinner": "Medium",
+    "progressiveWinner": "Medium",
+    "fullScore": 14.059138820946766,
+    "progressiveWinnerFullScore": 14.059138820946766,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": -7.377148428094568,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 578,
+        "full": 4,
+        "partial": 28,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 1.6840272924769075,
+        "se": 3.0595993793242164,
+        "refinementBand": [
+          -4.435171466171525,
+          7.803226051125341
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.049701343874801934,
+          0.280683054816497
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 1.9360085372927571,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 470,
+        "full": 27,
+        "partial": 5,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 3.224021367586286,
+        "se": 2.1529381706462773,
+        "refinementBand": [
+          -1.0818549737062688,
+          7.52989770887884
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.6824585040247012,
+          0.9313557971749414
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 5.980270951586521,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 383,
+        "full": 27,
+        "partial": 0,
+        "failed": 5,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -3.326093142318911,
+        "se": 2.8856344163858734,
+        "refinementBand": [
+          -9.097361975090658,
+          2.4451756904528357
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.6824585040247012,
+          0.9313557971749414
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 7.789393995013526,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1175,
+        "full": 127,
+        "partial": 0,
+        "failed": 1,
+        "status": "refined",
+        "samples": 128,
+        "score": 14.05913882094677,
+        "se": 1.296696928558178,
+        "refinementBand": [
+          11.465744963830414,
+          16.652532678063125
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.957073740561141,
+          0.9986195681071258
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 11.09620131861514,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 206,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 5.665357962141469,
+        "se": 1.762432555101896,
+        "refinementBand": [
+          2.140492851937677,
+          9.190223072345262
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 5.242815860894371,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1442,
+        "full": 122,
+        "partial": 5,
+        "failed": 1,
+        "status": "refined",
+        "samples": 128,
+        "score": 13.85482037326812,
+        "se": 1.4803405483372478,
+        "refinementBand": [
+          10.894139276593625,
+          16.815501469942618
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9015024775490588,
+          0.9783421558280758
+        ]
+      }
+    ]
+  },
+  {
+    "size": 8,
+    "army": 20,
+    "seed": 1701,
+    "fullMs": 39.584014999999965,
+    "progressiveMs": 32.94281799999999,
+    "fullRolls": 8952,
+    "progressiveRolls": 6911,
+    "fullSamples": 768,
+    "progressiveSamples": 576,
+    "fullWinner": "Three",
+    "progressiveWinner": "Three",
+    "fullScore": 12.539847652452,
+    "progressiveWinnerFullScore": 12.539847652452,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": -7.377148428094568,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 2306,
+        "full": 26,
+        "partial": 101,
+        "failed": 1,
+        "status": "refined",
+        "samples": 128,
+        "score": 4.322986173356222,
+        "se": 2.1415910672917757,
+        "refinementBand": [
+          0.03980403877267058,
+          8.606168307939773
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.14255738193592415,
+          0.2809926858514706
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 1.9360085372927571,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1124,
+        "full": 61,
+        "partial": 18,
+        "failed": 1,
+        "status": "screened-sampled",
+        "samples": 80,
+        "score": 3.787173249878464,
+        "se": 1.9980973082937883,
+        "refinementBand": [
+          -0.20902136670911275,
+          7.78336786646604
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.6585922106615976,
+          0.8423532713322519
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 5.980270951586521,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 381,
+        "full": 28,
+        "partial": 0,
+        "failed": 4,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -2.2163760938259602,
+        "se": 2.659553139152296,
+        "refinementBand": [
+          -7.535482372130552,
+          3.102730184478632
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.7193169451835029,
+          0.950298656125198
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 7.789393995013526,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1185,
+        "full": 122,
+        "partial": 5,
+        "failed": 1,
+        "status": "refined",
+        "samples": 128,
+        "score": 12.538050815432051,
+        "se": 1.727909599209954,
+        "refinementBand": [
+          9.082231617012143,
+          15.993870013851959
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9015024775490588,
+          0.9783421558280758
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 11.09620131861514,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 489,
+        "full": 79,
+        "partial": 0,
+        "failed": 1,
+        "status": "screened-sampled",
+        "samples": 80,
+        "score": 5.554407951507047,
+        "se": 1.575807745545654,
+        "refinementBand": [
+          2.4027924604157387,
+          8.706023442598354
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9325372992233157,
+          0.9977900244795476
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 5.242815860894371,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1426,
+        "full": 119,
+        "partial": 8,
+        "failed": 1,
+        "status": "refined",
+        "samples": 128,
+        "score": 12.539847652452,
+        "se": 1.8691493142064541,
+        "refinementBand": [
+          8.801549024039092,
+          16.27814628086491
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8717651965063957,
+          0.9625702316960594
+        ]
+      }
+    ]
+  },
+  {
+    "size": 8,
+    "army": 20,
+    "seed": 9001,
+    "fullMs": 50.87526299999996,
+    "progressiveMs": 30.1216280000001,
+    "fullRolls": 8841,
+    "progressiveRolls": 7070,
+    "fullSamples": 768,
+    "progressiveSamples": 592,
+    "fullWinner": "Medium",
+    "progressiveWinner": "Medium",
+    "fullScore": 14.227767123313676,
+    "progressiveWinnerFullScore": 14.227767123313676,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": -7.377148428094568,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 2355,
+        "full": 34,
+        "partial": 94,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 7.792170522909572,
+        "se": 2.2325357241511234,
+        "refinementBand": [
+          3.3270990746073252,
+          12.257241971211819
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.19675501016357455,
+          0.3481529380896319
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 1.9360085372927571,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1324,
+        "full": 75,
+        "partial": 21,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 96,
+        "score": 5.641751881279372,
+        "se": 2.0765456584502595,
+        "refinementBand": [
+          1.4886605643788533,
+          9.79484319817989
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.6886209326388356,
+          0.8522365491912228
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 5.980270951586521,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 350,
+        "full": 31,
+        "partial": 0,
+        "failed": 1,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 3.399711237542537,
+        "se": 1.6506415880052978,
+        "refinementBand": [
+          0.0984280615319415,
+          6.700994413553133
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8425573617998795,
+          0.9944621398359966
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 7.789393995013526,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1155,
+        "full": 123,
+        "partial": 5,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 14.227767123313681,
+        "se": 1.5821564594159176,
+        "refinementBand": [
+          11.063454204481847,
+          17.392080042145516
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.911812979233165,
+          0.9832013892021959
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 11.09620131861514,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 455,
+        "full": 80,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 80,
+        "score": 7.4625311284637785,
+        "se": 1.354964315310539,
+        "refinementBand": [
+          4.7526024978427,
+          10.172459759084857
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9541818704644752,
+          0.9999999999999999
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 5.242815860894371,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1431,
+        "full": 117,
+        "partial": 11,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 13.33407894536948,
+        "se": 1.8332229041021033,
+        "refinementBand": [
+          9.667633137165273,
+          17.000524753573686
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8526590894573891,
+          0.951336868628613
+        ]
+      }
+    ]
+  },
+  {
+    "size": 8,
+    "army": 40,
+    "seed": 17,
+    "fullMs": 39.80592999999999,
+    "progressiveMs": 30.725450000000023,
+    "fullRolls": 9891,
+    "progressiveRolls": 6296,
+    "fullSamples": 768,
+    "progressiveSamples": 384,
+    "fullWinner": "Beyond",
+    "progressiveWinner": "Beyond",
+    "fullScore": 51.55842715992647,
+    "progressiveWinnerFullScore": 51.55842715992647,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": 12.622851571905432,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 3135,
+        "full": 124,
+        "partial": 4,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 51.55842715992647,
+        "se": 1.017286590875655,
+        "refinementBand": [
+          49.523853978175154,
+          53.59300034167778
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.922402368738641,
+          0.9877817347549464
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 21.936008537292757,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1896,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 48.911705824908104,
+        "se": 0.6328891451752849,
+        "refinementBand": [
+          46.911705824908104,
+          50.911705824908104
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 25.98027095158652,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 388,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 4.829223166073072,
+        "se": 0.7131485736465117,
+        "refinementBand": [
+          2.8292231660730716,
+          6.829223166073072
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 27.789393995013526,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 303,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 23.655819163602942,
+        "se": 0.45071771975588665,
+        "refinementBand": [
+          21.655819163602942,
+          25.655819163602942
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 31.096201318615144,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 206,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 11.149304917279414,
+        "se": 0.3870556998380252,
+        "refinementBand": [
+          9.149304917279414,
+          13.149304917279414
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 25.24281586089437,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 368,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 31.89209558823529,
+        "se": 0.41620624395400485,
+        "refinementBand": [
+          29.89209558823529,
+          33.89209558823529
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "size": 8,
+    "army": 40,
+    "seed": 1701,
+    "fullMs": 46.737143999999944,
+    "progressiveMs": 21.998784999999998,
+    "fullRolls": 9886,
+    "progressiveRolls": 6193,
+    "fullSamples": 768,
+    "progressiveSamples": 384,
+    "fullWinner": "Beyond",
+    "progressiveWinner": "Beyond",
+    "fullScore": 50.98125046225153,
+    "progressiveWinnerFullScore": 50.98125046225153,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": 12.622851571905432,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 3045,
+        "full": 119,
+        "partial": 9,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 50.98125046225152,
+        "se": 1.457693065040533,
+        "refinementBand": [
+          48.065864332170456,
+          53.89663659233259
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8717651965063957,
+          0.9625702316960594
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 21.936008537292757,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1882,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 48.305188845466205,
+        "se": 0.8842042511115468,
+        "refinementBand": [
+          46.305188845466205,
+          50.305188845466205
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 25.98027095158652,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 397,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 4.416065494312961,
+        "se": 0.9961576645727129,
+        "refinementBand": [
+          2.416065494312961,
+          6.416065494312961
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 27.789393995013526,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 300,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 23.703280101102948,
+        "se": 0.55739313805171,
+        "refinementBand": [
+          21.703280101102948,
+          25.703280101102948
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 31.096201318615144,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 198,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 11.291687729779413,
+        "se": 0.48563837650380637,
+        "refinementBand": [
+          9.291687729779413,
+          13.291687729779413
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 25.24281586089437,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 371,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 31.773443244485293,
+        "se": 0.5985051800126421,
+        "refinementBand": [
+          29.773443244485293,
+          33.77344324448529
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "size": 8,
+    "army": 40,
+    "seed": 9001,
+    "fullMs": 39.12474199999997,
+    "progressiveMs": 24.599631000000045,
+    "fullRolls": 9679,
+    "progressiveRolls": 6019,
+    "fullSamples": 768,
+    "progressiveSamples": 384,
+    "fullWinner": "Beyond",
+    "progressiveWinner": "Beyond",
+    "fullScore": 53.100874597886005,
+    "progressiveWinnerFullScore": 53.100874597886005,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": 12.622851571905432,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 3043,
+        "full": 125,
+        "partial": 3,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 53.100874597886005,
+        "se": 1.0211787922448,
+        "refinementBand": [
+          51.058517013396404,
+          55.143232182375606
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9333562549485696,
+          0.9919975836032443
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 21.936008537292757,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1846,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 49.51038746553307,
+        "se": 0.6775483406667339,
+        "refinementBand": [
+          47.51038746553307,
+          51.51038746553307
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 25.98027095158652,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 352,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 6.582343965418199,
+        "se": 0.5761901975601758,
+        "refinementBand": [
+          4.582343965418199,
+          8.5823439654182
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 27.789393995013526,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 272,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 25.198299632352946,
+        "se": 0.3719537467027855,
+        "refinementBand": [
+          23.198299632352946,
+          27.198299632352946
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 31.096201318615144,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 164,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 12.905359604779413,
+        "se": 0.2795832461839037,
+        "refinementBand": [
+          10.905359604779413,
+          14.905359604779413
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 25.24281586089437,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 342,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 33.197271369485286,
+        "se": 0.44618085719015244,
+        "refinementBand": [
+          31.197271369485286,
+          35.197271369485286
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "size": 8,
+    "army": 300,
+    "seed": 17,
+    "fullMs": 38.44826999999998,
+    "progressiveMs": 23.75660800000003,
+    "fullRolls": 9896,
+    "progressiveRolls": 6301,
+    "fullSamples": 768,
+    "progressiveSamples": 384,
+    "fullWinner": "Beyond",
+    "progressiveWinner": "Beyond",
+    "fullScore": 59.8580473856209,
+    "progressiveWinnerFullScore": 59.8580473856209,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": 272.6228515719054,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 3140,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 59.8580473856209,
+        "se": 0.2903747412743183,
+        "refinementBand": [
+          57.8580473856209,
+          61.8580473856209
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 281.93600853729276,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1896,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 53.29512867647061,
+        "se": 0.2153485461876378,
+        "refinementBand": [
+          51.29512867647061,
+          55.29512867647061
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 285.98027095158653,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 388,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 7.694975490196079,
+        "se": 0.4601999671144908,
+        "refinementBand": [
+          5.694975490196079,
+          9.694975490196079
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 287.78939399501354,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 303,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 25.58762254901961,
+        "se": 0.303363732730071,
+        "refinementBand": [
+          23.58762254901961,
+          27.58762254901961
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 291.09620131861516,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 206,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 12.538031045751636,
+        "se": 0.2605148560409571,
+        "refinementBand": [
+          10.538031045751636,
+          14.538031045751636
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 285.2428158608944,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 368,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 34.126470588235286,
+        "se": 0.28013515825344987,
+        "refinementBand": [
+          32.126470588235286,
+          36.126470588235286
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "size": 8,
+    "army": 300,
+    "seed": 1701,
+    "fullMs": 35.02795600000002,
+    "progressiveMs": 21.077513000000067,
+    "fullRolls": 9926,
+    "progressiveRolls": 6233,
+    "fullSamples": 768,
+    "progressiveSamples": 384,
+    "fullWinner": "Beyond",
+    "progressiveWinner": "Beyond",
+    "fullScore": 60.09363766339872,
+    "progressiveWinnerFullScore": 60.09363766339872,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": 272.6228515719054,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 3085,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 60.09363766339872,
+        "se": 0.34886720977785995,
+        "refinementBand": [
+          58.09363766339872,
+          62.09363766339872
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 281.93600853729276,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1882,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 53.327073120915024,
+        "se": 0.23819773990814952,
+        "refinementBand": [
+          51.327073120915024,
+          55.327073120915024
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 285.98027095158653,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 397,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 7.5210397376543225,
+        "se": 0.5845423682415888,
+        "refinementBand": [
+          5.5210397376543225,
+          9.521039737654323
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 287.78939399501354,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 300,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 25.61956699346405,
+        "se": 0.37516355702428755,
+        "refinementBand": [
+          23.61956699346405,
+          27.61956699346405
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 291.09620131861516,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 198,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 12.63386437908497,
+        "se": 0.32686771386081515,
+        "refinementBand": [
+          10.63386437908497,
+          14.63386437908497
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 285.2428158608944,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 371,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 34.04660947712418,
+        "se": 0.40283476222158643,
+        "refinementBand": [
+          32.04660947712418,
+          36.04660947712418
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "size": 8,
+    "army": 300,
+    "seed": 9001,
+    "fullMs": 35.40838000000008,
+    "progressiveMs": 21.11608100000001,
+    "fullRolls": 9686,
+    "progressiveRolls": 6026,
+    "fullSamples": 768,
+    "progressiveSamples": 384,
+    "fullWinner": "Beyond",
+    "progressiveWinner": "Beyond",
+    "fullScore": 60.5887765522876,
+    "progressiveWinnerFullScore": 60.5887765522876,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": 272.6228515719054,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 3050,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 60.5887765522876,
+        "se": 0.3117023115818668,
+        "refinementBand": [
+          58.5887765522876,
+          62.5887765522876
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 281.93600853729276,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1846,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 53.71040645424836,
+        "se": 0.22695234152610186,
+        "refinementBand": [
+          51.71040645424836,
+          55.71040645424836
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 285.98027095158653,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 352,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 8.829003267973858,
+        "se": 0.3784504572677023,
+        "refinementBand": [
+          6.829003267973858,
+          10.829003267973858
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 287.78939399501354,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 272,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 26.62581699346405,
+        "se": 0.2503502126870143,
+        "refinementBand": [
+          24.62581699346405,
+          28.62581699346405
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 291.09620131861516,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 164,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 13.719975490196079,
+        "se": 0.18817857264869967,
+        "refinementBand": [
+          11.719975490196079,
+          15.719975490196079
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 285.2428158608944,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 342,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 35.004942810457514,
+        "se": 0.3003101151275282,
+        "refinementBand": [
+          33.004942810457514,
+          37.004942810457514
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "size": 42,
+    "army": 12,
+    "seed": 17,
+    "fullMs": 119.41218099999992,
+    "progressiveMs": 49.16839499999992,
+    "fullRolls": 6978,
+    "progressiveRolls": 3252,
+    "fullSamples": 768,
+    "progressiveSamples": 384,
+    "fullWinner": "Hold",
+    "progressiveWinner": "Hold",
+    "fullScore": 0,
+    "progressiveWinnerFullScore": 0,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": -15.377148428094568,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 341,
+        "full": 0,
+        "partial": 29,
+        "failed": 3,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -51.09070312499999,
+        "se": 2.614625791878667,
+        "refinementBand": [
+          -56.31995470875732,
+          -45.86145154124266
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0,
+          0.10717919825506533
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": -6.063991462707243,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 332,
+        "full": 3,
+        "partial": 26,
+        "failed": 3,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -51.589140625,
+        "se": 2.259160592377041,
+        "refinementBand": [
+          -56.10746180975408,
+          -47.07081944024592
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.032401551298367096,
+          0.24218154728387353
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": -2.0197290484134793,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1247,
+        "full": 58,
+        "partial": 0,
+        "failed": 70,
+        "status": "refined",
+        "samples": 128,
+        "score": -23.444667968749986,
+        "se": 1.50062736246704,
+        "refinementBand": [
+          -26.445922693684068,
+          -20.443413243815904
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.36950795637281497,
+          0.5394736332778264
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": -0.21060600498647375,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 278,
+        "full": 20,
+        "partial": 9,
+        "failed": 3,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -40.261250000000004,
+        "se": 4.278584766480226,
+        "refinementBand": [
+          -48.818419532960455,
+          -31.704080467039553
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.4525440735307791,
+          0.7706611269054546
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 3.096201318615141,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 739,
+        "full": 116,
+        "partial": 0,
+        "failed": 12,
+        "status": "refined",
+        "samples": 128,
+        "score": -34.03919921874999,
+        "se": 1.7360577132642034,
+        "refinementBand": [
+          -37.5113146452784,
+          -30.567083792221585
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8432700274269236,
+          0.9455561956008522
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": -2.757184139105629,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 315,
+        "full": 9,
+        "partial": 20,
+        "failed": 3,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -46.791236979166676,
+        "se": 3.341934544334381,
+        "refinementBand": [
+          -53.47510606783544,
+          -40.10736789049791
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.15564580497743027,
+          0.45374509425916076
+        ]
+      }
+    ]
+  },
+  {
+    "size": 42,
+    "army": 12,
+    "seed": 1701,
+    "fullMs": 90.80501000000004,
+    "progressiveMs": 47.82725000000005,
+    "fullRolls": 6990,
+    "progressiveRolls": 3249,
+    "fullSamples": 768,
+    "progressiveSamples": 384,
+    "fullWinner": "Hold",
+    "progressiveWinner": "Hold",
+    "fullScore": 0,
+    "progressiveWinnerFullScore": 0,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": -15.377148428094568,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 345,
+        "full": 0,
+        "partial": 27,
+        "failed": 5,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -50.73578124999999,
+        "se": 2.7264089566192413,
+        "refinementBand": [
+          -56.18859916323847,
+          -45.282963336761505
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0,
+          0.10717919825506533
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": -6.063991462707243,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 327,
+        "full": 6,
+        "partial": 21,
+        "failed": 5,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -51.11390625,
+        "se": 2.394851351742798,
+        "refinementBand": [
+          -55.903608953485595,
+          -46.324203546514404
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.08889544689566137,
+          0.3530915520137545
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": -2.0197290484134793,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1251,
+        "full": 64,
+        "partial": 0,
+        "failed": 64,
+        "status": "refined",
+        "samples": 128,
+        "score": -23.666943359375004,
+        "se": 1.5381544953315933,
+        "refinementBand": [
+          -26.74325235003819,
+          -20.590634368711818
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.4146522462605095,
+          0.5853477537394906
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": -0.21060600498647375,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 266,
+        "full": 20,
+        "partial": 7,
+        "failed": 5,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -38.02906249999999,
+        "se": 4.60479342901954,
+        "refinementBand": [
+          -47.23864935803907,
+          -28.819475641960906
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.4525440735307791,
+          0.7706611269054546
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 3.096201318615141,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 757,
+        "full": 113,
+        "partial": 0,
+        "failed": 15,
+        "status": "refined",
+        "samples": 128,
+        "score": -35.926923828125,
+        "se": 1.7149507899967846,
+        "refinementBand": [
+          -39.35682540811857,
+          -32.49702224813143
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8156338413466546,
+          0.9276831765064417
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": -2.757184139105629,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 303,
+        "full": 14,
+        "partial": 13,
+        "failed": 5,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -43.05729166666665,
+        "se": 3.9760091302411067,
+        "refinementBand": [
+          -51.00930992714886,
+          -35.10527340618444
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.2816533111504073,
+          0.6067440886314757
+        ]
+      }
+    ]
+  },
+  {
+    "size": 42,
+    "army": 12,
+    "seed": 9001,
+    "fullMs": 95.50773000000004,
+    "progressiveMs": 61.67614000000003,
+    "fullRolls": 6983,
+    "progressiveRolls": 3777,
+    "fullSamples": 768,
+    "progressiveSamples": 448,
+    "fullWinner": "Hold",
+    "progressiveWinner": "Hold",
+    "fullScore": 0,
+    "progressiveWinnerFullScore": 0,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": -15.377148428094568,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 367,
+        "full": 1,
+        "partial": 31,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -41.92105468749999,
+        "se": 2.7526999072871026,
+        "refinementBand": [
+          -47.42645450207419,
+          -36.415654872925785
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.005537860164003344,
+          0.15744263820012042
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": -6.063991462707243,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 345,
+        "full": 6,
+        "partial": 26,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -42.964453125,
+        "se": 2.0286708516785783,
+        "refinementBand": [
+          -47.02179482835716,
+          -38.90711142164284
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.08889544689566137,
+          0.3530915520137545
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": -2.0197290484134793,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1231,
+        "full": 75,
+        "partial": 0,
+        "failed": 53,
+        "status": "refined",
+        "samples": 128,
+        "score": -19.473291015624994,
+        "se": 1.560964379617845,
+        "refinementBand": [
+          -22.595219774860684,
+          -16.351362256389304
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.4993185914156373,
+          0.6675484942248537
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": -0.21060600498647375,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 802,
+        "full": 65,
+        "partial": 25,
+        "failed": 6,
+        "status": "screened-sampled",
+        "samples": 96,
+        "score": -33.77240885416666,
+        "se": 2.4941782155568464,
+        "refinementBand": [
+          -38.76076528528036,
+          -28.78405242305297
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.5782983099894424,
+          0.7622415859776316
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 3.096201318615141,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 717,
+        "full": 120,
+        "partial": 0,
+        "failed": 8,
+        "status": "refined",
+        "samples": 128,
+        "score": -32.10120117187498,
+        "se": 1.6822066333345331,
+        "refinementBand": [
+          -35.46561443854405,
+          -28.736787905205915
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8815120889557433,
+          0.9679930743049383
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": -2.757184139105629,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 315,
+        "full": 21,
+        "partial": 11,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -33.913567708333325,
+        "se": 3.39818606895148,
+        "refinementBand": [
+          -40.70993984623628,
+          -27.117195570430365
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.48311087978962686,
+          0.7958956207556651
+        ]
+      }
+    ]
+  },
+  {
+    "size": 42,
+    "army": 20,
+    "seed": 17,
+    "fullMs": 102.40321100000006,
+    "progressiveMs": 61.08778700000016,
+    "fullRolls": 8969,
+    "progressiveRolls": 3920,
+    "fullSamples": 768,
+    "progressiveSamples": 400,
+    "fullWinner": "Medium",
+    "progressiveWinner": "Medium",
+    "fullScore": 0.5281391059027785,
+    "progressiveWinnerFullScore": 0.5281391059027785,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": -7.377148428094568,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 578,
+        "full": 4,
+        "partial": 28,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -36.47453993055556,
+        "se": 3.699234589520663,
+        "refinementBand": [
+          -43.873009109596886,
+          -29.07607075151423
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.049701343874801934,
+          0.280683054816497
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 1.9360085372927571,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 470,
+        "full": 27,
+        "partial": 5,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -33.733606770833326,
+        "se": 2.6455886466938097,
+        "refinementBand": [
+          -39.024784064220945,
+          -28.442429477445707
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.6824585040247012,
+          0.9313557971749414
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 5.980270951586521,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 383,
+        "full": 27,
+        "partial": 0,
+        "failed": 5,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -9.990375434027781,
+        "se": 2.741907034852494,
+        "refinementBand": [
+          -15.47418950373277,
+          -4.506561364322793
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.6824585040247012,
+          0.9313557971749414
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 7.789393995013526,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1175,
+        "full": 127,
+        "partial": 0,
+        "failed": 1,
+        "status": "refined",
+        "samples": 128,
+        "score": 0.5281391059027779,
+        "se": 1.4479888051907723,
+        "refinementBand": [
+          -2.3678385044787666,
+          3.4241167162843227
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.957073740561141,
+          0.9986195681071258
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 11.09620131861514,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 755,
+        "full": 127,
+        "partial": 0,
+        "failed": 1,
+        "status": "refined",
+        "samples": 128,
+        "score": -2.7313319227430575,
+        "se": 1.1344443689897108,
+        "refinementBand": [
+          -5.000220660722479,
+          -0.4624431847636359
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.957073740561141,
+          0.9986195681071258
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 5.242815860894371,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 559,
+        "full": 48,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 48,
+        "score": -5.1418938078703675,
+        "se": 1.9020355321045128,
+        "refinementBand": [
+          -8.945964872079394,
+          -1.337822743661342
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9258998703338864,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "size": 42,
+    "army": 20,
+    "seed": 1701,
+    "fullMs": 133.53253999999993,
+    "progressiveMs": 57.653045999999904,
+    "fullRolls": 8952,
+    "progressiveRolls": 4096,
+    "fullSamples": 768,
+    "progressiveSamples": 416,
+    "fullWinner": "Hold",
+    "progressiveWinner": "Hold",
+    "fullScore": 0,
+    "progressiveWinnerFullScore": 0,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": -7.377148428094568,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 582,
+        "full": 9,
+        "partial": 23,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -25.371901041666668,
+        "se": 4.525499834817033,
+        "refinementBand": [
+          -34.422900711300734,
+          -16.3209013720326
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.15564580497743027,
+          0.45374509425916076
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 1.9360085372927571,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 447,
+        "full": 24,
+        "partial": 8,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -28.986549479166655,
+        "se": 3.128264180938792,
+        "refinementBand": [
+          -35.24307784104424,
+          -22.73002111728907
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.5789344100575601,
+          0.8674759908149071
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 5.980270951586521,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 381,
+        "full": 28,
+        "partial": 0,
+        "failed": 4,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -8.992178819444447,
+        "se": 2.540465890688689,
+        "refinementBand": [
+          -14.073110600821826,
+          -3.911247038067069
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.7193169451835029,
+          0.950298656125198
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 7.789393995013526,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1185,
+        "full": 122,
+        "partial": 5,
+        "failed": 1,
+        "status": "refined",
+        "samples": 128,
+        "score": -0.8398155381944443,
+        "se": 1.845899505361907,
+        "refinementBand": [
+          -4.531614548918258,
+          2.8519834725293696
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9015024775490588,
+          0.9783421558280758
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 11.09620131861514,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 779,
+        "full": 127,
+        "partial": 0,
+        "failed": 1,
+        "status": "refined",
+        "samples": 128,
+        "score": -3.913146701388892,
+        "se": 1.2723615769013923,
+        "refinementBand": [
+          -6.457869855191676,
+          -1.3684235475861075
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.957073740561141,
+          0.9986195681071258
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 5.242815860894371,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 722,
+        "full": 61,
+        "partial": 2,
+        "failed": 1,
+        "status": "screened-sampled",
+        "samples": 64,
+        "score": -5.430438368055555,
+        "se": 2.624629748608042,
+        "refinementBand": [
+          -10.679697865271638,
+          -0.18117887083947082
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8710034625990662,
+          0.9839309832137065
+        ]
+      }
+    ]
+  },
+  {
+    "size": 42,
+    "army": 20,
+    "seed": 9001,
+    "fullMs": 94.62199200000009,
+    "progressiveMs": 60.842030999999906,
+    "fullRolls": 8841,
+    "progressiveRolls": 4697,
+    "fullSamples": 768,
+    "progressiveSamples": 480,
+    "fullWinner": "Medium",
+    "progressiveWinner": "Medium",
+    "fullScore": 1.1203499348958346,
+    "progressiveWinnerFullScore": 1.1203499348958346,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": -7.377148428094568,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 597,
+        "full": 10,
+        "partial": 22,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -19.7583203125,
+        "se": 4.5798505671880845,
+        "refinementBand": [
+          -28.918021446876168,
+          -10.598619178123831
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.17952541633610017,
+          0.48566678300954924
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 1.9360085372927571,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 424,
+        "full": 28,
+        "partial": 4,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -18.640835503472218,
+        "se": 2.8802934165945824,
+        "refinementBand": [
+          -24.401422336661383,
+          -12.880248670283052
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.7193169451835029,
+          0.950298656125198
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 5.980270951586521,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 528,
+        "full": 46,
+        "partial": 0,
+        "failed": 2,
+        "status": "screened-sampled",
+        "samples": 48,
+        "score": -4.174615162037038,
+        "se": 1.5310467607367344,
+        "refinementBand": [
+          -7.236708683510507,
+          -1.1125216405635694
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8602434412954494,
+          0.9884981065106131
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 7.789393995013526,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1155,
+        "full": 123,
+        "partial": 5,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 1.120349934895834,
+        "se": 1.7119769032650007,
+        "refinementBand": [
+          -2.3036038716341674,
+          4.544303741425836
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.911812979233165,
+          0.9832013892021959
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 11.09620131861514,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 736,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": -2.0494379340277784,
+        "se": 1.1355577286132326,
+        "refinementBand": [
+          -4.3205533912542435,
+          0.22167752319868672
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 5.242815860894371,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1257,
+        "full": 104,
+        "partial": 8,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 112,
+        "score": -4.537501860119048,
+        "se": 2.0129724624715677,
+        "refinementBand": [
+          -8.563446785062183,
+          -0.5115569351759124
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8653547472690837,
+          0.9633640981021088
+        ]
+      }
+    ]
+  },
+  {
+    "size": 42,
+    "army": 40,
+    "seed": 17,
+    "fullMs": 97.58570699999996,
+    "progressiveMs": 53.090778,
+    "fullRolls": 9891,
+    "progressiveRolls": 6296,
+    "fullSamples": 768,
+    "progressiveSamples": 384,
+    "fullWinner": "Deep",
+    "progressiveWinner": "Deep",
+    "fullScore": 21.60680858924451,
+    "progressiveWinnerFullScore": 21.60680858924451,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": 12.622851571905432,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 3135,
+        "full": 124,
+        "partial": 4,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 21.299884749855828,
+        "se": 1.1429488040191265,
+        "refinementBand": [
+          19.013987141817573,
+          23.585782357894082
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.922402368738641,
+          0.9877817347549464
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 21.936008537292757,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1896,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 21.60680858924451,
+        "se": 0.6759159697470506,
+        "refinementBand": [
+          19.60680858924451,
+          23.60680858924451
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 25.98027095158652,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 388,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -2.3215495242214543,
+        "se": 0.9319557330398415,
+        "refinementBand": [
+          -4.321549524221455,
+          -0.32154952422145433
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 27.789393995013526,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 303,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 11.655974264705883,
+        "se": 0.45911889729672517,
+        "refinementBand": [
+          9.655974264705883,
+          13.655974264705883
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 31.096201318615144,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 206,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 2.6015116782006915,
+        "se": 0.4217598751563589,
+        "refinementBand": [
+          0.6015116782006915,
+          4.6015116782006915
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 25.24281586089437,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 368,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 16.079901960784316,
+        "se": 0.42396414295774665,
+        "refinementBand": [
+          14.079901960784316,
+          18.079901960784316
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "size": 42,
+    "army": 40,
+    "seed": 1701,
+    "fullMs": 97.42880999999988,
+    "progressiveMs": 58.60556399999996,
+    "fullRolls": 9886,
+    "progressiveRolls": 6193,
+    "fullSamples": 768,
+    "progressiveSamples": 384,
+    "fullWinner": "Deep",
+    "progressiveWinner": "Deep",
+    "fullScore": 20.7541883830738,
+    "progressiveWinnerFullScore": 20.7541883830738,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": 12.622851571905432,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 3045,
+        "full": 119,
+        "partial": 9,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 20.290379631632064,
+        "se": 1.699050869950868,
+        "refinementBand": [
+          16.892277891730327,
+          23.6884813715338
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8717651965063957,
+          0.9625702316960594
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 21.936008537292757,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1882,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 20.754188383073803,
+        "se": 1.0275249583996047,
+        "refinementBand": [
+          18.699138466274594,
+          22.809238299873012
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 25.98027095158652,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 397,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -2.6201946366782014,
+        "se": 1.197528400128994,
+        "refinementBand": [
+          -5.01525143693619,
+          -0.22513783642021323
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 27.789393995013526,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 300,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 11.704319852941177,
+        "se": 0.5677826978749928,
+        "refinementBand": [
+          9.704319852941177,
+          13.704319852941177
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 31.096201318615144,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 198,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 2.6609483131487885,
+        "se": 0.5694540275849793,
+        "refinementBand": [
+          0.6609483131487885,
+          4.660948313148788
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 25.24281586089437,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 371,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 15.959037990196077,
+        "se": 0.6096610499862495,
+        "refinementBand": [
+          13.959037990196077,
+          17.959037990196077
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "size": 42,
+    "army": 40,
+    "seed": 9001,
+    "fullMs": 100.87708699999985,
+    "progressiveMs": 60.31754900000033,
+    "fullRolls": 9679,
+    "progressiveRolls": 6019,
+    "fullSamples": 768,
+    "progressiveSamples": 384,
+    "fullWinner": "Beyond",
+    "progressiveWinner": "Beyond",
+    "fullScore": 22.89350427119379,
+    "progressiveWinnerFullScore": 22.89350427119379,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": 12.622851571905432,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 3043,
+        "full": 125,
+        "partial": 3,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 22.893504271193788,
+        "se": 1.1398005411060683,
+        "refinementBand": [
+          20.613903188981652,
+          25.173105353405923
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9333562549485696,
+          0.9919975836032443
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 21.936008537292757,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1846,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 22.173036602508642,
+        "se": 0.7347684772883805,
+        "refinementBand": [
+          20.173036602508642,
+          24.173036602508642
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 25.98027095158652,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 352,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 0.017772491349480363,
+        "se": 0.7257403604246673,
+        "refinementBand": [
+          -1.9822275086505197,
+          2.0177724913494806
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 27.789393995013526,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 272,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 13.227205882352946,
+        "se": 0.37888679886839055,
+        "refinementBand": [
+          11.227205882352946,
+          15.227205882352946
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 31.096201318615144,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 164,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 4.461856617647058,
+        "se": 0.2847945533628339,
+        "refinementBand": [
+          2.461856617647058,
+          6.461856617647058
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 25.24281586089437,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 342,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 17.409405637254903,
+        "se": 0.45449746963354154,
+        "refinementBand": [
+          15.409405637254903,
+          19.409405637254903
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "size": 42,
+    "army": 300,
+    "seed": 17,
+    "fullMs": 102.04003199999988,
+    "progressiveMs": 57.56859799999984,
+    "fullRolls": 9896,
+    "progressiveRolls": 6301,
+    "fullSamples": 768,
+    "progressiveSamples": 384,
+    "fullWinner": "Beyond",
+    "progressiveWinner": "Beyond",
+    "fullScore": 30.15701219512198,
+    "progressiveWinnerFullScore": 30.15701219512198,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": 272.6228515719054,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 3140,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 30.15701219512198,
+        "se": 0.29376193337826073,
+        "refinementBand": [
+          28.15701219512198,
+          32.15701219512198
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 281.93600853729276,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1896,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 26.190523373983705,
+        "se": 0.2178605652842062,
+        "refinementBand": [
+          24.190523373983705,
+          28.190523373983705
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 285.98027095158653,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 388,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 1.519006776100535,
+        "se": 0.5118466130100267,
+        "refinementBand": [
+          -0.480993223899465,
+          3.519006776100535
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 287.78939399501354,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 303,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 13.651524390243901,
+        "se": 0.3069024401108036,
+        "refinementBand": [
+          11.651524390243901,
+          15.651524390243901
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 291.09620131861516,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 206,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 4.107621951219513,
+        "se": 0.2635537355918061,
+        "refinementBand": [
+          2.107621951219513,
+          6.107621951219513
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 285.2428158608944,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 368,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 18.388008130081296,
+        "se": 0.2834029066530129,
+        "refinementBand": [
+          16.388008130081296,
+          20.388008130081296
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "size": 42,
+    "army": 300,
+    "seed": 1701,
+    "fullMs": 99.60247200000003,
+    "progressiveMs": 56.109857000000375,
+    "fullRolls": 9926,
+    "progressiveRolls": 6233,
+    "fullSamples": 768,
+    "progressiveSamples": 384,
+    "fullWinner": "Beyond",
+    "progressiveWinner": "Beyond",
+    "fullScore": 30.395350609756125,
+    "progressiveWinnerFullScore": 30.395350609756125,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": 272.6228515719054,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 3085,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 30.395350609756125,
+        "se": 0.3529367106342294,
+        "refinementBand": [
+          28.395350609756125,
+          32.39535060975612
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 281.93600853729276,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1882,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 26.222840447154457,
+        "se": 0.24097629254758696,
+        "refinementBand": [
+          24.222840447154457,
+          28.222840447154457
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 285.98027095158653,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 397,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 1.3048735871505057,
+        "se": 0.6739130001281094,
+        "refinementBand": [
+          -0.6951264128494943,
+          3.3048735871505057
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 287.78939399501354,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 300,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 13.683841463414632,
+        "se": 0.37953980212213184,
+        "refinementBand": [
+          11.683841463414632,
+          15.683841463414632
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 291.09620131861516,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 198,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 4.190938987209996,
+        "se": 0.33816254153601627,
+        "refinementBand": [
+          2.1909389872099956,
+          6.190938987209996
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 285.2428158608944,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 371,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 18.30721544715447,
+        "se": 0.4075337891403957,
+        "refinementBand": [
+          16.30721544715447,
+          20.30721544715447
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "size": 42,
+    "army": 300,
+    "seed": 9001,
+    "fullMs": 94.97992299999987,
+    "progressiveMs": 57.096018999999615,
+    "fullRolls": 9686,
+    "progressiveRolls": 6026,
+    "fullSamples": 768,
+    "progressiveSamples": 384,
+    "fullWinner": "Beyond",
+    "progressiveWinner": "Beyond",
+    "fullScore": 30.896265243902462,
+    "progressiveWinnerFullScore": 30.896265243902462,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": 272.6228515719054,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 3050,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 30.896265243902462,
+        "se": 0.3153382876448577,
+        "refinementBand": [
+          28.896265243902462,
+          32.89626524390246
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 281.93600853729276,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1846,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 26.610645325203233,
+        "se": 0.22959971772630028,
+        "refinementBand": [
+          24.610645325203233,
+          28.610645325203233
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 285.98027095158653,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 352,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 2.7800639035544314,
+        "se": 0.40403020389594374,
+        "refinementBand": [
+          0.7800639035544314,
+          4.7800639035544314
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 287.78939399501354,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 272,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 14.701829268292682,
+        "se": 0.25327052269714906,
+        "refinementBand": [
+          12.701829268292682,
+          16.701829268292684
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 291.09620131861516,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 164,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 5.303353658536587,
+        "se": 0.1903736567411024,
+        "refinementBand": [
+          3.3033536585365866,
+          7.303353658536587
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 285.2428158608944,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 342,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 19.27672764227642,
+        "se": 0.30381320236655546,
+        "refinementBand": [
+          17.27672764227642,
+          21.27672764227642
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "size": 181,
+    "army": 12,
+    "seed": 17,
+    "fullMs": 512.4162570000003,
+    "progressiveMs": 259.3525639999998,
+    "fullRolls": 6978,
+    "progressiveRolls": 3252,
+    "fullSamples": 768,
+    "progressiveSamples": 384,
+    "fullWinner": "Hold",
+    "progressiveWinner": "Hold",
+    "fullScore": 0,
+    "progressiveWinnerFullScore": 0,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": -15.377148428094568,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 341,
+        "full": 0,
+        "partial": 29,
+        "failed": 3,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -58.680703125,
+        "se": 1.9827572089458412,
+        "refinementBand": [
+          -62.646217542891684,
+          -54.71518870710832
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0,
+          0.10717919825506533
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": -6.063991462707243,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 332,
+        "full": 3,
+        "partial": 26,
+        "failed": 3,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -59.15507812500001,
+        "se": 1.5741369182359954,
+        "refinementBand": [
+          -62.303351961472,
+          -56.006804288528016
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.032401551298367096,
+          0.24218154728387353
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": -2.0197290484134793,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1247,
+        "full": 58,
+        "partial": 0,
+        "failed": 70,
+        "status": "refined",
+        "samples": 128,
+        "score": -24.291367187499993,
+        "se": 1.4921836618914688,
+        "refinementBand": [
+          -27.27573451128293,
+          -21.306999863717056
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.36950795637281497,
+          0.5394736332778264
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": -0.21060600498647375,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 278,
+        "full": 20,
+        "partial": 9,
+        "failed": 3,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -46.72593749999999,
+        "se": 3.8059435124598586,
+        "refinementBand": [
+          -54.33782452491971,
+          -39.114050475080276
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.4525440735307791,
+          0.7706611269054546
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 3.096201318615141,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 739,
+        "full": 116,
+        "partial": 0,
+        "failed": 12,
+        "status": "refined",
+        "samples": 128,
+        "score": -36.39152343749999,
+        "se": 1.7037508650191489,
+        "refinementBand": [
+          -39.79902516753829,
+          -32.98402170746169
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8432700274269236,
+          0.9455561956008522
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": -2.757184139105629,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 315,
+        "full": 9,
+        "partial": 20,
+        "failed": 3,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -54.07875,
+        "se": 2.682564969112224,
+        "refinementBand": [
+          -59.44387993822445,
+          -48.71362006177555
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.15564580497743027,
+          0.45374509425916076
+        ]
+      }
+    ]
+  },
+  {
+    "size": 181,
+    "army": 12,
+    "seed": 1701,
+    "fullMs": 530.8093759999997,
+    "progressiveMs": 271.5813129999997,
+    "fullRolls": 6990,
+    "progressiveRolls": 3249,
+    "fullSamples": 768,
+    "progressiveSamples": 384,
+    "fullWinner": "Hold",
+    "progressiveWinner": "Hold",
+    "fullScore": 0,
+    "progressiveWinnerFullScore": 0,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": -15.377148428094568,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 345,
+        "full": 0,
+        "partial": 27,
+        "failed": 5,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -58.82507812500001,
+        "se": 2.0160445627481995,
+        "refinementBand": [
+          -62.85716725049641,
+          -54.79298899950361
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0,
+          0.10717919825506533
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": -6.063991462707243,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 327,
+        "full": 6,
+        "partial": 21,
+        "failed": 5,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -59.155078125,
+        "se": 1.6093106684776861,
+        "refinementBand": [
+          -62.373699461955376,
+          -55.93645678804463
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.08889544689566137,
+          0.3530915520137545
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": -2.0197290484134793,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1251,
+        "full": 64,
+        "partial": 0,
+        "failed": 64,
+        "status": "refined",
+        "samples": 128,
+        "score": -24.532578124999997,
+        "se": 1.5263295895130267,
+        "refinementBand": [
+          -27.58523730402605,
+          -21.479918945973942
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.4146522462605095,
+          0.5853477537394906
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": -0.21060600498647375,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 266,
+        "full": 20,
+        "partial": 7,
+        "failed": 5,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -44.336640624999994,
+        "se": 4.091982428379984,
+        "refinementBand": [
+          -52.52060548175996,
+          -36.15267576824003
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.4525440735307791,
+          0.7706611269054546
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 3.096201318615141,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 757,
+        "full": 113,
+        "partial": 0,
+        "failed": 15,
+        "status": "refined",
+        "samples": 128,
+        "score": -38.2245703125,
+        "se": 1.675395529195634,
+        "refinementBand": [
+          -41.575361370891265,
+          -34.87377925410873
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8156338413466546,
+          0.9276831765064417
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": -2.757184139105629,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 303,
+        "full": 14,
+        "partial": 13,
+        "failed": 5,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -50.46421875000001,
+        "se": 3.292961776051621,
+        "refinementBand": [
+          -57.050142302103254,
+          -43.87829519789676
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.2816533111504073,
+          0.6067440886314757
+        ]
+      }
+    ]
+  },
+  {
+    "size": 181,
+    "army": 12,
+    "seed": 9001,
+    "fullMs": 537.4766820000004,
+    "progressiveMs": 281.48359400000027,
+    "fullRolls": 6983,
+    "progressiveRolls": 3374,
+    "fullSamples": 768,
+    "progressiveSamples": 400,
+    "fullWinner": "Hold",
+    "progressiveWinner": "Hold",
+    "fullScore": 0,
+    "progressiveWinnerFullScore": 0,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": -15.377148428094568,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 367,
+        "full": 1,
+        "partial": 31,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -52.23281250000002,
+        "se": 2.4097498237534194,
+        "refinementBand": [
+          -57.05231214750686,
+          -47.413312852493185
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.005537860164003344,
+          0.15744263820012042
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": -6.063991462707243,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 345,
+        "full": 6,
+        "partial": 26,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -53.33625000000002,
+        "se": 1.5318410561051545,
+        "refinementBand": [
+          -56.39993211221033,
+          -50.27256788778971
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.08889544689566137,
+          0.3530915520137545
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": -2.0197290484134793,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1231,
+        "full": 75,
+        "partial": 0,
+        "failed": 53,
+        "status": "refined",
+        "samples": 128,
+        "score": -20.35054687499999,
+        "se": 1.553606038546466,
+        "refinementBand": [
+          -23.45775895209292,
+          -17.243334797907057
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.4993185914156373,
+          0.6675484942248537
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": -0.21060600498647375,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 399,
+        "full": 37,
+        "partial": 10,
+        "failed": 1,
+        "status": "screened-sampled",
+        "samples": 48,
+        "score": -35.925729166666656,
+        "se": 2.9096052268704597,
+        "refinementBand": [
+          -41.74493962040758,
+          -30.106518712925737
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.6346073590999696,
+          0.8669217373308856
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 3.096201318615141,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 717,
+        "full": 120,
+        "partial": 0,
+        "failed": 8,
+        "status": "refined",
+        "samples": 128,
+        "score": -34.51916015624999,
+        "se": 1.658092248691681,
+        "refinementBand": [
+          -37.83534465363335,
+          -31.202975658866627
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8815120889557433,
+          0.9679930743049383
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": -2.757184139105629,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 315,
+        "full": 21,
+        "partial": 11,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -43.580312500000005,
+        "se": 3.039993945700247,
+        "refinementBand": [
+          -49.6603003914005,
+          -37.50032460859951
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.48311087978962686,
+          0.7958956207556651
+        ]
+      }
+    ]
+  },
+  {
+    "size": 181,
+    "army": 20,
+    "seed": 17,
+    "fullMs": 540.159197,
+    "progressiveMs": 255.11350200000015,
+    "fullRolls": 8969,
+    "progressiveRolls": 3727,
+    "fullSamples": 768,
+    "progressiveSamples": 384,
+    "fullWinner": "Hold",
+    "progressiveWinner": "Hold",
+    "fullScore": 0,
+    "progressiveWinnerFullScore": 0,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": -7.377148428094568,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 578,
+        "full": 4,
+        "partial": 28,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -53.116958531574376,
+        "se": 3.8911279357386066,
+        "refinementBand": [
+          -60.89921440305159,
+          -45.334702660097165
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.049701343874801934,
+          0.280683054816497
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 1.9360085372927571,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 470,
+        "full": 27,
+        "partial": 5,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -50.069013300173,
+        "se": 2.769627116573941,
+        "refinementBand": [
+          -55.60826753332088,
+          -44.52975906702512
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.6824585040247012,
+          0.9313557971749414
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 5.980270951586521,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 383,
+        "full": 27,
+        "partial": 0,
+        "failed": 5,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -11.659946204584777,
+        "se": 2.855119309555511,
+        "refinementBand": [
+          -17.3701848236958,
+          -5.949707585473755
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.6824585040247012,
+          0.9313557971749414
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 7.789393995013526,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1175,
+        "full": 127,
+        "partial": 0,
+        "failed": 1,
+        "status": "refined",
+        "samples": 128,
+        "score": -7.426059283088235,
+        "se": 1.60296313292109,
+        "refinementBand": [
+          -10.631985548930416,
+          -4.220133017246055
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.957073740561141,
+          0.9986195681071258
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 11.09620131861514,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 755,
+        "full": 127,
+        "partial": 0,
+        "failed": 1,
+        "status": "refined",
+        "samples": 128,
+        "score": -4.95146369485294,
+        "se": 1.2042755515796348,
+        "refinementBand": [
+          -7.36001479801221,
+          -2.5429125916936703
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.957073740561141,
+          0.9986195681071258
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 5.242815860894371,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 366,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -15.332536224048436,
+        "se": 2.775853300476955,
+        "refinementBand": [
+          -20.884242825002346,
+          -9.780829623094526
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "size": 181,
+    "army": 20,
+    "seed": 1701,
+    "fullMs": 693.121795,
+    "progressiveMs": 277.2753810000004,
+    "fullRolls": 8952,
+    "progressiveRolls": 3741,
+    "fullSamples": 768,
+    "progressiveSamples": 384,
+    "fullWinner": "Hold",
+    "progressiveWinner": "Hold",
+    "fullScore": 0,
+    "progressiveWinnerFullScore": 0,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": -7.377148428094568,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 582,
+        "full": 9,
+        "partial": 23,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -40.93990592560552,
+        "se": 4.721898039546076,
+        "refinementBand": [
+          -50.383702004697675,
+          -31.49610984651337
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.15564580497743027,
+          0.45374509425916076
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 1.9360085372927571,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 447,
+        "full": 24,
+        "partial": 8,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -44.601822826557076,
+        "se": 3.2124841076843387,
+        "refinementBand": [
+          -51.026791041925755,
+          -38.176854611188396
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.5789344100575601,
+          0.8674759908149071
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 5.980270951586521,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 381,
+        "full": 28,
+        "partial": 0,
+        "failed": 4,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -10.63972561634948,
+        "se": 2.6413145890235104,
+        "refinementBand": [
+          -15.922354794396501,
+          -5.3570964383024595
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.7193169451835029,
+          0.950298656125198
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 7.789393995013526,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1185,
+        "full": 122,
+        "partial": 5,
+        "failed": 1,
+        "status": "refined",
+        "samples": 128,
+        "score": -8.372057133974915,
+        "se": 1.94015841644359,
+        "refinementBand": [
+          -12.252373966862095,
+          -4.491740301087734
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9015024775490588,
+          0.9783421558280758
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 11.09620131861514,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 779,
+        "full": 127,
+        "partial": 0,
+        "failed": 1,
+        "status": "refined",
+        "samples": 128,
+        "score": -6.2658188256920395,
+        "se": 1.3450062247851895,
+        "refinementBand": [
+          -8.955831275262419,
+          -3.5758063761216605
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.957073740561141,
+          0.9986195681071258
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 5.242815860894371,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 367,
+        "full": 31,
+        "partial": 1,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -16.849472048010373,
+        "se": 4.075004875678663,
+        "refinementBand": [
+          -24.9994817993677,
+          -8.699462296653047
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8425573617998795,
+          0.9944621398359966
+        ]
+      }
+    ]
+  },
+  {
+    "size": 181,
+    "army": 20,
+    "seed": 9001,
+    "fullMs": 571.3973660000001,
+    "progressiveMs": 293.98410199999944,
+    "fullRolls": 8841,
+    "progressiveRolls": 3965,
+    "fullSamples": 768,
+    "progressiveSamples": 416,
+    "fullWinner": "Hold",
+    "progressiveWinner": "Hold",
+    "fullScore": 0,
+    "progressiveWinnerFullScore": 0,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": -7.377148428094568,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 597,
+        "full": 10,
+        "partial": 22,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -35.414917279411746,
+        "se": 4.931675711504586,
+        "refinementBand": [
+          -45.27826870242092,
+          -25.551565856402576
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.17952541633610017,
+          0.48566678300954924
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 1.9360085372927571,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 424,
+        "full": 28,
+        "partial": 4,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -34.16464695069203,
+        "se": 3.0461413270718407,
+        "refinementBand": [
+          -40.25692960483571,
+          -28.07236429654835
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.7193169451835029,
+          0.950298656125198
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 5.980270951586521,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 712,
+        "full": 59,
+        "partial": 0,
+        "failed": 5,
+        "status": "screened-sampled",
+        "samples": 64,
+        "score": -7.027206693339101,
+        "se": 1.6567218681952476,
+        "refinementBand": [
+          -10.340650429729596,
+          -3.713762956948606
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8298046264583742,
+          0.9661688230914488
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 7.789393995013526,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1155,
+        "full": 123,
+        "partial": 5,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": -6.292542576773356,
+        "se": 1.8027352728128863,
+        "refinementBand": [
+          -9.898013122399128,
+          -2.6870720311475838
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.911812979233165,
+          0.9832013892021959
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 11.09620131861514,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 736,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": -4.253764665333045,
+        "se": 1.2114616934665532,
+        "refinementBand": [
+          -6.676688052266151,
+          -1.8308412783999386
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 5.242815860894371,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 341,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -6.9095366565743905,
+        "se": 2.8811041849381116,
+        "refinementBand": [
+          -12.671745026450614,
+          -1.1473282866981673
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "size": 181,
+    "army": 40,
+    "seed": 17,
+    "fullMs": 502.71389799999906,
+    "progressiveMs": 410.5189069999997,
+    "fullRolls": 9891,
+    "progressiveRolls": 7379,
+    "fullSamples": 768,
+    "progressiveSamples": 480,
+    "fullWinner": "Deep",
+    "progressiveWinner": "Deep",
+    "fullScore": 11.807378534994841,
+    "progressiveWinnerFullScore": 11.807378534994841,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": 12.622851571905432,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 3135,
+        "full": 124,
+        "partial": 4,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 8.88165712971333,
+        "se": 1.3489895894762882,
+        "refinementBand": [
+          6.183677950760754,
+          11.579636308665908
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.922402368738641,
+          0.9877817347549464
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 21.936008537292757,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1896,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 11.80737853499484,
+        "se": 0.8029986803476,
+        "refinementBand": [
+          9.80737853499484,
+          13.80737853499484
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 25.98027095158652,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 388,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -4.164497514204545,
+        "se": 1.0532353129344205,
+        "refinementBand": [
+          -6.270968140073386,
+          -2.0580268883357036
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 27.789393995013526,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 303,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 5.523314985795456,
+        "se": 0.4925192317831646,
+        "refinementBand": [
+          3.523314985795456,
+          7.523314985795456
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 31.096201318615144,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 206,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 0.46947265625000045,
+        "se": 0.523330562510779,
+        "refinementBand": [
+          -1.5305273437499995,
+          2.4694726562500007
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 25.24281586089437,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1451,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 8.75584028764205,
+        "se": 0.3062470623772158,
+        "refinementBand": [
+          6.75584028764205,
+          10.75584028764205
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "size": 181,
+    "army": 40,
+    "seed": 1701,
+    "fullMs": 558.4805749999996,
+    "progressiveMs": 367.8459390000007,
+    "fullRolls": 9886,
+    "progressiveRolls": 7286,
+    "fullSamples": 768,
+    "progressiveSamples": 480,
+    "fullWinner": "Deep",
+    "progressiveWinner": "Deep",
+    "fullScore": 10.776591595105891,
+    "progressiveWinnerFullScore": 10.776591595105891,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": 12.622851571905432,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 3045,
+        "full": 119,
+        "partial": 9,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 7.782837479016012,
+        "se": 1.946224411512565,
+        "refinementBand": [
+          3.8903886559908822,
+          11.675286302041142
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8717651965063957,
+          0.9625702316960594
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 21.936008537292757,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1882,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 10.77659159510589,
+        "se": 1.2113989931523144,
+        "refinementBand": [
+          8.353793608801261,
+          13.199389581410518
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 25.98027095158652,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 397,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -4.491210937499998,
+        "se": 1.3345902997041592,
+        "refinementBand": [
+          -7.160391536908317,
+          -1.8220303380916798
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 27.789393995013526,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 300,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 5.553837002840909,
+        "se": 0.6158223773441935,
+        "refinementBand": [
+          3.5538370028409094,
+          7.553837002840909
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 31.096201318615144,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 198,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 0.5850248579545462,
+        "se": 0.6754959209654813,
+        "refinementBand": [
+          -1.4149751420454537,
+          2.5850248579545463
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 25.24281586089437,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1464,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 8.382480791580578,
+        "se": 0.44773797546318245,
+        "refinementBand": [
+          6.382480791580578,
+          10.382480791580578
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "size": 181,
+    "army": 40,
+    "seed": 9001,
+    "fullMs": 606.460685,
+    "progressiveMs": 393.30915900000036,
+    "fullRolls": 9679,
+    "progressiveRolls": 7137,
+    "fullSamples": 768,
+    "progressiveSamples": 480,
+    "fullWinner": "Deep",
+    "progressiveWinner": "Deep",
+    "fullScore": 12.387544429558368,
+    "progressiveWinnerFullScore": 12.387544429558368,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": 12.622851571905432,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 3043,
+        "full": 125,
+        "partial": 3,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 10.590383240250521,
+        "se": 1.3508359501635991,
+        "refinementBand": [
+          7.888711339923322,
+          13.29205514057772
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9333562549485696,
+          0.9919975836032443
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 21.936008537292757,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1846,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 12.387544429558368,
+        "se": 0.8757985668353901,
+        "refinementBand": [
+          10.387544429558368,
+          14.387544429558368
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 25.98027095158652,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 352,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": -1.4995632102272711,
+        "se": 0.8288889710095761,
+        "refinementBand": [
+          -3.4995632102272713,
+          0.5004367897727289
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 27.789393995013526,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 272,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 7.206249999999998,
+        "se": 0.40409789765240905,
+        "refinementBand": [
+          5.206249999999998,
+          9.206249999999997
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 31.096201318615144,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 164,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 2.7126704545454547,
+        "se": 0.3157644585916038,
+        "refinementBand": [
+          0.7126704545454547,
+          4.712670454545455
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 25.24281586089437,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1460,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 8.79922496448864,
+        "se": 0.3428309000154086,
+        "refinementBand": [
+          6.799224964488641,
+          10.79922496448864
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "size": 181,
+    "army": 300,
+    "seed": 17,
+    "fullMs": 570.0218999999997,
+    "progressiveMs": 293.56030699999974,
+    "fullRolls": 9896,
+    "progressiveRolls": 6301,
+    "fullSamples": 768,
+    "progressiveSamples": 384,
+    "fullWinner": "Beyond",
+    "progressiveWinner": "Beyond",
+    "fullScore": 19.104525862068968,
+    "progressiveWinnerFullScore": 19.104525862068968,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": 272.6228515719054,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 3140,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 19.104525862068968,
+        "se": 0.3095298966207502,
+        "refinementBand": [
+          17.104525862068968,
+          21.104525862068968
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 281.93600853729276,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1896,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 17.055765086206893,
+        "se": 0.22955444728547292,
+        "refinementBand": [
+          15.055765086206893,
+          19.055765086206893
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 285.98027095158653,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 388,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 0.36912418252080953,
+        "se": 0.5692549257779596,
+        "refinementBand": [
+          -1.6308758174791904,
+          2.3691241825208094
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 287.78939399501354,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 303,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 7.710560344827587,
+        "se": 0.32337573309007567,
+        "refinementBand": [
+          5.710560344827587,
+          9.710560344827588
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 291.09620131861516,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 206,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 2.3840039759215226,
+        "se": 0.284992877508083,
+        "refinementBand": [
+          0.3840039759215226,
+          4.384003975921523
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 285.2428158608944,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 368,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 11.09655172413793,
+        "se": 0.2986148388578753,
+        "refinementBand": [
+          9.09655172413793,
+          13.09655172413793
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "size": 181,
+    "army": 300,
+    "seed": 1701,
+    "fullMs": 581.1848030000001,
+    "progressiveMs": 334.8101970000007,
+    "fullRolls": 9926,
+    "progressiveRolls": 6233,
+    "fullSamples": 768,
+    "progressiveSamples": 384,
+    "fullWinner": "Beyond",
+    "progressiveWinner": "Beyond",
+    "fullScore": 19.355657327586208,
+    "progressiveWinnerFullScore": 19.355657327586208,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": 272.6228515719054,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 3085,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 19.355657327586208,
+        "se": 0.3718809387587083,
+        "refinementBand": [
+          17.355657327586208,
+          21.355657327586208
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 281.93600853729276,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1882,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 17.089816810344832,
+        "se": 0.25391093414496896,
+        "refinementBand": [
+          15.089816810344832,
+          19.089816810344832
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 285.98027095158653,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 397,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 0.13988118683115422,
+        "se": 0.7403306381291618,
+        "refinementBand": [
+          -1.8601188131688458,
+          2.139881186831154
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 287.78939399501354,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 300,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 7.744612068965517,
+        "se": 0.399911977577614,
+        "refinementBand": [
+          5.744612068965517,
+          9.744612068965516
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 291.09620131861516,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 198,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 2.4432322941438764,
+        "se": 0.3779915439141633,
+        "refinementBand": [
+          0.44323229414387644,
+          4.443232294143876
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 285.2428158608944,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 371,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 11.011422413793104,
+        "se": 0.42940856962450924,
+        "refinementBand": [
+          9.011422413793104,
+          13.011422413793104
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "size": 181,
+    "army": 300,
+    "seed": 9001,
+    "fullMs": 592.4787589999996,
+    "progressiveMs": 269.52548300000126,
+    "fullRolls": 9686,
+    "progressiveRolls": 6026,
+    "fullSamples": 768,
+    "progressiveSamples": 384,
+    "fullWinner": "Beyond",
+    "progressiveWinner": "Beyond",
+    "fullScore": 19.883459051724145,
+    "progressiveWinnerFullScore": 19.883459051724145,
+    "progressive": [
+      {
+        "label": "Beyond",
+        "screen": {
+          "expectedUnrestrictedLoss": 19.377148428094568,
+          "expectedMargin": 272.6228515719054,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 3050,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 19.883459051724145,
+        "se": 0.33226438311050566,
+        "refinementBand": [
+          17.883459051724145,
+          21.883459051724145
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Deep",
+        "screen": {
+          "expectedUnrestrictedLoss": 11.063991462707243,
+          "expectedMargin": 281.93600853729276,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 1846,
+        "full": 128,
+        "partial": 0,
+        "failed": 0,
+        "status": "refined",
+        "samples": 128,
+        "score": 17.498437500000005,
+        "se": 0.24192371038239657,
+        "refinementBand": [
+          15.498437500000005,
+          19.498437500000005
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.9708630437264931,
+          1
+        ]
+      },
+      {
+        "label": "Flank",
+        "screen": {
+          "expectedUnrestrictedLoss": 10.01972904841348,
+          "expectedMargin": 285.98027095158653,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 352,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 1.7722281881688478,
+        "se": 0.4446829947262807,
+        "refinementBand": [
+          -0.22777181183115225,
+          3.7722281881688478
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Medium",
+        "screen": {
+          "expectedUnrestrictedLoss": 7.210606004986474,
+          "expectedMargin": 287.78939399501354,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 272,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 8.817241379310344,
+        "se": 0.2668650692960527,
+        "refinementBand": [
+          6.817241379310344,
+          10.817241379310344
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Short",
+        "screen": {
+          "expectedUnrestrictedLoss": 4.903798681384859,
+          "expectedMargin": 291.09620131861516,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 164,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 3.6622844827586216,
+        "se": 0.20059215165401129,
+        "refinementBand": [
+          1.6622844827586216,
+          5.662284482758622
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      },
+      {
+        "label": "Three",
+        "screen": {
+          "expectedUnrestrictedLoss": 8.757184139105629,
+          "expectedMargin": 285.2428158608944,
+          "completionImpossible": false,
+          "arrivalImpossible": false,
+          "method": "screen-only"
+        },
+        "rolls": 342,
+        "full": 32,
+        "partial": 0,
+        "failed": 0,
+        "status": "screened-sampled",
+        "samples": 32,
+        "score": 12.032974137931037,
+        "se": 0.32012067744478634,
+        "refinementBand": [
+          10.032974137931037,
+          14.032974137931037
+        ],
+        "victoryRate": 0,
+        "completionInterval": [
+          0.8928208017449346,
+          1
+        ]
+      }
+    ]
+  }
+]

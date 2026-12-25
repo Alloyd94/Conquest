@@ -1,0 +1,1478 @@
+[
+  {
+    "decision": "hold",
+    "seed": 17,
+    "ms": 40.91400900000001,
+    "forecast": {
+      "actor": 1,
+      "focal": 0,
+      "scanned": 2,
+      "reports": [
+        {
+          "mode": "hold",
+          "choice": null,
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 0,
+          "captureRate": 0,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": 9,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "focal",
+          "choice": {
+            "from": "v",
+            "to": "base",
+            "target": 0,
+            "bonus": 0,
+            "margin": -27.04,
+            "priority": -27.04
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 3849,
+          "captureRate": 0,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": -31.296875,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -19,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "third-party",
+          "choice": {
+            "from": "vr",
+            "to": "jr",
+            "target": 2,
+            "bonus": 0,
+            "margin": 10.8,
+            "priority": 10.8
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 2398,
+          "captureRate": 0.953125,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -7.8125,
+              "land": 0.953125,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": -19.828125,
+              "land": -0.953125,
+              "income": -0.953125,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "best-local",
+          "choice": {
+            "from": "vr",
+            "to": "jr",
+            "target": 2,
+            "bonus": 0,
+            "margin": 10.8,
+            "priority": 10.8
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 2398,
+          "captureRate": 0.953125,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -7.8125,
+              "land": 0.953125,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": -19.828125,
+              "land": -0.953125,
+              "income": -0.953125,
+              "cards": 0
+            }
+          ]
+        }
+      ],
+      "rolls": 8645,
+      "complete": true,
+      "method": "conditional one-rival-turn scenarios; no policy probabilities, no combined expected value"
+    }
+  },
+  {
+    "decision": "hold",
+    "seed": 1701,
+    "ms": 31.312670999999995,
+    "forecast": {
+      "actor": 1,
+      "focal": 0,
+      "scanned": 2,
+      "reports": [
+        {
+          "mode": "hold",
+          "choice": null,
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 0,
+          "captureRate": 0,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": 9,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "focal",
+          "choice": {
+            "from": "v",
+            "to": "base",
+            "target": 0,
+            "bonus": 0,
+            "margin": -27.04,
+            "priority": -27.04
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 3906,
+          "captureRate": 0.0078125,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": -32.3046875,
+              "land": -0.0078125,
+              "income": -0.0078125,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -18.96875,
+              "land": 0.0078125,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "third-party",
+          "choice": {
+            "from": "vr",
+            "to": "jr",
+            "target": 2,
+            "bonus": 0,
+            "margin": 10.8,
+            "priority": 10.8
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 2355,
+          "captureRate": 0.921875,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -7.1328125,
+              "land": 0.921875,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": -19.703125,
+              "land": -0.921875,
+              "income": -0.921875,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "best-local",
+          "choice": {
+            "from": "vr",
+            "to": "jr",
+            "target": 2,
+            "bonus": 0,
+            "margin": 10.8,
+            "priority": 10.8
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 2355,
+          "captureRate": 0.921875,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -7.1328125,
+              "land": 0.921875,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": -19.703125,
+              "land": -0.921875,
+              "income": -0.921875,
+              "cards": 0
+            }
+          ]
+        }
+      ],
+      "rolls": 8616,
+      "complete": true,
+      "method": "conditional one-rival-turn scenarios; no policy probabilities, no combined expected value"
+    }
+  },
+  {
+    "decision": "hold",
+    "seed": 9001,
+    "ms": 27.49937300000002,
+    "forecast": {
+      "actor": 1,
+      "focal": 0,
+      "scanned": 2,
+      "reports": [
+        {
+          "mode": "hold",
+          "choice": null,
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 0,
+          "captureRate": 0,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": 9,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "focal",
+          "choice": {
+            "from": "v",
+            "to": "base",
+            "target": 0,
+            "bonus": 0,
+            "margin": -27.04,
+            "priority": -27.04
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 3939,
+          "captureRate": 0.0078125,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": -32.6640625,
+              "land": -0.0078125,
+              "income": -0.0078125,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -18.96875,
+              "land": 0.0078125,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "third-party",
+          "choice": {
+            "from": "vr",
+            "to": "jr",
+            "target": 2,
+            "bonus": 0,
+            "margin": 10.8,
+            "priority": 10.8
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 2371,
+          "captureRate": 0.9453125,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -7.28125,
+              "land": 0.9453125,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": -19.828125,
+              "land": -0.9453125,
+              "income": -0.9453125,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "best-local",
+          "choice": {
+            "from": "vr",
+            "to": "jr",
+            "target": 2,
+            "bonus": 0,
+            "margin": 10.8,
+            "priority": 10.8
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 2371,
+          "captureRate": 0.9453125,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -7.28125,
+              "land": 0.9453125,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": -19.828125,
+              "land": -0.9453125,
+              "income": -0.9453125,
+              "cards": 0
+            }
+          ]
+        }
+      ],
+      "rolls": 8681,
+      "complete": true,
+      "method": "conditional one-rival-turn scenarios; no policy probabilities, no combined expected value"
+    }
+  },
+  {
+    "decision": "v",
+    "seed": 17,
+    "ms": 80.71449099999998,
+    "forecast": {
+      "actor": 1,
+      "focal": 0,
+      "scanned": 2,
+      "reports": [
+        {
+          "mode": "hold",
+          "choice": null,
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 0,
+          "captureRate": 0,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": 4,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "focal",
+          "choice": {
+            "from": "vr",
+            "to": "v",
+            "target": 0,
+            "bonus": 4,
+            "margin": -1.9400000000000013,
+            "priority": 6.059999999999999
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 2942,
+          "captureRate": 0.2890625,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": -23.8515625,
+              "land": -0.2890625,
+              "income": -1.4453125,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -17.28125,
+              "land": 0.2890625,
+              "income": 1.4453125,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "third-party",
+          "choice": {
+            "from": "vr",
+            "to": "jr",
+            "target": 2,
+            "bonus": 0,
+            "margin": 5.800000000000001,
+            "priority": 5.800000000000001
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 2336,
+          "captureRate": 0.828125,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -12.5,
+              "land": 0.828125,
+              "income": 0.828125,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": -19.1953125,
+              "land": -0.828125,
+              "income": -0.828125,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "best-local",
+          "choice": {
+            "from": "vr",
+            "to": "v",
+            "target": 0,
+            "bonus": 4,
+            "margin": -1.9400000000000013,
+            "priority": 6.059999999999999
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 2942,
+          "captureRate": 0.2890625,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": -23.8515625,
+              "land": -0.2890625,
+              "income": -1.4453125,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -17.28125,
+              "land": 0.2890625,
+              "income": 1.4453125,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            }
+          ]
+        }
+      ],
+      "rolls": 8220,
+      "complete": true,
+      "method": "conditional one-rival-turn scenarios; no policy probabilities, no combined expected value"
+    }
+  },
+  {
+    "decision": "v",
+    "seed": 1701,
+    "ms": 49.279831,
+    "forecast": {
+      "actor": 1,
+      "focal": 0,
+      "scanned": 2,
+      "reports": [
+        {
+          "mode": "hold",
+          "choice": null,
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 0,
+          "captureRate": 0,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": 4,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "focal",
+          "choice": {
+            "from": "vr",
+            "to": "v",
+            "target": 0,
+            "bonus": 4,
+            "margin": -1.9400000000000013,
+            "priority": 6.059999999999999
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 2881,
+          "captureRate": 0.46875,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": -23.9609375,
+              "land": -0.46875,
+              "income": -2.34375,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -16.078125,
+              "land": 0.46875,
+              "income": 2.34375,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "third-party",
+          "choice": {
+            "from": "vr",
+            "to": "jr",
+            "target": 2,
+            "bonus": 0,
+            "margin": 5.800000000000001,
+            "priority": 5.800000000000001
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 2258,
+          "captureRate": 0.7890625,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -11.578125,
+              "land": 0.7890625,
+              "income": 0.7890625,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": -18.84375,
+              "land": -0.7890625,
+              "income": -0.7890625,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "best-local",
+          "choice": {
+            "from": "vr",
+            "to": "v",
+            "target": 0,
+            "bonus": 4,
+            "margin": -1.9400000000000013,
+            "priority": 6.059999999999999
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 2881,
+          "captureRate": 0.46875,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": -23.9609375,
+              "land": -0.46875,
+              "income": -2.34375,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -16.078125,
+              "land": 0.46875,
+              "income": 2.34375,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            }
+          ]
+        }
+      ],
+      "rolls": 8020,
+      "complete": true,
+      "method": "conditional one-rival-turn scenarios; no policy probabilities, no combined expected value"
+    }
+  },
+  {
+    "decision": "v",
+    "seed": 9001,
+    "ms": 46.36965700000002,
+    "forecast": {
+      "actor": 1,
+      "focal": 0,
+      "scanned": 2,
+      "reports": [
+        {
+          "mode": "hold",
+          "choice": null,
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 0,
+          "captureRate": 0,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": 4,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "focal",
+          "choice": {
+            "from": "vr",
+            "to": "v",
+            "target": 0,
+            "bonus": 4,
+            "margin": -1.9400000000000013,
+            "priority": 6.059999999999999
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 2911,
+          "captureRate": 0.3359375,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": -23.9609375,
+              "land": -0.3359375,
+              "income": -1.6796875,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -16.625,
+              "land": 0.3359375,
+              "income": 1.6796875,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "third-party",
+          "choice": {
+            "from": "vr",
+            "to": "jr",
+            "target": 2,
+            "bonus": 0,
+            "margin": 5.800000000000001,
+            "priority": 5.800000000000001
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 2298,
+          "captureRate": 0.7890625,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -11.9140625,
+              "land": 0.7890625,
+              "income": 0.7890625,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": -19.0234375,
+              "land": -0.7890625,
+              "income": -0.7890625,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "best-local",
+          "choice": {
+            "from": "vr",
+            "to": "v",
+            "target": 0,
+            "bonus": 4,
+            "margin": -1.9400000000000013,
+            "priority": 6.059999999999999
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 2911,
+          "captureRate": 0.3359375,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": -23.9609375,
+              "land": -0.3359375,
+              "income": -1.6796875,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -16.625,
+              "land": 0.3359375,
+              "income": 1.6796875,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            }
+          ]
+        }
+      ],
+      "rolls": 8120,
+      "complete": true,
+      "method": "conditional one-rival-turn scenarios; no policy probabilities, no combined expected value"
+    }
+  },
+  {
+    "decision": "j",
+    "seed": 17,
+    "ms": 58.314873999999975,
+    "forecast": {
+      "actor": 1,
+      "focal": 0,
+      "scanned": 2,
+      "reports": [
+        {
+          "mode": "hold",
+          "choice": null,
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 0,
+          "captureRate": 0,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": 9,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "focal",
+          "choice": {
+            "from": "v",
+            "to": "base",
+            "target": 0,
+            "bonus": 0,
+            "margin": 10.8,
+            "priority": 10.8
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 2398,
+          "captureRate": 0.953125,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": -19.828125,
+              "land": -0.953125,
+              "income": -0.953125,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -7.8125,
+              "land": 0.953125,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "third-party",
+          "choice": {
+            "from": "vr",
+            "to": "jr",
+            "target": 2,
+            "bonus": 0,
+            "margin": 10.8,
+            "priority": 10.8
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 2398,
+          "captureRate": 0.953125,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -7.8125,
+              "land": 0.953125,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": -19.828125,
+              "land": -0.953125,
+              "income": -0.953125,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "best-local",
+          "choice": {
+            "from": "v",
+            "to": "base",
+            "target": 0,
+            "bonus": 0,
+            "margin": 10.8,
+            "priority": 10.8
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 2398,
+          "captureRate": 0.953125,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": -19.828125,
+              "land": -0.953125,
+              "income": -0.953125,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -7.8125,
+              "land": 0.953125,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            }
+          ]
+        }
+      ],
+      "rolls": 7194,
+      "complete": true,
+      "method": "conditional one-rival-turn scenarios; no policy probabilities, no combined expected value"
+    }
+  },
+  {
+    "decision": "j",
+    "seed": 1701,
+    "ms": 46.957986000000005,
+    "forecast": {
+      "actor": 1,
+      "focal": 0,
+      "scanned": 2,
+      "reports": [
+        {
+          "mode": "hold",
+          "choice": null,
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 0,
+          "captureRate": 0,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": 9,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "focal",
+          "choice": {
+            "from": "v",
+            "to": "base",
+            "target": 0,
+            "bonus": 0,
+            "margin": 10.8,
+            "priority": 10.8
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 2355,
+          "captureRate": 0.921875,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": -19.703125,
+              "land": -0.921875,
+              "income": -0.921875,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -7.1328125,
+              "land": 0.921875,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "third-party",
+          "choice": {
+            "from": "vr",
+            "to": "jr",
+            "target": 2,
+            "bonus": 0,
+            "margin": 10.8,
+            "priority": 10.8
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 2355,
+          "captureRate": 0.921875,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -7.1328125,
+              "land": 0.921875,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": -19.703125,
+              "land": -0.921875,
+              "income": -0.921875,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "best-local",
+          "choice": {
+            "from": "v",
+            "to": "base",
+            "target": 0,
+            "bonus": 0,
+            "margin": 10.8,
+            "priority": 10.8
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 2355,
+          "captureRate": 0.921875,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": -19.703125,
+              "land": -0.921875,
+              "income": -0.921875,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -7.1328125,
+              "land": 0.921875,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            }
+          ]
+        }
+      ],
+      "rolls": 7065,
+      "complete": true,
+      "method": "conditional one-rival-turn scenarios; no policy probabilities, no combined expected value"
+    }
+  },
+  {
+    "decision": "j",
+    "seed": 9001,
+    "ms": 48.20508799999999,
+    "forecast": {
+      "actor": 1,
+      "focal": 0,
+      "scanned": 2,
+      "reports": [
+        {
+          "mode": "hold",
+          "choice": null,
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 0,
+          "captureRate": 0,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": 9,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "focal",
+          "choice": {
+            "from": "v",
+            "to": "base",
+            "target": 0,
+            "bonus": 0,
+            "margin": 10.8,
+            "priority": 10.8
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 2371,
+          "captureRate": 0.9453125,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": -19.828125,
+              "land": -0.9453125,
+              "income": -0.9453125,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -7.28125,
+              "land": 0.9453125,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "third-party",
+          "choice": {
+            "from": "vr",
+            "to": "jr",
+            "target": 2,
+            "bonus": 0,
+            "margin": 10.8,
+            "priority": 10.8
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 2371,
+          "captureRate": 0.9453125,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -7.28125,
+              "land": 0.9453125,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": -19.828125,
+              "land": -0.9453125,
+              "income": -0.9453125,
+              "cards": 0
+            }
+          ]
+        },
+        {
+          "mode": "best-local",
+          "choice": {
+            "from": "v",
+            "to": "base",
+            "target": 0,
+            "bonus": 0,
+            "margin": 10.8,
+            "priority": 10.8
+          },
+          "status": "sampled",
+          "samples": 128,
+          "rolls": 2371,
+          "captureRate": 0.9453125,
+          "focalEliminationRate": 0,
+          "meanDelta": [
+            {
+              "id": 0,
+              "troops": -19.828125,
+              "land": -0.9453125,
+              "income": -0.9453125,
+              "cards": 0
+            },
+            {
+              "id": 1,
+              "troops": -7.28125,
+              "land": 0.9453125,
+              "income": 0,
+              "cards": 0
+            },
+            {
+              "id": 2,
+              "troops": 0,
+              "land": 0,
+              "income": 0,
+              "cards": 0
+            }
+          ]
+        }
+      ],
+      "rolls": 7113,
+      "complete": true,
+      "method": "conditional one-rival-turn scenarios; no policy probabilities, no combined expected value"
+    }
+  }
+]

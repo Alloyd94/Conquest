@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: minimum deployment reaches assigned probability, no mutation in planning
+ok 1 - minimum deployment reaches assigned probability, no mutation in planning
+  ---
+  duration_ms: 3.426833
+  type: 'test'
+  ...
+# Subtest: actual engine deployment conserves troops and budget
+ok 2 - actual engine deployment conserves troops and budget
+  ---
+  duration_ms: 1.076008
+  type: 'test'
+  ...
+# Subtest: already funded assignment receives no further troops
+ok 3 - already funded assignment receives no further troops
+  ---
+  duration_ms: 2.866641
+  type: 'test'
+  ...
+# Subtest: inadequate budget does not force investment
+ok 4 - inadequate budget does not force investment
+  ---
+  duration_ms: 0.421023
+  type: 'test'
+  ...
+# Subtest: partial funding requires explicit authorization and positive gain
+ok 5 - partial funding requires explicit authorization and positive gain
+  ---
+  duration_ms: 0.627363
+  type: 'test'
+  ...
+# Subtest: no gain even with partial funding leaves budget untouched
+ok 6 - no gain even with partial funding leaves budget untouched
+  ---
+  duration_ms: 0.257217
+  type: 'test'
+  ...
+# Subtest: explicit cap leaves competing investment budget available
+ok 7 - explicit cap leaves competing investment budget available
+  ---
+  duration_ms: 0.883028
+  type: 'test'
+  ...
+# Subtest: invalidated route and wrong turn or phase do not deploy
+ok 8 - invalidated route and wrong turn or phase do not deploy
+  ---
+  duration_ms: 0.368214
+  type: 'test'
+  ...
+# Subtest: reassess changed defenders instead of using stale estimate
+ok 9 - reassess changed defenders instead of using stale estimate
+  ---
+  duration_ms: 2.645999
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 97.425107

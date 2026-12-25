@@ -1,0 +1,264 @@
+TAP version 13
+# Subtest: compound expedition discovers three bonuses without mutation
+ok 1 - compound expedition discovers three bonuses without mutation
+  ---
+  duration_ms: 3.701971
+  type: 'test'
+  ...
+# Subtest: region counted once, on first entry
+ok 2 - region counted once, on first entry
+  ---
+  duration_ms: 1.158374
+  type: 'test'
+  ...
+# Subtest: probability propagated across entire operation
+ok 3 - probability propagated across entire operation
+  ---
+  duration_ms: 0.373239
+  type: 'test'
+  ...
+# Subtest: partial success receives economic credit even when final goal fails
+ok 4 - partial success receives economic credit even when final goal fails
+  ---
+  duration_ms: 0.226279
+  type: 'test'
+  ...
+# Subtest: third party transit and owner-specific expected denial
+ok 5 - third party transit and owner-specific expected denial
+  ---
+  duration_ms: 0.232979
+  type: 'test'
+  ...
+# Subtest: illegal repetition and nonadjacent jumps rejected
+ok 6 - illegal repetition and nonadjacent jumps rejected
+  ---
+  duration_ms: 0.371637
+  type: 'test'
+  ...
+# Subtest: single objective alternatives remain visible
+ok 7 - single objective alternatives remain visible
+  ---
+  duration_ms: 0.444936
+  type: 'test'
+  ...
+# Subtest: more troops increase expected denial of fixed route
+ok 8 - more troops increase expected denial of fixed route
+  ---
+  duration_ms: 0.264866
+  type: 'test'
+  ...
+# Subtest: already broken region not credited
+ok 9 - already broken region not credited
+  ---
+  duration_ms: 0.517064
+  type: 'test'
+  ...
+# Subtest: 16 enemy steps, actual destination and cost
+ok 10 - 16 enemy steps, actual destination and cost
+  ---
+  duration_ms: 2.804987
+  type: 'test'
+  ...
+# Subtest: underfunded route remains visible
+ok 11 - underfunded route remains visible
+  ---
+  duration_ms: 2.51225
+  type: 'test'
+  ...
+# Subtest: third-party transit allowed and identified
+ok 12 - third-party transit allowed and identified
+  ---
+  duration_ms: 1.921851
+  type: 'test'
+  ...
+# Subtest: no denial value for already broken region
+ok 13 - no denial value for already broken region
+  ---
+  duration_ms: 0.355532
+  type: 'test'
+  ...
+# Subtest: strong gate raises cost
+ok 14 - strong gate raises cost
+  ---
+  duration_ms: 0.631055
+  type: 'test'
+  ...
+# Subtest: cheaper direct route chosen
+ok 15 - cheaper direct route chosen
+  ---
+  duration_ms: 0.416764
+  type: 'test'
+  ...
+# Subtest: interior army not treated as instantly deployable
+ok 16 - interior army not treated as instantly deployable
+  ---
+  duration_ms: 0.584946
+  type: 'test'
+  ...
+# Subtest: minimum deployment reaches assigned probability, no mutation in planning
+ok 17 - minimum deployment reaches assigned probability, no mutation in planning
+  ---
+  duration_ms: 5.120213
+  type: 'test'
+  ...
+# Subtest: actual engine deployment conserves troops and budget
+ok 18 - actual engine deployment conserves troops and budget
+  ---
+  duration_ms: 1.887454
+  type: 'test'
+  ...
+# Subtest: already funded assignment receives no further troops
+ok 19 - already funded assignment receives no further troops
+  ---
+  duration_ms: 5.123508
+  type: 'test'
+  ...
+# Subtest: inadequate budget does not force investment
+ok 20 - inadequate budget does not force investment
+  ---
+  duration_ms: 2.168015
+  type: 'test'
+  ...
+# Subtest: partial funding requires explicit authorization and positive gain
+ok 21 - partial funding requires explicit authorization and positive gain
+  ---
+  duration_ms: 3.000551
+  type: 'test'
+  ...
+# Subtest: no gain even with partial funding leaves budget untouched
+ok 22 - no gain even with partial funding leaves budget untouched
+  ---
+  duration_ms: 0.44093
+  type: 'test'
+  ...
+# Subtest: explicit cap leaves competing investment budget available
+ok 23 - explicit cap leaves competing investment budget available
+  ---
+  duration_ms: 1.621186
+  type: 'test'
+  ...
+# Subtest: invalidated route and wrong turn or phase do not deploy
+ok 24 - invalidated route and wrong turn or phase do not deploy
+  ---
+  duration_ms: 0.612687
+  type: 'test'
+  ...
+# Subtest: reassess changed defenders instead of using stale estimate
+ok 25 - reassess changed defenders instead of using stale estimate
+  ---
+  duration_ms: 2.604528
+  type: 'test'
+  ...
+# Subtest: legacy AI can allocate remaining budget legally after research deployment
+ok 26 - legacy AI can allocate remaining budget legally after research deployment
+  ---
+  duration_ms: 11.937006
+  type: 'test'
+  ...
+# {"army":12,"steps":3,"trials":6000,"exact":0.8751266024720763,"sim":0.8665,"exactArrival":0.7865699089192475,"simArrival":0.7823333333333333,"exactLoss":4.302731109916384,"simLoss":4.3295}
+# {"army":30,"steps":16,"trials":6000,"exact":0.5670012720131228,"sim":0.571,"exactArrival":0.4418632345771296,"simArrival":0.4493333333333333,"exactLoss":12.213198018091783,"simLoss":12.168666666666667}
+# Subtest: one die ties favor defense
+ok 27 - one die ties favor defense
+  ---
+  duration_ms: 1.723811
+  type: 'test'
+  ...
+# Subtest: 3v2 enumerated odds
+ok 28 - 3v2 enumerated odds
+  ---
+  duration_ms: 0.302262
+  type: 'test'
+  ...
+# Subtest: mandatory garrisons prevent impossible conquest
+ok 29 - mandatory garrisons prevent impossible conquest
+  ---
+  duration_ms: 0.925505
+  type: 'test'
+  ...
+# Subtest: arrival reserve stricter than completion
+ok 30 - arrival reserve stricter than completion
+  ---
+  duration_ms: 1.035921
+  type: 'test'
+  ...
+# Subtest: probability conserved and losses bounded
+ok 31 - probability conserved and losses bounded
+  ---
+  duration_ms: 3.177806
+  type: 'test'
+  ...
+# Subtest: more troops never lower success
+ok 32 - more troops never lower success
+  ---
+  duration_ms: 35.897959
+  type: 'test'
+  ...
+# Subtest: minimal threshold
+ok 33 - minimal threshold
+  ---
+  duration_ms: 21.694365
+  type: 'test'
+  ...
+# Subtest: compare with real engine seeded combat on short and long routes
+ok 34 - compare with real engine seeded combat on short and long routes
+  ---
+  duration_ms: 353.648878
+  type: 'test'
+  ...
+# Subtest: distant region discovered independently of denial
+ok 35 - distant region discovered independently of denial
+  ---
+  duration_ms: 5.272382
+  type: 'test'
+  ...
+# Subtest: complete region acquisition distinguished from entry
+ok 36 - complete region acquisition distinguished from entry
+  ---
+  duration_ms: 0.756322
+  type: 'test'
+  ...
+# Subtest: structural exposure uses unique external neighbors
+ok 37 - structural exposure uses unique external neighbors
+  ---
+  duration_ms: 0.560369
+  type: 'test'
+  ...
+# Subtest: strong entrance lowers route viability
+ok 38 - strong entrance lowers route viability
+  ---
+  duration_ms: 1.065355
+  type: 'test'
+  ...
+# Subtest: friendly fortification is not same-turn attack
+ok 39 - friendly fortification is not same-turn attack
+  ---
+  duration_ms: 0.291957
+  type: 'test'
+  ...
+# Subtest: held bonus cannot be counted as new income
+ok 40 - held bonus cannot be counted as new income
+  ---
+  duration_ms: 0.411285
+  type: 'test'
+  ...
+# Subtest: no board mutation
+ok 41 - no board mutation
+  ---
+  duration_ms: 0.404045
+  type: 'test'
+  ...
+# Subtest: additional troops improve feasible arrival without changing geometry
+ok 42 - additional troops improve feasible arrival without changing geometry
+  ---
+  duration_ms: 0.753879
+  type: 'test'
+  ...
+1..42
+# tests 42
+# suites 0
+# pass 42
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 700.488228

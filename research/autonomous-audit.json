@@ -1,0 +1,559 @@
+[
+  {
+    "army": 8,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "Hold",
+      "action": "hold",
+      "score": 0
+    },
+    "reason": "hold",
+    "captured": [],
+    "loss": 0,
+    "kills": 0,
+    "rolls": 0,
+    "resolution": null
+  },
+  {
+    "army": 8,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "Hold",
+      "action": "hold",
+      "score": 0
+    },
+    "reason": "hold",
+    "captured": [],
+    "loss": 0,
+    "kills": 0,
+    "rolls": 0,
+    "resolution": null
+  },
+  {
+    "army": 8,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "Hold",
+      "action": "hold",
+      "score": 0
+    },
+    "reason": "hold",
+    "captured": [],
+    "loss": 0,
+    "kills": 0,
+    "rolls": 0,
+    "resolution": null
+  },
+  {
+    "army": 8,
+    "seed": 77,
+    "status": "executed",
+    "intent": {
+      "label": "Hold",
+      "action": "hold",
+      "score": 0
+    },
+    "reason": "hold",
+    "captured": [],
+    "loss": 0,
+    "kills": 0,
+    "rolls": 0,
+    "resolution": null
+  },
+  {
+    "army": 8,
+    "seed": 97,
+    "status": "executed",
+    "intent": {
+      "label": "Hold",
+      "action": "hold",
+      "score": 0
+    },
+    "reason": "hold",
+    "captured": [],
+    "loss": 0,
+    "kills": 0,
+    "rolls": 0,
+    "resolution": null
+  },
+  {
+    "army": 8,
+    "seed": 117,
+    "status": "executed",
+    "intent": {
+      "label": "Hold",
+      "action": "hold",
+      "score": 0
+    },
+    "reason": "hold",
+    "captured": [],
+    "loss": 0,
+    "kills": 0,
+    "rolls": 0,
+    "resolution": null
+  },
+  {
+    "army": 12,
+    "seed": 17,
+    "status": "policy-conflict",
+    "intent": null,
+    "captured": [],
+    "rolls": 0
+  },
+  {
+    "army": 12,
+    "seed": 37,
+    "status": "policy-conflict",
+    "intent": null,
+    "captured": [],
+    "rolls": 0
+  },
+  {
+    "army": 12,
+    "seed": 57,
+    "status": "policy-conflict",
+    "intent": null,
+    "captured": [],
+    "rolls": 0
+  },
+  {
+    "army": 12,
+    "seed": 77,
+    "status": "policy-conflict",
+    "intent": null,
+    "captured": [],
+    "rolls": 0
+  },
+  {
+    "army": 12,
+    "seed": 97,
+    "status": "policy-conflict",
+    "intent": null,
+    "captured": [],
+    "rolls": 0
+  },
+  {
+    "army": 12,
+    "seed": 117,
+    "status": "policy-conflict",
+    "intent": null,
+    "captured": [],
+    "rolls": 0
+  },
+  {
+    "army": 20,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 38.88650846702316,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "reason": "completed",
+    "captured": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "loss": 10,
+    "kills": 14,
+    "rolls": 14,
+    "resolution": {
+      "destination": "d",
+      "moved": 0,
+      "sourceRemaining": 6,
+      "connectedShortfall": 15,
+      "sourceShortfall": 4,
+      "destinationShortfall": 4
+    }
+  },
+  {
+    "army": 20,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 38.88650846702316,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "reason": "exhausted",
+    "captured": [
+      "a",
+      "b",
+      "c"
+    ],
+    "loss": 16,
+    "kills": 13,
+    "rolls": 19,
+    "resolution": {
+      "destination": "c",
+      "moved": 0,
+      "sourceRemaining": 1,
+      "connectedShortfall": 11,
+      "sourceShortfall": 0,
+      "destinationShortfall": 0
+    }
+  },
+  {
+    "army": 20,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 38.88650846702316,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "reason": "completed",
+    "captured": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "loss": 10,
+    "kills": 14,
+    "rolls": 14,
+    "resolution": {
+      "destination": "d",
+      "moved": 0,
+      "sourceRemaining": 6,
+      "connectedShortfall": 15,
+      "sourceShortfall": 4,
+      "destinationShortfall": 4
+    }
+  },
+  {
+    "army": 20,
+    "seed": 77,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 38.88650846702316,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "reason": "completed",
+    "captured": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "loss": 9,
+    "kills": 14,
+    "rolls": 14,
+    "resolution": {
+      "destination": "d",
+      "moved": 0,
+      "sourceRemaining": 7,
+      "connectedShortfall": 14,
+      "sourceShortfall": 3,
+      "destinationShortfall": 3
+    }
+  },
+  {
+    "army": 20,
+    "seed": 97,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 38.88650846702316,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "reason": "completed",
+    "captured": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "loss": 13,
+    "kills": 14,
+    "rolls": 16,
+    "resolution": {
+      "destination": "d",
+      "moved": 0,
+      "sourceRemaining": 3,
+      "connectedShortfall": 18,
+      "sourceShortfall": 7,
+      "destinationShortfall": 7
+    }
+  },
+  {
+    "army": 20,
+    "seed": 117,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+      "action": "attack-now",
+      "score": 38.88650846702316,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "reason": "completed",
+    "captured": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "loss": 5,
+    "kills": 14,
+    "rolls": 11,
+    "resolution": {
+      "destination": "base",
+      "moved": 1,
+      "sourceRemaining": 10,
+      "connectedShortfall": 10,
+      "sourceShortfall": 0,
+      "destinationShortfall": 10
+    }
+  },
+  {
+    "army": 40,
+    "seed": 17,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 75.95566023284312,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "reason": "completed",
+    "captured": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "y"
+    ],
+    "loss": 20,
+    "kills": 24,
+    "rolls": 24,
+    "resolution": {
+      "destination": "base",
+      "moved": 11,
+      "sourceRemaining": 4,
+      "connectedShortfall": 0,
+      "sourceShortfall": 0,
+      "destinationShortfall": 0
+    }
+  },
+  {
+    "army": 40,
+    "seed": 37,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 75.95566023284312,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "reason": "completed",
+    "captured": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "y"
+    ],
+    "loss": 23,
+    "kills": 24,
+    "rolls": 27,
+    "resolution": {
+      "destination": "base",
+      "moved": 11,
+      "sourceRemaining": 1,
+      "connectedShortfall": 0,
+      "sourceShortfall": 0,
+      "destinationShortfall": 0
+    }
+  },
+  {
+    "army": 40,
+    "seed": 57,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 75.95566023284312,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "reason": "completed",
+    "captured": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "y"
+    ],
+    "loss": 14,
+    "kills": 24,
+    "rolls": 22,
+    "resolution": {
+      "destination": "base",
+      "moved": 11,
+      "sourceRemaining": 10,
+      "connectedShortfall": 0,
+      "sourceShortfall": 0,
+      "destinationShortfall": 0
+    }
+  },
+  {
+    "army": 40,
+    "seed": 77,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 75.95566023284312,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "reason": "completed",
+    "captured": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "y"
+    ],
+    "loss": 23,
+    "kills": 24,
+    "rolls": 27,
+    "resolution": {
+      "destination": "base",
+      "moved": 11,
+      "sourceRemaining": 1,
+      "connectedShortfall": 0,
+      "sourceShortfall": 0,
+      "destinationShortfall": 0
+    }
+  },
+  {
+    "army": 40,
+    "seed": 97,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 75.95566023284312,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "reason": "completed",
+    "captured": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "y"
+    ],
+    "loss": 26,
+    "kills": 24,
+    "rolls": 28,
+    "resolution": {
+      "destination": "base",
+      "moved": 8,
+      "sourceRemaining": 1,
+      "connectedShortfall": 3,
+      "sourceShortfall": 0,
+      "destinationShortfall": 3
+    }
+  },
+  {
+    "army": 40,
+    "seed": 117,
+    "status": "executed",
+    "intent": {
+      "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+      "action": "attack-now",
+      "score": 75.95566023284312,
+      "winRate": 0,
+      "eliminationRate": 0
+    },
+    "reason": "completed",
+    "captured": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "y"
+    ],
+    "loss": 10,
+    "kills": 24,
+    "rolls": 20,
+    "resolution": {
+      "destination": "base",
+      "moved": 11,
+      "sourceRemaining": 14,
+      "connectedShortfall": 0,
+      "sourceShortfall": 0,
+      "destinationShortfall": 0
+    }
+  },
+  {
+    "army": 300,
+    "seed": 17,
+    "status": "policy-conflict",
+    "intent": null,
+    "captured": [],
+    "rolls": 0
+  },
+  {
+    "army": 300,
+    "seed": 37,
+    "status": "policy-conflict",
+    "intent": null,
+    "captured": [],
+    "rolls": 0
+  },
+  {
+    "army": 300,
+    "seed": 57,
+    "status": "policy-conflict",
+    "intent": null,
+    "captured": [],
+    "rolls": 0
+  },
+  {
+    "army": 300,
+    "seed": 77,
+    "status": "policy-conflict",
+    "intent": null,
+    "captured": [],
+    "rolls": 0
+  },
+  {
+    "army": 300,
+    "seed": 97,
+    "status": "policy-conflict",
+    "intent": null,
+    "captured": [],
+    "rolls": 0
+  },
+  {
+    "army": 300,
+    "seed": 117,
+    "status": "policy-conflict",
+    "intent": null,
+    "captured": [],
+    "rolls": 0
+  }
+]

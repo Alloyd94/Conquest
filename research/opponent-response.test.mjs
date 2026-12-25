@@ -1,0 +1,12 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {multiplayer} from './multifaction-fixture.mjs';import {beginFortify,endTurn} from '../js/engine.js';import {forecastResponses,responseOptions} from './opponent-response.mjs';import {seeded} from './execution-fixture.mjs';
+const {ctx}=multiplayer({bonus:4});const s=structuredClone(ctx.before);beginFortify(s);endTurn(ctx.map,s,seeded(1));const opts={samples:16,seed:17};const r=forecastResponses(ctx.map,s,0,opts);
+test('next rival follows engine turn order',()=>assert.equal(r.actor,1));
+test('no mutation and reproducible seeds',()=>{const before=structuredClone(s);assert.deepEqual(forecastResponses(ctx.map,s,0,opts),r);assert.deepEqual(s,before);});
+test('hold has no casualties or territorial changes, only legal income',()=>{const h=r.reports[0];assert.equal(h.meanDelta[1].troops,s.reinforcements);assert.ok(h.meanDelta.every(x=>x.land===0&&x.income===0));});
+test('focal and third party targets distinguished',()=>{assert.equal(r.reports[1].choice.target,0);assert.equal(r.reports[2].choice.target,2);});
+test('third party attack does not directly remove focal troops',()=>assert.equal(r.reports[2].meanDelta[0].troops,0));
+test('bounded shortlist preserves each target category',()=>{const x=responseOptions(ctx.map,s,0,{limit:1});assert.equal(x.focal.length,1);assert.equal(x.thirdParty.length,1);});
+test('budget limited is explicit, not zero odds',()=>{const x=forecastResponses(ctx.map,s,0,{...opts,maxRolls:1});assert.equal(x.complete,false);assert.equal(x.rolls,0);assert.equal(x.reports[1].captureRate,null);});
+test('reject own turn and wrong phase',()=>{assert.throws(()=>forecastResponses(ctx.map,s,1,opts));assert.throws(()=>forecastResponses(ctx.map,ctx.before,0,opts));});
+test('total troop change cannot exceed deployed income',()=>{for(const x of r.reports)assert.ok(x.meanDelta.reduce((n,p)=>n+p.troops,0)<=s.reinforcements+1e-8);});

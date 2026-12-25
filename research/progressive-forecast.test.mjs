@@ -1,0 +1,13 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {expedition} from './lifecycle-fixture.mjs';import {createOutcomeContext} from './unified-outcomes.mjs';import {forecastOperations} from './outcome-forecast.mjs';import {progressiveForecast} from './progressive-forecast.mjs';
+const f=expedition({army:20}),ctx=createOutcomeContext(f.map,f.state),routes=[{label:'Short',source:'base',path:['a']},{label:'Medium',source:'base',path:['a','b']},{label:'Deep',source:'base',path:['a','b','c','d']}],opts={initial:16,maximum:64,seed:17};
+const r=progressiveForecast(ctx,routes,opts);
+test('every candidate receives initial sample',()=>{assert.ok(r.reports.every(x=>x.samples>=16));assert.equal(r.ranking.length,4);});
+test('deterministic and unchanged input',()=>{assert.deepEqual(progressiveForecast(ctx,routes,opts),r);assert.deepEqual(ctx.before,f.state);});
+test('order independent',()=>assert.deepEqual(progressiveForecast(ctx,[...routes].reverse(),opts),r));
+test('full refinement matches prior scores and counts',()=>{const a=progressiveForecast(ctx,routes,{...opts,refineAll:true}),b=forecastOperations(ctx,routes,{samples:64,seed:17});for(const x of a.reports){const y=b.reports.find(z=>z.label===x.label);assert.equal(x.full,y.full);assert.equal(x.failed,y.failed);assert.equal(x.partial,y.partial);assert.ok(Math.abs(x.score-b.ranking.find(z=>z.label===x.label).score)<1e-8);}assert.equal(a.rolls,b.rolls);});
+test('global roll budget, no fictitious failure',()=>{const a=progressiveForecast(ctx,routes,{...opts,maxRolls:2});assert.ok(a.rolls<=2);assert.equal(a.complete,false);assert.equal(a.ranking.length,1);assert.ok(a.reports.every(x=>x.status==='budget-limited'));});
+test('sample accounting',()=>{for(const x of r.reports)assert.equal(x.samples,x.full+x.partial+x.failed);assert.equal(r.samples,r.reports.reduce((s,x)=>s+x.samples,0));});
+test('reject illegal routes',()=>assert.throws(()=>progressiveForecast(ctx,[{label:'bad',source:'base',path:['d']}]),/invalid forecast route/));
+test('negative screen is not a veto',()=>{const g=expedition({army:3});const a=progressiveForecast(createOutcomeContext(g.map,g.state),routes,{initial:8,maximum:8});assert.ok(a.reports.every(x=>x.samples===8));assert.ok(a.reports.some(x=>x.screen.expectedMargin<0));});
+test('observed victory never presented as guarantee',()=>assert.equal(r.provisional,true));

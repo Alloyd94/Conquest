@@ -1,0 +1,86 @@
+{
+  "node": "v22.16.0",
+  "notes": "Synthetic graphs; cached topology; heap delta includes GC noise; not whole AI turn or browser benchmark.",
+  "results": [
+    {
+      "size": 42,
+      "army": 40,
+      "iterations": 3000,
+      "meanMs": 0.007918470333333332,
+      "p95Ms": 0.024607000000003154,
+      "maxMs": 0.37551500000000715,
+      "edgeVisits": 224,
+      "heapDeltaBytes": 306592
+    },
+    {
+      "size": 42,
+      "army": 4000,
+      "iterations": 3000,
+      "meanMs": 0.006793206000000055,
+      "p95Ms": 0.00788199999999506,
+      "maxMs": 0.7776010000000042,
+      "edgeVisits": 224,
+      "heapDeltaBytes": -637640
+    },
+    {
+      "size": 120,
+      "army": 40,
+      "iterations": 3000,
+      "meanMs": 0.021466674333332936,
+      "p95Ms": 0.07235900000000584,
+      "maxMs": 1.0800660000000164,
+      "edgeVisits": 640,
+      "heapDeltaBytes": 2514288
+    },
+    {
+      "size": 120,
+      "army": 4000,
+      "iterations": 3000,
+      "meanMs": 0.0162641253333331,
+      "p95Ms": 0.018988999999976386,
+      "maxMs": 1.5454460000000267,
+      "edgeVisits": 640,
+      "heapDeltaBytes": -518664
+    },
+    {
+      "size": 240,
+      "army": 40,
+      "iterations": 3000,
+      "meanMs": 0.043345926,
+      "p95Ms": 0.10504800000001069,
+      "maxMs": 2.1675730000000044,
+      "edgeVisits": 1280,
+      "heapDeltaBytes": 1139128
+    },
+    {
+      "size": 240,
+      "army": 4000,
+      "iterations": 3000,
+      "meanMs": 0.04439211533333412,
+      "p95Ms": 0.10236400000002277,
+      "maxMs": 3.3329669999999965,
+      "edgeVisits": 1280,
+      "heapDeltaBytes": 140304
+    },
+    {
+      "size": 480,
+      "army": 40,
+      "iterations": 3000,
+      "meanMs": 0.07901944933333402,
+      "p95Ms": 0.16475800000000618,
+      "maxMs": 1.8098740000000362,
+      "edgeVisits": 2560,
+      "heapDeltaBytes": -2217424
+    },
+    {
+      "size": 480,
+      "army": 4000,
+      "iterations": 3000,
+      "meanMs": 0.0740823373333327,
+      "p95Ms": 0.14552900000012414,
+      "maxMs": 0.9988240000000133,
+      "edgeVisits": 2560,
+      "heapDeltaBytes": -2217424
+    }
+  ]
+}

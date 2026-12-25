@@ -1,0 +1,3352 @@
+{
+  "note": "Supplied hypothetical failure and odds, observed seeded success; no automatic forecast. Timing excludes constructing outcomes.",
+  "results": [
+    {
+      "label": "economic disadvantage, limited reserves",
+      "config": {},
+      "comparisons": [
+        {
+          "p": 0.05,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 41,
+              "income": 6,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 1.1388888888888888,
+            "incomeRatio": 0.35294117647058826,
+            "pressure": 0.6470588235294117,
+            "surplus": 0.06944444444444442,
+            "weights": {
+              "casualty": 0.9618055555555556,
+              "income": 1.964705882352941,
+              "enemyCasualty": 0.676470588235294,
+              "shortfall": 2.8958333333333335,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.6256944444444444
+            }
+          },
+          "ranking": [
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            },
+            {
+              "label": "Risky raid",
+              "expected": -52.42533905228758,
+              "downside": 54.90208333333334,
+              "victoryProbability": 0,
+              "score": -86.77726758238018,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -9.618055555555555,
+                    "enemyLoss": 9.470588235294116,
+                    "income": 51.08235294117647,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 49.53488562091503,
+                  "victory": false,
+                  "weight": 0.05
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -34.625,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -23.166666666666668,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -57.79166666666667,
+                  "victory": false,
+                  "weight": 0.95
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        },
+        {
+          "p": 0.25,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 41,
+              "income": 6,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 1.1388888888888888,
+            "incomeRatio": 0.35294117647058826,
+            "pressure": 0.6470588235294117,
+            "surplus": 0.06944444444444442,
+            "weights": {
+              "casualty": 0.9618055555555556,
+              "income": 1.964705882352941,
+              "enemyCasualty": 0.676470588235294,
+              "shortfall": 2.8958333333333335,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.6256944444444444
+            }
+          },
+          "ranking": [
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            },
+            {
+              "label": "Risky raid",
+              "expected": -30.960028594771245,
+              "downside": 43.34375,
+              "victoryProbability": 0,
+              "score": -58.079972171160136,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -9.618055555555555,
+                    "enemyLoss": 9.470588235294116,
+                    "income": 51.08235294117647,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 49.53488562091503,
+                  "victory": false,
+                  "weight": 0.25
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -34.625,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -23.166666666666668,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -57.79166666666667,
+                  "victory": false,
+                  "weight": 0.75
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        },
+        {
+          "p": 0.45,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 41,
+              "income": 6,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 1.1388888888888888,
+            "incomeRatio": 0.35294117647058826,
+            "pressure": 0.6470588235294117,
+            "surplus": 0.06944444444444442,
+            "weights": {
+              "casualty": 0.9618055555555556,
+              "income": 1.964705882352941,
+              "enemyCasualty": 0.676470588235294,
+              "shortfall": 2.8958333333333335,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.6256944444444444
+            }
+          },
+          "ranking": [
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            },
+            {
+              "label": "Risky raid",
+              "expected": -9.49471813725491,
+              "downside": 31.785416666666674,
+              "victoryProbability": 0,
+              "score": -29.3826767599401,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -9.618055555555555,
+                    "enemyLoss": 9.470588235294116,
+                    "income": 51.08235294117647,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 49.53488562091503,
+                  "victory": false,
+                  "weight": 0.45
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -34.625,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -23.166666666666668,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -57.79166666666667,
+                  "victory": false,
+                  "weight": 0.55
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        },
+        {
+          "p": 0.55,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 41,
+              "income": 6,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 1.1388888888888888,
+            "incomeRatio": 0.35294117647058826,
+            "pressure": 0.6470588235294117,
+            "surplus": 0.06944444444444442,
+            "weights": {
+              "casualty": 0.9618055555555556,
+              "income": 1.964705882352941,
+              "enemyCasualty": 0.676470588235294,
+              "shortfall": 2.8958333333333335,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.6256944444444444
+            }
+          },
+          "ranking": [
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            },
+            {
+              "label": "Risky raid",
+              "expected": 1.2379370915032695,
+              "downside": 26.006249999999998,
+              "victoryProbability": 0,
+              "score": -15.034029054330063,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -9.618055555555555,
+                    "enemyLoss": 9.470588235294116,
+                    "income": 51.08235294117647,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 49.53488562091503,
+                  "victory": false,
+                  "weight": 0.55
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -34.625,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -23.166666666666668,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -57.79166666666667,
+                  "victory": false,
+                  "weight": 0.44999999999999996
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        },
+        {
+          "p": 0.65,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 41,
+              "income": 6,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 1.1388888888888888,
+            "incomeRatio": 0.35294117647058826,
+            "pressure": 0.6470588235294117,
+            "surplus": 0.06944444444444442,
+            "weights": {
+              "casualty": 0.9618055555555556,
+              "income": 1.964705882352941,
+              "enemyCasualty": 0.676470588235294,
+              "shortfall": 2.8958333333333335,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.6256944444444444
+            }
+          },
+          "ranking": [
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            },
+            {
+              "label": "Risky raid",
+              "expected": 11.970592320261439,
+              "downside": 20.227083333333333,
+              "victoryProbability": 0,
+              "score": -0.6853813487200426,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -9.618055555555555,
+                    "enemyLoss": 9.470588235294116,
+                    "income": 51.08235294117647,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 49.53488562091503,
+                  "victory": false,
+                  "weight": 0.65
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -34.625,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -23.166666666666668,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -57.79166666666667,
+                  "victory": false,
+                  "weight": 0.35
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        },
+        {
+          "p": 0.75,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 41,
+              "income": 6,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 1.1388888888888888,
+            "incomeRatio": 0.35294117647058826,
+            "pressure": 0.6470588235294117,
+            "surplus": 0.06944444444444442,
+            "weights": {
+              "casualty": 0.9618055555555556,
+              "income": 1.964705882352941,
+              "enemyCasualty": 0.676470588235294,
+              "shortfall": 2.8958333333333335,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.6256944444444444
+            }
+          },
+          "ranking": [
+            {
+              "label": "Risky raid",
+              "expected": 22.703247549019604,
+              "downside": 14.447916666666668,
+              "victoryProbability": 0,
+              "score": 13.663266356889974,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -9.618055555555555,
+                    "enemyLoss": 9.470588235294116,
+                    "income": 51.08235294117647,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 49.53488562091503,
+                  "victory": false,
+                  "weight": 0.75
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -34.625,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -23.166666666666668,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -57.79166666666667,
+                  "victory": false,
+                  "weight": 0.25
+                }
+              ]
+            },
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        },
+        {
+          "p": 0.95,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 41,
+              "income": 6,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 1.1388888888888888,
+            "incomeRatio": 0.35294117647058826,
+            "pressure": 0.6470588235294117,
+            "surplus": 0.06944444444444442,
+            "weights": {
+              "casualty": 0.9618055555555556,
+              "income": 1.964705882352941,
+              "enemyCasualty": 0.676470588235294,
+              "shortfall": 2.8958333333333335,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.6256944444444444
+            }
+          },
+          "ranking": [
+            {
+              "label": "Risky raid",
+              "expected": 44.16855800653594,
+              "downside": 2.889583333333336,
+              "victoryProbability": 0,
+              "score": 42.36056176811001,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -9.618055555555555,
+                    "enemyLoss": 9.470588235294116,
+                    "income": 51.08235294117647,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 49.53488562091503,
+                  "victory": false,
+                  "weight": 0.95
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -34.625,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -23.166666666666668,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -57.79166666666667,
+                  "victory": false,
+                  "weight": 0.050000000000000044
+                }
+              ]
+            },
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        }
+      ],
+      "conditional": {
+        "context": {
+          "player": 0,
+          "own": {
+            "id": 0,
+            "territories": 2,
+            "troops": 41,
+            "income": 6,
+            "regions": [
+              "home"
+            ]
+          },
+          "rivals": [
+            {
+              "id": 1,
+              "territories": 6,
+              "troops": 36,
+              "income": 17,
+              "regions": [
+                "r1",
+                "r2",
+                "r3",
+                "r4"
+              ]
+            }
+          ],
+          "strengthRatio": 1.1388888888888888,
+          "incomeRatio": 0.35294117647058826,
+          "pressure": 0.6470588235294117,
+          "surplus": 0.06944444444444442,
+          "weights": {
+            "casualty": 0.9618055555555556,
+            "income": 1.964705882352941,
+            "enemyCasualty": 0.676470588235294,
+            "shortfall": 2.8958333333333335,
+            "demand": 0.2,
+            "territory": 0.15,
+            "downside": 0.6256944444444444
+          }
+        },
+        "ranking": [
+          {
+            "label": "Recover",
+            "expected": 49.53488562091503,
+            "downside": 0,
+            "victoryProbability": 0,
+            "score": 49.53488562091503,
+            "branches": [
+              {
+                "parts": {
+                  "friendlyLoss": -9.618055555555555,
+                  "enemyLoss": 9.470588235294116,
+                  "income": 51.08235294117647,
+                  "shortfall": 0,
+                  "demand": -2,
+                  "territory": 0.6
+                },
+                "value": 49.53488562091503,
+                "victory": false,
+                "weight": 1
+              }
+            ]
+          },
+          {
+            "label": "Stay",
+            "expected": 17.68071895424836,
+            "downside": 0,
+            "victoryProbability": 0,
+            "score": 17.68071895424836,
+            "branches": [
+              {
+                "parts": {
+                  "friendlyLoss": -9.618055555555555,
+                  "enemyLoss": 9.470588235294116,
+                  "income": 51.08235294117647,
+                  "shortfall": -31.854166666666668,
+                  "demand": -2,
+                  "territory": 0.6
+                },
+                "value": 17.68071895424836,
+                "victory": false,
+                "weight": 1
+              }
+            ]
+          },
+          {
+            "label": "Hold",
+            "expected": 0,
+            "downside": 0,
+            "victoryProbability": 0,
+            "score": 0,
+            "branches": [
+              {
+                "parts": {
+                  "friendlyLoss": 0,
+                  "enemyLoss": 0,
+                  "income": 0,
+                  "shortfall": 0,
+                  "demand": 0,
+                  "territory": 0
+                },
+                "value": 0,
+                "victory": false,
+                "weight": 1
+              }
+            ]
+          }
+        ],
+        "method": "experimental context-sensitive heuristic; supplied outcomes only"
+      },
+      "benchmark": {
+        "meanMs": 0.01731199899999997,
+        "p95Ms": 0.02638000000000318,
+        "count": 1000
+      }
+    },
+    {
+      "label": "economic advantage, limited reserves",
+      "config": {
+        "bonus": 20
+      },
+      "comparisons": [
+        {
+          "p": 0.05,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 41,
+              "income": 24,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 1.1388888888888888,
+            "incomeRatio": 1.411764705882353,
+            "pressure": 0,
+            "surplus": 0.06944444444444442,
+            "weights": {
+              "casualty": 0.9618055555555556,
+              "income": 0.8,
+              "enemyCasualty": 0.45,
+              "shortfall": 2.8958333333333335,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.6256944444444444
+            }
+          },
+          "ranking": [
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            },
+            {
+              "label": "Risky raid",
+              "expected": -54.09798611111111,
+              "downside": 54.90208333333334,
+              "victoryProbability": 0,
+              "score": -88.4499146412037,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -9.618055555555555,
+                    "enemyLoss": 6.3,
+                    "income": 20.8,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 16.081944444444446,
+                  "victory": false,
+                  "weight": 0.05
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -34.625,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -23.166666666666668,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -57.79166666666667,
+                  "victory": false,
+                  "weight": 0.95
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        },
+        {
+          "p": 0.25,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 41,
+              "income": 24,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 1.1388888888888888,
+            "incomeRatio": 1.411764705882353,
+            "pressure": 0,
+            "surplus": 0.06944444444444442,
+            "weights": {
+              "casualty": 0.9618055555555556,
+              "income": 0.8,
+              "enemyCasualty": 0.45,
+              "shortfall": 2.8958333333333335,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.6256944444444444
+            }
+          },
+          "ranking": [
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            },
+            {
+              "label": "Risky raid",
+              "expected": -39.32326388888889,
+              "downside": 43.34375,
+              "victoryProbability": 0,
+              "score": -66.44320746527778,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -9.618055555555555,
+                    "enemyLoss": 6.3,
+                    "income": 20.8,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 16.081944444444446,
+                  "victory": false,
+                  "weight": 0.25
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -34.625,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -23.166666666666668,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -57.79166666666667,
+                  "victory": false,
+                  "weight": 0.75
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        },
+        {
+          "p": 0.45,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 41,
+              "income": 24,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 1.1388888888888888,
+            "incomeRatio": 1.411764705882353,
+            "pressure": 0,
+            "surplus": 0.06944444444444442,
+            "weights": {
+              "casualty": 0.9618055555555556,
+              "income": 0.8,
+              "enemyCasualty": 0.45,
+              "shortfall": 2.8958333333333335,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.6256944444444444
+            }
+          },
+          "ranking": [
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            },
+            {
+              "label": "Risky raid",
+              "expected": -24.548541666666672,
+              "downside": 31.785416666666674,
+              "victoryProbability": 0,
+              "score": -44.43650028935186,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -9.618055555555555,
+                    "enemyLoss": 6.3,
+                    "income": 20.8,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 16.081944444444446,
+                  "victory": false,
+                  "weight": 0.45
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -34.625,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -23.166666666666668,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -57.79166666666667,
+                  "victory": false,
+                  "weight": 0.55
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        },
+        {
+          "p": 0.55,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 41,
+              "income": 24,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 1.1388888888888888,
+            "incomeRatio": 1.411764705882353,
+            "pressure": 0,
+            "surplus": 0.06944444444444442,
+            "weights": {
+              "casualty": 0.9618055555555556,
+              "income": 0.8,
+              "enemyCasualty": 0.45,
+              "shortfall": 2.8958333333333335,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.6256944444444444
+            }
+          },
+          "ranking": [
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            },
+            {
+              "label": "Risky raid",
+              "expected": -17.161180555555553,
+              "downside": 26.006249999999998,
+              "victoryProbability": 0,
+              "score": -33.433146701388885,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -9.618055555555555,
+                    "enemyLoss": 6.3,
+                    "income": 20.8,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 16.081944444444446,
+                  "victory": false,
+                  "weight": 0.55
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -34.625,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -23.166666666666668,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -57.79166666666667,
+                  "victory": false,
+                  "weight": 0.44999999999999996
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        },
+        {
+          "p": 0.65,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 41,
+              "income": 24,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 1.1388888888888888,
+            "incomeRatio": 1.411764705882353,
+            "pressure": 0,
+            "surplus": 0.06944444444444442,
+            "weights": {
+              "casualty": 0.9618055555555556,
+              "income": 0.8,
+              "enemyCasualty": 0.45,
+              "shortfall": 2.8958333333333335,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.6256944444444444
+            }
+          },
+          "ranking": [
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            },
+            {
+              "label": "Risky raid",
+              "expected": -9.773819444444444,
+              "downside": 20.227083333333333,
+              "victoryProbability": 0,
+              "score": -22.429793113425923,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -9.618055555555555,
+                    "enemyLoss": 6.3,
+                    "income": 20.8,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 16.081944444444446,
+                  "victory": false,
+                  "weight": 0.65
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -34.625,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -23.166666666666668,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -57.79166666666667,
+                  "victory": false,
+                  "weight": 0.35
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        },
+        {
+          "p": 0.75,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 41,
+              "income": 24,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 1.1388888888888888,
+            "incomeRatio": 1.411764705882353,
+            "pressure": 0,
+            "surplus": 0.06944444444444442,
+            "weights": {
+              "casualty": 0.9618055555555556,
+              "income": 0.8,
+              "enemyCasualty": 0.45,
+              "shortfall": 2.8958333333333335,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.6256944444444444
+            }
+          },
+          "ranking": [
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            },
+            {
+              "label": "Risky raid",
+              "expected": -2.3864583333333336,
+              "downside": 14.447916666666668,
+              "victoryProbability": 0,
+              "score": -11.426439525462964,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -9.618055555555555,
+                    "enemyLoss": 6.3,
+                    "income": 20.8,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 16.081944444444446,
+                  "victory": false,
+                  "weight": 0.75
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -34.625,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -23.166666666666668,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -57.79166666666667,
+                  "victory": false,
+                  "weight": 0.25
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        },
+        {
+          "p": 0.95,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 41,
+              "income": 24,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 1.1388888888888888,
+            "incomeRatio": 1.411764705882353,
+            "pressure": 0,
+            "surplus": 0.06944444444444442,
+            "weights": {
+              "casualty": 0.9618055555555556,
+              "income": 0.8,
+              "enemyCasualty": 0.45,
+              "shortfall": 2.8958333333333335,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.6256944444444444
+            }
+          },
+          "ranking": [
+            {
+              "label": "Risky raid",
+              "expected": 12.388263888888886,
+              "downside": 2.889583333333336,
+              "victoryProbability": 0,
+              "score": 10.58026765046296,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -9.618055555555555,
+                    "enemyLoss": 6.3,
+                    "income": 20.8,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 16.081944444444446,
+                  "victory": false,
+                  "weight": 0.95
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -34.625,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -23.166666666666668,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -57.79166666666667,
+                  "victory": false,
+                  "weight": 0.050000000000000044
+                }
+              ]
+            },
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        }
+      ],
+      "conditional": {
+        "context": {
+          "player": 0,
+          "own": {
+            "id": 0,
+            "territories": 2,
+            "troops": 41,
+            "income": 24,
+            "regions": [
+              "home"
+            ]
+          },
+          "rivals": [
+            {
+              "id": 1,
+              "territories": 6,
+              "troops": 36,
+              "income": 17,
+              "regions": [
+                "r1",
+                "r2",
+                "r3",
+                "r4"
+              ]
+            }
+          ],
+          "strengthRatio": 1.1388888888888888,
+          "incomeRatio": 1.411764705882353,
+          "pressure": 0,
+          "surplus": 0.06944444444444442,
+          "weights": {
+            "casualty": 0.9618055555555556,
+            "income": 0.8,
+            "enemyCasualty": 0.45,
+            "shortfall": 2.8958333333333335,
+            "demand": 0.2,
+            "territory": 0.15,
+            "downside": 0.6256944444444444
+          }
+        },
+        "ranking": [
+          {
+            "label": "Recover",
+            "expected": 16.081944444444446,
+            "downside": 0,
+            "victoryProbability": 0,
+            "score": 16.081944444444446,
+            "branches": [
+              {
+                "parts": {
+                  "friendlyLoss": -9.618055555555555,
+                  "enemyLoss": 6.3,
+                  "income": 20.8,
+                  "shortfall": 0,
+                  "demand": -2,
+                  "territory": 0.6
+                },
+                "value": 16.081944444444446,
+                "victory": false,
+                "weight": 1
+              }
+            ]
+          },
+          {
+            "label": "Hold",
+            "expected": 0,
+            "downside": 0,
+            "victoryProbability": 0,
+            "score": 0,
+            "branches": [
+              {
+                "parts": {
+                  "friendlyLoss": 0,
+                  "enemyLoss": 0,
+                  "income": 0,
+                  "shortfall": 0,
+                  "demand": 0,
+                  "territory": 0
+                },
+                "value": 0,
+                "victory": false,
+                "weight": 1
+              }
+            ]
+          },
+          {
+            "label": "Stay",
+            "expected": -15.772222222222224,
+            "downside": 15.772222222222224,
+            "victoryProbability": 0,
+            "score": -25.64081404320988,
+            "branches": [
+              {
+                "parts": {
+                  "friendlyLoss": -9.618055555555555,
+                  "enemyLoss": 6.3,
+                  "income": 20.8,
+                  "shortfall": -31.854166666666668,
+                  "demand": -2,
+                  "territory": 0.6
+                },
+                "value": -15.772222222222224,
+                "victory": false,
+                "weight": 1
+              }
+            ]
+          }
+        ],
+        "method": "experimental context-sensitive heuristic; supplied outcomes only"
+      },
+      "benchmark": {
+        "meanMs": 0.007151024999999962,
+        "p95Ms": 0.00716099999999642,
+        "count": 1000
+      }
+    },
+    {
+      "label": "economic disadvantage, large reserves",
+      "config": {
+        "reserve": 150
+      },
+      "comparisons": [
+        {
+          "p": 0.05,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 191,
+              "income": 6,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 5.305555555555555,
+            "incomeRatio": 0.35294117647058826,
+            "pressure": 0.6470588235294117,
+            "surplus": 1,
+            "weights": {
+              "casualty": 0.44999999999999996,
+              "income": 1.964705882352941,
+              "enemyCasualty": 0.676470588235294,
+              "shortfall": 1.5,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.3
+            }
+          },
+          "ranking": [
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            },
+            {
+              "label": "Risky raid",
+              "expected": -24.057352941176468,
+              "downside": 26.79,
+              "victoryProbability": 0,
+              "score": -32.09435294117647,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -4.5,
+                    "enemyLoss": 9.470588235294116,
+                    "income": 51.08235294117647,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 54.652941176470584,
+                  "victory": false,
+                  "weight": 0.05
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -16.2,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -12,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -28.2,
+                  "victory": false,
+                  "weight": 0.95
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        },
+        {
+          "p": 0.25,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 191,
+              "income": 6,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 5.305555555555555,
+            "incomeRatio": 0.35294117647058826,
+            "pressure": 0.6470588235294117,
+            "surplus": 1,
+            "weights": {
+              "casualty": 0.44999999999999996,
+              "income": 1.964705882352941,
+              "enemyCasualty": 0.676470588235294,
+              "shortfall": 1.5,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.3
+            }
+          },
+          "ranking": [
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            },
+            {
+              "label": "Risky raid",
+              "expected": -7.4867647058823525,
+              "downside": 21.15,
+              "victoryProbability": 0,
+              "score": -13.831764705882353,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -4.5,
+                    "enemyLoss": 9.470588235294116,
+                    "income": 51.08235294117647,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 54.652941176470584,
+                  "victory": false,
+                  "weight": 0.25
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -16.2,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -12,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -28.2,
+                  "victory": false,
+                  "weight": 0.75
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        },
+        {
+          "p": 0.45,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 191,
+              "income": 6,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 5.305555555555555,
+            "incomeRatio": 0.35294117647058826,
+            "pressure": 0.6470588235294117,
+            "surplus": 1,
+            "weights": {
+              "casualty": 0.44999999999999996,
+              "income": 1.964705882352941,
+              "enemyCasualty": 0.676470588235294,
+              "shortfall": 1.5,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.3
+            }
+          },
+          "ranking": [
+            {
+              "label": "Risky raid",
+              "expected": 9.083823529411763,
+              "downside": 15.510000000000002,
+              "victoryProbability": 0,
+              "score": 4.430823529411763,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -4.5,
+                    "enemyLoss": 9.470588235294116,
+                    "income": 51.08235294117647,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 54.652941176470584,
+                  "victory": false,
+                  "weight": 0.45
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -16.2,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -12,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -28.2,
+                  "victory": false,
+                  "weight": 0.55
+                }
+              ]
+            },
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        },
+        {
+          "p": 0.55,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 191,
+              "income": 6,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 5.305555555555555,
+            "incomeRatio": 0.35294117647058826,
+            "pressure": 0.6470588235294117,
+            "surplus": 1,
+            "weights": {
+              "casualty": 0.44999999999999996,
+              "income": 1.964705882352941,
+              "enemyCasualty": 0.676470588235294,
+              "shortfall": 1.5,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.3
+            }
+          },
+          "ranking": [
+            {
+              "label": "Risky raid",
+              "expected": 17.369117647058825,
+              "downside": 12.689999999999998,
+              "victoryProbability": 0,
+              "score": 13.562117647058827,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -4.5,
+                    "enemyLoss": 9.470588235294116,
+                    "income": 51.08235294117647,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 54.652941176470584,
+                  "victory": false,
+                  "weight": 0.55
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -16.2,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -12,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -28.2,
+                  "victory": false,
+                  "weight": 0.44999999999999996
+                }
+              ]
+            },
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        },
+        {
+          "p": 0.65,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 191,
+              "income": 6,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 5.305555555555555,
+            "incomeRatio": 0.35294117647058826,
+            "pressure": 0.6470588235294117,
+            "surplus": 1,
+            "weights": {
+              "casualty": 0.44999999999999996,
+              "income": 1.964705882352941,
+              "enemyCasualty": 0.676470588235294,
+              "shortfall": 1.5,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.3
+            }
+          },
+          "ranking": [
+            {
+              "label": "Risky raid",
+              "expected": 25.654411764705884,
+              "downside": 9.87,
+              "victoryProbability": 0,
+              "score": 22.693411764705886,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -4.5,
+                    "enemyLoss": 9.470588235294116,
+                    "income": 51.08235294117647,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 54.652941176470584,
+                  "victory": false,
+                  "weight": 0.65
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -16.2,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -12,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -28.2,
+                  "victory": false,
+                  "weight": 0.35
+                }
+              ]
+            },
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        },
+        {
+          "p": 0.75,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 191,
+              "income": 6,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 5.305555555555555,
+            "incomeRatio": 0.35294117647058826,
+            "pressure": 0.6470588235294117,
+            "surplus": 1,
+            "weights": {
+              "casualty": 0.44999999999999996,
+              "income": 1.964705882352941,
+              "enemyCasualty": 0.676470588235294,
+              "shortfall": 1.5,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.3
+            }
+          },
+          "ranking": [
+            {
+              "label": "Risky raid",
+              "expected": 33.93970588235294,
+              "downside": 7.05,
+              "victoryProbability": 0,
+              "score": 31.82470588235294,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -4.5,
+                    "enemyLoss": 9.470588235294116,
+                    "income": 51.08235294117647,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 54.652941176470584,
+                  "victory": false,
+                  "weight": 0.75
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -16.2,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -12,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -28.2,
+                  "victory": false,
+                  "weight": 0.25
+                }
+              ]
+            },
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        },
+        {
+          "p": 0.95,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 191,
+              "income": 6,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 5.305555555555555,
+            "incomeRatio": 0.35294117647058826,
+            "pressure": 0.6470588235294117,
+            "surplus": 1,
+            "weights": {
+              "casualty": 0.44999999999999996,
+              "income": 1.964705882352941,
+              "enemyCasualty": 0.676470588235294,
+              "shortfall": 1.5,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.3
+            }
+          },
+          "ranking": [
+            {
+              "label": "Risky raid",
+              "expected": 50.51029411764705,
+              "downside": 1.4100000000000013,
+              "victoryProbability": 0,
+              "score": 50.08729411764705,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -4.5,
+                    "enemyLoss": 9.470588235294116,
+                    "income": 51.08235294117647,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 54.652941176470584,
+                  "victory": false,
+                  "weight": 0.95
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -16.2,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -12,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -28.2,
+                  "victory": false,
+                  "weight": 0.050000000000000044
+                }
+              ]
+            },
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        }
+      ],
+      "conditional": {
+        "context": {
+          "player": 0,
+          "own": {
+            "id": 0,
+            "territories": 2,
+            "troops": 191,
+            "income": 6,
+            "regions": [
+              "home"
+            ]
+          },
+          "rivals": [
+            {
+              "id": 1,
+              "territories": 6,
+              "troops": 36,
+              "income": 17,
+              "regions": [
+                "r1",
+                "r2",
+                "r3",
+                "r4"
+              ]
+            }
+          ],
+          "strengthRatio": 5.305555555555555,
+          "incomeRatio": 0.35294117647058826,
+          "pressure": 0.6470588235294117,
+          "surplus": 1,
+          "weights": {
+            "casualty": 0.44999999999999996,
+            "income": 1.964705882352941,
+            "enemyCasualty": 0.676470588235294,
+            "shortfall": 1.5,
+            "demand": 0.2,
+            "territory": 0.15,
+            "downside": 0.3
+          }
+        },
+        "ranking": [
+          {
+            "label": "Recover",
+            "expected": 54.652941176470584,
+            "downside": 0,
+            "victoryProbability": 0,
+            "score": 54.652941176470584,
+            "branches": [
+              {
+                "parts": {
+                  "friendlyLoss": -4.5,
+                  "enemyLoss": 9.470588235294116,
+                  "income": 51.08235294117647,
+                  "shortfall": 0,
+                  "demand": -2,
+                  "territory": 0.6
+                },
+                "value": 54.652941176470584,
+                "victory": false,
+                "weight": 1
+              }
+            ]
+          },
+          {
+            "label": "Stay",
+            "expected": 38.152941176470584,
+            "downside": 0,
+            "victoryProbability": 0,
+            "score": 38.152941176470584,
+            "branches": [
+              {
+                "parts": {
+                  "friendlyLoss": -4.5,
+                  "enemyLoss": 9.470588235294116,
+                  "income": 51.08235294117647,
+                  "shortfall": -16.5,
+                  "demand": -2,
+                  "territory": 0.6
+                },
+                "value": 38.152941176470584,
+                "victory": false,
+                "weight": 1
+              }
+            ]
+          },
+          {
+            "label": "Hold",
+            "expected": 0,
+            "downside": 0,
+            "victoryProbability": 0,
+            "score": 0,
+            "branches": [
+              {
+                "parts": {
+                  "friendlyLoss": 0,
+                  "enemyLoss": 0,
+                  "income": 0,
+                  "shortfall": 0,
+                  "demand": 0,
+                  "territory": 0
+                },
+                "value": 0,
+                "victory": false,
+                "weight": 1
+              }
+            ]
+          }
+        ],
+        "method": "experimental context-sensitive heuristic; supplied outcomes only"
+      },
+      "benchmark": {
+        "meanMs": 0.0056609240000001365,
+        "p95Ms": 0.008052000000006387,
+        "count": 1000
+      }
+    },
+    {
+      "label": "economic advantage, large reserves",
+      "config": {
+        "reserve": 150,
+        "bonus": 20
+      },
+      "comparisons": [
+        {
+          "p": 0.05,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 191,
+              "income": 24,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 5.305555555555555,
+            "incomeRatio": 1.411764705882353,
+            "pressure": 0,
+            "surplus": 1,
+            "weights": {
+              "casualty": 0.44999999999999996,
+              "income": 0.8,
+              "enemyCasualty": 0.45,
+              "shortfall": 1.5,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.3
+            }
+          },
+          "ranking": [
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            },
+            {
+              "label": "Risky raid",
+              "expected": -25.73,
+              "downside": 26.79,
+              "victoryProbability": 0,
+              "score": -33.766999999999996,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -4.5,
+                    "enemyLoss": 6.3,
+                    "income": 20.8,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 21.200000000000003,
+                  "victory": false,
+                  "weight": 0.05
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -16.2,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -12,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -28.2,
+                  "victory": false,
+                  "weight": 0.95
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        },
+        {
+          "p": 0.25,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 191,
+              "income": 24,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 5.305555555555555,
+            "incomeRatio": 1.411764705882353,
+            "pressure": 0,
+            "surplus": 1,
+            "weights": {
+              "casualty": 0.44999999999999996,
+              "income": 0.8,
+              "enemyCasualty": 0.45,
+              "shortfall": 1.5,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.3
+            }
+          },
+          "ranking": [
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            },
+            {
+              "label": "Risky raid",
+              "expected": -15.849999999999998,
+              "downside": 21.15,
+              "victoryProbability": 0,
+              "score": -22.194999999999997,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -4.5,
+                    "enemyLoss": 6.3,
+                    "income": 20.8,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 21.200000000000003,
+                  "victory": false,
+                  "weight": 0.25
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -16.2,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -12,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -28.2,
+                  "victory": false,
+                  "weight": 0.75
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        },
+        {
+          "p": 0.45,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 191,
+              "income": 24,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 5.305555555555555,
+            "incomeRatio": 1.411764705882353,
+            "pressure": 0,
+            "surplus": 1,
+            "weights": {
+              "casualty": 0.44999999999999996,
+              "income": 0.8,
+              "enemyCasualty": 0.45,
+              "shortfall": 1.5,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.3
+            }
+          },
+          "ranking": [
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            },
+            {
+              "label": "Risky raid",
+              "expected": -5.970000000000001,
+              "downside": 15.510000000000002,
+              "victoryProbability": 0,
+              "score": -10.623000000000001,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -4.5,
+                    "enemyLoss": 6.3,
+                    "income": 20.8,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 21.200000000000003,
+                  "victory": false,
+                  "weight": 0.45
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -16.2,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -12,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -28.2,
+                  "victory": false,
+                  "weight": 0.55
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        },
+        {
+          "p": 0.55,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 191,
+              "income": 24,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 5.305555555555555,
+            "incomeRatio": 1.411764705882353,
+            "pressure": 0,
+            "surplus": 1,
+            "weights": {
+              "casualty": 0.44999999999999996,
+              "income": 0.8,
+              "enemyCasualty": 0.45,
+              "shortfall": 1.5,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.3
+            }
+          },
+          "ranking": [
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            },
+            {
+              "label": "Risky raid",
+              "expected": -1.0299999999999958,
+              "downside": 12.689999999999998,
+              "victoryProbability": 0,
+              "score": -4.836999999999994,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -4.5,
+                    "enemyLoss": 6.3,
+                    "income": 20.8,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 21.200000000000003,
+                  "victory": false,
+                  "weight": 0.55
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -16.2,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -12,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -28.2,
+                  "victory": false,
+                  "weight": 0.44999999999999996
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        },
+        {
+          "p": 0.65,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 191,
+              "income": 24,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 5.305555555555555,
+            "incomeRatio": 1.411764705882353,
+            "pressure": 0,
+            "surplus": 1,
+            "weights": {
+              "casualty": 0.44999999999999996,
+              "income": 0.8,
+              "enemyCasualty": 0.45,
+              "shortfall": 1.5,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.3
+            }
+          },
+          "ranking": [
+            {
+              "label": "Risky raid",
+              "expected": 3.9100000000000037,
+              "downside": 9.87,
+              "victoryProbability": 0,
+              "score": 0.9490000000000038,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -4.5,
+                    "enemyLoss": 6.3,
+                    "income": 20.8,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 21.200000000000003,
+                  "victory": false,
+                  "weight": 0.65
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -16.2,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -12,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -28.2,
+                  "victory": false,
+                  "weight": 0.35
+                }
+              ]
+            },
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        },
+        {
+          "p": 0.75,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 191,
+              "income": 24,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 5.305555555555555,
+            "incomeRatio": 1.411764705882353,
+            "pressure": 0,
+            "surplus": 1,
+            "weights": {
+              "casualty": 0.44999999999999996,
+              "income": 0.8,
+              "enemyCasualty": 0.45,
+              "shortfall": 1.5,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.3
+            }
+          },
+          "ranking": [
+            {
+              "label": "Risky raid",
+              "expected": 8.850000000000001,
+              "downside": 7.05,
+              "victoryProbability": 0,
+              "score": 6.735000000000001,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -4.5,
+                    "enemyLoss": 6.3,
+                    "income": 20.8,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 21.200000000000003,
+                  "victory": false,
+                  "weight": 0.75
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -16.2,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -12,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -28.2,
+                  "victory": false,
+                  "weight": 0.25
+                }
+              ]
+            },
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        },
+        {
+          "p": 0.95,
+          "context": {
+            "player": 0,
+            "own": {
+              "id": 0,
+              "territories": 2,
+              "troops": 191,
+              "income": 24,
+              "regions": [
+                "home"
+              ]
+            },
+            "rivals": [
+              {
+                "id": 1,
+                "territories": 6,
+                "troops": 36,
+                "income": 17,
+                "regions": [
+                  "r1",
+                  "r2",
+                  "r3",
+                  "r4"
+                ]
+              }
+            ],
+            "strengthRatio": 5.305555555555555,
+            "incomeRatio": 1.411764705882353,
+            "pressure": 0,
+            "surplus": 1,
+            "weights": {
+              "casualty": 0.44999999999999996,
+              "income": 0.8,
+              "enemyCasualty": 0.45,
+              "shortfall": 1.5,
+              "demand": 0.2,
+              "territory": 0.15,
+              "downside": 0.3
+            }
+          },
+          "ranking": [
+            {
+              "label": "Risky raid",
+              "expected": 18.73,
+              "downside": 1.4100000000000013,
+              "victoryProbability": 0,
+              "score": 18.307,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": -4.5,
+                    "enemyLoss": 6.3,
+                    "income": 20.8,
+                    "shortfall": 0,
+                    "demand": -2,
+                    "territory": 0.6
+                  },
+                  "value": 21.200000000000003,
+                  "victory": false,
+                  "weight": 0.95
+                },
+                {
+                  "parts": {
+                    "friendlyLoss": -16.2,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": -12,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": -28.2,
+                  "victory": false,
+                  "weight": 0.050000000000000044
+                }
+              ]
+            },
+            {
+              "label": "Hold",
+              "expected": 0,
+              "downside": 0,
+              "victoryProbability": 0,
+              "score": 0,
+              "branches": [
+                {
+                  "parts": {
+                    "friendlyLoss": 0,
+                    "enemyLoss": 0,
+                    "income": 0,
+                    "shortfall": 0,
+                    "demand": 0,
+                    "territory": 0
+                  },
+                  "value": 0,
+                  "victory": false,
+                  "weight": 1
+                }
+              ]
+            }
+          ],
+          "method": "experimental context-sensitive heuristic; supplied outcomes only"
+        }
+      ],
+      "conditional": {
+        "context": {
+          "player": 0,
+          "own": {
+            "id": 0,
+            "territories": 2,
+            "troops": 191,
+            "income": 24,
+            "regions": [
+              "home"
+            ]
+          },
+          "rivals": [
+            {
+              "id": 1,
+              "territories": 6,
+              "troops": 36,
+              "income": 17,
+              "regions": [
+                "r1",
+                "r2",
+                "r3",
+                "r4"
+              ]
+            }
+          ],
+          "strengthRatio": 5.305555555555555,
+          "incomeRatio": 1.411764705882353,
+          "pressure": 0,
+          "surplus": 1,
+          "weights": {
+            "casualty": 0.44999999999999996,
+            "income": 0.8,
+            "enemyCasualty": 0.45,
+            "shortfall": 1.5,
+            "demand": 0.2,
+            "territory": 0.15,
+            "downside": 0.3
+          }
+        },
+        "ranking": [
+          {
+            "label": "Recover",
+            "expected": 21.200000000000003,
+            "downside": 0,
+            "victoryProbability": 0,
+            "score": 21.200000000000003,
+            "branches": [
+              {
+                "parts": {
+                  "friendlyLoss": -4.5,
+                  "enemyLoss": 6.3,
+                  "income": 20.8,
+                  "shortfall": 0,
+                  "demand": -2,
+                  "territory": 0.6
+                },
+                "value": 21.200000000000003,
+                "victory": false,
+                "weight": 1
+              }
+            ]
+          },
+          {
+            "label": "Stay",
+            "expected": 4.700000000000001,
+            "downside": 0,
+            "victoryProbability": 0,
+            "score": 4.700000000000001,
+            "branches": [
+              {
+                "parts": {
+                  "friendlyLoss": -4.5,
+                  "enemyLoss": 6.3,
+                  "income": 20.8,
+                  "shortfall": -16.5,
+                  "demand": -2,
+                  "territory": 0.6
+                },
+                "value": 4.700000000000001,
+                "victory": false,
+                "weight": 1
+              }
+            ]
+          },
+          {
+            "label": "Hold",
+            "expected": 0,
+            "downside": 0,
+            "victoryProbability": 0,
+            "score": 0,
+            "branches": [
+              {
+                "parts": {
+                  "friendlyLoss": 0,
+                  "enemyLoss": 0,
+                  "income": 0,
+                  "shortfall": 0,
+                  "demand": 0,
+                  "territory": 0
+                },
+                "value": 0,
+                "victory": false,
+                "weight": 1
+              }
+            ]
+          }
+        ],
+        "method": "experimental context-sensitive heuristic; supplied outcomes only"
+      },
+      "benchmark": {
+        "meanMs": 0.005510352999999554,
+        "p95Ms": 0.004707999999993717,
+        "count": 1000
+      }
+    }
+  ]
+}

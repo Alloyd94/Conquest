@@ -1,0 +1,5042 @@
+[
+  {
+    "bonus": 0,
+    "violet": 95,
+    "jade": 115,
+    "leaderWeight": 0,
+    "choice": "Hold",
+    "old": [
+      {
+        "label": "Hold",
+        "score": 0
+      },
+      {
+        "label": "j",
+        "score": -4.176402951960888
+      },
+      {
+        "label": "v",
+        "score": -4.176402951960888
+      }
+    ],
+    "new": [
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.3064516129032258,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.3709677419354839,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3225806451612903
+        }
+      },
+      {
+        "label": "j",
+        "score": -12.889603982888723,
+        "effects": {
+          "troopRelief": 10,
+          "incomeRelief": 0.5,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 95,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": 0.03900293255131965,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": -0.025513196480938416,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "v",
+        "score": -12.889603982888723,
+        "effects": {
+          "troopRelief": 10,
+          "incomeRelief": 0.5,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 75,
+              "beforeIncome": 5,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.2727272727272727,
+              "shareDelta": -0.033724340175953105,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.41818181818181815,
+              "shareDelta": 0.04721407624633428,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 0,
+    "violet": 95,
+    "jade": 115,
+    "leaderWeight": 0.35,
+    "choice": "Hold",
+    "old": [
+      {
+        "label": "Hold",
+        "score": 0
+      },
+      {
+        "label": "j",
+        "score": -4.176402951960888
+      },
+      {
+        "label": "v",
+        "score": -4.176402951960888
+      }
+    ],
+    "new": [
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.3064516129032258,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.3709677419354839,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3225806451612903
+        }
+      },
+      {
+        "label": "j",
+        "score": -10.452018158146455,
+        "effects": {
+          "troopRelief": 13.5,
+          "incomeRelief": 0.3249999999999993,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 95,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": 0.03900293255131965,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": -0.025513196480938416,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "v",
+        "score": -15.939224343713466,
+        "effects": {
+          "troopRelief": 6.5,
+          "incomeRelief": 0.3249999999999993,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 75,
+              "beforeIncome": 5,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.2727272727272727,
+              "shareDelta": -0.033724340175953105,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.41818181818181815,
+              "shareDelta": 0.04721407624633428,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 0,
+    "violet": 95,
+    "jade": 115,
+    "leaderWeight": 0.7,
+    "choice": "Hold",
+    "old": [
+      {
+        "label": "Hold",
+        "score": 0
+      },
+      {
+        "label": "j",
+        "score": -4.176402951960888
+      },
+      {
+        "label": "v",
+        "score": -4.176402951960888
+      }
+    ],
+    "new": [
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.3064516129032258,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.3709677419354839,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3225806451612903
+        }
+      },
+      {
+        "label": "j",
+        "score": -8.014432333404187,
+        "effects": {
+          "troopRelief": 17,
+          "incomeRelief": 0.15000000000000036,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 95,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": 0.03900293255131965,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": -0.025513196480938416,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "v",
+        "score": -18.988844704538206,
+        "effects": {
+          "troopRelief": 3,
+          "incomeRelief": 0.15000000000000036,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 75,
+              "beforeIncome": 5,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.2727272727272727,
+              "shareDelta": -0.033724340175953105,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.41818181818181815,
+              "shareDelta": 0.04721407624633428,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 0,
+    "violet": 95,
+    "jade": 115,
+    "leaderWeight": 1,
+    "choice": "Hold",
+    "old": [
+      {
+        "label": "Hold",
+        "score": 0
+      },
+      {
+        "label": "j",
+        "score": -4.176402951960888
+      },
+      {
+        "label": "v",
+        "score": -4.176402951960888
+      }
+    ],
+    "new": [
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.3064516129032258,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.3709677419354839,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3225806451612903
+        }
+      },
+      {
+        "label": "j",
+        "score": -5.925073055053671,
+        "effects": {
+          "troopRelief": 20,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 95,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": 0.03900293255131965,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": -0.025513196480938416,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "v",
+        "score": -21.602805013816557,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 75,
+              "beforeIncome": 5,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.2727272727272727,
+              "shareDelta": -0.033724340175953105,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.41818181818181815,
+              "shareDelta": 0.04721407624633428,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 0,
+    "violet": 115,
+    "jade": 95,
+    "leaderWeight": 0,
+    "choice": "Hold",
+    "old": [
+      {
+        "label": "Hold",
+        "score": 0
+      },
+      {
+        "label": "j",
+        "score": -4.176402951960888
+      },
+      {
+        "label": "v",
+        "score": -4.176402951960888
+      }
+    ],
+    "new": [
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.3709677419354839,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.3064516129032258,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3225806451612903
+        }
+      },
+      {
+        "label": "j",
+        "score": -12.889603982888723,
+        "effects": {
+          "troopRelief": 10,
+          "incomeRelief": 0.5,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.41818181818181815,
+              "shareDelta": 0.04721407624633428,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 75,
+              "beforeIncome": 5,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.2727272727272727,
+              "shareDelta": -0.033724340175953105,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "v",
+        "score": -12.889603982888723,
+        "effects": {
+          "troopRelief": 10,
+          "incomeRelief": 0.5,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 95,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": -0.025513196480938416,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": 0.03900293255131965,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 0,
+    "violet": 115,
+    "jade": 95,
+    "leaderWeight": 0.35,
+    "choice": "Hold",
+    "old": [
+      {
+        "label": "Hold",
+        "score": 0
+      },
+      {
+        "label": "j",
+        "score": -4.176402951960888
+      },
+      {
+        "label": "v",
+        "score": -4.176402951960888
+      }
+    ],
+    "new": [
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.3709677419354839,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.3064516129032258,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3225806451612903
+        }
+      },
+      {
+        "label": "v",
+        "score": -10.452018158146455,
+        "effects": {
+          "troopRelief": 13.5,
+          "incomeRelief": 0.3249999999999993,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 95,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": -0.025513196480938416,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": 0.03900293255131965,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "j",
+        "score": -15.939224343713466,
+        "effects": {
+          "troopRelief": 6.5,
+          "incomeRelief": 0.3249999999999993,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.41818181818181815,
+              "shareDelta": 0.04721407624633428,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 75,
+              "beforeIncome": 5,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.2727272727272727,
+              "shareDelta": -0.033724340175953105,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 0,
+    "violet": 115,
+    "jade": 95,
+    "leaderWeight": 0.7,
+    "choice": "Hold",
+    "old": [
+      {
+        "label": "Hold",
+        "score": 0
+      },
+      {
+        "label": "j",
+        "score": -4.176402951960888
+      },
+      {
+        "label": "v",
+        "score": -4.176402951960888
+      }
+    ],
+    "new": [
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.3709677419354839,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.3064516129032258,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3225806451612903
+        }
+      },
+      {
+        "label": "v",
+        "score": -8.014432333404187,
+        "effects": {
+          "troopRelief": 17,
+          "incomeRelief": 0.15000000000000036,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 95,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": -0.025513196480938416,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": 0.03900293255131965,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "j",
+        "score": -18.988844704538206,
+        "effects": {
+          "troopRelief": 3,
+          "incomeRelief": 0.15000000000000036,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.41818181818181815,
+              "shareDelta": 0.04721407624633428,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 75,
+              "beforeIncome": 5,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.2727272727272727,
+              "shareDelta": -0.033724340175953105,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 0,
+    "violet": 115,
+    "jade": 95,
+    "leaderWeight": 1,
+    "choice": "Hold",
+    "old": [
+      {
+        "label": "Hold",
+        "score": 0
+      },
+      {
+        "label": "j",
+        "score": -4.176402951960888
+      },
+      {
+        "label": "v",
+        "score": -4.176402951960888
+      }
+    ],
+    "new": [
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.3709677419354839,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.3064516129032258,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3225806451612903
+        }
+      },
+      {
+        "label": "v",
+        "score": -5.925073055053671,
+        "effects": {
+          "troopRelief": 20,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 95,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": -0.025513196480938416,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": 0.03900293255131965,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "j",
+        "score": -21.602805013816557,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.41818181818181815,
+              "shareDelta": 0.04721407624633428,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 75,
+              "beforeIncome": 5,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.2727272727272727,
+              "shareDelta": -0.033724340175953105,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 0,
+    "violet": 115,
+    "jade": 115,
+    "leaderWeight": 0,
+    "choice": "Hold",
+    "old": [
+      {
+        "label": "Hold",
+        "score": 0
+      },
+      {
+        "label": "j",
+        "score": -4.176402951960888
+      },
+      {
+        "label": "v",
+        "score": -4.176402951960888
+      }
+    ],
+    "new": [
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3484848484848485,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3484848484848485,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.30303030303030304
+        }
+      },
+      {
+        "label": "j",
+        "score": -12.889603982888723,
+        "effects": {
+          "troopRelief": 10,
+          "incomeRelief": 0.5,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3898305084745763,
+              "shareDelta": 0.04134565998972778,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3220338983050847,
+              "shareDelta": -0.026450950179763788,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.288135593220339
+        }
+      },
+      {
+        "label": "v",
+        "score": -12.889603982888723,
+        "effects": {
+          "troopRelief": 10,
+          "incomeRelief": 0.5,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3220338983050847,
+              "shareDelta": -0.026450950179763788,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3898305084745763,
+              "shareDelta": 0.04134565998972778,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.288135593220339
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 0,
+    "violet": 115,
+    "jade": 115,
+    "leaderWeight": 0.35,
+    "choice": "Hold",
+    "old": [
+      {
+        "label": "Hold",
+        "score": 0
+      },
+      {
+        "label": "j",
+        "score": -4.176402951960888
+      },
+      {
+        "label": "v",
+        "score": -4.176402951960888
+      }
+    ],
+    "new": [
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3484848484848485,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3484848484848485,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.30303030303030304
+        }
+      },
+      {
+        "label": "j",
+        "score": -15.939224343713466,
+        "effects": {
+          "troopRelief": 6.5,
+          "incomeRelief": 0.3249999999999993,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3898305084745763,
+              "shareDelta": 0.04134565998972778,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3220338983050847,
+              "shareDelta": -0.026450950179763788,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.288135593220339
+        }
+      },
+      {
+        "label": "v",
+        "score": -15.939224343713466,
+        "effects": {
+          "troopRelief": 6.5,
+          "incomeRelief": 0.3249999999999993,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3220338983050847,
+              "shareDelta": -0.026450950179763788,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3898305084745763,
+              "shareDelta": 0.04134565998972778,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.288135593220339
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 0,
+    "violet": 115,
+    "jade": 115,
+    "leaderWeight": 0.7,
+    "choice": "Hold",
+    "old": [
+      {
+        "label": "Hold",
+        "score": 0
+      },
+      {
+        "label": "j",
+        "score": -4.176402951960888
+      },
+      {
+        "label": "v",
+        "score": -4.176402951960888
+      }
+    ],
+    "new": [
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3484848484848485,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3484848484848485,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.30303030303030304
+        }
+      },
+      {
+        "label": "j",
+        "score": -18.988844704538206,
+        "effects": {
+          "troopRelief": 3,
+          "incomeRelief": 0.15000000000000036,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3898305084745763,
+              "shareDelta": 0.04134565998972778,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3220338983050847,
+              "shareDelta": -0.026450950179763788,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.288135593220339
+        }
+      },
+      {
+        "label": "v",
+        "score": -18.988844704538206,
+        "effects": {
+          "troopRelief": 3,
+          "incomeRelief": 0.15000000000000036,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3220338983050847,
+              "shareDelta": -0.026450950179763788,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3898305084745763,
+              "shareDelta": 0.04134565998972778,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.288135593220339
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 0,
+    "violet": 115,
+    "jade": 115,
+    "leaderWeight": 1,
+    "choice": "Hold",
+    "old": [
+      {
+        "label": "Hold",
+        "score": 0
+      },
+      {
+        "label": "j",
+        "score": -4.176402951960888
+      },
+      {
+        "label": "v",
+        "score": -4.176402951960888
+      }
+    ],
+    "new": [
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3484848484848485,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3484848484848485,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.30303030303030304
+        }
+      },
+      {
+        "label": "j",
+        "score": -21.602805013816557,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3898305084745763,
+              "shareDelta": 0.04134565998972778,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3220338983050847,
+              "shareDelta": -0.026450950179763788,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.288135593220339
+        }
+      },
+      {
+        "label": "v",
+        "score": -21.602805013816557,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 5,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3220338983050847,
+              "shareDelta": -0.026450950179763788,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 5,
+              "afterIncome": 5,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3898305084745763,
+              "shareDelta": 0.04134565998972778,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.288135593220339
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 4,
+    "violet": 95,
+    "jade": 115,
+    "leaderWeight": 0,
+    "choice": "j",
+    "old": [
+      {
+        "label": "j",
+        "score": 15.398424971363115
+      },
+      {
+        "label": "v",
+        "score": 15.398424971363115
+      },
+      {
+        "label": "Hold",
+        "score": 0
+      }
+    ],
+    "new": [
+      {
+        "label": "j",
+        "score": 4.453980526918672,
+        "effects": {
+          "troopRelief": 10,
+          "incomeRelief": 2.5,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 95,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": 0.03900293255131965,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": -0.025513196480938416,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "v",
+        "score": 4.453980526918672,
+        "effects": {
+          "troopRelief": 10,
+          "incomeRelief": 2.5,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 75,
+              "beforeIncome": 9,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.2727272727272727,
+              "shareDelta": -0.033724340175953105,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.41818181818181815,
+              "shareDelta": 0.04721407624633428,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.3064516129032258,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.3709677419354839,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3225806451612903
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 4,
+    "violet": 95,
+    "jade": 115,
+    "leaderWeight": 0.35,
+    "choice": "j",
+    "old": [
+      {
+        "label": "j",
+        "score": 15.398424971363115
+      },
+      {
+        "label": "v",
+        "score": 15.398424971363115
+      },
+      {
+        "label": "Hold",
+        "score": 0
+      }
+    ],
+    "new": [
+      {
+        "label": "j",
+        "score": 5.134536082474229,
+        "effects": {
+          "troopRelief": 13.5,
+          "incomeRelief": 1.625,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 95,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": 0.03900293255131965,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": -0.025513196480938416,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "v",
+        "score": 0.6234249713631167,
+        "effects": {
+          "troopRelief": 6.5,
+          "incomeRelief": 1.625,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 75,
+              "beforeIncome": 9,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.2727272727272727,
+              "shareDelta": -0.033724340175953105,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.41818181818181815,
+              "shareDelta": 0.04721407624633428,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.3064516129032258,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.3709677419354839,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3225806451612903
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 4,
+    "violet": 95,
+    "jade": 115,
+    "leaderWeight": 0.7,
+    "choice": "j",
+    "old": [
+      {
+        "label": "j",
+        "score": 15.398424971363115
+      },
+      {
+        "label": "v",
+        "score": 15.398424971363115
+      },
+      {
+        "label": "Hold",
+        "score": 0
+      }
+    ],
+    "new": [
+      {
+        "label": "j",
+        "score": 5.815091638029783,
+        "effects": {
+          "troopRelief": 17,
+          "incomeRelief": 0.75,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 95,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": 0.03900293255131965,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": -0.025513196480938416,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.3064516129032258,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.3709677419354839,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3225806451612903
+        }
+      },
+      {
+        "label": "v",
+        "score": -4.834666697665356,
+        "effects": {
+          "troopRelief": 3,
+          "incomeRelief": 0.75,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 75,
+              "beforeIncome": 9,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.2727272727272727,
+              "shareDelta": -0.033724340175953105,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.41818181818181815,
+              "shareDelta": 0.04721407624633428,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 4,
+    "violet": 95,
+    "jade": 115,
+    "leaderWeight": 1,
+    "choice": "j",
+    "old": [
+      {
+        "label": "j",
+        "score": 15.398424971363115
+      },
+      {
+        "label": "v",
+        "score": 15.398424971363115
+      },
+      {
+        "label": "Hold",
+        "score": 0
+      }
+    ],
+    "new": [
+      {
+        "label": "j",
+        "score": 6.3984249713631165,
+        "effects": {
+          "troopRelief": 20,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 95,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": 0.03900293255131965,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": -0.025513196480938416,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.3064516129032258,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.3709677419354839,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3225806451612903
+        }
+      },
+      {
+        "label": "v",
+        "score": -9.784207075672228,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 75,
+              "beforeIncome": 9,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.2727272727272727,
+              "shareDelta": -0.033724340175953105,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.41818181818181815,
+              "shareDelta": 0.04721407624633428,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 4,
+    "violet": 115,
+    "jade": 95,
+    "leaderWeight": 0,
+    "choice": "j",
+    "old": [
+      {
+        "label": "j",
+        "score": 15.398424971363115
+      },
+      {
+        "label": "v",
+        "score": 15.398424971363115
+      },
+      {
+        "label": "Hold",
+        "score": 0
+      }
+    ],
+    "new": [
+      {
+        "label": "j",
+        "score": 4.453980526918672,
+        "effects": {
+          "troopRelief": 10,
+          "incomeRelief": 2.5,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.41818181818181815,
+              "shareDelta": 0.04721407624633428,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 75,
+              "beforeIncome": 9,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.2727272727272727,
+              "shareDelta": -0.033724340175953105,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "v",
+        "score": 4.453980526918672,
+        "effects": {
+          "troopRelief": 10,
+          "incomeRelief": 2.5,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 95,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": -0.025513196480938416,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": 0.03900293255131965,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.3709677419354839,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.3064516129032258,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3225806451612903
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 4,
+    "violet": 115,
+    "jade": 95,
+    "leaderWeight": 0.35,
+    "choice": "v",
+    "old": [
+      {
+        "label": "j",
+        "score": 15.398424971363115
+      },
+      {
+        "label": "v",
+        "score": 15.398424971363115
+      },
+      {
+        "label": "Hold",
+        "score": 0
+      }
+    ],
+    "new": [
+      {
+        "label": "v",
+        "score": 5.134536082474229,
+        "effects": {
+          "troopRelief": 13.5,
+          "incomeRelief": 1.625,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 95,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": -0.025513196480938416,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": 0.03900293255131965,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "j",
+        "score": 0.6234249713631167,
+        "effects": {
+          "troopRelief": 6.5,
+          "incomeRelief": 1.625,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.41818181818181815,
+              "shareDelta": 0.04721407624633428,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 75,
+              "beforeIncome": 9,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.2727272727272727,
+              "shareDelta": -0.033724340175953105,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.3709677419354839,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.3064516129032258,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3225806451612903
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 4,
+    "violet": 115,
+    "jade": 95,
+    "leaderWeight": 0.7,
+    "choice": "v",
+    "old": [
+      {
+        "label": "j",
+        "score": 15.398424971363115
+      },
+      {
+        "label": "v",
+        "score": 15.398424971363115
+      },
+      {
+        "label": "Hold",
+        "score": 0
+      }
+    ],
+    "new": [
+      {
+        "label": "v",
+        "score": 5.815091638029783,
+        "effects": {
+          "troopRelief": 17,
+          "incomeRelief": 0.75,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 95,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": -0.025513196480938416,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": 0.03900293255131965,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.3709677419354839,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.3064516129032258,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3225806451612903
+        }
+      },
+      {
+        "label": "j",
+        "score": -4.834666697665356,
+        "effects": {
+          "troopRelief": 3,
+          "incomeRelief": 0.75,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.41818181818181815,
+              "shareDelta": 0.04721407624633428,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 75,
+              "beforeIncome": 9,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.2727272727272727,
+              "shareDelta": -0.033724340175953105,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 4,
+    "violet": 115,
+    "jade": 95,
+    "leaderWeight": 1,
+    "choice": "v",
+    "old": [
+      {
+        "label": "j",
+        "score": 15.398424971363115
+      },
+      {
+        "label": "v",
+        "score": 15.398424971363115
+      },
+      {
+        "label": "Hold",
+        "score": 0
+      }
+    ],
+    "new": [
+      {
+        "label": "v",
+        "score": 6.3984249713631165,
+        "effects": {
+          "troopRelief": 20,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 95,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": -0.025513196480938416,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": 0.03900293255131965,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.3709677419354839,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.3064516129032258,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3225806451612903
+        }
+      },
+      {
+        "label": "j",
+        "score": -9.784207075672228,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.41818181818181815,
+              "shareDelta": 0.04721407624633428,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 75,
+              "beforeIncome": 9,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.2727272727272727,
+              "shareDelta": -0.033724340175953105,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 4,
+    "violet": 115,
+    "jade": 115,
+    "leaderWeight": 0,
+    "choice": "j",
+    "old": [
+      {
+        "label": "j",
+        "score": 15.398424971363115
+      },
+      {
+        "label": "v",
+        "score": 15.398424971363115
+      },
+      {
+        "label": "Hold",
+        "score": 0
+      }
+    ],
+    "new": [
+      {
+        "label": "j",
+        "score": 4.453980526918672,
+        "effects": {
+          "troopRelief": 10,
+          "incomeRelief": 2.5,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3898305084745763,
+              "shareDelta": 0.04134565998972778,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3220338983050847,
+              "shareDelta": -0.026450950179763788,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.288135593220339
+        }
+      },
+      {
+        "label": "v",
+        "score": 4.453980526918672,
+        "effects": {
+          "troopRelief": 10,
+          "incomeRelief": 2.5,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3220338983050847,
+              "shareDelta": -0.026450950179763788,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3898305084745763,
+              "shareDelta": 0.04134565998972778,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.288135593220339
+        }
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3484848484848485,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3484848484848485,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.30303030303030304
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 4,
+    "violet": 115,
+    "jade": 115,
+    "leaderWeight": 0.35,
+    "choice": "j",
+    "old": [
+      {
+        "label": "j",
+        "score": 15.398424971363115
+      },
+      {
+        "label": "v",
+        "score": 15.398424971363115
+      },
+      {
+        "label": "Hold",
+        "score": 0
+      }
+    ],
+    "new": [
+      {
+        "label": "j",
+        "score": 0.6234249713631167,
+        "effects": {
+          "troopRelief": 6.5,
+          "incomeRelief": 1.625,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3898305084745763,
+              "shareDelta": 0.04134565998972778,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3220338983050847,
+              "shareDelta": -0.026450950179763788,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.288135593220339
+        }
+      },
+      {
+        "label": "v",
+        "score": 0.6234249713631167,
+        "effects": {
+          "troopRelief": 6.5,
+          "incomeRelief": 1.625,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3220338983050847,
+              "shareDelta": -0.026450950179763788,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3898305084745763,
+              "shareDelta": 0.04134565998972778,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.288135593220339
+        }
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3484848484848485,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3484848484848485,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.30303030303030304
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 4,
+    "violet": 115,
+    "jade": 115,
+    "leaderWeight": 0.7,
+    "choice": "Hold",
+    "old": [
+      {
+        "label": "j",
+        "score": 15.398424971363115
+      },
+      {
+        "label": "v",
+        "score": 15.398424971363115
+      },
+      {
+        "label": "Hold",
+        "score": 0
+      }
+    ],
+    "new": [
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3484848484848485,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3484848484848485,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.30303030303030304
+        }
+      },
+      {
+        "label": "j",
+        "score": -4.834666697665356,
+        "effects": {
+          "troopRelief": 3,
+          "incomeRelief": 0.75,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3898305084745763,
+              "shareDelta": 0.04134565998972778,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3220338983050847,
+              "shareDelta": -0.026450950179763788,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.288135593220339
+        }
+      },
+      {
+        "label": "v",
+        "score": -4.834666697665356,
+        "effects": {
+          "troopRelief": 3,
+          "incomeRelief": 0.75,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3220338983050847,
+              "shareDelta": -0.026450950179763788,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3898305084745763,
+              "shareDelta": 0.04134565998972778,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.288135593220339
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 4,
+    "violet": 115,
+    "jade": 115,
+    "leaderWeight": 1,
+    "choice": "Hold",
+    "old": [
+      {
+        "label": "j",
+        "score": 15.398424971363115
+      },
+      {
+        "label": "v",
+        "score": 15.398424971363115
+      },
+      {
+        "label": "Hold",
+        "score": 0
+      }
+    ],
+    "new": [
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3484848484848485,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3484848484848485,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.30303030303030304
+        }
+      },
+      {
+        "label": "j",
+        "score": -9.784207075672228,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3898305084745763,
+              "shareDelta": 0.04134565998972778,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3220338983050847,
+              "shareDelta": -0.026450950179763788,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.288135593220339
+        }
+      },
+      {
+        "label": "v",
+        "score": -9.784207075672228,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 9,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3220338983050847,
+              "shareDelta": -0.026450950179763788,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 9,
+              "afterIncome": 9,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3898305084745763,
+              "shareDelta": 0.04134565998972778,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.288135593220339
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 12,
+    "violet": 95,
+    "jade": 115,
+    "leaderWeight": 0,
+    "choice": "j",
+    "old": [
+      {
+        "label": "j",
+        "score": 55.450712553062466
+      },
+      {
+        "label": "v",
+        "score": 55.450712553062466
+      },
+      {
+        "label": "Hold",
+        "score": 0
+      }
+    ],
+    "new": [
+      {
+        "label": "j",
+        "score": 34.127183141297756,
+        "effects": {
+          "troopRelief": 10,
+          "incomeRelief": 6.5,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 95,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": 0.03900293255131965,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": -0.025513196480938416,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "v",
+        "score": 34.127183141297756,
+        "effects": {
+          "troopRelief": 10,
+          "incomeRelief": 6.5,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 75,
+              "beforeIncome": 17,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.2727272727272727,
+              "shareDelta": -0.033724340175953105,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.41818181818181815,
+              "shareDelta": 0.04721407624633428,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.3064516129032258,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.3709677419354839,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3225806451612903
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 12,
+    "violet": 95,
+    "jade": 115,
+    "leaderWeight": 0.35,
+    "choice": "j",
+    "old": [
+      {
+        "label": "j",
+        "score": 55.450712553062466
+      },
+      {
+        "label": "v",
+        "score": 55.450712553062466
+      },
+      {
+        "label": "Hold",
+        "score": 0
+      }
+    ],
+    "new": [
+      {
+        "label": "j",
+        "score": 31.687477258944824,
+        "effects": {
+          "troopRelief": 13.5,
+          "incomeRelief": 4.225000000000001,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 95,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": 0.03900293255131965,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": -0.025513196480938416,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "v",
+        "score": 26.66394784718012,
+        "effects": {
+          "troopRelief": 6.5,
+          "incomeRelief": 4.225000000000001,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 75,
+              "beforeIncome": 17,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.2727272727272727,
+              "shareDelta": -0.033724340175953105,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.41818181818181815,
+              "shareDelta": 0.04721407624633428,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.3064516129032258,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.3709677419354839,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3225806451612903
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 12,
+    "violet": 95,
+    "jade": 115,
+    "leaderWeight": 0.7,
+    "choice": "j",
+    "old": [
+      {
+        "label": "j",
+        "score": 55.450712553062466
+      },
+      {
+        "label": "v",
+        "score": 55.450712553062466
+      },
+      {
+        "label": "Hold",
+        "score": 0
+      }
+    ],
+    "new": [
+      {
+        "label": "j",
+        "score": 29.247771376591878,
+        "effects": {
+          "troopRelief": 17,
+          "incomeRelief": 1.950000000000001,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 95,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": 0.03900293255131965,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": -0.025513196480938416,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "v",
+        "score": 19.200712553062466,
+        "effects": {
+          "troopRelief": 3,
+          "incomeRelief": 1.950000000000001,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 75,
+              "beforeIncome": 17,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.2727272727272727,
+              "shareDelta": -0.033724340175953105,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.41818181818181815,
+              "shareDelta": 0.04721407624633428,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.3064516129032258,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.3709677419354839,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3225806451612903
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 12,
+    "violet": 95,
+    "jade": 115,
+    "leaderWeight": 1,
+    "choice": "j",
+    "old": [
+      {
+        "label": "j",
+        "score": 55.450712553062466
+      },
+      {
+        "label": "v",
+        "score": 55.450712553062466
+      },
+      {
+        "label": "Hold",
+        "score": 0
+      }
+    ],
+    "new": [
+      {
+        "label": "j",
+        "score": 27.15659490600364,
+        "effects": {
+          "troopRelief": 20,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 95,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": 0.03900293255131965,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": -0.025513196480938416,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "v",
+        "score": 12.803653729533055,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 75,
+              "beforeIncome": 17,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.2727272727272727,
+              "shareDelta": -0.033724340175953105,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.41818181818181815,
+              "shareDelta": 0.04721407624633428,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.3064516129032258,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.3709677419354839,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3225806451612903
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 12,
+    "violet": 115,
+    "jade": 95,
+    "leaderWeight": 0,
+    "choice": "j",
+    "old": [
+      {
+        "label": "j",
+        "score": 55.450712553062466
+      },
+      {
+        "label": "v",
+        "score": 55.450712553062466
+      },
+      {
+        "label": "Hold",
+        "score": 0
+      }
+    ],
+    "new": [
+      {
+        "label": "j",
+        "score": 34.127183141297756,
+        "effects": {
+          "troopRelief": 10,
+          "incomeRelief": 6.5,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.41818181818181815,
+              "shareDelta": 0.04721407624633428,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 75,
+              "beforeIncome": 17,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.2727272727272727,
+              "shareDelta": -0.033724340175953105,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "v",
+        "score": 34.127183141297756,
+        "effects": {
+          "troopRelief": 10,
+          "incomeRelief": 6.5,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 95,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": -0.025513196480938416,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": 0.03900293255131965,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.3709677419354839,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.3064516129032258,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3225806451612903
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 12,
+    "violet": 115,
+    "jade": 95,
+    "leaderWeight": 0.35,
+    "choice": "v",
+    "old": [
+      {
+        "label": "j",
+        "score": 55.450712553062466
+      },
+      {
+        "label": "v",
+        "score": 55.450712553062466
+      },
+      {
+        "label": "Hold",
+        "score": 0
+      }
+    ],
+    "new": [
+      {
+        "label": "v",
+        "score": 31.687477258944824,
+        "effects": {
+          "troopRelief": 13.5,
+          "incomeRelief": 4.225000000000001,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 95,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": -0.025513196480938416,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": 0.03900293255131965,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "j",
+        "score": 26.66394784718012,
+        "effects": {
+          "troopRelief": 6.5,
+          "incomeRelief": 4.225000000000001,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.41818181818181815,
+              "shareDelta": 0.04721407624633428,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 75,
+              "beforeIncome": 17,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.2727272727272727,
+              "shareDelta": -0.033724340175953105,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.3709677419354839,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.3064516129032258,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3225806451612903
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 12,
+    "violet": 115,
+    "jade": 95,
+    "leaderWeight": 0.7,
+    "choice": "v",
+    "old": [
+      {
+        "label": "j",
+        "score": 55.450712553062466
+      },
+      {
+        "label": "v",
+        "score": 55.450712553062466
+      },
+      {
+        "label": "Hold",
+        "score": 0
+      }
+    ],
+    "new": [
+      {
+        "label": "v",
+        "score": 29.247771376591878,
+        "effects": {
+          "troopRelief": 17,
+          "incomeRelief": 1.950000000000001,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 95,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": -0.025513196480938416,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": 0.03900293255131965,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "j",
+        "score": 19.200712553062466,
+        "effects": {
+          "troopRelief": 3,
+          "incomeRelief": 1.950000000000001,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.41818181818181815,
+              "shareDelta": 0.04721407624633428,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 75,
+              "beforeIncome": 17,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.2727272727272727,
+              "shareDelta": -0.033724340175953105,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.3709677419354839,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.3064516129032258,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3225806451612903
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 12,
+    "violet": 115,
+    "jade": 95,
+    "leaderWeight": 1,
+    "choice": "v",
+    "old": [
+      {
+        "label": "j",
+        "score": 55.450712553062466
+      },
+      {
+        "label": "v",
+        "score": 55.450712553062466
+      },
+      {
+        "label": "Hold",
+        "score": 0
+      }
+    ],
+    "new": [
+      {
+        "label": "v",
+        "score": 27.15659490600364,
+        "effects": {
+          "troopRelief": 20,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 95,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": -0.025513196480938416,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.34545454545454546,
+              "shareDelta": 0.03900293255131965,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "j",
+        "score": 12.803653729533055,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.41818181818181815,
+              "shareDelta": 0.04721407624633428,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 75,
+              "beforeIncome": 17,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.2727272727272727,
+              "shareDelta": -0.033724340175953105,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3090909090909091
+        }
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3709677419354839,
+              "shareAfter": 0.3709677419354839,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 95,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3064516129032258,
+              "shareAfter": 0.3064516129032258,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.3225806451612903,
+          "ownShareAfter": 0.3225806451612903
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 12,
+    "violet": 115,
+    "jade": 115,
+    "leaderWeight": 0,
+    "choice": "j",
+    "old": [
+      {
+        "label": "j",
+        "score": 55.450712553062466
+      },
+      {
+        "label": "v",
+        "score": 55.450712553062466
+      },
+      {
+        "label": "Hold",
+        "score": 0
+      }
+    ],
+    "new": [
+      {
+        "label": "j",
+        "score": 34.127183141297756,
+        "effects": {
+          "troopRelief": 10,
+          "incomeRelief": 6.5,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3898305084745763,
+              "shareDelta": 0.04134565998972778,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3220338983050847,
+              "shareDelta": -0.026450950179763788,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.288135593220339
+        }
+      },
+      {
+        "label": "v",
+        "score": 34.127183141297756,
+        "effects": {
+          "troopRelief": 10,
+          "incomeRelief": 6.5,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3220338983050847,
+              "shareDelta": -0.026450950179763788,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3898305084745763,
+              "shareDelta": 0.04134565998972778,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.288135593220339
+        }
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3484848484848485,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3484848484848485,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.30303030303030304
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 12,
+    "violet": 115,
+    "jade": 115,
+    "leaderWeight": 0.35,
+    "choice": "j",
+    "old": [
+      {
+        "label": "j",
+        "score": 55.450712553062466
+      },
+      {
+        "label": "v",
+        "score": 55.450712553062466
+      },
+      {
+        "label": "Hold",
+        "score": 0
+      }
+    ],
+    "new": [
+      {
+        "label": "j",
+        "score": 26.66394784718012,
+        "effects": {
+          "troopRelief": 6.5,
+          "incomeRelief": 4.225000000000001,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3898305084745763,
+              "shareDelta": 0.04134565998972778,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3220338983050847,
+              "shareDelta": -0.026450950179763788,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.288135593220339
+        }
+      },
+      {
+        "label": "v",
+        "score": 26.66394784718012,
+        "effects": {
+          "troopRelief": 6.5,
+          "incomeRelief": 4.225000000000001,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3220338983050847,
+              "shareDelta": -0.026450950179763788,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3898305084745763,
+              "shareDelta": 0.04134565998972778,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.288135593220339
+        }
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0.35,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3484848484848485,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3484848484848485,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.30303030303030304
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 12,
+    "violet": 115,
+    "jade": 115,
+    "leaderWeight": 0.7,
+    "choice": "j",
+    "old": [
+      {
+        "label": "j",
+        "score": 55.450712553062466
+      },
+      {
+        "label": "v",
+        "score": 55.450712553062466
+      },
+      {
+        "label": "Hold",
+        "score": 0
+      }
+    ],
+    "new": [
+      {
+        "label": "j",
+        "score": 19.200712553062466,
+        "effects": {
+          "troopRelief": 3,
+          "incomeRelief": 1.950000000000001,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3898305084745763,
+              "shareDelta": 0.04134565998972778,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3220338983050847,
+              "shareDelta": -0.026450950179763788,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.288135593220339
+        }
+      },
+      {
+        "label": "v",
+        "score": 19.200712553062466,
+        "effects": {
+          "troopRelief": 3,
+          "incomeRelief": 1.950000000000001,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3220338983050847,
+              "shareDelta": -0.026450950179763788,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3898305084745763,
+              "shareDelta": 0.04134565998972778,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.288135593220339
+        }
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 0.7,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3484848484848485,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3484848484848485,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.30303030303030304
+        }
+      }
+    ]
+  },
+  {
+    "bonus": 12,
+    "violet": 115,
+    "jade": 115,
+    "leaderWeight": 1,
+    "choice": "j",
+    "old": [
+      {
+        "label": "j",
+        "score": 55.450712553062466
+      },
+      {
+        "label": "v",
+        "score": 55.450712553062466
+      },
+      {
+        "label": "Hold",
+        "score": 0
+      }
+    ],
+    "new": [
+      {
+        "label": "j",
+        "score": 12.803653729533055,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3898305084745763,
+              "shareDelta": 0.04134565998972778,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3220338983050847,
+              "shareDelta": -0.026450950179763788,
+              "untouched": false
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.288135593220339
+        }
+      },
+      {
+        "label": "v",
+        "score": 12.803653729533055,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 95,
+              "beforeIncome": 17,
+              "afterIncome": 4,
+              "territoryDelta": -1,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3220338983050847,
+              "shareDelta": -0.026450950179763788,
+              "untouched": false
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3898305084745763,
+              "shareDelta": 0.04134565998972778,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.288135593220339
+        }
+      },
+      {
+        "label": "Hold",
+        "score": 0,
+        "effects": {
+          "troopRelief": 0,
+          "incomeRelief": 0,
+          "leaderWeight": 1,
+          "leaderBefore": 115,
+          "leaderAfter": 115,
+          "rivals": [
+            {
+              "id": 1,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3484848484848485,
+              "shareDelta": 0,
+              "untouched": true
+            },
+            {
+              "id": 2,
+              "beforeTroops": 115,
+              "afterTroops": 115,
+              "beforeIncome": 17,
+              "afterIncome": 17,
+              "territoryDelta": 0,
+              "shareBefore": 0.3484848484848485,
+              "shareAfter": 0.3484848484848485,
+              "shareDelta": 0,
+              "untouched": true
+            }
+          ],
+          "ownShareBefore": 0.30303030303030304,
+          "ownShareAfter": 0.30303030303030304
+        }
+      }
+    ]
+  }
+]

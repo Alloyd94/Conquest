@@ -41,7 +41,7 @@ export function matchReport(map,session){
  case 'elimination':p.cardsInherited+=e.inherited;break;
  case 'advance':p.advanced+=e.value;break;
  }}
- const report={version:VERSION,id:session.id,mapId:map.id,mapName:map.name,createdAt:session.createdAt,savedAt:session.savedAt,round:s.round,phase:s.phase,winner:s.winner,first:s.first,cards:s.cards,factions,events:s.events,chronicles:chronicles(map,s),elapsedMs:Number.isFinite(s.activeMs)?s.activeMs:null};
+ const report={version:VERSION,id:session.id,mapId:map.id,mapName:map.name,createdAt:session.createdAt,savedAt:session.savedAt,round:s.round,phase:s.phase,winner:s.winner,first:s.first,cards:s.cards,aiMode:s.aiMode??"legacy",factions,events:s.events,chronicles:chronicles(map,s),elapsedMs:Number.isFinite(s.activeMs)?s.activeMs:null};
  report.honors=campaignHonors(report);return report;
 }
 export function listHistory(store){const history=read(store,'history',[]);if(!Array.isArray(history))throw Error('Invalid history');return history;}
@@ -53,7 +53,7 @@ export function archiveMatch(store,map,session){
  write(store,'history',next);return report;
 }
 export function reportText(report){
- return ['CONQUEST — '+report.mapName,'Round: '+report.round,'Result: '+(report.winner===null?'In progress':report.factions[report.winner].name+' wins'),'First player: '+report.factions[report.first].name,'Cards: '+(report.cards?'Enabled':'Disabled'),'',
+ return ['CONQUEST — '+report.mapName,'Round: '+report.round,'Result: '+(report.winner===null?'In progress':report.factions[report.winner].name+' wins'),'First player: '+report.factions[report.first].name,'Cards: '+(report.cards?'Enabled':'Disabled'),'AI strategy: '+(report.aiMode??'legacy'),'',
  ...report.factions.flatMap(p=>[p.name+' ('+personalityLabel(p)+'): '+p.territories+' territories, '+p.troops+' troops',
  '  Conquests: '+p.conquests+' | Territories lost: '+p.lost+' | Casualties: '+p.casualties+' | Battle rolls: '+p.battleRolls,
  '  Regular reinforcements: '+p.regularIncome+' | Card reinforcements: '+p.cardIncome+' | Sets exchanged: '+p.exchanges,

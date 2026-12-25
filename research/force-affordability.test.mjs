@@ -1,0 +1,17 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {forceBudget,compareAffordable,affordabilityContext} from './force-affordability.mjs';import {affordabilityTrial,alternatives} from './affordability-fixture.mjs';import {compareDecisions} from './comparative-judgment.mjs';
+const free=affordabilityTrial(),busy=affordabilityTrial({committed:true}),isolated=affordabilityTrial({isolated:true});
+const run=(f,p)=>compareAffordable(f.ctx,alternatives(f,p));
+test('mobile troops conserve committed and expendable counts',()=>{for(const f of [free,busy,isolated]){const b=forceBudget(f.ctx);for(const c of b.components){assert.equal(c.mobile,c.committed+c.expendable);assert.equal(c.required,c.committed+c.shortfall);assert.equal(c.netReserve,Math.max(0,c.expendable-c.shortfall));}}});
+test('same total troops and income in paired obligations fixture',()=>assert.deepEqual(free.ctx.baseline.factions,busy.ctx.baseline.factions));
+test('same observed combat and income effects',()=>assert.deepEqual(free.recover.factions,busy.recover.factions));
+test('remote defensive commitments reduce reserve',()=>{assert.equal(forceBudget(free.ctx).netReserve,178);assert.equal(forceBudget(busy.ctx).netReserve,29);});
+test('disconnected reserve does not discount local casualty price',()=>{const b=forceBudget(isolated.ctx),c=affordabilityContext(isolated.ctx,b,'base');assert.equal(c.affordability.reserve,28);assert.ok(b.netReserve>c.affordability.reserve);});
+test('old model ranks identical circumstances identically',()=>assert.equal(compareDecisions(free.ctx,alternatives(free,.6)).ranking[1].score,compareDecisions(busy.ctx,alternatives(busy,.6)).ranking[1].score));
+test('same odds can justify different decision after accounting for obligations',()=>{assert.equal(run(free,.6).ranking[0].label,'Risky raid');assert.equal(run(busy,.6).ranking[0].label,'Hold');});
+test('committed faction can still attack at favorable odds',()=>assert.equal(run(busy,.8).ranking[0].label,'Risky raid'));
+test('surplus does not force poor raid',()=>assert.equal(run(free,.05).ranking[0].label,'Hold'));
+test('missing or enemy source rejected',()=>{for(const source of [null,'x']){const d=alternatives(free,.6);d[1].source=source;assert.throws(()=>compareAffordable(free.ctx,d),/source/);}});
+test('incomplete weights rejected',()=>{const d=alternatives(free,.6);d[1].rows[0].weight=.1;assert.throws(()=>compareAffordable(free.ctx,d),/complete/);});
+test('read only assessment',()=>{const before=JSON.stringify(free);run(free,.6);assert.equal(JSON.stringify(free),before);});
+test('mandatory garrisons excluded and deficit not negative reserve',()=>{const b=forceBudget(busy.ctx);assert.equal(b.mobile,189);assert.ok(b.components.every(c=>c.netReserve>=0));});

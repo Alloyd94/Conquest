@@ -1,0 +1,507 @@
+{
+  "rows": [
+    {
+      "army": 8,
+      "seed": 17,
+      "status": "executed",
+      "intent": {
+        "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+        "action": "attack-now",
+        "score": 17.57512254901958,
+        "winRate": 0,
+        "eliminationRate": 0
+      },
+      "captures": [
+        "a",
+        "b"
+      ],
+      "loss": 5,
+      "reason": "exhausted",
+      "forecastRolls": 4252,
+      "responseCalls": 44,
+      "responseHits": 244,
+      "ms": 129.966311
+    },
+    {
+      "army": 8,
+      "seed": 37,
+      "status": "executed",
+      "intent": {
+        "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+        "action": "attack-now",
+        "score": 16.780147058823523,
+        "winRate": 0,
+        "eliminationRate": 0
+      },
+      "captures": [
+        "a"
+      ],
+      "loss": 6,
+      "reason": "exhausted",
+      "forecastRolls": 3957,
+      "responseCalls": 49,
+      "responseHits": 239,
+      "ms": 107.99281400000004
+    },
+    {
+      "army": 8,
+      "seed": 57,
+      "status": "executed",
+      "intent": {
+        "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+        "action": "attack-now",
+        "score": 29.949999999999985,
+        "winRate": 0,
+        "eliminationRate": 0
+      },
+      "captures": [],
+      "loss": 7,
+      "reason": "exhausted",
+      "forecastRolls": 3644,
+      "responseCalls": 44,
+      "responseHits": 244,
+      "ms": 86.63429499999995
+    },
+    {
+      "army": 12,
+      "seed": 17,
+      "status": "executed",
+      "intent": {
+        "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+        "action": "attack-now",
+        "score": 31.748406862745096,
+        "winRate": 0,
+        "eliminationRate": 0
+      },
+      "captures": [
+        "a",
+        "b"
+      ],
+      "loss": 9,
+      "reason": "exhausted",
+      "forecastRolls": 5857,
+      "responseCalls": 51,
+      "responseHits": 237,
+      "ms": 109.40569599999998
+    },
+    {
+      "army": 12,
+      "seed": 37,
+      "status": "executed",
+      "intent": {
+        "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+        "action": "attack-now",
+        "score": 34.50747549019607,
+        "winRate": 0,
+        "eliminationRate": 0
+      },
+      "captures": [
+        "a",
+        "b",
+        "c"
+      ],
+      "loss": 8,
+      "reason": "exhausted",
+      "forecastRolls": 5497,
+      "responseCalls": 45,
+      "responseHits": 243,
+      "ms": 94.242928
+    },
+    {
+      "army": 12,
+      "seed": 57,
+      "status": "executed",
+      "intent": {
+        "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+        "action": "attack-now",
+        "score": 41.901470588235284,
+        "winRate": 0,
+        "eliminationRate": 0
+      },
+      "captures": [
+        "a"
+      ],
+      "loss": 10,
+      "reason": "exhausted",
+      "forecastRolls": 5324,
+      "responseCalls": 50,
+      "responseHits": 238,
+      "ms": 90.49263099999996
+    },
+    {
+      "army": 20,
+      "seed": 17,
+      "status": "executed",
+      "intent": {
+        "label": "[\"base\",\"a\",\"b\",\"c\"]",
+        "action": "attack-now",
+        "score": 55.0157531194296,
+        "winRate": 0,
+        "eliminationRate": 0
+      },
+      "captures": [
+        "a",
+        "b",
+        "c"
+      ],
+      "loss": 10,
+      "reason": "completed",
+      "forecastRolls": 9510,
+      "responseCalls": 51,
+      "responseHits": 237,
+      "ms": 116.16603400000008
+    },
+    {
+      "army": 20,
+      "seed": 37,
+      "status": "executed",
+      "intent": {
+        "label": "[\"base\",\"a\",\"b\",\"c\"]",
+        "action": "attack-now",
+        "score": 55.62967914438502,
+        "winRate": 0,
+        "eliminationRate": 0
+      },
+      "captures": [
+        "a",
+        "b",
+        "c"
+      ],
+      "loss": 6,
+      "reason": "completed",
+      "forecastRolls": 9671,
+      "responseCalls": 56,
+      "responseHits": 232,
+      "ms": 117.93594600000006
+    },
+    {
+      "army": 20,
+      "seed": 57,
+      "status": "executed",
+      "intent": {
+        "label": "[\"base\",\"a\",\"b\",\"c\"]",
+        "action": "attack-now",
+        "score": 64.80741978609626,
+        "winRate": 0,
+        "eliminationRate": 0
+      },
+      "captures": [
+        "a",
+        "b",
+        "c"
+      ],
+      "loss": 10,
+      "reason": "completed",
+      "forecastRolls": 9389,
+      "responseCalls": 46,
+      "responseHits": 242,
+      "ms": 99.93646899999999
+    },
+    {
+      "army": 40,
+      "seed": 17,
+      "status": "executed",
+      "intent": {
+        "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+        "action": "attack-now",
+        "score": 72.27954963235291,
+        "winRate": 0,
+        "eliminationRate": 0
+      },
+      "captures": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "y"
+      ],
+      "loss": 25,
+      "reason": "completed",
+      "forecastRolls": 11235,
+      "responseCalls": 62,
+      "responseHits": 226,
+      "ms": 139.54806699999995
+    },
+    {
+      "army": 40,
+      "seed": 37,
+      "status": "executed",
+      "intent": {
+        "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+        "action": "attack-now",
+        "score": 65.66687346813724,
+        "winRate": 0,
+        "eliminationRate": 0
+      },
+      "captures": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "y"
+      ],
+      "loss": 19,
+      "reason": "completed",
+      "forecastRolls": 11385,
+      "responseCalls": 61,
+      "responseHits": 227,
+      "ms": 142.69872400000008
+    },
+    {
+      "army": 40,
+      "seed": 57,
+      "status": "executed",
+      "intent": {
+        "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+        "action": "attack-now",
+        "score": 71.01363357843135,
+        "winRate": 0,
+        "eliminationRate": 0
+      },
+      "captures": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "y"
+      ],
+      "loss": 23,
+      "reason": "completed",
+      "forecastRolls": 10546,
+      "responseCalls": 52,
+      "responseHits": 236,
+      "ms": 120.72368499999993
+    },
+    {
+      "army": 300,
+      "seed": 17,
+      "status": "executed",
+      "intent": {
+        "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+        "action": "attack-now",
+        "score": 78.1214596949891,
+        "winRate": 0,
+        "eliminationRate": 0
+      },
+      "captures": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "y"
+      ],
+      "loss": 25,
+      "reason": "completed",
+      "forecastRolls": 11401,
+      "responseCalls": 62,
+      "responseHits": 226,
+      "ms": 161.47416199999998
+    },
+    {
+      "army": 300,
+      "seed": 37,
+      "status": "executed",
+      "intent": {
+        "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+        "action": "attack-now",
+        "score": 77.20571895424835,
+        "winRate": 0,
+        "eliminationRate": 0
+      },
+      "captures": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "y"
+      ],
+      "loss": 19,
+      "reason": "completed",
+      "forecastRolls": 11795,
+      "responseCalls": 61,
+      "responseHits": 227,
+      "ms": 134.42604400000005
+    },
+    {
+      "army": 300,
+      "seed": 57,
+      "status": "executed",
+      "intent": {
+        "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+        "action": "attack-now",
+        "score": 77.97238562091503,
+        "winRate": 0,
+        "eliminationRate": 0
+      },
+      "captures": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "y"
+      ],
+      "loss": 23,
+      "reason": "completed",
+      "forecastRolls": 10735,
+      "responseCalls": 52,
+      "responseHits": 236,
+      "ms": 111.13903400000004
+    },
+    {
+      "army": "multi",
+      "seed": 17,
+      "status": "executed",
+      "intent": {
+        "label": "[\"base\",\"j\"]",
+        "action": "attack-now",
+        "score": 6.203955469644906,
+        "winRate": 0,
+        "eliminationRate": 0
+      },
+      "captures": [
+        "j"
+      ],
+      "loss": 12,
+      "reason": "completed",
+      "forecastRolls": 35307,
+      "responseCalls": 150,
+      "responseHits": 426,
+      "ms": 512.838401
+    },
+    {
+      "army": "multi",
+      "seed": 37,
+      "status": "executed",
+      "intent": {
+        "label": "[\"base\",\"j\"]",
+        "action": "attack-now",
+        "score": 4.018517325315008,
+        "winRate": 0,
+        "eliminationRate": 0
+      },
+      "captures": [
+        "j"
+      ],
+      "loss": 8,
+      "reason": "completed",
+      "forecastRolls": 32344,
+      "responseCalls": 139,
+      "responseHits": 437,
+      "ms": 446.57645500000035
+    },
+    {
+      "army": "multi",
+      "seed": 57,
+      "status": "executed",
+      "intent": {
+        "label": "[\"base\",\"j\"]",
+        "action": "attack-now",
+        "score": 6.077452033218789,
+        "winRate": 0,
+        "eliminationRate": 0
+      },
+      "captures": [
+        "j"
+      ],
+      "loss": 26,
+      "reason": "completed",
+      "forecastRolls": 33346,
+      "responseCalls": 145,
+      "responseHits": 431,
+      "ms": 471.113883
+    }
+  ],
+  "diagnostic": {
+    "actor": 1,
+    "defensive": "a",
+    "rows": [
+      {
+        "mode": "hold",
+        "choice": null,
+        "score": 0,
+        "samples": 0
+      },
+      {
+        "mode": "focal",
+        "choice": {
+          "from": "a",
+          "to": "base",
+          "target": 0,
+          "bonus": 2,
+          "margin": -236,
+          "priority": -232
+        },
+        "samples": 32,
+        "score": -126.40546874999998,
+        "wins": 0,
+        "captures": 0,
+        "rolls": 772
+      },
+      {
+        "mode": "focal",
+        "choice": {
+          "from": "x",
+          "to": "base",
+          "target": 0,
+          "bonus": 2,
+          "margin": -230,
+          "priority": -226
+        },
+        "samples": 32,
+        "score": -161.156015625,
+        "wins": 0,
+        "captures": 0,
+        "rolls": 969
+      }
+    ],
+    "ranking": [
+      {
+        "mode": "hold",
+        "choice": null,
+        "score": 0,
+        "samples": 0
+      },
+      {
+        "mode": "focal",
+        "choice": {
+          "from": "a",
+          "to": "base",
+          "target": 0,
+          "bonus": 2,
+          "margin": -236,
+          "priority": -232
+        },
+        "samples": 32,
+        "score": -126.40546874999998,
+        "wins": 0,
+        "captures": 0,
+        "rolls": 772
+      },
+      {
+        "mode": "focal",
+        "choice": {
+          "from": "x",
+          "to": "base",
+          "target": 0,
+          "bonus": 2,
+          "margin": -230,
+          "priority": -226
+        },
+        "samples": 32,
+        "score": -161.156015625,
+        "wins": 0,
+        "captures": 0,
+        "rolls": 969
+      }
+    ],
+    "complete": true,
+    "rolls": 1741,
+    "preferred": {
+      "mode": "hold",
+      "choice": null,
+      "score": 0,
+      "samples": 0
+    },
+    "method": "bounded single-battle actor-perspective simulations; deterministic incentive policy, not intent probabilities"
+  }
+}

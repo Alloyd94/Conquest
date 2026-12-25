@@ -1,0 +1,5008 @@
+[
+  {
+    "size": 8,
+    "meanMs": 0.03705637000000039,
+    "p95Ms": 0.06193299999999624,
+    "hold": {
+      "label": "Hold",
+      "kind": "hold",
+      "evidence": "unchanged",
+      "player": 0,
+      "feasibility": null,
+      "factions": [
+        {
+          "id": 0,
+          "troopsLost": 0,
+          "territoryDelta": 0,
+          "incomeBefore": 6,
+          "incomeAfter": 6,
+          "incomeDelta": 0,
+          "regionsGained": [],
+          "regionsLost": []
+        },
+        {
+          "id": 1,
+          "troopsLost": 0,
+          "territoryDelta": 0,
+          "incomeBefore": 17,
+          "incomeAfter": 17,
+          "incomeDelta": 0,
+          "regionsGained": [],
+          "regionsLost": []
+        }
+      ],
+      "defense": {
+        "frontsBefore": 1,
+        "frontsAfter": 1,
+        "demandBefore": 12,
+        "demandAfter": 12,
+        "shortfallBefore": 0,
+        "shortfallAfter": 0,
+        "uniqueHostileBefore": 18,
+        "uniqueHostileAfter": 18,
+        "removedLaunchSites": [],
+        "addedLaunchSites": []
+      },
+      "access": {
+        "newTargets": [],
+        "lostTargets": [],
+        "launches": [
+          {
+            "id": "base",
+            "mobile": 39,
+            "targets": [
+              "a",
+              "x"
+            ]
+          }
+        ]
+      },
+      "remainingPressure": {
+        "adjacentHostileTroops": 18,
+        "defensiveShortfall": 0,
+        "opponentIncome": [
+          {
+            "id": 1,
+            "income": 17
+          }
+        ]
+      },
+      "terminalVictory": false,
+      "forecast": null
+    },
+    "raid": {
+      "label": "Raid",
+      "kind": "offensive",
+      "evidence": "observed",
+      "player": 0,
+      "feasibility": null,
+      "factions": [
+        {
+          "id": 0,
+          "troopsLost": 10,
+          "territoryDelta": 4,
+          "incomeBefore": 6,
+          "incomeAfter": 19,
+          "incomeDelta": 13,
+          "regionsGained": [
+            "r1",
+            "r2",
+            "r3",
+            "r4"
+          ],
+          "regionsLost": []
+        },
+        {
+          "id": 1,
+          "troopsLost": 14,
+          "territoryDelta": -4,
+          "incomeBefore": 17,
+          "incomeAfter": 4,
+          "incomeDelta": -13,
+          "regionsGained": [],
+          "regionsLost": [
+            "r1",
+            "r2",
+            "r3",
+            "r4"
+          ]
+        }
+      ],
+      "defense": {
+        "frontsBefore": 1,
+        "frontsAfter": 2,
+        "demandBefore": 12,
+        "demandAfter": 22,
+        "shortfallBefore": 0,
+        "shortfallAfter": 11,
+        "uniqueHostileBefore": 18,
+        "uniqueHostileAfter": 22,
+        "removedLaunchSites": [
+          "a"
+        ],
+        "addedLaunchSites": [
+          "y"
+        ]
+      },
+      "access": {
+        "newTargets": [
+          "y"
+        ],
+        "lostTargets": [
+          "a"
+        ],
+        "launches": [
+          {
+            "id": "base",
+            "mobile": 0,
+            "targets": [
+              "x"
+            ]
+          },
+          {
+            "id": "d",
+            "mobile": 25,
+            "targets": [
+              "y"
+            ]
+          }
+        ]
+      },
+      "remainingPressure": {
+        "adjacentHostileTroops": 22,
+        "defensiveShortfall": 11,
+        "opponentIncome": [
+          {
+            "id": 1,
+            "income": 4
+          }
+        ]
+      },
+      "terminalVictory": false,
+      "forecast": null
+    },
+    "recovery": {
+      "label": "Partial return",
+      "kind": "recovery",
+      "evidence": "observed",
+      "player": 0,
+      "feasibility": null,
+      "factions": [
+        {
+          "id": 0,
+          "troopsLost": 10,
+          "territoryDelta": 4,
+          "incomeBefore": 6,
+          "incomeAfter": 19,
+          "incomeDelta": 13,
+          "regionsGained": [
+            "r1",
+            "r2",
+            "r3",
+            "r4"
+          ],
+          "regionsLost": []
+        },
+        {
+          "id": 1,
+          "troopsLost": 14,
+          "territoryDelta": -4,
+          "incomeBefore": 17,
+          "incomeAfter": 4,
+          "incomeDelta": -13,
+          "regionsGained": [],
+          "regionsLost": [
+            "r1",
+            "r2",
+            "r3",
+            "r4"
+          ]
+        }
+      ],
+      "defense": {
+        "frontsBefore": 1,
+        "frontsAfter": 2,
+        "demandBefore": 12,
+        "demandAfter": 22,
+        "shortfallBefore": 0,
+        "shortfallAfter": 0,
+        "uniqueHostileBefore": 18,
+        "uniqueHostileAfter": 22,
+        "removedLaunchSites": [
+          "a"
+        ],
+        "addedLaunchSites": [
+          "y"
+        ]
+      },
+      "access": {
+        "newTargets": [
+          "y"
+        ],
+        "lostTargets": [
+          "a"
+        ],
+        "launches": [
+          {
+            "id": "base",
+            "mobile": 11,
+            "targets": [
+              "x"
+            ]
+          },
+          {
+            "id": "d",
+            "mobile": 14,
+            "targets": [
+              "y"
+            ]
+          }
+        ]
+      },
+      "remainingPressure": {
+        "adjacentHostileTroops": 22,
+        "defensiveShortfall": 0,
+        "opponentIncome": [
+          {
+            "id": 1,
+            "income": 4
+          }
+        ]
+      },
+      "terminalVictory": false,
+      "forecast": null
+    }
+  },
+  {
+    "size": 42,
+    "meanMs": 0.11393103000000032,
+    "p95Ms": 0.1570469999999915,
+    "hold": {
+      "label": "Hold",
+      "kind": "hold",
+      "evidence": "unchanged",
+      "player": 0,
+      "feasibility": null,
+      "factions": [
+        {
+          "id": 0,
+          "troopsLost": 0,
+          "territoryDelta": 0,
+          "incomeBefore": 15,
+          "incomeAfter": 15,
+          "incomeDelta": 0,
+          "regionsGained": [],
+          "regionsLost": []
+        },
+        {
+          "id": 1,
+          "troopsLost": 0,
+          "territoryDelta": 0,
+          "incomeBefore": 18,
+          "incomeAfter": 18,
+          "incomeDelta": 0,
+          "regionsGained": [],
+          "regionsLost": []
+        }
+      ],
+      "defense": {
+        "frontsBefore": 9,
+        "frontsAfter": 9,
+        "demandBefore": 20,
+        "demandAfter": 20,
+        "shortfallBefore": 0,
+        "shortfallAfter": 0,
+        "uniqueHostileBefore": 22,
+        "uniqueHostileAfter": 22,
+        "removedLaunchSites": [],
+        "addedLaunchSites": []
+      },
+      "access": {
+        "newTargets": [],
+        "lostTargets": [],
+        "launches": [
+          {
+            "id": "base",
+            "mobile": 39,
+            "targets": [
+              "a",
+              "x"
+            ]
+          },
+          {
+            "id": "f13",
+            "mobile": 0,
+            "targets": [
+              "f14"
+            ]
+          },
+          {
+            "id": "f15",
+            "mobile": 0,
+            "targets": [
+              "f14"
+            ]
+          },
+          {
+            "id": "f20",
+            "mobile": 0,
+            "targets": [
+              "f21"
+            ]
+          },
+          {
+            "id": "f22",
+            "mobile": 0,
+            "targets": [
+              "f21"
+            ]
+          },
+          {
+            "id": "f27",
+            "mobile": 0,
+            "targets": [
+              "f28"
+            ]
+          },
+          {
+            "id": "f29",
+            "mobile": 0,
+            "targets": [
+              "f28"
+            ]
+          },
+          {
+            "id": "f34",
+            "mobile": 0,
+            "targets": [
+              "f35"
+            ]
+          },
+          {
+            "id": "f36",
+            "mobile": 0,
+            "targets": [
+              "f35"
+            ]
+          }
+        ]
+      },
+      "remainingPressure": {
+        "adjacentHostileTroops": 22,
+        "defensiveShortfall": 0,
+        "opponentIncome": [
+          {
+            "id": 1,
+            "income": 18
+          }
+        ]
+      },
+      "terminalVictory": false,
+      "forecast": null
+    },
+    "raid": {
+      "label": "Raid",
+      "kind": "offensive",
+      "evidence": "observed",
+      "player": 0,
+      "feasibility": null,
+      "factions": [
+        {
+          "id": 0,
+          "troopsLost": 10,
+          "territoryDelta": 4,
+          "incomeBefore": 15,
+          "incomeAfter": 27,
+          "incomeDelta": 12,
+          "regionsGained": [
+            "r1",
+            "r2",
+            "r3",
+            "r4"
+          ],
+          "regionsLost": []
+        },
+        {
+          "id": 1,
+          "troopsLost": 14,
+          "territoryDelta": -4,
+          "incomeBefore": 18,
+          "incomeAfter": 6,
+          "incomeDelta": -12,
+          "regionsGained": [],
+          "regionsLost": [
+            "r1",
+            "r2",
+            "r3",
+            "r4"
+          ]
+        }
+      ],
+      "defense": {
+        "frontsBefore": 9,
+        "frontsAfter": 10,
+        "demandBefore": 20,
+        "demandAfter": 30,
+        "shortfallBefore": 0,
+        "shortfallAfter": 11,
+        "uniqueHostileBefore": 22,
+        "uniqueHostileAfter": 26,
+        "removedLaunchSites": [
+          "a"
+        ],
+        "addedLaunchSites": [
+          "y"
+        ]
+      },
+      "access": {
+        "newTargets": [
+          "y"
+        ],
+        "lostTargets": [
+          "a"
+        ],
+        "launches": [
+          {
+            "id": "base",
+            "mobile": 0,
+            "targets": [
+              "x"
+            ]
+          },
+          {
+            "id": "d",
+            "mobile": 25,
+            "targets": [
+              "y"
+            ]
+          },
+          {
+            "id": "f13",
+            "mobile": 0,
+            "targets": [
+              "f14"
+            ]
+          },
+          {
+            "id": "f15",
+            "mobile": 0,
+            "targets": [
+              "f14"
+            ]
+          },
+          {
+            "id": "f20",
+            "mobile": 0,
+            "targets": [
+              "f21"
+            ]
+          },
+          {
+            "id": "f22",
+            "mobile": 0,
+            "targets": [
+              "f21"
+            ]
+          },
+          {
+            "id": "f27",
+            "mobile": 0,
+            "targets": [
+              "f28"
+            ]
+          },
+          {
+            "id": "f29",
+            "mobile": 0,
+            "targets": [
+              "f28"
+            ]
+          },
+          {
+            "id": "f34",
+            "mobile": 0,
+            "targets": [
+              "f35"
+            ]
+          },
+          {
+            "id": "f36",
+            "mobile": 0,
+            "targets": [
+              "f35"
+            ]
+          }
+        ]
+      },
+      "remainingPressure": {
+        "adjacentHostileTroops": 26,
+        "defensiveShortfall": 11,
+        "opponentIncome": [
+          {
+            "id": 1,
+            "income": 6
+          }
+        ]
+      },
+      "terminalVictory": false,
+      "forecast": null
+    },
+    "recovery": {
+      "label": "Partial return",
+      "kind": "recovery",
+      "evidence": "observed",
+      "player": 0,
+      "feasibility": null,
+      "factions": [
+        {
+          "id": 0,
+          "troopsLost": 10,
+          "territoryDelta": 4,
+          "incomeBefore": 15,
+          "incomeAfter": 27,
+          "incomeDelta": 12,
+          "regionsGained": [
+            "r1",
+            "r2",
+            "r3",
+            "r4"
+          ],
+          "regionsLost": []
+        },
+        {
+          "id": 1,
+          "troopsLost": 14,
+          "territoryDelta": -4,
+          "incomeBefore": 18,
+          "incomeAfter": 6,
+          "incomeDelta": -12,
+          "regionsGained": [],
+          "regionsLost": [
+            "r1",
+            "r2",
+            "r3",
+            "r4"
+          ]
+        }
+      ],
+      "defense": {
+        "frontsBefore": 9,
+        "frontsAfter": 10,
+        "demandBefore": 20,
+        "demandAfter": 30,
+        "shortfallBefore": 0,
+        "shortfallAfter": 0,
+        "uniqueHostileBefore": 22,
+        "uniqueHostileAfter": 26,
+        "removedLaunchSites": [
+          "a"
+        ],
+        "addedLaunchSites": [
+          "y"
+        ]
+      },
+      "access": {
+        "newTargets": [
+          "y"
+        ],
+        "lostTargets": [
+          "a"
+        ],
+        "launches": [
+          {
+            "id": "base",
+            "mobile": 11,
+            "targets": [
+              "x"
+            ]
+          },
+          {
+            "id": "d",
+            "mobile": 14,
+            "targets": [
+              "y"
+            ]
+          },
+          {
+            "id": "f13",
+            "mobile": 0,
+            "targets": [
+              "f14"
+            ]
+          },
+          {
+            "id": "f15",
+            "mobile": 0,
+            "targets": [
+              "f14"
+            ]
+          },
+          {
+            "id": "f20",
+            "mobile": 0,
+            "targets": [
+              "f21"
+            ]
+          },
+          {
+            "id": "f22",
+            "mobile": 0,
+            "targets": [
+              "f21"
+            ]
+          },
+          {
+            "id": "f27",
+            "mobile": 0,
+            "targets": [
+              "f28"
+            ]
+          },
+          {
+            "id": "f29",
+            "mobile": 0,
+            "targets": [
+              "f28"
+            ]
+          },
+          {
+            "id": "f34",
+            "mobile": 0,
+            "targets": [
+              "f35"
+            ]
+          },
+          {
+            "id": "f36",
+            "mobile": 0,
+            "targets": [
+              "f35"
+            ]
+          }
+        ]
+      },
+      "remainingPressure": {
+        "adjacentHostileTroops": 26,
+        "defensiveShortfall": 0,
+        "opponentIncome": [
+          {
+            "id": 1,
+            "income": 6
+          }
+        ]
+      },
+      "terminalVictory": false,
+      "forecast": null
+    }
+  },
+  {
+    "size": 181,
+    "meanMs": 0.38050066000000116,
+    "p95Ms": 0.5991640000000018,
+    "hold": {
+      "label": "Hold",
+      "kind": "hold",
+      "evidence": "unchanged",
+      "player": 0,
+      "feasibility": null,
+      "factions": [
+        {
+          "id": 0,
+          "troopsLost": 0,
+          "territoryDelta": 0,
+          "incomeBefore": 27,
+          "incomeAfter": 27,
+          "incomeDelta": 0,
+          "regionsGained": [],
+          "regionsLost": []
+        },
+        {
+          "id": 1,
+          "troopsLost": 0,
+          "territoryDelta": 0,
+          "incomeBefore": 22,
+          "incomeAfter": 22,
+          "incomeDelta": 0,
+          "regionsGained": [],
+          "regionsLost": []
+        }
+      ],
+      "defense": {
+        "frontsBefore": 49,
+        "frontsAfter": 49,
+        "demandBefore": 60,
+        "demandAfter": 60,
+        "shortfallBefore": 0,
+        "shortfallAfter": 0,
+        "uniqueHostileBefore": 42,
+        "uniqueHostileAfter": 42,
+        "removedLaunchSites": [],
+        "addedLaunchSites": []
+      },
+      "access": {
+        "newTargets": [],
+        "lostTargets": [],
+        "launches": [
+          {
+            "id": "base",
+            "mobile": 39,
+            "targets": [
+              "a",
+              "x"
+            ]
+          },
+          {
+            "id": "f13",
+            "mobile": 0,
+            "targets": [
+              "f14"
+            ]
+          },
+          {
+            "id": "f15",
+            "mobile": 0,
+            "targets": [
+              "f14"
+            ]
+          },
+          {
+            "id": "f20",
+            "mobile": 0,
+            "targets": [
+              "f21"
+            ]
+          },
+          {
+            "id": "f22",
+            "mobile": 0,
+            "targets": [
+              "f21"
+            ]
+          },
+          {
+            "id": "f27",
+            "mobile": 0,
+            "targets": [
+              "f28"
+            ]
+          },
+          {
+            "id": "f29",
+            "mobile": 0,
+            "targets": [
+              "f28"
+            ]
+          },
+          {
+            "id": "f34",
+            "mobile": 0,
+            "targets": [
+              "f35"
+            ]
+          },
+          {
+            "id": "f36",
+            "mobile": 0,
+            "targets": [
+              "f35"
+            ]
+          },
+          {
+            "id": "f41",
+            "mobile": 0,
+            "targets": [
+              "f42"
+            ]
+          },
+          {
+            "id": "f43",
+            "mobile": 0,
+            "targets": [
+              "f42"
+            ]
+          },
+          {
+            "id": "f48",
+            "mobile": 0,
+            "targets": [
+              "f49"
+            ]
+          },
+          {
+            "id": "f50",
+            "mobile": 0,
+            "targets": [
+              "f49"
+            ]
+          },
+          {
+            "id": "f55",
+            "mobile": 0,
+            "targets": [
+              "f56"
+            ]
+          },
+          {
+            "id": "f57",
+            "mobile": 0,
+            "targets": [
+              "f56"
+            ]
+          },
+          {
+            "id": "f62",
+            "mobile": 0,
+            "targets": [
+              "f63"
+            ]
+          },
+          {
+            "id": "f64",
+            "mobile": 0,
+            "targets": [
+              "f63"
+            ]
+          },
+          {
+            "id": "f69",
+            "mobile": 0,
+            "targets": [
+              "f70"
+            ]
+          },
+          {
+            "id": "f71",
+            "mobile": 0,
+            "targets": [
+              "f70"
+            ]
+          },
+          {
+            "id": "f76",
+            "mobile": 0,
+            "targets": [
+              "f77"
+            ]
+          },
+          {
+            "id": "f78",
+            "mobile": 0,
+            "targets": [
+              "f77"
+            ]
+          },
+          {
+            "id": "f83",
+            "mobile": 0,
+            "targets": [
+              "f84"
+            ]
+          },
+          {
+            "id": "f85",
+            "mobile": 0,
+            "targets": [
+              "f84"
+            ]
+          },
+          {
+            "id": "f90",
+            "mobile": 0,
+            "targets": [
+              "f91"
+            ]
+          },
+          {
+            "id": "f92",
+            "mobile": 0,
+            "targets": [
+              "f91"
+            ]
+          },
+          {
+            "id": "f97",
+            "mobile": 0,
+            "targets": [
+              "f98"
+            ]
+          },
+          {
+            "id": "f99",
+            "mobile": 0,
+            "targets": [
+              "f98"
+            ]
+          },
+          {
+            "id": "f104",
+            "mobile": 0,
+            "targets": [
+              "f105"
+            ]
+          },
+          {
+            "id": "f106",
+            "mobile": 0,
+            "targets": [
+              "f105"
+            ]
+          },
+          {
+            "id": "f111",
+            "mobile": 0,
+            "targets": [
+              "f112"
+            ]
+          },
+          {
+            "id": "f113",
+            "mobile": 0,
+            "targets": [
+              "f112"
+            ]
+          },
+          {
+            "id": "f118",
+            "mobile": 0,
+            "targets": [
+              "f119"
+            ]
+          },
+          {
+            "id": "f120",
+            "mobile": 0,
+            "targets": [
+              "f119"
+            ]
+          },
+          {
+            "id": "f125",
+            "mobile": 0,
+            "targets": [
+              "f126"
+            ]
+          },
+          {
+            "id": "f127",
+            "mobile": 0,
+            "targets": [
+              "f126"
+            ]
+          },
+          {
+            "id": "f132",
+            "mobile": 0,
+            "targets": [
+              "f133"
+            ]
+          },
+          {
+            "id": "f134",
+            "mobile": 0,
+            "targets": [
+              "f133"
+            ]
+          },
+          {
+            "id": "f139",
+            "mobile": 0,
+            "targets": [
+              "f140"
+            ]
+          },
+          {
+            "id": "f141",
+            "mobile": 0,
+            "targets": [
+              "f140"
+            ]
+          },
+          {
+            "id": "f146",
+            "mobile": 0,
+            "targets": [
+              "f147"
+            ]
+          },
+          {
+            "id": "f148",
+            "mobile": 0,
+            "targets": [
+              "f147"
+            ]
+          },
+          {
+            "id": "f153",
+            "mobile": 0,
+            "targets": [
+              "f154"
+            ]
+          },
+          {
+            "id": "f155",
+            "mobile": 0,
+            "targets": [
+              "f154"
+            ]
+          },
+          {
+            "id": "f160",
+            "mobile": 0,
+            "targets": [
+              "f161"
+            ]
+          },
+          {
+            "id": "f162",
+            "mobile": 0,
+            "targets": [
+              "f161"
+            ]
+          },
+          {
+            "id": "f167",
+            "mobile": 0,
+            "targets": [
+              "f168"
+            ]
+          },
+          {
+            "id": "f169",
+            "mobile": 0,
+            "targets": [
+              "f168"
+            ]
+          },
+          {
+            "id": "f174",
+            "mobile": 0,
+            "targets": [
+              "f175"
+            ]
+          },
+          {
+            "id": "f176",
+            "mobile": 0,
+            "targets": [
+              "f175"
+            ]
+          }
+        ]
+      },
+      "remainingPressure": {
+        "adjacentHostileTroops": 42,
+        "defensiveShortfall": 0,
+        "opponentIncome": [
+          {
+            "id": 1,
+            "income": 22
+          }
+        ]
+      },
+      "terminalVictory": false,
+      "forecast": null
+    },
+    "raid": {
+      "label": "Raid",
+      "kind": "offensive",
+      "evidence": "observed",
+      "player": 0,
+      "feasibility": null,
+      "factions": [
+        {
+          "id": 0,
+          "troopsLost": 10,
+          "territoryDelta": 4,
+          "incomeBefore": 27,
+          "incomeAfter": 38,
+          "incomeDelta": 11,
+          "regionsGained": [
+            "r1",
+            "r2",
+            "r3",
+            "r4"
+          ],
+          "regionsLost": []
+        },
+        {
+          "id": 1,
+          "troopsLost": 14,
+          "territoryDelta": -4,
+          "incomeBefore": 22,
+          "incomeAfter": 10,
+          "incomeDelta": -12,
+          "regionsGained": [],
+          "regionsLost": [
+            "r1",
+            "r2",
+            "r3",
+            "r4"
+          ]
+        }
+      ],
+      "defense": {
+        "frontsBefore": 49,
+        "frontsAfter": 50,
+        "demandBefore": 60,
+        "demandAfter": 70,
+        "shortfallBefore": 0,
+        "shortfallAfter": 11,
+        "uniqueHostileBefore": 42,
+        "uniqueHostileAfter": 46,
+        "removedLaunchSites": [
+          "a"
+        ],
+        "addedLaunchSites": [
+          "y"
+        ]
+      },
+      "access": {
+        "newTargets": [
+          "y"
+        ],
+        "lostTargets": [
+          "a"
+        ],
+        "launches": [
+          {
+            "id": "base",
+            "mobile": 0,
+            "targets": [
+              "x"
+            ]
+          },
+          {
+            "id": "d",
+            "mobile": 25,
+            "targets": [
+              "y"
+            ]
+          },
+          {
+            "id": "f13",
+            "mobile": 0,
+            "targets": [
+              "f14"
+            ]
+          },
+          {
+            "id": "f15",
+            "mobile": 0,
+            "targets": [
+              "f14"
+            ]
+          },
+          {
+            "id": "f20",
+            "mobile": 0,
+            "targets": [
+              "f21"
+            ]
+          },
+          {
+            "id": "f22",
+            "mobile": 0,
+            "targets": [
+              "f21"
+            ]
+          },
+          {
+            "id": "f27",
+            "mobile": 0,
+            "targets": [
+              "f28"
+            ]
+          },
+          {
+            "id": "f29",
+            "mobile": 0,
+            "targets": [
+              "f28"
+            ]
+          },
+          {
+            "id": "f34",
+            "mobile": 0,
+            "targets": [
+              "f35"
+            ]
+          },
+          {
+            "id": "f36",
+            "mobile": 0,
+            "targets": [
+              "f35"
+            ]
+          },
+          {
+            "id": "f41",
+            "mobile": 0,
+            "targets": [
+              "f42"
+            ]
+          },
+          {
+            "id": "f43",
+            "mobile": 0,
+            "targets": [
+              "f42"
+            ]
+          },
+          {
+            "id": "f48",
+            "mobile": 0,
+            "targets": [
+              "f49"
+            ]
+          },
+          {
+            "id": "f50",
+            "mobile": 0,
+            "targets": [
+              "f49"
+            ]
+          },
+          {
+            "id": "f55",
+            "mobile": 0,
+            "targets": [
+              "f56"
+            ]
+          },
+          {
+            "id": "f57",
+            "mobile": 0,
+            "targets": [
+              "f56"
+            ]
+          },
+          {
+            "id": "f62",
+            "mobile": 0,
+            "targets": [
+              "f63"
+            ]
+          },
+          {
+            "id": "f64",
+            "mobile": 0,
+            "targets": [
+              "f63"
+            ]
+          },
+          {
+            "id": "f69",
+            "mobile": 0,
+            "targets": [
+              "f70"
+            ]
+          },
+          {
+            "id": "f71",
+            "mobile": 0,
+            "targets": [
+              "f70"
+            ]
+          },
+          {
+            "id": "f76",
+            "mobile": 0,
+            "targets": [
+              "f77"
+            ]
+          },
+          {
+            "id": "f78",
+            "mobile": 0,
+            "targets": [
+              "f77"
+            ]
+          },
+          {
+            "id": "f83",
+            "mobile": 0,
+            "targets": [
+              "f84"
+            ]
+          },
+          {
+            "id": "f85",
+            "mobile": 0,
+            "targets": [
+              "f84"
+            ]
+          },
+          {
+            "id": "f90",
+            "mobile": 0,
+            "targets": [
+              "f91"
+            ]
+          },
+          {
+            "id": "f92",
+            "mobile": 0,
+            "targets": [
+              "f91"
+            ]
+          },
+          {
+            "id": "f97",
+            "mobile": 0,
+            "targets": [
+              "f98"
+            ]
+          },
+          {
+            "id": "f99",
+            "mobile": 0,
+            "targets": [
+              "f98"
+            ]
+          },
+          {
+            "id": "f104",
+            "mobile": 0,
+            "targets": [
+              "f105"
+            ]
+          },
+          {
+            "id": "f106",
+            "mobile": 0,
+            "targets": [
+              "f105"
+            ]
+          },
+          {
+            "id": "f111",
+            "mobile": 0,
+            "targets": [
+              "f112"
+            ]
+          },
+          {
+            "id": "f113",
+            "mobile": 0,
+            "targets": [
+              "f112"
+            ]
+          },
+          {
+            "id": "f118",
+            "mobile": 0,
+            "targets": [
+              "f119"
+            ]
+          },
+          {
+            "id": "f120",
+            "mobile": 0,
+            "targets": [
+              "f119"
+            ]
+          },
+          {
+            "id": "f125",
+            "mobile": 0,
+            "targets": [
+              "f126"
+            ]
+          },
+          {
+            "id": "f127",
+            "mobile": 0,
+            "targets": [
+              "f126"
+            ]
+          },
+          {
+            "id": "f132",
+            "mobile": 0,
+            "targets": [
+              "f133"
+            ]
+          },
+          {
+            "id": "f134",
+            "mobile": 0,
+            "targets": [
+              "f133"
+            ]
+          },
+          {
+            "id": "f139",
+            "mobile": 0,
+            "targets": [
+              "f140"
+            ]
+          },
+          {
+            "id": "f141",
+            "mobile": 0,
+            "targets": [
+              "f140"
+            ]
+          },
+          {
+            "id": "f146",
+            "mobile": 0,
+            "targets": [
+              "f147"
+            ]
+          },
+          {
+            "id": "f148",
+            "mobile": 0,
+            "targets": [
+              "f147"
+            ]
+          },
+          {
+            "id": "f153",
+            "mobile": 0,
+            "targets": [
+              "f154"
+            ]
+          },
+          {
+            "id": "f155",
+            "mobile": 0,
+            "targets": [
+              "f154"
+            ]
+          },
+          {
+            "id": "f160",
+            "mobile": 0,
+            "targets": [
+              "f161"
+            ]
+          },
+          {
+            "id": "f162",
+            "mobile": 0,
+            "targets": [
+              "f161"
+            ]
+          },
+          {
+            "id": "f167",
+            "mobile": 0,
+            "targets": [
+              "f168"
+            ]
+          },
+          {
+            "id": "f169",
+            "mobile": 0,
+            "targets": [
+              "f168"
+            ]
+          },
+          {
+            "id": "f174",
+            "mobile": 0,
+            "targets": [
+              "f175"
+            ]
+          },
+          {
+            "id": "f176",
+            "mobile": 0,
+            "targets": [
+              "f175"
+            ]
+          }
+        ]
+      },
+      "remainingPressure": {
+        "adjacentHostileTroops": 46,
+        "defensiveShortfall": 11,
+        "opponentIncome": [
+          {
+            "id": 1,
+            "income": 10
+          }
+        ]
+      },
+      "terminalVictory": false,
+      "forecast": null
+    },
+    "recovery": {
+      "label": "Partial return",
+      "kind": "recovery",
+      "evidence": "observed",
+      "player": 0,
+      "feasibility": null,
+      "factions": [
+        {
+          "id": 0,
+          "troopsLost": 10,
+          "territoryDelta": 4,
+          "incomeBefore": 27,
+          "incomeAfter": 38,
+          "incomeDelta": 11,
+          "regionsGained": [
+            "r1",
+            "r2",
+            "r3",
+            "r4"
+          ],
+          "regionsLost": []
+        },
+        {
+          "id": 1,
+          "troopsLost": 14,
+          "territoryDelta": -4,
+          "incomeBefore": 22,
+          "incomeAfter": 10,
+          "incomeDelta": -12,
+          "regionsGained": [],
+          "regionsLost": [
+            "r1",
+            "r2",
+            "r3",
+            "r4"
+          ]
+        }
+      ],
+      "defense": {
+        "frontsBefore": 49,
+        "frontsAfter": 50,
+        "demandBefore": 60,
+        "demandAfter": 70,
+        "shortfallBefore": 0,
+        "shortfallAfter": 0,
+        "uniqueHostileBefore": 42,
+        "uniqueHostileAfter": 46,
+        "removedLaunchSites": [
+          "a"
+        ],
+        "addedLaunchSites": [
+          "y"
+        ]
+      },
+      "access": {
+        "newTargets": [
+          "y"
+        ],
+        "lostTargets": [
+          "a"
+        ],
+        "launches": [
+          {
+            "id": "base",
+            "mobile": 11,
+            "targets": [
+              "x"
+            ]
+          },
+          {
+            "id": "d",
+            "mobile": 14,
+            "targets": [
+              "y"
+            ]
+          },
+          {
+            "id": "f13",
+            "mobile": 0,
+            "targets": [
+              "f14"
+            ]
+          },
+          {
+            "id": "f15",
+            "mobile": 0,
+            "targets": [
+              "f14"
+            ]
+          },
+          {
+            "id": "f20",
+            "mobile": 0,
+            "targets": [
+              "f21"
+            ]
+          },
+          {
+            "id": "f22",
+            "mobile": 0,
+            "targets": [
+              "f21"
+            ]
+          },
+          {
+            "id": "f27",
+            "mobile": 0,
+            "targets": [
+              "f28"
+            ]
+          },
+          {
+            "id": "f29",
+            "mobile": 0,
+            "targets": [
+              "f28"
+            ]
+          },
+          {
+            "id": "f34",
+            "mobile": 0,
+            "targets": [
+              "f35"
+            ]
+          },
+          {
+            "id": "f36",
+            "mobile": 0,
+            "targets": [
+              "f35"
+            ]
+          },
+          {
+            "id": "f41",
+            "mobile": 0,
+            "targets": [
+              "f42"
+            ]
+          },
+          {
+            "id": "f43",
+            "mobile": 0,
+            "targets": [
+              "f42"
+            ]
+          },
+          {
+            "id": "f48",
+            "mobile": 0,
+            "targets": [
+              "f49"
+            ]
+          },
+          {
+            "id": "f50",
+            "mobile": 0,
+            "targets": [
+              "f49"
+            ]
+          },
+          {
+            "id": "f55",
+            "mobile": 0,
+            "targets": [
+              "f56"
+            ]
+          },
+          {
+            "id": "f57",
+            "mobile": 0,
+            "targets": [
+              "f56"
+            ]
+          },
+          {
+            "id": "f62",
+            "mobile": 0,
+            "targets": [
+              "f63"
+            ]
+          },
+          {
+            "id": "f64",
+            "mobile": 0,
+            "targets": [
+              "f63"
+            ]
+          },
+          {
+            "id": "f69",
+            "mobile": 0,
+            "targets": [
+              "f70"
+            ]
+          },
+          {
+            "id": "f71",
+            "mobile": 0,
+            "targets": [
+              "f70"
+            ]
+          },
+          {
+            "id": "f76",
+            "mobile": 0,
+            "targets": [
+              "f77"
+            ]
+          },
+          {
+            "id": "f78",
+            "mobile": 0,
+            "targets": [
+              "f77"
+            ]
+          },
+          {
+            "id": "f83",
+            "mobile": 0,
+            "targets": [
+              "f84"
+            ]
+          },
+          {
+            "id": "f85",
+            "mobile": 0,
+            "targets": [
+              "f84"
+            ]
+          },
+          {
+            "id": "f90",
+            "mobile": 0,
+            "targets": [
+              "f91"
+            ]
+          },
+          {
+            "id": "f92",
+            "mobile": 0,
+            "targets": [
+              "f91"
+            ]
+          },
+          {
+            "id": "f97",
+            "mobile": 0,
+            "targets": [
+              "f98"
+            ]
+          },
+          {
+            "id": "f99",
+            "mobile": 0,
+            "targets": [
+              "f98"
+            ]
+          },
+          {
+            "id": "f104",
+            "mobile": 0,
+            "targets": [
+              "f105"
+            ]
+          },
+          {
+            "id": "f106",
+            "mobile": 0,
+            "targets": [
+              "f105"
+            ]
+          },
+          {
+            "id": "f111",
+            "mobile": 0,
+            "targets": [
+              "f112"
+            ]
+          },
+          {
+            "id": "f113",
+            "mobile": 0,
+            "targets": [
+              "f112"
+            ]
+          },
+          {
+            "id": "f118",
+            "mobile": 0,
+            "targets": [
+              "f119"
+            ]
+          },
+          {
+            "id": "f120",
+            "mobile": 0,
+            "targets": [
+              "f119"
+            ]
+          },
+          {
+            "id": "f125",
+            "mobile": 0,
+            "targets": [
+              "f126"
+            ]
+          },
+          {
+            "id": "f127",
+            "mobile": 0,
+            "targets": [
+              "f126"
+            ]
+          },
+          {
+            "id": "f132",
+            "mobile": 0,
+            "targets": [
+              "f133"
+            ]
+          },
+          {
+            "id": "f134",
+            "mobile": 0,
+            "targets": [
+              "f133"
+            ]
+          },
+          {
+            "id": "f139",
+            "mobile": 0,
+            "targets": [
+              "f140"
+            ]
+          },
+          {
+            "id": "f141",
+            "mobile": 0,
+            "targets": [
+              "f140"
+            ]
+          },
+          {
+            "id": "f146",
+            "mobile": 0,
+            "targets": [
+              "f147"
+            ]
+          },
+          {
+            "id": "f148",
+            "mobile": 0,
+            "targets": [
+              "f147"
+            ]
+          },
+          {
+            "id": "f153",
+            "mobile": 0,
+            "targets": [
+              "f154"
+            ]
+          },
+          {
+            "id": "f155",
+            "mobile": 0,
+            "targets": [
+              "f154"
+            ]
+          },
+          {
+            "id": "f160",
+            "mobile": 0,
+            "targets": [
+              "f161"
+            ]
+          },
+          {
+            "id": "f162",
+            "mobile": 0,
+            "targets": [
+              "f161"
+            ]
+          },
+          {
+            "id": "f167",
+            "mobile": 0,
+            "targets": [
+              "f168"
+            ]
+          },
+          {
+            "id": "f169",
+            "mobile": 0,
+            "targets": [
+              "f168"
+            ]
+          },
+          {
+            "id": "f174",
+            "mobile": 0,
+            "targets": [
+              "f175"
+            ]
+          },
+          {
+            "id": "f176",
+            "mobile": 0,
+            "targets": [
+              "f175"
+            ]
+          }
+        ]
+      },
+      "remainingPressure": {
+        "adjacentHostileTroops": 46,
+        "defensiveShortfall": 0,
+        "opponentIncome": [
+          {
+            "id": 1,
+            "income": 10
+          }
+        ]
+      },
+      "terminalVictory": false,
+      "forecast": null
+    }
+  },
+  {
+    "size": 480,
+    "meanMs": 1.1559988300000008,
+    "p95Ms": 1.3977499999999736,
+    "hold": {
+      "label": "Hold",
+      "kind": "hold",
+      "evidence": "unchanged",
+      "player": 0,
+      "feasibility": null,
+      "factions": [
+        {
+          "id": 0,
+          "troopsLost": 0,
+          "territoryDelta": 0,
+          "incomeBefore": 38,
+          "incomeAfter": 38,
+          "incomeDelta": 0,
+          "regionsGained": [],
+          "regionsLost": []
+        },
+        {
+          "id": 1,
+          "troopsLost": 0,
+          "territoryDelta": 0,
+          "incomeBefore": 27,
+          "incomeAfter": 27,
+          "incomeDelta": 0,
+          "regionsGained": [],
+          "regionsLost": []
+        }
+      ],
+      "defense": {
+        "frontsBefore": 135,
+        "frontsAfter": 135,
+        "demandBefore": 146,
+        "demandAfter": 146,
+        "shortfallBefore": 0,
+        "shortfallAfter": 0,
+        "uniqueHostileBefore": 85,
+        "uniqueHostileAfter": 85,
+        "removedLaunchSites": [],
+        "addedLaunchSites": []
+      },
+      "access": {
+        "newTargets": [],
+        "lostTargets": [],
+        "launches": [
+          {
+            "id": "base",
+            "mobile": 39,
+            "targets": [
+              "a",
+              "x"
+            ]
+          },
+          {
+            "id": "f13",
+            "mobile": 0,
+            "targets": [
+              "f14"
+            ]
+          },
+          {
+            "id": "f15",
+            "mobile": 0,
+            "targets": [
+              "f14"
+            ]
+          },
+          {
+            "id": "f20",
+            "mobile": 0,
+            "targets": [
+              "f21"
+            ]
+          },
+          {
+            "id": "f22",
+            "mobile": 0,
+            "targets": [
+              "f21"
+            ]
+          },
+          {
+            "id": "f27",
+            "mobile": 0,
+            "targets": [
+              "f28"
+            ]
+          },
+          {
+            "id": "f29",
+            "mobile": 0,
+            "targets": [
+              "f28"
+            ]
+          },
+          {
+            "id": "f34",
+            "mobile": 0,
+            "targets": [
+              "f35"
+            ]
+          },
+          {
+            "id": "f36",
+            "mobile": 0,
+            "targets": [
+              "f35"
+            ]
+          },
+          {
+            "id": "f41",
+            "mobile": 0,
+            "targets": [
+              "f42"
+            ]
+          },
+          {
+            "id": "f43",
+            "mobile": 0,
+            "targets": [
+              "f42"
+            ]
+          },
+          {
+            "id": "f48",
+            "mobile": 0,
+            "targets": [
+              "f49"
+            ]
+          },
+          {
+            "id": "f50",
+            "mobile": 0,
+            "targets": [
+              "f49"
+            ]
+          },
+          {
+            "id": "f55",
+            "mobile": 0,
+            "targets": [
+              "f56"
+            ]
+          },
+          {
+            "id": "f57",
+            "mobile": 0,
+            "targets": [
+              "f56"
+            ]
+          },
+          {
+            "id": "f62",
+            "mobile": 0,
+            "targets": [
+              "f63"
+            ]
+          },
+          {
+            "id": "f64",
+            "mobile": 0,
+            "targets": [
+              "f63"
+            ]
+          },
+          {
+            "id": "f69",
+            "mobile": 0,
+            "targets": [
+              "f70"
+            ]
+          },
+          {
+            "id": "f71",
+            "mobile": 0,
+            "targets": [
+              "f70"
+            ]
+          },
+          {
+            "id": "f76",
+            "mobile": 0,
+            "targets": [
+              "f77"
+            ]
+          },
+          {
+            "id": "f78",
+            "mobile": 0,
+            "targets": [
+              "f77"
+            ]
+          },
+          {
+            "id": "f83",
+            "mobile": 0,
+            "targets": [
+              "f84"
+            ]
+          },
+          {
+            "id": "f85",
+            "mobile": 0,
+            "targets": [
+              "f84"
+            ]
+          },
+          {
+            "id": "f90",
+            "mobile": 0,
+            "targets": [
+              "f91"
+            ]
+          },
+          {
+            "id": "f92",
+            "mobile": 0,
+            "targets": [
+              "f91"
+            ]
+          },
+          {
+            "id": "f97",
+            "mobile": 0,
+            "targets": [
+              "f98"
+            ]
+          },
+          {
+            "id": "f99",
+            "mobile": 0,
+            "targets": [
+              "f98"
+            ]
+          },
+          {
+            "id": "f104",
+            "mobile": 0,
+            "targets": [
+              "f105"
+            ]
+          },
+          {
+            "id": "f106",
+            "mobile": 0,
+            "targets": [
+              "f105"
+            ]
+          },
+          {
+            "id": "f111",
+            "mobile": 0,
+            "targets": [
+              "f112"
+            ]
+          },
+          {
+            "id": "f113",
+            "mobile": 0,
+            "targets": [
+              "f112"
+            ]
+          },
+          {
+            "id": "f118",
+            "mobile": 0,
+            "targets": [
+              "f119"
+            ]
+          },
+          {
+            "id": "f120",
+            "mobile": 0,
+            "targets": [
+              "f119"
+            ]
+          },
+          {
+            "id": "f125",
+            "mobile": 0,
+            "targets": [
+              "f126"
+            ]
+          },
+          {
+            "id": "f127",
+            "mobile": 0,
+            "targets": [
+              "f126"
+            ]
+          },
+          {
+            "id": "f132",
+            "mobile": 0,
+            "targets": [
+              "f133"
+            ]
+          },
+          {
+            "id": "f134",
+            "mobile": 0,
+            "targets": [
+              "f133"
+            ]
+          },
+          {
+            "id": "f139",
+            "mobile": 0,
+            "targets": [
+              "f140"
+            ]
+          },
+          {
+            "id": "f141",
+            "mobile": 0,
+            "targets": [
+              "f140"
+            ]
+          },
+          {
+            "id": "f146",
+            "mobile": 0,
+            "targets": [
+              "f147"
+            ]
+          },
+          {
+            "id": "f148",
+            "mobile": 0,
+            "targets": [
+              "f147"
+            ]
+          },
+          {
+            "id": "f153",
+            "mobile": 0,
+            "targets": [
+              "f154"
+            ]
+          },
+          {
+            "id": "f155",
+            "mobile": 0,
+            "targets": [
+              "f154"
+            ]
+          },
+          {
+            "id": "f160",
+            "mobile": 0,
+            "targets": [
+              "f161"
+            ]
+          },
+          {
+            "id": "f162",
+            "mobile": 0,
+            "targets": [
+              "f161"
+            ]
+          },
+          {
+            "id": "f167",
+            "mobile": 0,
+            "targets": [
+              "f168"
+            ]
+          },
+          {
+            "id": "f169",
+            "mobile": 0,
+            "targets": [
+              "f168"
+            ]
+          },
+          {
+            "id": "f174",
+            "mobile": 0,
+            "targets": [
+              "f175"
+            ]
+          },
+          {
+            "id": "f176",
+            "mobile": 0,
+            "targets": [
+              "f175"
+            ]
+          },
+          {
+            "id": "f181",
+            "mobile": 0,
+            "targets": [
+              "f182"
+            ]
+          },
+          {
+            "id": "f183",
+            "mobile": 0,
+            "targets": [
+              "f182"
+            ]
+          },
+          {
+            "id": "f188",
+            "mobile": 0,
+            "targets": [
+              "f189"
+            ]
+          },
+          {
+            "id": "f190",
+            "mobile": 0,
+            "targets": [
+              "f189"
+            ]
+          },
+          {
+            "id": "f195",
+            "mobile": 0,
+            "targets": [
+              "f196"
+            ]
+          },
+          {
+            "id": "f197",
+            "mobile": 0,
+            "targets": [
+              "f196"
+            ]
+          },
+          {
+            "id": "f202",
+            "mobile": 0,
+            "targets": [
+              "f203"
+            ]
+          },
+          {
+            "id": "f204",
+            "mobile": 0,
+            "targets": [
+              "f203"
+            ]
+          },
+          {
+            "id": "f209",
+            "mobile": 0,
+            "targets": [
+              "f210"
+            ]
+          },
+          {
+            "id": "f211",
+            "mobile": 0,
+            "targets": [
+              "f210"
+            ]
+          },
+          {
+            "id": "f216",
+            "mobile": 0,
+            "targets": [
+              "f217"
+            ]
+          },
+          {
+            "id": "f218",
+            "mobile": 0,
+            "targets": [
+              "f217"
+            ]
+          },
+          {
+            "id": "f223",
+            "mobile": 0,
+            "targets": [
+              "f224"
+            ]
+          },
+          {
+            "id": "f225",
+            "mobile": 0,
+            "targets": [
+              "f224"
+            ]
+          },
+          {
+            "id": "f230",
+            "mobile": 0,
+            "targets": [
+              "f231"
+            ]
+          },
+          {
+            "id": "f232",
+            "mobile": 0,
+            "targets": [
+              "f231"
+            ]
+          },
+          {
+            "id": "f237",
+            "mobile": 0,
+            "targets": [
+              "f238"
+            ]
+          },
+          {
+            "id": "f239",
+            "mobile": 0,
+            "targets": [
+              "f238"
+            ]
+          },
+          {
+            "id": "f244",
+            "mobile": 0,
+            "targets": [
+              "f245"
+            ]
+          },
+          {
+            "id": "f246",
+            "mobile": 0,
+            "targets": [
+              "f245"
+            ]
+          },
+          {
+            "id": "f251",
+            "mobile": 0,
+            "targets": [
+              "f252"
+            ]
+          },
+          {
+            "id": "f253",
+            "mobile": 0,
+            "targets": [
+              "f252"
+            ]
+          },
+          {
+            "id": "f258",
+            "mobile": 0,
+            "targets": [
+              "f259"
+            ]
+          },
+          {
+            "id": "f260",
+            "mobile": 0,
+            "targets": [
+              "f259"
+            ]
+          },
+          {
+            "id": "f265",
+            "mobile": 0,
+            "targets": [
+              "f266"
+            ]
+          },
+          {
+            "id": "f267",
+            "mobile": 0,
+            "targets": [
+              "f266"
+            ]
+          },
+          {
+            "id": "f272",
+            "mobile": 0,
+            "targets": [
+              "f273"
+            ]
+          },
+          {
+            "id": "f274",
+            "mobile": 0,
+            "targets": [
+              "f273"
+            ]
+          },
+          {
+            "id": "f279",
+            "mobile": 0,
+            "targets": [
+              "f280"
+            ]
+          },
+          {
+            "id": "f281",
+            "mobile": 0,
+            "targets": [
+              "f280"
+            ]
+          },
+          {
+            "id": "f286",
+            "mobile": 0,
+            "targets": [
+              "f287"
+            ]
+          },
+          {
+            "id": "f288",
+            "mobile": 0,
+            "targets": [
+              "f287"
+            ]
+          },
+          {
+            "id": "f293",
+            "mobile": 0,
+            "targets": [
+              "f294"
+            ]
+          },
+          {
+            "id": "f295",
+            "mobile": 0,
+            "targets": [
+              "f294"
+            ]
+          },
+          {
+            "id": "f300",
+            "mobile": 0,
+            "targets": [
+              "f301"
+            ]
+          },
+          {
+            "id": "f302",
+            "mobile": 0,
+            "targets": [
+              "f301"
+            ]
+          },
+          {
+            "id": "f307",
+            "mobile": 0,
+            "targets": [
+              "f308"
+            ]
+          },
+          {
+            "id": "f309",
+            "mobile": 0,
+            "targets": [
+              "f308"
+            ]
+          },
+          {
+            "id": "f314",
+            "mobile": 0,
+            "targets": [
+              "f315"
+            ]
+          },
+          {
+            "id": "f316",
+            "mobile": 0,
+            "targets": [
+              "f315"
+            ]
+          },
+          {
+            "id": "f321",
+            "mobile": 0,
+            "targets": [
+              "f322"
+            ]
+          },
+          {
+            "id": "f323",
+            "mobile": 0,
+            "targets": [
+              "f322"
+            ]
+          },
+          {
+            "id": "f328",
+            "mobile": 0,
+            "targets": [
+              "f329"
+            ]
+          },
+          {
+            "id": "f330",
+            "mobile": 0,
+            "targets": [
+              "f329"
+            ]
+          },
+          {
+            "id": "f335",
+            "mobile": 0,
+            "targets": [
+              "f336"
+            ]
+          },
+          {
+            "id": "f337",
+            "mobile": 0,
+            "targets": [
+              "f336"
+            ]
+          },
+          {
+            "id": "f342",
+            "mobile": 0,
+            "targets": [
+              "f343"
+            ]
+          },
+          {
+            "id": "f344",
+            "mobile": 0,
+            "targets": [
+              "f343"
+            ]
+          },
+          {
+            "id": "f349",
+            "mobile": 0,
+            "targets": [
+              "f350"
+            ]
+          },
+          {
+            "id": "f351",
+            "mobile": 0,
+            "targets": [
+              "f350"
+            ]
+          },
+          {
+            "id": "f356",
+            "mobile": 0,
+            "targets": [
+              "f357"
+            ]
+          },
+          {
+            "id": "f358",
+            "mobile": 0,
+            "targets": [
+              "f357"
+            ]
+          },
+          {
+            "id": "f363",
+            "mobile": 0,
+            "targets": [
+              "f364"
+            ]
+          },
+          {
+            "id": "f365",
+            "mobile": 0,
+            "targets": [
+              "f364"
+            ]
+          },
+          {
+            "id": "f370",
+            "mobile": 0,
+            "targets": [
+              "f371"
+            ]
+          },
+          {
+            "id": "f372",
+            "mobile": 0,
+            "targets": [
+              "f371"
+            ]
+          },
+          {
+            "id": "f377",
+            "mobile": 0,
+            "targets": [
+              "f378"
+            ]
+          },
+          {
+            "id": "f379",
+            "mobile": 0,
+            "targets": [
+              "f378"
+            ]
+          },
+          {
+            "id": "f384",
+            "mobile": 0,
+            "targets": [
+              "f385"
+            ]
+          },
+          {
+            "id": "f386",
+            "mobile": 0,
+            "targets": [
+              "f385"
+            ]
+          },
+          {
+            "id": "f391",
+            "mobile": 0,
+            "targets": [
+              "f392"
+            ]
+          },
+          {
+            "id": "f393",
+            "mobile": 0,
+            "targets": [
+              "f392"
+            ]
+          },
+          {
+            "id": "f398",
+            "mobile": 0,
+            "targets": [
+              "f399"
+            ]
+          },
+          {
+            "id": "f400",
+            "mobile": 0,
+            "targets": [
+              "f399"
+            ]
+          },
+          {
+            "id": "f405",
+            "mobile": 0,
+            "targets": [
+              "f406"
+            ]
+          },
+          {
+            "id": "f407",
+            "mobile": 0,
+            "targets": [
+              "f406"
+            ]
+          },
+          {
+            "id": "f412",
+            "mobile": 0,
+            "targets": [
+              "f413"
+            ]
+          },
+          {
+            "id": "f414",
+            "mobile": 0,
+            "targets": [
+              "f413"
+            ]
+          },
+          {
+            "id": "f419",
+            "mobile": 0,
+            "targets": [
+              "f420"
+            ]
+          },
+          {
+            "id": "f421",
+            "mobile": 0,
+            "targets": [
+              "f420"
+            ]
+          },
+          {
+            "id": "f426",
+            "mobile": 0,
+            "targets": [
+              "f427"
+            ]
+          },
+          {
+            "id": "f428",
+            "mobile": 0,
+            "targets": [
+              "f427"
+            ]
+          },
+          {
+            "id": "f433",
+            "mobile": 0,
+            "targets": [
+              "f434"
+            ]
+          },
+          {
+            "id": "f435",
+            "mobile": 0,
+            "targets": [
+              "f434"
+            ]
+          },
+          {
+            "id": "f440",
+            "mobile": 0,
+            "targets": [
+              "f441"
+            ]
+          },
+          {
+            "id": "f442",
+            "mobile": 0,
+            "targets": [
+              "f441"
+            ]
+          },
+          {
+            "id": "f447",
+            "mobile": 0,
+            "targets": [
+              "f448"
+            ]
+          },
+          {
+            "id": "f449",
+            "mobile": 0,
+            "targets": [
+              "f448"
+            ]
+          },
+          {
+            "id": "f454",
+            "mobile": 0,
+            "targets": [
+              "f455"
+            ]
+          },
+          {
+            "id": "f456",
+            "mobile": 0,
+            "targets": [
+              "f455"
+            ]
+          },
+          {
+            "id": "f461",
+            "mobile": 0,
+            "targets": [
+              "f462"
+            ]
+          },
+          {
+            "id": "f463",
+            "mobile": 0,
+            "targets": [
+              "f462"
+            ]
+          },
+          {
+            "id": "f468",
+            "mobile": 0,
+            "targets": [
+              "f469"
+            ]
+          },
+          {
+            "id": "f470",
+            "mobile": 0,
+            "targets": [
+              "f469"
+            ]
+          },
+          {
+            "id": "f475",
+            "mobile": 0,
+            "targets": [
+              "f476"
+            ]
+          },
+          {
+            "id": "f477",
+            "mobile": 0,
+            "targets": [
+              "f476"
+            ]
+          }
+        ]
+      },
+      "remainingPressure": {
+        "adjacentHostileTroops": 85,
+        "defensiveShortfall": 0,
+        "opponentIncome": [
+          {
+            "id": 1,
+            "income": 27
+          }
+        ]
+      },
+      "terminalVictory": false,
+      "forecast": null
+    },
+    "raid": {
+      "label": "Raid",
+      "kind": "offensive",
+      "evidence": "observed",
+      "player": 0,
+      "feasibility": null,
+      "factions": [
+        {
+          "id": 0,
+          "troopsLost": 10,
+          "territoryDelta": 4,
+          "incomeBefore": 38,
+          "incomeAfter": 50,
+          "incomeDelta": 12,
+          "regionsGained": [
+            "r1",
+            "r2",
+            "r3",
+            "r4"
+          ],
+          "regionsLost": []
+        },
+        {
+          "id": 1,
+          "troopsLost": 14,
+          "territoryDelta": -4,
+          "incomeBefore": 27,
+          "incomeAfter": 16,
+          "incomeDelta": -11,
+          "regionsGained": [],
+          "regionsLost": [
+            "r1",
+            "r2",
+            "r3",
+            "r4"
+          ]
+        }
+      ],
+      "defense": {
+        "frontsBefore": 135,
+        "frontsAfter": 136,
+        "demandBefore": 146,
+        "demandAfter": 156,
+        "shortfallBefore": 0,
+        "shortfallAfter": 11,
+        "uniqueHostileBefore": 85,
+        "uniqueHostileAfter": 89,
+        "removedLaunchSites": [
+          "a"
+        ],
+        "addedLaunchSites": [
+          "y"
+        ]
+      },
+      "access": {
+        "newTargets": [
+          "y"
+        ],
+        "lostTargets": [
+          "a"
+        ],
+        "launches": [
+          {
+            "id": "base",
+            "mobile": 0,
+            "targets": [
+              "x"
+            ]
+          },
+          {
+            "id": "d",
+            "mobile": 25,
+            "targets": [
+              "y"
+            ]
+          },
+          {
+            "id": "f13",
+            "mobile": 0,
+            "targets": [
+              "f14"
+            ]
+          },
+          {
+            "id": "f15",
+            "mobile": 0,
+            "targets": [
+              "f14"
+            ]
+          },
+          {
+            "id": "f20",
+            "mobile": 0,
+            "targets": [
+              "f21"
+            ]
+          },
+          {
+            "id": "f22",
+            "mobile": 0,
+            "targets": [
+              "f21"
+            ]
+          },
+          {
+            "id": "f27",
+            "mobile": 0,
+            "targets": [
+              "f28"
+            ]
+          },
+          {
+            "id": "f29",
+            "mobile": 0,
+            "targets": [
+              "f28"
+            ]
+          },
+          {
+            "id": "f34",
+            "mobile": 0,
+            "targets": [
+              "f35"
+            ]
+          },
+          {
+            "id": "f36",
+            "mobile": 0,
+            "targets": [
+              "f35"
+            ]
+          },
+          {
+            "id": "f41",
+            "mobile": 0,
+            "targets": [
+              "f42"
+            ]
+          },
+          {
+            "id": "f43",
+            "mobile": 0,
+            "targets": [
+              "f42"
+            ]
+          },
+          {
+            "id": "f48",
+            "mobile": 0,
+            "targets": [
+              "f49"
+            ]
+          },
+          {
+            "id": "f50",
+            "mobile": 0,
+            "targets": [
+              "f49"
+            ]
+          },
+          {
+            "id": "f55",
+            "mobile": 0,
+            "targets": [
+              "f56"
+            ]
+          },
+          {
+            "id": "f57",
+            "mobile": 0,
+            "targets": [
+              "f56"
+            ]
+          },
+          {
+            "id": "f62",
+            "mobile": 0,
+            "targets": [
+              "f63"
+            ]
+          },
+          {
+            "id": "f64",
+            "mobile": 0,
+            "targets": [
+              "f63"
+            ]
+          },
+          {
+            "id": "f69",
+            "mobile": 0,
+            "targets": [
+              "f70"
+            ]
+          },
+          {
+            "id": "f71",
+            "mobile": 0,
+            "targets": [
+              "f70"
+            ]
+          },
+          {
+            "id": "f76",
+            "mobile": 0,
+            "targets": [
+              "f77"
+            ]
+          },
+          {
+            "id": "f78",
+            "mobile": 0,
+            "targets": [
+              "f77"
+            ]
+          },
+          {
+            "id": "f83",
+            "mobile": 0,
+            "targets": [
+              "f84"
+            ]
+          },
+          {
+            "id": "f85",
+            "mobile": 0,
+            "targets": [
+              "f84"
+            ]
+          },
+          {
+            "id": "f90",
+            "mobile": 0,
+            "targets": [
+              "f91"
+            ]
+          },
+          {
+            "id": "f92",
+            "mobile": 0,
+            "targets": [
+              "f91"
+            ]
+          },
+          {
+            "id": "f97",
+            "mobile": 0,
+            "targets": [
+              "f98"
+            ]
+          },
+          {
+            "id": "f99",
+            "mobile": 0,
+            "targets": [
+              "f98"
+            ]
+          },
+          {
+            "id": "f104",
+            "mobile": 0,
+            "targets": [
+              "f105"
+            ]
+          },
+          {
+            "id": "f106",
+            "mobile": 0,
+            "targets": [
+              "f105"
+            ]
+          },
+          {
+            "id": "f111",
+            "mobile": 0,
+            "targets": [
+              "f112"
+            ]
+          },
+          {
+            "id": "f113",
+            "mobile": 0,
+            "targets": [
+              "f112"
+            ]
+          },
+          {
+            "id": "f118",
+            "mobile": 0,
+            "targets": [
+              "f119"
+            ]
+          },
+          {
+            "id": "f120",
+            "mobile": 0,
+            "targets": [
+              "f119"
+            ]
+          },
+          {
+            "id": "f125",
+            "mobile": 0,
+            "targets": [
+              "f126"
+            ]
+          },
+          {
+            "id": "f127",
+            "mobile": 0,
+            "targets": [
+              "f126"
+            ]
+          },
+          {
+            "id": "f132",
+            "mobile": 0,
+            "targets": [
+              "f133"
+            ]
+          },
+          {
+            "id": "f134",
+            "mobile": 0,
+            "targets": [
+              "f133"
+            ]
+          },
+          {
+            "id": "f139",
+            "mobile": 0,
+            "targets": [
+              "f140"
+            ]
+          },
+          {
+            "id": "f141",
+            "mobile": 0,
+            "targets": [
+              "f140"
+            ]
+          },
+          {
+            "id": "f146",
+            "mobile": 0,
+            "targets": [
+              "f147"
+            ]
+          },
+          {
+            "id": "f148",
+            "mobile": 0,
+            "targets": [
+              "f147"
+            ]
+          },
+          {
+            "id": "f153",
+            "mobile": 0,
+            "targets": [
+              "f154"
+            ]
+          },
+          {
+            "id": "f155",
+            "mobile": 0,
+            "targets": [
+              "f154"
+            ]
+          },
+          {
+            "id": "f160",
+            "mobile": 0,
+            "targets": [
+              "f161"
+            ]
+          },
+          {
+            "id": "f162",
+            "mobile": 0,
+            "targets": [
+              "f161"
+            ]
+          },
+          {
+            "id": "f167",
+            "mobile": 0,
+            "targets": [
+              "f168"
+            ]
+          },
+          {
+            "id": "f169",
+            "mobile": 0,
+            "targets": [
+              "f168"
+            ]
+          },
+          {
+            "id": "f174",
+            "mobile": 0,
+            "targets": [
+              "f175"
+            ]
+          },
+          {
+            "id": "f176",
+            "mobile": 0,
+            "targets": [
+              "f175"
+            ]
+          },
+          {
+            "id": "f181",
+            "mobile": 0,
+            "targets": [
+              "f182"
+            ]
+          },
+          {
+            "id": "f183",
+            "mobile": 0,
+            "targets": [
+              "f182"
+            ]
+          },
+          {
+            "id": "f188",
+            "mobile": 0,
+            "targets": [
+              "f189"
+            ]
+          },
+          {
+            "id": "f190",
+            "mobile": 0,
+            "targets": [
+              "f189"
+            ]
+          },
+          {
+            "id": "f195",
+            "mobile": 0,
+            "targets": [
+              "f196"
+            ]
+          },
+          {
+            "id": "f197",
+            "mobile": 0,
+            "targets": [
+              "f196"
+            ]
+          },
+          {
+            "id": "f202",
+            "mobile": 0,
+            "targets": [
+              "f203"
+            ]
+          },
+          {
+            "id": "f204",
+            "mobile": 0,
+            "targets": [
+              "f203"
+            ]
+          },
+          {
+            "id": "f209",
+            "mobile": 0,
+            "targets": [
+              "f210"
+            ]
+          },
+          {
+            "id": "f211",
+            "mobile": 0,
+            "targets": [
+              "f210"
+            ]
+          },
+          {
+            "id": "f216",
+            "mobile": 0,
+            "targets": [
+              "f217"
+            ]
+          },
+          {
+            "id": "f218",
+            "mobile": 0,
+            "targets": [
+              "f217"
+            ]
+          },
+          {
+            "id": "f223",
+            "mobile": 0,
+            "targets": [
+              "f224"
+            ]
+          },
+          {
+            "id": "f225",
+            "mobile": 0,
+            "targets": [
+              "f224"
+            ]
+          },
+          {
+            "id": "f230",
+            "mobile": 0,
+            "targets": [
+              "f231"
+            ]
+          },
+          {
+            "id": "f232",
+            "mobile": 0,
+            "targets": [
+              "f231"
+            ]
+          },
+          {
+            "id": "f237",
+            "mobile": 0,
+            "targets": [
+              "f238"
+            ]
+          },
+          {
+            "id": "f239",
+            "mobile": 0,
+            "targets": [
+              "f238"
+            ]
+          },
+          {
+            "id": "f244",
+            "mobile": 0,
+            "targets": [
+              "f245"
+            ]
+          },
+          {
+            "id": "f246",
+            "mobile": 0,
+            "targets": [
+              "f245"
+            ]
+          },
+          {
+            "id": "f251",
+            "mobile": 0,
+            "targets": [
+              "f252"
+            ]
+          },
+          {
+            "id": "f253",
+            "mobile": 0,
+            "targets": [
+              "f252"
+            ]
+          },
+          {
+            "id": "f258",
+            "mobile": 0,
+            "targets": [
+              "f259"
+            ]
+          },
+          {
+            "id": "f260",
+            "mobile": 0,
+            "targets": [
+              "f259"
+            ]
+          },
+          {
+            "id": "f265",
+            "mobile": 0,
+            "targets": [
+              "f266"
+            ]
+          },
+          {
+            "id": "f267",
+            "mobile": 0,
+            "targets": [
+              "f266"
+            ]
+          },
+          {
+            "id": "f272",
+            "mobile": 0,
+            "targets": [
+              "f273"
+            ]
+          },
+          {
+            "id": "f274",
+            "mobile": 0,
+            "targets": [
+              "f273"
+            ]
+          },
+          {
+            "id": "f279",
+            "mobile": 0,
+            "targets": [
+              "f280"
+            ]
+          },
+          {
+            "id": "f281",
+            "mobile": 0,
+            "targets": [
+              "f280"
+            ]
+          },
+          {
+            "id": "f286",
+            "mobile": 0,
+            "targets": [
+              "f287"
+            ]
+          },
+          {
+            "id": "f288",
+            "mobile": 0,
+            "targets": [
+              "f287"
+            ]
+          },
+          {
+            "id": "f293",
+            "mobile": 0,
+            "targets": [
+              "f294"
+            ]
+          },
+          {
+            "id": "f295",
+            "mobile": 0,
+            "targets": [
+              "f294"
+            ]
+          },
+          {
+            "id": "f300",
+            "mobile": 0,
+            "targets": [
+              "f301"
+            ]
+          },
+          {
+            "id": "f302",
+            "mobile": 0,
+            "targets": [
+              "f301"
+            ]
+          },
+          {
+            "id": "f307",
+            "mobile": 0,
+            "targets": [
+              "f308"
+            ]
+          },
+          {
+            "id": "f309",
+            "mobile": 0,
+            "targets": [
+              "f308"
+            ]
+          },
+          {
+            "id": "f314",
+            "mobile": 0,
+            "targets": [
+              "f315"
+            ]
+          },
+          {
+            "id": "f316",
+            "mobile": 0,
+            "targets": [
+              "f315"
+            ]
+          },
+          {
+            "id": "f321",
+            "mobile": 0,
+            "targets": [
+              "f322"
+            ]
+          },
+          {
+            "id": "f323",
+            "mobile": 0,
+            "targets": [
+              "f322"
+            ]
+          },
+          {
+            "id": "f328",
+            "mobile": 0,
+            "targets": [
+              "f329"
+            ]
+          },
+          {
+            "id": "f330",
+            "mobile": 0,
+            "targets": [
+              "f329"
+            ]
+          },
+          {
+            "id": "f335",
+            "mobile": 0,
+            "targets": [
+              "f336"
+            ]
+          },
+          {
+            "id": "f337",
+            "mobile": 0,
+            "targets": [
+              "f336"
+            ]
+          },
+          {
+            "id": "f342",
+            "mobile": 0,
+            "targets": [
+              "f343"
+            ]
+          },
+          {
+            "id": "f344",
+            "mobile": 0,
+            "targets": [
+              "f343"
+            ]
+          },
+          {
+            "id": "f349",
+            "mobile": 0,
+            "targets": [
+              "f350"
+            ]
+          },
+          {
+            "id": "f351",
+            "mobile": 0,
+            "targets": [
+              "f350"
+            ]
+          },
+          {
+            "id": "f356",
+            "mobile": 0,
+            "targets": [
+              "f357"
+            ]
+          },
+          {
+            "id": "f358",
+            "mobile": 0,
+            "targets": [
+              "f357"
+            ]
+          },
+          {
+            "id": "f363",
+            "mobile": 0,
+            "targets": [
+              "f364"
+            ]
+          },
+          {
+            "id": "f365",
+            "mobile": 0,
+            "targets": [
+              "f364"
+            ]
+          },
+          {
+            "id": "f370",
+            "mobile": 0,
+            "targets": [
+              "f371"
+            ]
+          },
+          {
+            "id": "f372",
+            "mobile": 0,
+            "targets": [
+              "f371"
+            ]
+          },
+          {
+            "id": "f377",
+            "mobile": 0,
+            "targets": [
+              "f378"
+            ]
+          },
+          {
+            "id": "f379",
+            "mobile": 0,
+            "targets": [
+              "f378"
+            ]
+          },
+          {
+            "id": "f384",
+            "mobile": 0,
+            "targets": [
+              "f385"
+            ]
+          },
+          {
+            "id": "f386",
+            "mobile": 0,
+            "targets": [
+              "f385"
+            ]
+          },
+          {
+            "id": "f391",
+            "mobile": 0,
+            "targets": [
+              "f392"
+            ]
+          },
+          {
+            "id": "f393",
+            "mobile": 0,
+            "targets": [
+              "f392"
+            ]
+          },
+          {
+            "id": "f398",
+            "mobile": 0,
+            "targets": [
+              "f399"
+            ]
+          },
+          {
+            "id": "f400",
+            "mobile": 0,
+            "targets": [
+              "f399"
+            ]
+          },
+          {
+            "id": "f405",
+            "mobile": 0,
+            "targets": [
+              "f406"
+            ]
+          },
+          {
+            "id": "f407",
+            "mobile": 0,
+            "targets": [
+              "f406"
+            ]
+          },
+          {
+            "id": "f412",
+            "mobile": 0,
+            "targets": [
+              "f413"
+            ]
+          },
+          {
+            "id": "f414",
+            "mobile": 0,
+            "targets": [
+              "f413"
+            ]
+          },
+          {
+            "id": "f419",
+            "mobile": 0,
+            "targets": [
+              "f420"
+            ]
+          },
+          {
+            "id": "f421",
+            "mobile": 0,
+            "targets": [
+              "f420"
+            ]
+          },
+          {
+            "id": "f426",
+            "mobile": 0,
+            "targets": [
+              "f427"
+            ]
+          },
+          {
+            "id": "f428",
+            "mobile": 0,
+            "targets": [
+              "f427"
+            ]
+          },
+          {
+            "id": "f433",
+            "mobile": 0,
+            "targets": [
+              "f434"
+            ]
+          },
+          {
+            "id": "f435",
+            "mobile": 0,
+            "targets": [
+              "f434"
+            ]
+          },
+          {
+            "id": "f440",
+            "mobile": 0,
+            "targets": [
+              "f441"
+            ]
+          },
+          {
+            "id": "f442",
+            "mobile": 0,
+            "targets": [
+              "f441"
+            ]
+          },
+          {
+            "id": "f447",
+            "mobile": 0,
+            "targets": [
+              "f448"
+            ]
+          },
+          {
+            "id": "f449",
+            "mobile": 0,
+            "targets": [
+              "f448"
+            ]
+          },
+          {
+            "id": "f454",
+            "mobile": 0,
+            "targets": [
+              "f455"
+            ]
+          },
+          {
+            "id": "f456",
+            "mobile": 0,
+            "targets": [
+              "f455"
+            ]
+          },
+          {
+            "id": "f461",
+            "mobile": 0,
+            "targets": [
+              "f462"
+            ]
+          },
+          {
+            "id": "f463",
+            "mobile": 0,
+            "targets": [
+              "f462"
+            ]
+          },
+          {
+            "id": "f468",
+            "mobile": 0,
+            "targets": [
+              "f469"
+            ]
+          },
+          {
+            "id": "f470",
+            "mobile": 0,
+            "targets": [
+              "f469"
+            ]
+          },
+          {
+            "id": "f475",
+            "mobile": 0,
+            "targets": [
+              "f476"
+            ]
+          },
+          {
+            "id": "f477",
+            "mobile": 0,
+            "targets": [
+              "f476"
+            ]
+          }
+        ]
+      },
+      "remainingPressure": {
+        "adjacentHostileTroops": 89,
+        "defensiveShortfall": 11,
+        "opponentIncome": [
+          {
+            "id": 1,
+            "income": 16
+          }
+        ]
+      },
+      "terminalVictory": false,
+      "forecast": null
+    },
+    "recovery": {
+      "label": "Partial return",
+      "kind": "recovery",
+      "evidence": "observed",
+      "player": 0,
+      "feasibility": null,
+      "factions": [
+        {
+          "id": 0,
+          "troopsLost": 10,
+          "territoryDelta": 4,
+          "incomeBefore": 38,
+          "incomeAfter": 50,
+          "incomeDelta": 12,
+          "regionsGained": [
+            "r1",
+            "r2",
+            "r3",
+            "r4"
+          ],
+          "regionsLost": []
+        },
+        {
+          "id": 1,
+          "troopsLost": 14,
+          "territoryDelta": -4,
+          "incomeBefore": 27,
+          "incomeAfter": 16,
+          "incomeDelta": -11,
+          "regionsGained": [],
+          "regionsLost": [
+            "r1",
+            "r2",
+            "r3",
+            "r4"
+          ]
+        }
+      ],
+      "defense": {
+        "frontsBefore": 135,
+        "frontsAfter": 136,
+        "demandBefore": 146,
+        "demandAfter": 156,
+        "shortfallBefore": 0,
+        "shortfallAfter": 0,
+        "uniqueHostileBefore": 85,
+        "uniqueHostileAfter": 89,
+        "removedLaunchSites": [
+          "a"
+        ],
+        "addedLaunchSites": [
+          "y"
+        ]
+      },
+      "access": {
+        "newTargets": [
+          "y"
+        ],
+        "lostTargets": [
+          "a"
+        ],
+        "launches": [
+          {
+            "id": "base",
+            "mobile": 11,
+            "targets": [
+              "x"
+            ]
+          },
+          {
+            "id": "d",
+            "mobile": 14,
+            "targets": [
+              "y"
+            ]
+          },
+          {
+            "id": "f13",
+            "mobile": 0,
+            "targets": [
+              "f14"
+            ]
+          },
+          {
+            "id": "f15",
+            "mobile": 0,
+            "targets": [
+              "f14"
+            ]
+          },
+          {
+            "id": "f20",
+            "mobile": 0,
+            "targets": [
+              "f21"
+            ]
+          },
+          {
+            "id": "f22",
+            "mobile": 0,
+            "targets": [
+              "f21"
+            ]
+          },
+          {
+            "id": "f27",
+            "mobile": 0,
+            "targets": [
+              "f28"
+            ]
+          },
+          {
+            "id": "f29",
+            "mobile": 0,
+            "targets": [
+              "f28"
+            ]
+          },
+          {
+            "id": "f34",
+            "mobile": 0,
+            "targets": [
+              "f35"
+            ]
+          },
+          {
+            "id": "f36",
+            "mobile": 0,
+            "targets": [
+              "f35"
+            ]
+          },
+          {
+            "id": "f41",
+            "mobile": 0,
+            "targets": [
+              "f42"
+            ]
+          },
+          {
+            "id": "f43",
+            "mobile": 0,
+            "targets": [
+              "f42"
+            ]
+          },
+          {
+            "id": "f48",
+            "mobile": 0,
+            "targets": [
+              "f49"
+            ]
+          },
+          {
+            "id": "f50",
+            "mobile": 0,
+            "targets": [
+              "f49"
+            ]
+          },
+          {
+            "id": "f55",
+            "mobile": 0,
+            "targets": [
+              "f56"
+            ]
+          },
+          {
+            "id": "f57",
+            "mobile": 0,
+            "targets": [
+              "f56"
+            ]
+          },
+          {
+            "id": "f62",
+            "mobile": 0,
+            "targets": [
+              "f63"
+            ]
+          },
+          {
+            "id": "f64",
+            "mobile": 0,
+            "targets": [
+              "f63"
+            ]
+          },
+          {
+            "id": "f69",
+            "mobile": 0,
+            "targets": [
+              "f70"
+            ]
+          },
+          {
+            "id": "f71",
+            "mobile": 0,
+            "targets": [
+              "f70"
+            ]
+          },
+          {
+            "id": "f76",
+            "mobile": 0,
+            "targets": [
+              "f77"
+            ]
+          },
+          {
+            "id": "f78",
+            "mobile": 0,
+            "targets": [
+              "f77"
+            ]
+          },
+          {
+            "id": "f83",
+            "mobile": 0,
+            "targets": [
+              "f84"
+            ]
+          },
+          {
+            "id": "f85",
+            "mobile": 0,
+            "targets": [
+              "f84"
+            ]
+          },
+          {
+            "id": "f90",
+            "mobile": 0,
+            "targets": [
+              "f91"
+            ]
+          },
+          {
+            "id": "f92",
+            "mobile": 0,
+            "targets": [
+              "f91"
+            ]
+          },
+          {
+            "id": "f97",
+            "mobile": 0,
+            "targets": [
+              "f98"
+            ]
+          },
+          {
+            "id": "f99",
+            "mobile": 0,
+            "targets": [
+              "f98"
+            ]
+          },
+          {
+            "id": "f104",
+            "mobile": 0,
+            "targets": [
+              "f105"
+            ]
+          },
+          {
+            "id": "f106",
+            "mobile": 0,
+            "targets": [
+              "f105"
+            ]
+          },
+          {
+            "id": "f111",
+            "mobile": 0,
+            "targets": [
+              "f112"
+            ]
+          },
+          {
+            "id": "f113",
+            "mobile": 0,
+            "targets": [
+              "f112"
+            ]
+          },
+          {
+            "id": "f118",
+            "mobile": 0,
+            "targets": [
+              "f119"
+            ]
+          },
+          {
+            "id": "f120",
+            "mobile": 0,
+            "targets": [
+              "f119"
+            ]
+          },
+          {
+            "id": "f125",
+            "mobile": 0,
+            "targets": [
+              "f126"
+            ]
+          },
+          {
+            "id": "f127",
+            "mobile": 0,
+            "targets": [
+              "f126"
+            ]
+          },
+          {
+            "id": "f132",
+            "mobile": 0,
+            "targets": [
+              "f133"
+            ]
+          },
+          {
+            "id": "f134",
+            "mobile": 0,
+            "targets": [
+              "f133"
+            ]
+          },
+          {
+            "id": "f139",
+            "mobile": 0,
+            "targets": [
+              "f140"
+            ]
+          },
+          {
+            "id": "f141",
+            "mobile": 0,
+            "targets": [
+              "f140"
+            ]
+          },
+          {
+            "id": "f146",
+            "mobile": 0,
+            "targets": [
+              "f147"
+            ]
+          },
+          {
+            "id": "f148",
+            "mobile": 0,
+            "targets": [
+              "f147"
+            ]
+          },
+          {
+            "id": "f153",
+            "mobile": 0,
+            "targets": [
+              "f154"
+            ]
+          },
+          {
+            "id": "f155",
+            "mobile": 0,
+            "targets": [
+              "f154"
+            ]
+          },
+          {
+            "id": "f160",
+            "mobile": 0,
+            "targets": [
+              "f161"
+            ]
+          },
+          {
+            "id": "f162",
+            "mobile": 0,
+            "targets": [
+              "f161"
+            ]
+          },
+          {
+            "id": "f167",
+            "mobile": 0,
+            "targets": [
+              "f168"
+            ]
+          },
+          {
+            "id": "f169",
+            "mobile": 0,
+            "targets": [
+              "f168"
+            ]
+          },
+          {
+            "id": "f174",
+            "mobile": 0,
+            "targets": [
+              "f175"
+            ]
+          },
+          {
+            "id": "f176",
+            "mobile": 0,
+            "targets": [
+              "f175"
+            ]
+          },
+          {
+            "id": "f181",
+            "mobile": 0,
+            "targets": [
+              "f182"
+            ]
+          },
+          {
+            "id": "f183",
+            "mobile": 0,
+            "targets": [
+              "f182"
+            ]
+          },
+          {
+            "id": "f188",
+            "mobile": 0,
+            "targets": [
+              "f189"
+            ]
+          },
+          {
+            "id": "f190",
+            "mobile": 0,
+            "targets": [
+              "f189"
+            ]
+          },
+          {
+            "id": "f195",
+            "mobile": 0,
+            "targets": [
+              "f196"
+            ]
+          },
+          {
+            "id": "f197",
+            "mobile": 0,
+            "targets": [
+              "f196"
+            ]
+          },
+          {
+            "id": "f202",
+            "mobile": 0,
+            "targets": [
+              "f203"
+            ]
+          },
+          {
+            "id": "f204",
+            "mobile": 0,
+            "targets": [
+              "f203"
+            ]
+          },
+          {
+            "id": "f209",
+            "mobile": 0,
+            "targets": [
+              "f210"
+            ]
+          },
+          {
+            "id": "f211",
+            "mobile": 0,
+            "targets": [
+              "f210"
+            ]
+          },
+          {
+            "id": "f216",
+            "mobile": 0,
+            "targets": [
+              "f217"
+            ]
+          },
+          {
+            "id": "f218",
+            "mobile": 0,
+            "targets": [
+              "f217"
+            ]
+          },
+          {
+            "id": "f223",
+            "mobile": 0,
+            "targets": [
+              "f224"
+            ]
+          },
+          {
+            "id": "f225",
+            "mobile": 0,
+            "targets": [
+              "f224"
+            ]
+          },
+          {
+            "id": "f230",
+            "mobile": 0,
+            "targets": [
+              "f231"
+            ]
+          },
+          {
+            "id": "f232",
+            "mobile": 0,
+            "targets": [
+              "f231"
+            ]
+          },
+          {
+            "id": "f237",
+            "mobile": 0,
+            "targets": [
+              "f238"
+            ]
+          },
+          {
+            "id": "f239",
+            "mobile": 0,
+            "targets": [
+              "f238"
+            ]
+          },
+          {
+            "id": "f244",
+            "mobile": 0,
+            "targets": [
+              "f245"
+            ]
+          },
+          {
+            "id": "f246",
+            "mobile": 0,
+            "targets": [
+              "f245"
+            ]
+          },
+          {
+            "id": "f251",
+            "mobile": 0,
+            "targets": [
+              "f252"
+            ]
+          },
+          {
+            "id": "f253",
+            "mobile": 0,
+            "targets": [
+              "f252"
+            ]
+          },
+          {
+            "id": "f258",
+            "mobile": 0,
+            "targets": [
+              "f259"
+            ]
+          },
+          {
+            "id": "f260",
+            "mobile": 0,
+            "targets": [
+              "f259"
+            ]
+          },
+          {
+            "id": "f265",
+            "mobile": 0,
+            "targets": [
+              "f266"
+            ]
+          },
+          {
+            "id": "f267",
+            "mobile": 0,
+            "targets": [
+              "f266"
+            ]
+          },
+          {
+            "id": "f272",
+            "mobile": 0,
+            "targets": [
+              "f273"
+            ]
+          },
+          {
+            "id": "f274",
+            "mobile": 0,
+            "targets": [
+              "f273"
+            ]
+          },
+          {
+            "id": "f279",
+            "mobile": 0,
+            "targets": [
+              "f280"
+            ]
+          },
+          {
+            "id": "f281",
+            "mobile": 0,
+            "targets": [
+              "f280"
+            ]
+          },
+          {
+            "id": "f286",
+            "mobile": 0,
+            "targets": [
+              "f287"
+            ]
+          },
+          {
+            "id": "f288",
+            "mobile": 0,
+            "targets": [
+              "f287"
+            ]
+          },
+          {
+            "id": "f293",
+            "mobile": 0,
+            "targets": [
+              "f294"
+            ]
+          },
+          {
+            "id": "f295",
+            "mobile": 0,
+            "targets": [
+              "f294"
+            ]
+          },
+          {
+            "id": "f300",
+            "mobile": 0,
+            "targets": [
+              "f301"
+            ]
+          },
+          {
+            "id": "f302",
+            "mobile": 0,
+            "targets": [
+              "f301"
+            ]
+          },
+          {
+            "id": "f307",
+            "mobile": 0,
+            "targets": [
+              "f308"
+            ]
+          },
+          {
+            "id": "f309",
+            "mobile": 0,
+            "targets": [
+              "f308"
+            ]
+          },
+          {
+            "id": "f314",
+            "mobile": 0,
+            "targets": [
+              "f315"
+            ]
+          },
+          {
+            "id": "f316",
+            "mobile": 0,
+            "targets": [
+              "f315"
+            ]
+          },
+          {
+            "id": "f321",
+            "mobile": 0,
+            "targets": [
+              "f322"
+            ]
+          },
+          {
+            "id": "f323",
+            "mobile": 0,
+            "targets": [
+              "f322"
+            ]
+          },
+          {
+            "id": "f328",
+            "mobile": 0,
+            "targets": [
+              "f329"
+            ]
+          },
+          {
+            "id": "f330",
+            "mobile": 0,
+            "targets": [
+              "f329"
+            ]
+          },
+          {
+            "id": "f335",
+            "mobile": 0,
+            "targets": [
+              "f336"
+            ]
+          },
+          {
+            "id": "f337",
+            "mobile": 0,
+            "targets": [
+              "f336"
+            ]
+          },
+          {
+            "id": "f342",
+            "mobile": 0,
+            "targets": [
+              "f343"
+            ]
+          },
+          {
+            "id": "f344",
+            "mobile": 0,
+            "targets": [
+              "f343"
+            ]
+          },
+          {
+            "id": "f349",
+            "mobile": 0,
+            "targets": [
+              "f350"
+            ]
+          },
+          {
+            "id": "f351",
+            "mobile": 0,
+            "targets": [
+              "f350"
+            ]
+          },
+          {
+            "id": "f356",
+            "mobile": 0,
+            "targets": [
+              "f357"
+            ]
+          },
+          {
+            "id": "f358",
+            "mobile": 0,
+            "targets": [
+              "f357"
+            ]
+          },
+          {
+            "id": "f363",
+            "mobile": 0,
+            "targets": [
+              "f364"
+            ]
+          },
+          {
+            "id": "f365",
+            "mobile": 0,
+            "targets": [
+              "f364"
+            ]
+          },
+          {
+            "id": "f370",
+            "mobile": 0,
+            "targets": [
+              "f371"
+            ]
+          },
+          {
+            "id": "f372",
+            "mobile": 0,
+            "targets": [
+              "f371"
+            ]
+          },
+          {
+            "id": "f377",
+            "mobile": 0,
+            "targets": [
+              "f378"
+            ]
+          },
+          {
+            "id": "f379",
+            "mobile": 0,
+            "targets": [
+              "f378"
+            ]
+          },
+          {
+            "id": "f384",
+            "mobile": 0,
+            "targets": [
+              "f385"
+            ]
+          },
+          {
+            "id": "f386",
+            "mobile": 0,
+            "targets": [
+              "f385"
+            ]
+          },
+          {
+            "id": "f391",
+            "mobile": 0,
+            "targets": [
+              "f392"
+            ]
+          },
+          {
+            "id": "f393",
+            "mobile": 0,
+            "targets": [
+              "f392"
+            ]
+          },
+          {
+            "id": "f398",
+            "mobile": 0,
+            "targets": [
+              "f399"
+            ]
+          },
+          {
+            "id": "f400",
+            "mobile": 0,
+            "targets": [
+              "f399"
+            ]
+          },
+          {
+            "id": "f405",
+            "mobile": 0,
+            "targets": [
+              "f406"
+            ]
+          },
+          {
+            "id": "f407",
+            "mobile": 0,
+            "targets": [
+              "f406"
+            ]
+          },
+          {
+            "id": "f412",
+            "mobile": 0,
+            "targets": [
+              "f413"
+            ]
+          },
+          {
+            "id": "f414",
+            "mobile": 0,
+            "targets": [
+              "f413"
+            ]
+          },
+          {
+            "id": "f419",
+            "mobile": 0,
+            "targets": [
+              "f420"
+            ]
+          },
+          {
+            "id": "f421",
+            "mobile": 0,
+            "targets": [
+              "f420"
+            ]
+          },
+          {
+            "id": "f426",
+            "mobile": 0,
+            "targets": [
+              "f427"
+            ]
+          },
+          {
+            "id": "f428",
+            "mobile": 0,
+            "targets": [
+              "f427"
+            ]
+          },
+          {
+            "id": "f433",
+            "mobile": 0,
+            "targets": [
+              "f434"
+            ]
+          },
+          {
+            "id": "f435",
+            "mobile": 0,
+            "targets": [
+              "f434"
+            ]
+          },
+          {
+            "id": "f440",
+            "mobile": 0,
+            "targets": [
+              "f441"
+            ]
+          },
+          {
+            "id": "f442",
+            "mobile": 0,
+            "targets": [
+              "f441"
+            ]
+          },
+          {
+            "id": "f447",
+            "mobile": 0,
+            "targets": [
+              "f448"
+            ]
+          },
+          {
+            "id": "f449",
+            "mobile": 0,
+            "targets": [
+              "f448"
+            ]
+          },
+          {
+            "id": "f454",
+            "mobile": 0,
+            "targets": [
+              "f455"
+            ]
+          },
+          {
+            "id": "f456",
+            "mobile": 0,
+            "targets": [
+              "f455"
+            ]
+          },
+          {
+            "id": "f461",
+            "mobile": 0,
+            "targets": [
+              "f462"
+            ]
+          },
+          {
+            "id": "f463",
+            "mobile": 0,
+            "targets": [
+              "f462"
+            ]
+          },
+          {
+            "id": "f468",
+            "mobile": 0,
+            "targets": [
+              "f469"
+            ]
+          },
+          {
+            "id": "f470",
+            "mobile": 0,
+            "targets": [
+              "f469"
+            ]
+          },
+          {
+            "id": "f475",
+            "mobile": 0,
+            "targets": [
+              "f476"
+            ]
+          },
+          {
+            "id": "f477",
+            "mobile": 0,
+            "targets": [
+              "f476"
+            ]
+          }
+        ]
+      },
+      "remainingPressure": {
+        "adjacentHostileTroops": 89,
+        "defensiveShortfall": 0,
+        "opponentIncome": [
+          {
+            "id": 1,
+            "income": 16
+          }
+        ]
+      },
+      "terminalVictory": false,
+      "forecast": null
+    }
+  }
+]

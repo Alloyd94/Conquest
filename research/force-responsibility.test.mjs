@@ -1,0 +1,15 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {compileTopology,assessResponsibility,comparePositions} from './force-responsibility.mjs';
+const map={territories:['home','s','out','gate','enemy','other'].map(id=>({id,region:id==='home'||id==='s'?'h':'x'})),regions:[{id:'h',bonus:2},{id:'x',bonus:0}],edges:[['home','s'],['s','gate'],['gate','enemy'],['out','other']]};
+const g=compileTopology(map);
+const fixture=()=>({territories:Object.fromEntries(Object.entries({home:[0,1],s:[0,40],out:[0,40],gate:[1,20],enemy:[1,12],other:[1,1]}).map(([i,[owner,troops]])=>[i,{owner,troops}]))});
+const assess=(s,id='s')=>assessResponsibility(g,s,0,id);
+test('same strength different local obligations',()=>{const s=fixture();assert.equal(assess(s).desiredRecovery,19);assert.equal(assess(s,'out').desiredRecovery,0);assert.equal(assess(s).expendable,20);assert.equal(assess(s,'out').expendable,39);});
+test('threatened outpost is not automatically surplus',()=>{const s=fixture();s.territories.other.troops=50;assert.equal(assess(s,'out').expendable,0);assert.equal(assess(s,'out').sourceShortfall,10);});
+test('threat reduction updates obligation',()=>{const s=fixture();s.territories.gate.troops=5;assert.equal(assess(s).desiredRecovery,4);});
+test('new threat increases obligation',()=>{const s=fixture();s.territories.gate.troops=35;assert.equal(assess(s).desiredRecovery,34);});
+test('forward position can replace old border',()=>{const a=fixture(),b=structuredClone(a);b.territories.gate={owner:0,troops:25};b.territories.s.troops=1;const r=comparePositions(g,a,b,0,'s','gate');assert.equal(r.originalPositionObsolete,true);assert.equal(r.demandDelta,-8);assert.equal(r.frontierDelta,0);assert.deepEqual(r.lostRegions,[]);});
+test('alternate exposed route is not hidden',()=>{const a=fixture(),b=structuredClone(a);b.territories.gate={owner:0,troops:25};const gg=compileTopology({...map,edges:[...map.edges,['s','enemy']]});assert.equal(comparePositions(gg,a,b,0,'s','gate').originalPositionObsolete,false);});
+test('disconnected armies cannot cover source by pooling',()=>{const s=fixture();s.territories.out.troops=4000;assert.equal(assess(s).desiredRecovery,19);assert.equal(assess(s).borders.find(x=>x.id==='out').connected,false);});
+test('large army does not increase graph work',()=>{const s=fixture(),a=assess(s);s.territories.s.troops=4000;const b=assess(s);assert.equal(b.edgeVisits,a.edgeVisits);assert.equal(b.expendable,3980);});
+test('read-only assessment',()=>{const s=fixture(),a=structuredClone(s);assess(s);assert.deepEqual(s,a);});
+test('invalid source rejected',()=>assert.throws(()=>assess(fixture(),'enemy')));

@@ -1,0 +1,936 @@
+[
+  {
+    "size": 8,
+    "discovered": 6,
+    "shortlist": 6,
+    "preparation": 0,
+    "truncated": false,
+    "medianMs": 0.06282500000000368,
+    "routes": [
+      {
+        "path": [
+          "base",
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metrics": {
+          "denied": 11,
+          "gained": 11,
+          "eliminated": [],
+          "cut": 3,
+          "removed": 6,
+          "frontier": 1,
+          "margin": 21.936008537292757,
+          "loss": 11.063991462707243
+        }
+      },
+      {
+        "path": [
+          "base",
+          "a"
+        ],
+        "metrics": {
+          "denied": 2,
+          "gained": 2,
+          "eliminated": [],
+          "cut": 0,
+          "removed": 6,
+          "frontier": 1,
+          "margin": 31.096201318615144,
+          "loss": 4.903798681384859
+        }
+      },
+      {
+        "path": [
+          "base",
+          "x"
+        ],
+        "metrics": {
+          "denied": 0,
+          "gained": 0,
+          "eliminated": [],
+          "cut": 0,
+          "removed": 12,
+          "frontier": 0,
+          "margin": 25.98027095158652,
+          "loss": 10.01972904841348
+        }
+      },
+      {
+        "path": [
+          "base",
+          "a",
+          "b",
+          "c",
+          "d",
+          "y"
+        ],
+        "metrics": {
+          "denied": 11,
+          "gained": 11,
+          "eliminated": [],
+          "cut": 3,
+          "removed": 6,
+          "frontier": 0,
+          "margin": 12.622851571905432,
+          "loss": 19.377148428094568
+        }
+      },
+      {
+        "path": [
+          "base",
+          "a",
+          "b"
+        ],
+        "metrics": {
+          "denied": 5,
+          "gained": 5,
+          "eliminated": [],
+          "cut": 1,
+          "removed": 6,
+          "frontier": 1,
+          "margin": 27.789393995013526,
+          "loss": 7.210606004986474
+        }
+      },
+      {
+        "path": [
+          "base",
+          "a",
+          "b",
+          "c"
+        ],
+        "metrics": {
+          "denied": 7,
+          "gained": 7,
+          "eliminated": [],
+          "cut": 2,
+          "removed": 6,
+          "frontier": 1,
+          "margin": 25.24281586089437,
+          "loss": 8.757184139105629
+        }
+      }
+    ]
+  },
+  {
+    "size": 42,
+    "discovered": 14,
+    "shortlist": 6,
+    "preparation": 8,
+    "truncated": false,
+    "medianMs": 0.18315599999999677,
+    "routes": [
+      {
+        "path": [
+          "base",
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metrics": {
+          "denied": 11,
+          "gained": 11,
+          "eliminated": [],
+          "cut": 3,
+          "removed": 6,
+          "frontier": 1,
+          "margin": 21.936008537292757,
+          "loss": 11.063991462707243
+        }
+      },
+      {
+        "path": [
+          "base",
+          "a"
+        ],
+        "metrics": {
+          "denied": 2,
+          "gained": 2,
+          "eliminated": [],
+          "cut": 0,
+          "removed": 6,
+          "frontier": 1,
+          "margin": 31.096201318615144,
+          "loss": 4.903798681384859
+        }
+      },
+      {
+        "path": [
+          "base",
+          "x"
+        ],
+        "metrics": {
+          "denied": 0,
+          "gained": 0,
+          "eliminated": [],
+          "cut": 0,
+          "removed": 12,
+          "frontier": 0,
+          "margin": 25.98027095158652,
+          "loss": 10.01972904841348
+        }
+      },
+      {
+        "path": [
+          "base",
+          "a",
+          "b",
+          "c",
+          "d",
+          "y"
+        ],
+        "metrics": {
+          "denied": 11,
+          "gained": 11,
+          "eliminated": [],
+          "cut": 3,
+          "removed": 6,
+          "frontier": 0,
+          "margin": 12.622851571905432,
+          "loss": 19.377148428094568
+        }
+      },
+      {
+        "path": [
+          "base",
+          "a",
+          "b"
+        ],
+        "metrics": {
+          "denied": 5,
+          "gained": 5,
+          "eliminated": [],
+          "cut": 1,
+          "removed": 6,
+          "frontier": 1,
+          "margin": 27.789393995013526,
+          "loss": 7.210606004986474
+        }
+      },
+      {
+        "path": [
+          "base",
+          "a",
+          "b",
+          "c"
+        ],
+        "metrics": {
+          "denied": 7,
+          "gained": 7,
+          "eliminated": [],
+          "cut": 2,
+          "removed": 6,
+          "frontier": 1,
+          "margin": 25.24281586089437,
+          "loss": 8.757184139105629
+        }
+      }
+    ]
+  },
+  {
+    "size": 181,
+    "discovered": 54,
+    "shortlist": 6,
+    "preparation": 12,
+    "truncated": true,
+    "medianMs": 0.8303440000000109,
+    "routes": [
+      {
+        "path": [
+          "base",
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metrics": {
+          "denied": 11,
+          "gained": 11,
+          "eliminated": [],
+          "cut": 3,
+          "removed": 6,
+          "frontier": 1,
+          "margin": 21.936008537292757,
+          "loss": 11.063991462707243
+        }
+      },
+      {
+        "path": [
+          "base",
+          "a"
+        ],
+        "metrics": {
+          "denied": 2,
+          "gained": 2,
+          "eliminated": [],
+          "cut": 0,
+          "removed": 6,
+          "frontier": 1,
+          "margin": 31.096201318615144,
+          "loss": 4.903798681384859
+        }
+      },
+      {
+        "path": [
+          "base",
+          "x"
+        ],
+        "metrics": {
+          "denied": 0,
+          "gained": 0,
+          "eliminated": [],
+          "cut": 0,
+          "removed": 12,
+          "frontier": 0,
+          "margin": 25.98027095158652,
+          "loss": 10.01972904841348
+        }
+      },
+      {
+        "path": [
+          "base",
+          "a",
+          "b",
+          "c",
+          "d",
+          "y"
+        ],
+        "metrics": {
+          "denied": 11,
+          "gained": 11,
+          "eliminated": [],
+          "cut": 3,
+          "removed": 6,
+          "frontier": 0,
+          "margin": 12.622851571905432,
+          "loss": 19.377148428094568
+        }
+      },
+      {
+        "path": [
+          "base",
+          "a",
+          "b"
+        ],
+        "metrics": {
+          "denied": 5,
+          "gained": 5,
+          "eliminated": [],
+          "cut": 1,
+          "removed": 6,
+          "frontier": 1,
+          "margin": 27.789393995013526,
+          "loss": 7.210606004986474
+        }
+      },
+      {
+        "path": [
+          "base",
+          "a",
+          "b",
+          "c"
+        ],
+        "metrics": {
+          "denied": 7,
+          "gained": 7,
+          "eliminated": [],
+          "cut": 2,
+          "removed": 6,
+          "frontier": 1,
+          "margin": 25.24281586089437,
+          "loss": 8.757184139105629
+        }
+      }
+    ]
+  },
+  {
+    "size": 480,
+    "discovered": 140,
+    "shortlist": 6,
+    "preparation": 12,
+    "truncated": true,
+    "medianMs": 2.502198000000007,
+    "routes": [
+      {
+        "path": [
+          "base",
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metrics": {
+          "denied": 11,
+          "gained": 11,
+          "eliminated": [],
+          "cut": 3,
+          "removed": 6,
+          "frontier": 1,
+          "margin": 21.936008537292757,
+          "loss": 11.063991462707243
+        }
+      },
+      {
+        "path": [
+          "base",
+          "a"
+        ],
+        "metrics": {
+          "denied": 2,
+          "gained": 2,
+          "eliminated": [],
+          "cut": 0,
+          "removed": 6,
+          "frontier": 1,
+          "margin": 31.096201318615144,
+          "loss": 4.903798681384859
+        }
+      },
+      {
+        "path": [
+          "base",
+          "x"
+        ],
+        "metrics": {
+          "denied": 0,
+          "gained": 0,
+          "eliminated": [],
+          "cut": 0,
+          "removed": 12,
+          "frontier": 0,
+          "margin": 25.98027095158652,
+          "loss": 10.01972904841348
+        }
+      },
+      {
+        "path": [
+          "base",
+          "a",
+          "b",
+          "c",
+          "d",
+          "y"
+        ],
+        "metrics": {
+          "denied": 11,
+          "gained": 11,
+          "eliminated": [],
+          "cut": 3,
+          "removed": 6,
+          "frontier": 0,
+          "margin": 12.622851571905432,
+          "loss": 19.377148428094568
+        }
+      },
+      {
+        "path": [
+          "base",
+          "a",
+          "b"
+        ],
+        "metrics": {
+          "denied": 5,
+          "gained": 5,
+          "eliminated": [],
+          "cut": 1,
+          "removed": 6,
+          "frontier": 1,
+          "margin": 27.789393995013526,
+          "loss": 7.210606004986474
+        }
+      },
+      {
+        "path": [
+          "base",
+          "a",
+          "b",
+          "c"
+        ],
+        "metrics": {
+          "denied": 7,
+          "gained": 7,
+          "eliminated": [],
+          "cut": 2,
+          "removed": 6,
+          "frontier": 1,
+          "margin": 25.24281586089437,
+          "loss": 8.757184139105629
+        }
+      }
+    ]
+  },
+  {
+    "army": 12,
+    "rankings": [
+      [
+        {
+          "label": "Hold",
+          "score": 0,
+          "victoryRate": 0,
+          "samples": 0
+        },
+        {
+          "label": "[\"base\",\"x\"]",
+          "score": -18.694033777573537,
+          "victoryRate": 0,
+          "samples": 128
+        },
+        {
+          "label": "[\"base\",\"a\"]",
+          "score": -21.777050781250004,
+          "victoryRate": 0,
+          "samples": 128
+        }
+      ],
+      [
+        {
+          "label": "Hold",
+          "score": 0,
+          "victoryRate": 0,
+          "samples": 0
+        },
+        {
+          "label": "[\"base\",\"x\"]",
+          "score": -18.152855009191182,
+          "victoryRate": 0,
+          "samples": 128
+        },
+        {
+          "label": "[\"base\",\"a\"]",
+          "score": -22.118968290441185,
+          "victoryRate": 0,
+          "samples": 128
+        }
+      ],
+      [
+        {
+          "label": "Hold",
+          "score": 0,
+          "victoryRate": 0,
+          "samples": 0
+        },
+        {
+          "label": "[\"base\",\"x\"]",
+          "score": -20.39631548713236,
+          "victoryRate": 0,
+          "samples": 128
+        },
+        {
+          "label": "[\"base\",\"a\",\"b\"]",
+          "score": -24.632342601102952,
+          "victoryRate": 0,
+          "samples": 128
+        }
+      ]
+    ]
+  },
+  {
+    "army": 20,
+    "rankings": [
+      [
+        {
+          "label": "[\"base\",\"a\",\"b\"]",
+          "score": 14.05913882094677,
+          "victoryRate": 0,
+          "samples": 128
+        },
+        {
+          "label": "[\"base\",\"a\",\"b\",\"c\"]",
+          "score": 13.85482037326812,
+          "victoryRate": 0,
+          "samples": 128
+        },
+        {
+          "label": "[\"base\",\"a\"]",
+          "score": 5.665357962141469,
+          "victoryRate": 0,
+          "samples": 32
+        }
+      ],
+      [
+        {
+          "label": "[\"base\",\"a\",\"b\"]",
+          "score": 12.65593430967428,
+          "victoryRate": 0,
+          "samples": 128
+        },
+        {
+          "label": "[\"base\",\"a\",\"b\",\"c\"]",
+          "score": 10.656952906614608,
+          "victoryRate": 0,
+          "samples": 128
+        },
+        {
+          "label": "[\"base\",\"a\"]",
+          "score": 5.101633218886724,
+          "victoryRate": 0,
+          "samples": 96
+        }
+      ],
+      [
+        {
+          "label": "[\"base\",\"a\",\"b\"]",
+          "score": 12.189292355371897,
+          "victoryRate": 0,
+          "samples": 128
+        },
+        {
+          "label": "[\"base\",\"a\",\"b\",\"c\"]",
+          "score": 10.218369164362542,
+          "victoryRate": 0,
+          "samples": 128
+        },
+        {
+          "label": "[\"base\",\"a\"]",
+          "score": 5.99448352804448,
+          "victoryRate": 0,
+          "samples": 64
+        }
+      ]
+    ]
+  },
+  {
+    "army": 40,
+    "rankings": [
+      [
+        {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+          "score": 51.55842715992647,
+          "victoryRate": 0,
+          "samples": 128
+        },
+        {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+          "score": 48.911705824908104,
+          "victoryRate": 0,
+          "samples": 128
+        },
+        {
+          "label": "[\"base\",\"a\",\"b\",\"c\"]",
+          "score": 31.89209558823529,
+          "victoryRate": 0,
+          "samples": 32
+        }
+      ],
+      [
+        {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+          "score": 50.17675580641803,
+          "victoryRate": 0,
+          "samples": 128
+        },
+        {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+          "score": 48.043346449908114,
+          "victoryRate": 0,
+          "samples": 128
+        },
+        {
+          "label": "[\"base\",\"a\",\"b\",\"c\"]",
+          "score": 31.963286994485294,
+          "victoryRate": 0,
+          "samples": 32
+        }
+      ],
+      [
+        {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+          "score": 51.76745552062987,
+          "victoryRate": 0,
+          "samples": 128
+        },
+        {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+          "score": 48.691173598345635,
+          "victoryRate": 0,
+          "samples": 128
+        },
+        {
+          "label": "[\"base\",\"a\",\"b\",\"c\"]",
+          "score": 31.322564338235292,
+          "victoryRate": 0,
+          "samples": 32
+        }
+      ]
+    ]
+  },
+  {
+    "army": 300,
+    "rankings": [
+      [
+        {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+          "score": 59.8580473856209,
+          "victoryRate": 0,
+          "samples": 128
+        },
+        {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+          "score": 53.29512867647061,
+          "victoryRate": 0,
+          "samples": 128
+        },
+        {
+          "label": "[\"base\",\"a\",\"b\",\"c\"]",
+          "score": 34.126470588235286,
+          "victoryRate": 0,
+          "samples": 32
+        }
+      ],
+      [
+        {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+          "score": 59.82210988562091,
+          "victoryRate": 0,
+          "samples": 128
+        },
+        {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+          "score": 53.191309232026136,
+          "victoryRate": 0,
+          "samples": 128
+        },
+        {
+          "label": "[\"base\",\"a\",\"b\",\"c\"]",
+          "score": 34.17438725490196,
+          "victoryRate": 0,
+          "samples": 32
+        }
+      ],
+      [
+        {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\",\"y\"]",
+          "score": 59.76620710784313,
+          "victoryRate": 0,
+          "samples": 128
+        },
+        {
+          "label": "[\"base\",\"a\",\"b\",\"c\",\"d\"]",
+          "score": 53.17134395424834,
+          "victoryRate": 0,
+          "samples": 128
+        },
+        {
+          "label": "[\"base\",\"a\",\"b\",\"c\"]",
+          "score": 33.74313725490197,
+          "victoryRate": 0,
+          "samples": 32
+        }
+      ]
+    ]
+  },
+  {
+    "multiplayer": [
+      {
+        "path": [
+          "j",
+          "jr",
+          "vr",
+          "v"
+        ],
+        "metrics": {
+          "denied": 8,
+          "gained": 8,
+          "eliminated": [],
+          "cut": 2,
+          "removed": 40,
+          "frontier": 0,
+          "margin": -10.387787007838782,
+          "loss": 67.38778700783878
+        }
+      },
+      {
+        "path": [
+          "v",
+          "vr",
+          "vv"
+        ],
+        "metrics": {
+          "denied": 4,
+          "gained": 4,
+          "eliminated": [
+            1
+          ],
+          "cut": 1,
+          "removed": 20,
+          "frontier": 0,
+          "margin": -22.410342727061234,
+          "loss": 80.41034272706123
+        }
+      },
+      {
+        "path": [
+          "j",
+          "jr",
+          "vr"
+        ],
+        "metrics": {
+          "denied": 4,
+          "gained": 4,
+          "eliminated": [],
+          "cut": 2,
+          "removed": 20,
+          "frontier": 2,
+          "margin": 7.45915974412091,
+          "loss": 50.54084025587909
+        }
+      },
+      {
+        "path": [
+          "j"
+        ],
+        "metrics": {
+          "denied": 4,
+          "gained": 4,
+          "eliminated": [],
+          "cut": 0,
+          "removed": 20,
+          "frontier": 1,
+          "margin": 43.1530532480403,
+          "loss": 16.8469467519597
+        }
+      },
+      {
+        "path": [
+          "v",
+          "vr",
+          "jr",
+          "j"
+        ],
+        "metrics": {
+          "denied": 8,
+          "gained": 8,
+          "eliminated": [],
+          "cut": 2,
+          "removed": 40,
+          "frontier": 0,
+          "margin": -10.387787007838782,
+          "loss": 67.38778700783878
+        }
+      },
+      {
+        "path": [
+          "j",
+          "jr",
+          "jj"
+        ],
+        "metrics": {
+          "denied": 4,
+          "gained": 4,
+          "eliminated": [
+            2
+          ],
+          "cut": 1,
+          "removed": 20,
+          "frontier": 0,
+          "margin": -39.47863017790142,
+          "loss": 97.47863017790142
+        }
+      },
+      {
+        "path": [
+          "v",
+          "vr",
+          "jr"
+        ],
+        "metrics": {
+          "denied": 4,
+          "gained": 4,
+          "eliminated": [],
+          "cut": 2,
+          "removed": 20,
+          "frontier": 2,
+          "margin": 7.45915974412091,
+          "loss": 50.54084025587909
+        }
+      },
+      {
+        "path": [
+          "v"
+        ],
+        "metrics": {
+          "denied": 4,
+          "gained": 4,
+          "eliminated": [],
+          "cut": 0,
+          "removed": 20,
+          "frontier": 1,
+          "margin": 43.1530532480403,
+          "loss": 16.8469467519597
+        }
+      },
+      {
+        "path": [
+          "j",
+          "jr",
+          "vr",
+          "vv"
+        ],
+        "metrics": {
+          "denied": 4,
+          "gained": 4,
+          "eliminated": [],
+          "cut": 2,
+          "removed": 20,
+          "frontier": 0,
+          "margin": -40.257289479020926,
+          "loss": 97.25728947902093
+        }
+      },
+      {
+        "path": [
+          "j",
+          "jr"
+        ],
+        "metrics": {
+          "denied": 4,
+          "gained": 4,
+          "eliminated": [],
+          "cut": 1,
+          "removed": 20,
+          "frontier": 2,
+          "margin": 25.306106496080602,
+          "loss": 33.6938935039194
+        }
+      },
+      {
+        "path": [
+          "v",
+          "vr",
+          "jr",
+          "jj"
+        ],
+        "metrics": {
+          "denied": 4,
+          "gained": 4,
+          "eliminated": [],
+          "cut": 2,
+          "removed": 20,
+          "frontier": 0,
+          "margin": -57.325576929861114,
+          "loss": 114.32557692986111
+        }
+      },
+      {
+        "path": [
+          "v",
+          "vr"
+        ],
+        "metrics": {
+          "denied": 4,
+          "gained": 4,
+          "eliminated": [],
+          "cut": 1,
+          "removed": 20,
+          "frontier": 2,
+          "margin": 25.306106496080602,
+          "loss": 33.6938935039194
+        }
+      }
+    ]
+  }
+]
